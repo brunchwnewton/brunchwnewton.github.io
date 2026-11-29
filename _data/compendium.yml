@@ -2363,12 +2363,14 @@ entries:
   desc: '<p>The identification P(A | B) = W_B(A): the weight of one Aethus in another, read as the probability of the first
     conditional on the second. In the algebra paper this is sharpened rather than assumed: admissible weight valuations are
     characterized as congruence-respecting normalized semiring valuations, which are distinguished from empirical probability
-    measures, and the selection of a distinguished valuation — the Born question — cannot be a semiring homomorphism, since
-    one would send every idempotent carrier to 0 or 1. The physical weighting is supplied by the kernel in the quantum companion;
-    the identification of weights with probabilities is the framework''s proposed ontology of probability, held at proposal
-    grade.</p>'
+    measures, and the empirical probability assignment is not, in general, a semiring homomorphism for joint assertion, since
+    one would send every idempotent carrier to 0 or 1. Which weighting it is, is one question for every attribute, answered
+    by the weighting scheme every blank carries (by the Randomness Universality Principle, quantum outcomes are no different
+    in kind); for quantum attributes the Quantum Nexus kernel of the quantum companion supplies it, and the Born rule is its
+    corollary; the identification of weights with probabilities is the framework''s proposed ontology of probability, held
+    at proposal grade.</p>'
   evidence: proposal
-  checked: '2026-10-04'
+  checked: 2026-10-06 (probability roles; indexed probabilities)
   claims: []
   assumptions: an admissible valuation; the kernel for the physical case
   source: aethic_tree valuations; quant
@@ -3378,7 +3380,7 @@ entries:
     target: '20'
   num: 37
 - id: '38'
-  name: The Strong Implication and Strong Rooting Criteria
+  name: The Strong Implication and Strong Rooting Criteria (Einstein's Principle)
   wings:
   - meta
   types:
@@ -3388,14 +3390,21 @@ entries:
   kind: criterion
   parent: 03 07
   date: 2022–2024 (articulated)
-  desc: <p>Two methodological criteria constraining what counts as a legitimate ontological theory. <em>Strong Rooting Criterion:</em>
+  desc: '<p>Two methodological criteria constraining what counts as a legitimate ontological theory. <em>Strong Rooting Criterion:</em>
     if a physical circumstance cannot be formulated in the basis of a human-understood model, then it is not existent but
     genuinely contradictory. <em>Strong Implication Criterion:</em> a correct ontological model must be so tightly wound to
     its empiricism that substituting different empirical phenomena would immediately break it. Ajax uses the Strong Rooting
     Criterion as the more fundamental, derives Strong Implication from it via contrapositive, and uses both to motivate the
-    Second Postulate by analogy to Newton’s second law.</p>
+    Second Postulate by analogy to Newton’s second law.</p><p><em>Alternative name.</em> The strong implication criterion
+    is also called <em>Einstein''s principle</em>, at the author''s naming of November 29, 2026: judging an idea as high-quality
+    is gauging its capacity for discharging to having been produced by a deeper ontology. Einstein''s verdicts fit it: the
+    two postulates of special relativity force through, by inference from nature, the Minkowski metric ontology, while Weyl''s
+    scaling gauge for electromagnetism (Weyl 1918) stood in an ontological vacuum, which Einstein''s objection registered;
+    a freely moving cosmological constant discharges to no further ontology, where a constant locked down, as in Einstein''s
+    static universe, leaves the ontology of cosmology to be rethought at the galaxy scale, where theory falls away from the
+    empiricism. Distinct from Einstein''s Razor (#133), the sufficiency criterion.</p>'
   evidence: definition
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2026-11-29'
   claims: []
   assumptions: ''
   source: ''
@@ -3404,7 +3413,15 @@ entries:
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: until November 29, 2026
+    name: The Strong Implication and Strong Rooting Criteria
+    desc: <p>Two methodological criteria constraining what counts as a legitimate ontological theory. <em>Strong Rooting Criterion:</em>
+      if a physical circumstance cannot be formulated in the basis of a human-understood model, then it is not existent but
+      genuinely contradictory. <em>Strong Implication Criterion:</em> a correct ontological model must be so tightly wound
+      to its empiricism that substituting different empirical phenomena would immediately break it. Ajax uses the Strong Rooting
+      Criterion as the more fundamental, derives Strong Implication from it via contrapositive, and uses both to motivate
+      the Second Postulate by analogy to Newton’s second law.</p>
   relations:
   - type: unclassified (from the April parent edge)
     target: '03'
@@ -3707,7 +3724,7 @@ entries:
   - philosophical
   tier: b
   kind: criterion
-  parent: null
+  parent: '38'
   date: Main paper footnote 177
   desc: '<p>Ajax’s single most compressed methodological criterion for distinguishing fruitful theory-building from dead-end
     theory-building, drawn from his reading of the history of Einsteinian special relativity and taken to heart during his
@@ -3732,7 +3749,9 @@ entries:
   verification: source reconciliation pending
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '38'
   num: 326
 - id: '327'
   name: The Dual-Edged Constraint Methodology
@@ -4333,7 +4352,7 @@ entries:
   - philosophical
   tier: b
   kind: concept
-  parent: 03 05 01 433
+  parent: 03 05 01
   date: Main paper §2
   desc: '<p>Ajax’s canonical showcase thought experiment for the anti-solipsistic “bustling multiverse” character of Aethic
     reasoning, and arguably the single most vivid illustration in the paper of why Aethic relativism does not collapse into
@@ -4379,8 +4398,6 @@ entries:
     target: '05'
   - type: unclassified (from the April parent edge)
     target: '01'
-  - type: unclassified (from the April parent edge)
-    target: '433'
   num: 424
 - id: '310'
   name: Sequential Achievement Framework
@@ -7716,37 +7733,42 @@ entries:
     component is a component with its weight and no proper child, and proper childhood selects the components whose coefficients
     are not relatively negligible, their weights summing, where normalization is defined, to one less the negligible share.
     A tagged carrier remains its own proper child at full weight, the continuation the postulate inspects; the obligations
-    booked in the algebra paper''s inventory are the coherence of component weights across expansions, the representation
-    theorem, and meets and joins for ≤. Where b ≪ c, B is a proper child with weight b and not a proper child. ordinary positivity
-    b > 0 is only the base-case specialization, and in a graded measure type an area-grade component against a volume-grade
-    remainder is no proper child however valid it is in itself, and the admitted decompositions those the splitting structure
-    declares (a carving of A along an exclusive blank into its cells with the carving-induced weights, and compositions of
-    such).</p><p><strong>Transitivity and the order.</strong> Both relations are transitive by substitution — B = AC, D =
-    BE give D = A(CE); A = bB + cC, B = dD + eE give A = bdD + (beE + cC), with distributivity, closure of remainders and
-    the composition property (M-comp), b ⋠ c and d ⋠ e ⇒ bd ⋠ be + c, doing the work; the comparison is made against the combined
-    remainder, (M-comp) is a stipulation on the measure type over admissible normalized coefficients (checked at the reals
-    and in graded types, where the normalization b + c = 1 is what carries it), and ordinary positivity of products no longer
-    proves the step. The zero case is excluded outright, A ≠ 0 and b ≠ 0, a nonzero requirement supplementing the comparative
-    one since ≪ is irreflexive. The definition compares a coefficient with the remainder''s total; the paper''s visibility
-    rule compares with individual weights, and the two coincide exactly for sum-splitting measure types, which the papers
-    adopt wherever the tests must agree — and proper childhood is reflexive (A = 1·A + 0·C). A proper child of a proper child
-    is already a proper child, so a "descendant" is a proper child and no separate descent relation is needed; the intermediate
-    stages are a convention of how finely a lattice jump is cut. On carriers proper childhood is a partial order, antisymmetry
-    coming from the splitting rule: a proper child distinct from its parent fills a blank and so has strictly larger closed
-    content.</p><p><strong>Which relation does what.</strong> The Aethic tree and the third postulate (#02) are formulated
-    on proper childhood; multiplicative childhood supplies joint-assertion constructions and analytical probes, the way an
-    incompatibility is exposed by forming A·C, and is not substituted for proper childhood. Closed-content inclusion, C(A)
-    ⊆ C(B), is refinement, the lattice order of meets and joins, and it is childhood itself: B ⊑ A iff B = A·C for some C.
-    A proper child is a refinement of its parent, each term of a union carrying the union''s content, so proper childhood
+    booked in the algebra paper''s inventory are the coherence of component weights across expansions and the representation
+    theorem; joins for ≤ are supplied on the cone a fixed family of closure-independent carvings generates at real weights
+    (a join-semilattice), and the general case remains an obligation. Where b ≪ c, B is a proper child with weight b and not
+    a proper child. ordinary positivity b > 0 is only the base-case specialization, and in a graded measure type an area-grade
+    component against a volume-grade remainder is no proper child however valid it is in itself, and the admitted decompositions
+    those the splitting structure declares (a carving of A along an exclusive blank into its cells with the carving-induced
+    weights, and compositions of such).</p><p><strong>Transitivity and the order.</strong> Both relations are transitive by
+    substitution — B = AC, D = BE give D = A(CE); A = bB + cC, B = dD + eE give A = bdD + (beE + cC), with distributivity,
+    closure of remainders and the composition property (M-comp), b ⋠ c and d ⋠ e ⇒ bd ⋠ be + c, doing the work; the comparison
+    is made against the combined remainder, (M-comp) is a stipulation on the measure type over admissible normalized coefficients
+    (checked at the reals and in graded types, where the normalization b + c = 1 is what carries it), and ordinary positivity
+    of products no longer proves the step. The zero case is excluded outright, A ≠ 0 and b ≠ 0, a nonzero requirement supplementing
+    the comparative one since ≪ is irreflexive. The definition compares a coefficient with the remainder''s total; the paper''s
+    visibility rule compares with individual weights, and the two coincide exactly for sum-splitting measure types, which
+    the papers adopt wherever the tests must agree — and proper childhood is reflexive (A = 1·A + 0·C). A proper child of
+    a proper child is already a proper child, so a "descendant" is a proper child and no separate descent relation is needed;
+    the intermediate stages are a convention of how finely a lattice jump is cut. On carriers proper childhood is a partial
+    order, antisymmetry coming from the splitting rule: a proper child distinct from its parent fills a blank and so has strictly
+    larger closed content.</p><p><strong>Which relation does what.</strong> The Aethic tree and the third postulate (#02)
+    are formulated on proper childhood; multiplicative childhood supplies joint-assertion constructions and analytical probes,
+    the way an incompatibility is exposed by forming A·C, and is not substituted for proper childhood. Closed-content inclusion,
+    C(A) ⊆ C(B), is refinement, the lattice order of meets and joins, and it is childhood itself: B ⊑ A iff B = A·C for some
+    C. A proper child is a refinement of its parent, each term of a union carrying the union''s content, so proper childhood
     is the subrelation of refinement made of the visible terms of the parent''s decompositions. "Declared descent" in the
     2026 drafts names proper childhood; it is written B ≤ A, the order of the Aethic tree (A ≥ B: A is a proper parent of
     B), with B ≤<sub>b</sub> A carrying the weight, and childhood is refinement, ⊑. The framework takes the Aethic tree to
-    be a lattice under ≤; what is proved is the partial order, the lattice proved being the ambient refinement order, whose
-    subrelation proper childhood need not carry the same meets and joins, so those of proper childhood are a booked obligation.
-    What the free weighted algebra does not do by itself is encode the decompositions A = Σ wᵢBᵢ; that representation theorem
-    is owed by the algebra paper and stated there as owed.</p>'
+    be a lattice under ≤; what is proved is narrower. For a fixed finite family of closure-independent carvings at real weights,
+    the proper children those carvings generate are the parent''s visible cells, the joint fillings of its carved blanks by
+    one peg (or block) each, ordered by extension, and they form a join-semilattice: any two have a join, the cell of their
+    common sub-filling, two cells of one carving joining at the parent; a meet, their joint assertion, exists only when the
+    fillings are compatible and the joint cell visible. Adjoining an auxiliary bottom gives a lattice, the bottom being no
+    carrier and no proper child. Merged cells across blocks are no cells at all, the carving tagging the agreeing superposition
+    they would realize. What the free weighted algebra does not do by itself is encode the decompositions A = Σ wᵢBᵢ; that
+    representation theorem is owed by the algebra paper and stated there as owed.</p>'
   evidence: definition
-  checked: 2026-10-04 (existential definition)
+  checked: 2026-10-05 (fixed carving family, real weights)
   claims: []
   assumptions: distributivity of the weighted layer; closure of remainders; positivity of products (stated for a general measure
     type)
@@ -16065,7 +16087,7 @@ entries:
   - ontological
   tier: c
   kind: concept
-  parent: 29 142
+  parent: '29'
   date: Main paper §5 (centric unfolding section, footnote b)
   desc: <p>The general category of any hypothetical alternative to standard centric unfolding. Centric unfolding is the default
     convention of Aethic reasoning—the assumption that an agent draws new attributes from their standing superposition at
@@ -16097,8 +16119,6 @@ entries:
   relations:
   - type: unclassified (from the April parent edge)
     target: '29'
-  - type: unclassified (from the April parent edge)
-    target: '142'
   num: 408
 - id: '409'
   name: Simulation Hypothesis Dissolution
@@ -24693,7 +24713,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 02 574
   date: October 2026 (extraction papers, current versions)
   desc: <p>A maintained coherence claim is excluded exactly when no declared refinement escapes a separating record.</p><p><em>Statement.</em>
     If every declared refinement of A_coh has a base-contradictory descendant, A_coh is invalid</p>
@@ -24715,7 +24735,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '02'
+  - type: depends on
+    target: '574'
   num: 586
 - id: '587'
   name: 'Frauchiger–Renner: the Operational Discriminator'
@@ -24725,7 +24749,7 @@ entries:
   - mathematical
   tier: d
   kind: theorem
-  parent: null
+  parent: 127 478
   date: October 2026 (extraction papers, current versions)
   desc: <p>The protocol's certainty step holds under the coherent assignment and fails under the mixture, the (ok,ok) cell
     falling at 1/12 against 1/4.</p><p><em>Statement.</em> Coherent assignment gives (1/12,1/12,1/12,3/4); the mixture gives
@@ -24750,7 +24774,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '127'
+  - type: depends on
+    target: '478'
   num: 587
 - id: '588'
   name: The Bomb Tester, Ordinary Case
@@ -24760,7 +24788,7 @@ entries:
   - mathematical
   tier: c
   kind: concept
-  parent: null
+  parent: '571'
   date: October 2026 (extraction papers, current versions)
   desc: '<p>For the ordinary bomb tester the probabilities are standard; the framework places the dark click in the admissible
     residue, mediated by the bomb''s response, not a photon record.</p><p><em>Statement.</em> Live: explosion 1/2, bright
@@ -24785,7 +24813,9 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '571'
   num: 588
 - id: '589'
   name: The Bomb Tester, Coherent Live-or-Dud Device
@@ -24795,7 +24825,7 @@ entries:
   - mathematical
   tier: c
   kind: concept
-  parent: null
+  parent: 588 590
   date: October 2026 (extraction papers, current versions)
   desc: '<p>On the framework''s definition of would and the detector premise, a coherently prepared live/dud device''s bright-conditioned
     status is a mixture where unitarity keeps it coherent: P(+</p><p><em>Statement.</em> A live/dud status held agreeing is
@@ -24820,7 +24850,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '588'
+  - type: depends on
+    target: '590'
   num: 589
 - id: '590'
   name: The Would-Clause (Zero-Weight Definition)
@@ -24830,7 +24864,7 @@ entries:
   - mathematical
   tier: c
   kind: definition
-  parent: null
+  parent: 551 54
   date: October 2026 (extraction papers, current versions)
   desc: '<p>Would a holds when no valid pocket of visible weight, not measure-zero relative to the rest, declares a false;
     an irreducible agreeing state containing a meets it as fully as stating a does.</p><p><em>Statement.</em> would a holds
@@ -24854,7 +24888,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '551'
+  - type: depends on
+    target: '54'
   num: 590
 - id: '591'
   name: The Projection Postulate as Lüders Representation of a Stipulated Restriction
@@ -24864,7 +24902,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: '571'
   date: October 2026 (extraction papers, current versions)
   desc: '<p>The projection postulate is the representation of a stipulated record-compatible restriction, relocated rather
     than eliminated; the validity postulate alone does not select it.</p><p><em>Statement.</em> Φ(T ∩ E_j) = P_j Φ(T): a stipulated
@@ -24888,7 +24926,9 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '571'
   num: 591
 - id: '592'
   name: No-Signaling as a Fixed-Partition Identity
@@ -24898,7 +24938,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: '571'
   date: October 2026 (extraction papers, current versions)
   desc: '<p>No-signaling is an identity for a fixed record-signature partition: Σ_j ‖P_j T‖² = ⟨T|T⟩, with commuting marginals
     unchanged; geometry-dependent record maps are an extension with their own operational condition.</p><p><em>Statement.</em>
@@ -24922,7 +24962,9 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '571'
   num: 592
 - id: '593'
   name: 'Cautious Monotony Fails: the Four-Attribute Countermodel'
@@ -24932,7 +24974,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 594 551
   date: October 2026 (extraction papers, current versions)
   desc: <p>Under the dual-peg reading of conjunctive antecedents, the reopening operation violates Cautious Monotony by an
     explicit countermodel.</p><p><em>Statement.</em> would-clause consequence relation violates CM on a four-attribute witness</p>
@@ -24955,7 +24997,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '594'
+  - type: depends on
+    target: '551'
   num: 593
 - id: '594'
   name: The Reopening Operator (Set-Valued, Feasibility Domain)
@@ -24965,7 +25011,7 @@ entries:
   - mathematical
   tier: c
   kind: definition
-  parent: null
+  parent: 552 551
   date: October 2026 (extraction papers, current versions)
   desc: '<p>Reopening is set-valued and defined only on feasible inputs; an infeasible scope is a failure of the operation,
     not an empty residue.</p><p><em>Statement.</em> ⊖_σ : U × Q → P(U), set-valued; empty exactly when the scope is infeasible</p>'
@@ -24988,7 +25034,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '552'
+  - type: depends on
+    target: '551'
   num: 594
 - id: '595'
   name: The Settling Rule as Evaluation Policy
@@ -24998,7 +25048,7 @@ entries:
   - philosophical
   tier: b
   kind: principle
-  parent: null
+  parent: 463 628
   date: October 2026 (extraction papers, current versions)
   desc: <p>The settling rule is the paper's normative proposal; indexed determinacy motivates it and does not derive it.</p><p><em>Statement.</em>
     Branch-conditional evaluation from the settled Aethus</p>
@@ -25021,7 +25071,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '463'
+  - type: depends on
+    target: '628'
   num: 595
 - id: '596'
   name: 'Reichenbach’s Principle: the Statistical Content'
@@ -25031,7 +25085,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 620 576
   date: October 2026 (extraction papers, current versions)
   desc: <p>For factorized observational states, the statistical content of Reichenbach's principle follows; causal production
     is not derived.</p><p><em>Statement.</em> Correlation forces connectivity; separating families screen; every screener
@@ -25055,7 +25109,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '620'
+  - type: depends on
+    target: '576'
   num: 596
 - id: '597'
   name: Observer-Mass Concentration (Joint, Not Window-Conditional)
@@ -25065,7 +25123,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 17 641
   date: October 2026 (extraction papers, current versions)
   desc: <p>The concentration bound is joint over landscape and realization; a rare feature noticed in the record carries no
     retrospective guarantee.</p><p><em>Statement.</em> Joint (landscape × realization) failure bound; conditional on the realized
@@ -25107,7 +25165,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 660 02
   date: October 2026 (extraction papers, current versions)
   desc: <p>With finitely many attributes, doom is the tag.</p><p><em>Statement.</em> A carrier is doomed iff tagged; D is
     a multiplicative ideal</p>
@@ -25130,7 +25188,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '660'
+  - type: depends on
+    target: '02'
   num: 598
 - id: '599'
   name: The Universe Set and Its Zeros
@@ -25140,7 +25202,7 @@ entries:
   - mathematical
   tier: c
   kind: definition
-  parent: null
+  parent: 51 55
   date: October 2026 (extraction papers, current versions)
   desc: <p>The absorbing carrier is the all-statements Aethus; the weighted zero, the quotient's invalid class and the tagging
     filling are distinct objects.</p><p><em>Statement.</em> U closed over G ∪ {∅, Ĥ} under products and binary joins; Ĥ absorbing;
@@ -25164,7 +25226,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '51'
+  - type: depends on
+    target: '55'
   num: 599
 - id: '600'
   name: 'Targeted Accordance: the Bound'
@@ -25174,7 +25240,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 04 672
   date: October 2026 (extraction papers, current versions)
   desc: <p>The realized member of each pair is unlikely to carry very small target-conditioned mass; this is a Bayesian bound,
     not a new selection mechanism.</p><p><em>Statement.</em> Realized member unlikely to carry very small B-conditioned mass
@@ -25198,7 +25264,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '04'
+  - type: depends on
+    target: '672'
   num: 600
 - id: '601'
   name: Survivor-Cohort Density on the Diffusion Filtration
@@ -25208,7 +25278,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 683 646
   date: October 2026 (extraction papers, current versions)
   desc: <p>On the diffusion filtration the soft-wall likelihood ratio against the survivor null is P(T>s) g(X_s)/g(X_0), the
     killing factor cancelling; densities must name the observation space.</p><p><em>Statement.</em> dQ^soft/dP(·|T>s)|_{F^X_s}
@@ -25232,7 +25302,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '683'
+  - type: depends on
+    target: '646'
   num: 601
 - id: '602'
   name: The Route World Bayes Factor, Conditional
@@ -25242,7 +25316,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 684 673
   date: October 2026 (extraction papers, current versions)
   desc: <p>The record favors the Golden model strongly only if the evidence is highly probable under it and sufficiently improbable
     under the observer-conditioned rival; the construction supplies neither likelihood.</p><p><em>Statement.</em> BF_{G:O}(E)
@@ -25266,7 +25340,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '684'
+  - type: depends on
+    target: '673'
   num: 602
 - id: '603'
   name: The No-Cut Position
@@ -25276,7 +25354,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 351 604
   date: October 2026 (extraction papers, current versions)
   desc: <p>The framework draws no cut of its own by scale, mass, complexity or observer; the boundary is the record partition.
     Applying the criterion to a whole laboratory depends on the records premise.</p>
@@ -25300,7 +25378,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '351'
+  - type: depends on
+    target: '604'
   num: 603
 - id: '604'
   name: The Records Premise for a Whole Laboratory
@@ -25310,7 +25392,7 @@ entries:
   - empirical
   tier: a
   kind: hypothesis
-  parent: null
+  parent: 574 571
   date: October 2026 (extraction papers, current versions)
   desc: <p>An observer-grade laboratory cannot be kept from exporting its records, so no permitted refinement keeps them from
     escaping; this is a physical hypothesis, the framework's one structural divergence from universal unitarity, and is not
@@ -25337,7 +25419,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '574'
+  - type: depends on
+    target: '571'
   num: 604
 - id: '605'
   name: Record Observables as Self-Adjoint Operators
@@ -25347,7 +25433,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: '571'
   date: October 2026 (extraction papers, current versions)
   desc: <p>Record observables are self-adjoint operators on the representation, by a soundness result.</p>
   evidence: theorem
@@ -25368,7 +25454,9 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '571'
   num: 605
 - id: '606'
   name: The Born Statistics from the Kernel
@@ -25378,7 +25466,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 571 581
   date: October 2026 (extraction papers, current versions)
   desc: <p>The Born statistics are the squared-norm assignment the kernel supplies; they are distinct from the reconstruction
     of amplitudes from weights.</p>
@@ -25402,7 +25490,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '571'
+  - type: depends on
+    target: '581'
   num: 606
 - id: '607'
   name: Completeness on an Enlarged Domain (Open)
@@ -25412,7 +25504,7 @@ entries:
   - mathematical
   tier: c
   kind: concept
-  parent: null
+  parent: '571'
   date: October 2026 (extraction papers, current versions)
   desc: <p>Whether the representation becomes complete on an enlarged preparation domain is open.</p>
   evidence: open
@@ -25433,7 +25525,9 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '571'
   num: 607
 - id: '608'
   name: The Internal Preservation Constraint
@@ -25443,7 +25537,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 573 03
   date: October 2026 (extraction papers, current versions)
   desc: <p>A completion that keeps the framework's constructive openness cannot also assign a value at the same index.</p>
   evidence: theorem
@@ -25464,7 +25558,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '573'
+  - type: depends on
+    target: '03'
   num: 608
 - id: '609'
   name: The Paradox Set, Graded
@@ -25474,7 +25572,7 @@ entries:
   - philosophical
   tier: b
   kind: principle
-  parent: null
+  parent: 01 573
   date: October 2026 (extraction papers, current versions)
   desc: <p>The indexing proposal addresses delayed choice, the cat, Wigner's friend, EPR, PBR and the proper/improper mixture,
     each dissolution graded by the case-specific inputs it consumes; Frauchiger–Renner is the contested case with its physical
@@ -25501,7 +25599,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '01'
+  - type: depends on
+    target: '573'
   num: 609
 - id: '610'
   name: Contextual Alternatives Left Open
@@ -25511,7 +25613,7 @@ entries:
   - mathematical
   tier: c
   kind: definition
-  parent: null
+  parent: '573'
   date: October 2026 (extraction papers, current versions)
   desc: <p>The no-go leaves contextual hidden-value responses standing; such a response leaves the targeted noncontextual
     class rather than adopting indexed determinacy.</p>
@@ -25535,7 +25637,9 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '573'
   num: 610
 - id: '611'
   name: The One-Statement Test
@@ -25545,7 +25649,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 25 26 06
   date: October 2026 (extraction papers, current versions)
   desc: <p>The agreeing and disagreeing forms are nonidentical objects within the structured representation, established by
     a one-statement test.</p>
@@ -25569,7 +25673,13 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '25'
+  - type: depends on
+    target: '26'
+  - type: depends on
+    target: '06'
   num: 611
 - id: '612'
   name: Exclusion Profiles and Their Update Behavior
@@ -25579,7 +25689,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 611 06
   date: October 2026 (extraction papers, current versions)
   desc: <p>Profiles with different exclusion content update differently under the same operations; exclusion profiles are
     distinct from the irreducibility marker and from physical realization.</p>
@@ -25603,7 +25713,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '611'
+  - type: depends on
+    target: '06'
   num: 612
 - id: '613'
   name: Instantiation of the Agreeing Regime (Physical Hypothesis)
@@ -25613,7 +25727,7 @@ entries:
   - empirical
   tier: b
   kind: hypothesis
-  parent: null
+  parent: '25'
   date: October 2026 (extraction papers, current versions)
   desc: <p>Whether the world instantiates the agreeing regime is a separate physical proposal on which no thesis of the exclusivity
     paper depends.</p>
@@ -25637,7 +25751,9 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '25'
   num: 613
 - id: '614'
   name: No Similarity Ordering in the Clauses
@@ -25647,7 +25763,7 @@ entries:
   - philosophical
   tier: b
   kind: principle
-  parent: null
+  parent: '551'
   date: October 2026 (extraction papers, current versions)
   desc: <p>No similarity ordering over complete worlds appears in the clauses; its work is proposed to be taken up by dependency
     structure, validity and weight, with the selection structure declared.</p>
@@ -25671,7 +25787,9 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '551'
   num: 614
 - id: '615'
   name: The Interior-Operator Characterization
@@ -25681,7 +25799,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: '594'
   date: October 2026 (extraction papers, current versions)
   desc: <p>The reopening's residue is characterized as an interior operator under the inclusion-greatest and bare-scope conditions.</p>
   evidence: theorem
@@ -25704,7 +25822,9 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '594'
   num: 615
 - id: '616'
   name: Cut, Or, and Conservativity
@@ -25714,7 +25834,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 594 551
   date: October 2026 (extraction papers, current versions)
   desc: <p>Cut holds with nested intermediates under the uniform conjunctive reading; Cut without nesting and Or have their
     own stated conditions; conservativity holds for dependency-disconnected antecedents.</p>
@@ -25738,7 +25858,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '594'
+  - type: depends on
+    target: '551'
   num: 616
 - id: '617'
   name: Priority-Policy Invariance (Open)
@@ -25748,7 +25872,7 @@ entries:
   - mathematical
   tier: c
   kind: concept
-  parent: null
+  parent: '551'
   date: October 2026 (extraction papers, current versions)
   desc: <p>Whether verdicts are invariant under the choice of priority policy, and the derivation of the policy, remain open.</p>
   evidence: open
@@ -25771,7 +25895,9 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '551'
   num: 617
 - id: '618'
   name: Representability of the Full Verdict Function (Open)
@@ -25781,7 +25907,7 @@ entries:
   - mathematical
   tier: c
   kind: concept
-  parent: null
+  parent: '551'
   date: October 2026 (extraction papers, current versions)
   desc: <p>Representability of the full graded, indexed verdict function (beyond the consequence-relation level) is posed
     and open.</p>
@@ -25805,7 +25931,9 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '551'
   num: 618
 - id: '619'
   name: Etiology of the Similarity Ordering (Conjecture)
@@ -25815,7 +25943,7 @@ entries:
   - empirical
   tier: b
   kind: hypothesis
-  parent: null
+  parent: '614'
   date: October 2026 (extraction papers, current versions)
   desc: <p>The etiology of the similarity ordering's six-decade grip is a conjecture developed in the long paper; nothing
     in the results depends on it.</p>
@@ -25839,7 +25967,9 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '614'
   num: 619
 - id: '620'
   name: The Screening Results
@@ -25849,7 +25979,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 622 576
   date: October 2026 (extraction papers, current versions)
   desc: <p>For factorized observational states in the exclusive regime, a correlation forces connectivity through graded couplings,
     separating families screen, and every screener carries the whole covariance.</p>
@@ -25873,7 +26003,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '622'
+  - type: depends on
+    target: '576'
   num: 620
 - id: '621'
   name: Interventions from Settling
@@ -25883,7 +26017,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 576 552
   date: October 2026 (extraction papers, current versions)
   desc: '<p>Given directed mechanism histories with independent mechanism weights, settling an attribute is a surgery, the
     interventional calculus is inherited, and counterfactual evaluation coincides with the functional-model one where functional
@@ -25911,7 +26045,11 @@ entries:
   verification: current-form note appended; prose unreconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '576'
+  - type: depends on
+    target: '552'
   num: 621
 - id: '622'
   name: The Exclusive-Regime Representation Theorem
@@ -25921,7 +26059,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: '576'
   date: October 2026 (extraction papers, current versions)
   desc: <p>Hard invalidity together with independent mechanism weights represents every exclusive-regime state.</p>
   evidence: theorem
@@ -25942,7 +26080,9 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '576'
   num: 622
 - id: '623'
   name: 'The Bell Boundary: No Global Noncontextual Valuation'
@@ -25952,7 +26092,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 576 573
   date: October 2026 (extraction papers, current versions)
   desc: <p>In the agreeing regime no global noncontextual, measurement-independent valuation extends the observed statistics;
     the observational results stand on the observed table.</p>
@@ -25976,7 +26116,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '576'
+  - type: depends on
+    target: '573'
   num: 623
 - id: '624'
   name: The Mode P Ascent (Open)
@@ -25986,7 +26130,7 @@ entries:
   - mathematical
   tier: c
   kind: concept
-  parent: null
+  parent: 621 552
   date: October 2026 (extraction papers, current versions)
   desc: '<p>Whether the Mode P ascent equals surgery in general is open.</p><p class="current-form"><em>Current form (2026):
     settling is surgery only given directed mechanism histories with independent mechanism weights; whether the Mode P ascent
@@ -26009,7 +26153,11 @@ entries:
   verification: current-form note appended; prose unreconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '621'
+  - type: depends on
+    target: '552'
   num: 624
 - id: '625'
   name: The Factorization Lemma
@@ -26019,7 +26167,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: '595'
   date: October 2026 (extraction papers, current versions)
   desc: <p>The supplied evaluation laws factor as Q̃_a = k_a h, with the converse stated.</p>
   evidence: theorem
@@ -26040,7 +26188,9 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '595'
   num: 625
 - id: '626'
   name: Egan’s Case on Self-Settled Evaluation
@@ -26050,7 +26200,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: '595'
   date: October 2026 (extraction papers, current versions)
   desc: <p>Under J1 (an act opposite to its terminal resolve is tagged) and J2 (the endpoint trait law), evaluating each act
     at its own settled state gives the static verdict and dynamics stated, and differs from standard ratifiability, which
@@ -26077,7 +26227,9 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '595'
   num: 626
 - id: '627'
   name: The Transparent-Box Cost
@@ -26087,7 +26239,7 @@ entries:
   - mathematical
   tier: d
   kind: theorem
-  parent: null
+  parent: 595 463
   date: October 2026 (extraction papers, current versions)
   desc: <p>In the transparent-box variant the settling rule diverges from its rivals and carries a stated ex-ante payoff disadvantage
     in the specified model; the preference for evaluation at the settled state is a normative choice requiring defense.</p>
@@ -26113,7 +26265,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '595'
+  - type: depends on
+    target: '463'
   num: 627
 - id: '628'
   name: The Stated-Relata Principle
@@ -26123,7 +26279,7 @@ entries:
   - ontological
   tier: a
   kind: postulate
-  parent: null
+  parent: 01 576
   date: October 2026 (extraction papers, current versions)
   desc: <p>Couplings attach only to stated attributes on indexed books; an argument whose force requires a relatum the books
     do not carry is ill-addressed, not wrong about its attribute.</p>
@@ -26147,7 +26303,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '01'
+  - type: depends on
+    target: '576'
   num: 628
 - id: '629'
   name: The Smoking Lesion under the Screening Premise
@@ -26157,7 +26317,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: '595'
   date: October 2026 (extraction papers, current versions)
   desc: <p>Under the screening premise A ⊥ L | R, which stating the resolve does not establish, settling the act leaves the
     lesion's distribution P(L | R = r) unchanged.</p>
@@ -26181,7 +26341,9 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '595'
   num: 629
 - id: '630'
   name: Binding-Path Sufficiency (Open)
@@ -26191,7 +26353,7 @@ entries:
   - mathematical
   tier: c
   kind: concept
-  parent: null
+  parent: '628'
   date: October 2026 (extraction papers, current versions)
   desc: <p>General sufficiency of the binding-path criterion is open.</p>
   evidence: open
@@ -26212,7 +26374,9 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '628'
   num: 630
 - id: '631'
   name: The Intrinsic Semiring under Distributivity
@@ -26222,7 +26386,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 55 06
   date: October 2026 (extraction papers, current versions)
   desc: <p>The universe of unweighted states, generated from a chosen set with the blank and all-statements states and closed
     under the specified joins and joint assertions, is a commutative semiring under an explicit distributivity hypothesis
@@ -26249,7 +26413,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '55'
+  - type: depends on
+    target: '06'
   num: 631
 - id: '632'
   name: The Weighted Monoid Semiring
@@ -26259,7 +26427,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 54 55
   date: October 2026 (extraction papers, current versions)
   desc: <p>The weighted algebra is the monoid semiring over the multiplicative monoid alone and needs no distributivity hypothesis.</p>
   evidence: theorem
@@ -26282,7 +26450,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '54'
+  - type: depends on
+    target: '55'
   num: 632
 - id: '633'
   name: Last-Common-Ancestor Factorization as a Derived Identity
@@ -26292,7 +26464,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 632 58
   date: October 2026 (extraction papers, current versions)
   desc: <p>Last-common-ancestor factorization is a derived identity of the bilinear multiplication, not an imposed clause;
     every weighted sum admits the factored form.</p>
@@ -26316,7 +26488,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '632'
+  - type: depends on
+    target: '58'
   num: 633
 - id: '634'
   name: Admissible Weight Valuations
@@ -26326,7 +26502,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 505 632
   date: October 2026 (extraction papers, current versions)
   desc: <p>Admissible weight valuations are congruence-respecting normalized semiring valuations, distinct from empirical
     probability measures; a distinguished valuation cannot be a semiring homomorphism.</p>
@@ -26350,7 +26526,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '505'
+  - type: depends on
+    target: '632'
   num: 634
 - id: '635'
   name: 'Semiring, Not Ring: the Split by Layer'
@@ -26360,7 +26540,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 55 632
   date: October 2026 (extraction papers, current versions)
   desc: '<p>The semiring-not-ring constraint splits by layer: idempotency at the unweighted layer, zerosumfreeness of the
     measure type at the weighted one.</p>'
@@ -26384,7 +26564,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '55'
+  - type: depends on
+    target: '632'
   num: 635
 - id: '636'
   name: The Statics-to-Carriers Map
@@ -26394,7 +26578,7 @@ entries:
   - mathematical
   tier: c
   kind: definition
-  parent: null
+  parent: 47 598
   date: October 2026 (extraction papers, current versions)
   desc: '<p>Statics denote carriers with their tags and nothing else: the map commutes with closure, carries concatenation
     to the product, and carvings to carving-induced tags.</p>'
@@ -26418,7 +26602,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '47'
+  - type: depends on
+    target: '598'
   num: 636
 - id: '637'
   name: Doom and the Tag beyond Finite Attributes (Open)
@@ -26428,7 +26616,7 @@ entries:
   - mathematical
   tier: c
   kind: concept
-  parent: null
+  parent: '598'
   date: October 2026 (extraction papers, current versions)
   desc: <p>Whether doom equals the tag beyond finitely many attributes, and the recovery lemma's scope, remain open.</p>
   evidence: open
@@ -26449,7 +26637,9 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '598'
   num: 637
 - id: '638'
   name: The Copernican Draw
@@ -26459,7 +26649,7 @@ entries:
   - ontological
   tier: a
   kind: postulate
-  parent: null
+  parent: 305 04
   date: October 2026 (extraction papers, current versions)
   desc: <p>At each open attribute the realized value is distributed by the parent-conditional weights; this is the framework's
     one probabilistic postulate, with a forward half and a reflexive (indexical) half a reader may decline separately.</p>
@@ -26483,7 +26673,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '305'
+  - type: depends on
+    target: '04'
   num: 638
 - id: '639'
   name: The Substitution Property
@@ -26493,7 +26687,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 04 638
   date: October 2026 (extraction papers, current versions)
   desc: <p>Under rung-screening, the Accordance constraint holds with any parent attribute-cluster of the reasoner's state
     in the conditioning seat, with the same exceedance bound.</p>
@@ -26517,7 +26711,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '04'
+  - type: depends on
+    target: '638'
   num: 639
 - id: '640'
   name: The Common-Ground Sweep
@@ -26527,7 +26725,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 639 485
   date: October 2026 (extraction papers, current versions)
   desc: <p>Any articulable alternative observer-class shares prerequisite ground with our record at some rung, so the substituted
     constraint bounds its abundance by inclusion; the premise that such common ground always exists is a schema premise, and
@@ -26554,7 +26752,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '639'
+  - type: depends on
+    target: '485'
   num: 640
 - id: '641'
   name: Per-Cell Suppression, Exact Form
@@ -26564,7 +26766,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 04 639
   date: October 2026 (extraction papers, current versions)
   desc: <p>On the Accordance event G with s < 1, each unit perturbation of the realized cell carries at most r_α/((1+r_α)(1−s))
     of its weight, the constant attained.</p>
@@ -26588,7 +26790,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '04'
+  - type: depends on
+    target: '639'
   num: 641
 - id: '642'
   name: Cumulative Suppression (Hypothesis)
@@ -26598,7 +26804,7 @@ entries:
   - empirical
   tier: b
   kind: hypothesis
-  parent: null
+  parent: 641 576
   date: October 2026 (extraction papers, current versions)
   desc: <p>Suppression accumulates across coordinates at no less than the per-attribute rate; a landscape hypothesis in its
     own right, motivated by coupling and not entailed by pairwise contrast.</p>
@@ -26627,6 +26833,8 @@ entries:
     target: '643'
   - type: motivated by
     target: '576'
+  - type: depends on
+    target: '641'
   num: 642
 - id: '643'
   name: The Sum-Collapse Lemma
@@ -26636,7 +26844,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 642 641
   date: October 2026 (extraction papers, current versions)
   desc: <p>On G, under cumulative suppression and the tier count, the aggregate over alternatives is at most W_∗ ∏(1 + (b_i
     − 1)10^{−d̃_i}), so the realized cell carries at least 1/(1+η) of the mass under the stated condition.</p>
@@ -26660,7 +26868,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '642'
+  - type: depends on
+    target: '641'
   num: 643
 - id: '644'
   name: Rarity under the Placement Clause
@@ -26670,7 +26882,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 597 638
   date: October 2026 (extraction papers, current versions)
   desc: <p>Under the placement clause, P(H) exceeds 10^{−t} with probability at most t/W; concentration alone does not establish
     rarity.</p>
@@ -26694,7 +26906,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '597'
+  - type: depends on
+    target: '638'
   num: 644
 - id: '645'
   name: The Propagation Closure (Miracle-Set)
@@ -26704,7 +26920,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 271 484
   date: October 2026 (extraction papers, current versions)
   desc: <p>The Miracle-set is the least fixed point of the propagation operator on the powerset of a finite universe of attribute–label
     pairs, monotone by its rule form, reached in finitely many iterations under working finiteness.</p>
@@ -26728,7 +26944,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '271'
+  - type: depends on
+    target: '484'
   num: 645
 - id: '646'
   name: 'Golden Accordance: the Bound'
@@ -26738,7 +26958,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 04 666
   date: October 2026 (extraction papers, current versions)
   desc: <p>The realized member of a pair is unlikely to carry very small target-conditioned mass relative to its complement;
     a Bayesian identity and bound applied to historical interpretation, not a new selection mechanism.</p>
@@ -26762,7 +26982,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '04'
+  - type: depends on
+    target: '666'
   num: 646
 - id: '647'
   name: 'Survivorship: Fatality and the Open Tail'
@@ -26772,7 +26996,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 683 151
   date: October 2026 (extraction papers, current versions)
   desc: <p>Almost-sure death holds in the stated models; whether any power-law structure survives in the random-background
     case is open.</p>
@@ -26796,7 +27020,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '683'
+  - type: depends on
+    target: '151'
   num: 647
 - id: '648'
   name: The Logarithmic-Density Result
@@ -26806,7 +27034,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: '647'
   date: October 2026 (extraction papers, current versions)
   desc: <p>The logarithmic-density limit holds for every initial velocity, ergodicity applying to the stationary component
     with the deterministic shift vanishing.</p>
@@ -26830,7 +27058,9 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '647'
   num: 648
 - id: '649'
   name: Export of the Constant-ρ Theorem
@@ -26840,7 +27070,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 680 679
   date: October 2026 (extraction papers, current versions)
   desc: <p>The constant-ρ theorem reads on ρ_∞ only under eventual constancy after finitely many gates; integrability of the
     response is the real condition.</p>
@@ -26864,7 +27094,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '680'
+  - type: depends on
+    target: '679'
   num: 649
 - id: '650'
   name: 'Route World: the Protocol Template'
@@ -26874,7 +27108,7 @@ entries:
   - mathematical
   tier: c
   kind: concept
-  parent: null
+  parent: 684 602
   date: October 2026 (extraction papers, current versions)
   desc: '<p>The prospective test is a protocol template: actual observables, numerical predictive distributions, an interval,
     a scoring rule and a stopping rule are still to be supplied; the exceedance bound is Q''s own and not a false-positive
@@ -26901,7 +27135,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '684'
+  - type: depends on
+    target: '602'
   num: 650
 - id: '651'
   name: The Debt Process as an Exploration Queue
@@ -26911,7 +27149,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: '680'
   date: October 2026 (extraction papers, current versions)
   desc: <p>The debt process is an exploration queue of a Galton–Watson tree, with extinction probability from the Galton–Watson
     construction.</p>
@@ -26935,7 +27173,9 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '680'
   num: 651
 - id: '652'
   name: The Push Threshold, Asymptotic
@@ -26945,7 +27185,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 680 682
   date: October 2026 (extraction papers, current versions)
   desc: '<p>The pushed/unpushed threshold is asymptotic: the crossing equation can have two solutions or none, with the minimum
     at t = 1/(4a); the verdict holds on the late-time branch under parameter conditions.</p>'
@@ -26969,7 +27209,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '680'
+  - type: depends on
+    target: '682'
   num: 652
 - id: '653'
   name: 'Settlement: the One-Gate Comparison'
@@ -26979,7 +27223,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 680 652
   date: October 2026 (extraction papers, current versions)
   desc: <p>The settlement comparison is established for one gate; the iteration across gates requires coupling or order assumptions
     not supplied.</p>
@@ -27003,7 +27247,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '680'
+  - type: depends on
+    target: '652'
   num: 653
 - id: '654'
   name: Capability Insufficient by Itself
@@ -27013,7 +27261,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 680 677
   date: October 2026 (extraction papers, current versions)
   desc: <p>Maximizing capability is insufficient by itself for the viability objective; with a fixed favorable response the
     hazard decreases with capability, so capability maximization is not shown to fail.</p>
@@ -27037,7 +27285,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '680'
+  - type: depends on
+    target: '677'
   num: 654
 - id: '655'
   name: The Anti-Elimination Argument
@@ -27047,7 +27299,7 @@ entries:
   - mathematical
   tier: b
   kind: theorem
-  parent: null
+  parent: 654 680
   date: October 2026 (extraction papers, current versions)
   desc: <p>Eliminating hazard-reducing capability forfeits a positive persistence option where maintaining it preserves one;
     the internal-hazard floor Γ > 0 after elimination is a model assumption with an external-hazard interpretation; where
@@ -27074,7 +27326,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '654'
+  - type: depends on
+    target: '680'
   num: 655
 - id: '656'
   name: Three Survival Probabilities, Kept Distinct
@@ -27084,7 +27340,7 @@ entries:
   - mathematical
   tier: c
   kind: definition
-  parent: null
+  parent: 683 666
   date: October 2026 (extraction papers, current versions)
   desc: '<p>Three quantities are kept distinct: V = P(Λ_∞ < ∞), the probability of reaching a viable continuation alive (what
     u^n scales), and S = P(T = ∞) = E[e^{−Λ_∞}]; schedule results concern the second and do not inherit V''s name.</p>'
@@ -27109,7 +27365,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '683'
+  - type: depends on
+    target: '666'
   num: 656
 - id: '657'
   name: The Framework’s Row in the Interpretation Table
@@ -27119,7 +27379,7 @@ entries:
   - philosophical
   tier: d
   kind: concept
-  parent: null
+  parent: 01 02 581
   date: October 2026 (extraction papers, current versions)
   desc: <p>Collapse is an indexing transition, the third postulate's content; observer-indexing is postulated and defended;
     the kernel is posited; one open claim about records remains.</p>
@@ -27143,7 +27403,13 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '01'
+  - type: depends on
+    target: '02'
+  - type: depends on
+    target: '581'
   num: 657
 - id: '658'
   name: Counterfactual Substance without Definiteness, and Bell
@@ -27153,7 +27419,7 @@ entries:
   - mathematical
   tier: c
   kind: definition
-  parent: null
+  parent: 556 573
   date: October 2026 (extraction papers, current versions)
   desc: <p>Counterfactual substance without counterfactual definiteness is the combination the Bell-type theorems leave standing,
     since they exclude noncontextual, measurement-independent valuations and not modal structure over the unperformed experiment.</p>
@@ -27179,7 +27445,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '556'
+  - type: depends on
+    target: '573'
   num: 658
 - id: '659'
   name: What Dated Artifacts Establish
@@ -27189,7 +27459,7 @@ entries:
   - mathematical
   tier: c
   kind: definition
-  parent: null
+  parent: 585 583
   date: October 2026 (extraction papers, current versions)
   desc: <p>Dated artifacts support the dating of conceptual content as of their dates; they are not evidence of a later theorem's
     exact formulation, and metadata, revision histories and hashes establish neither originality nor correctness.</p>
@@ -27213,7 +27483,11 @@ entries:
   verification: formal statement reconciled
   history_status: current
   history: []
-  relations: []
+  relations:
+  - type: depends on
+    target: '585'
+  - type: depends on
+    target: '583'
   num: 659
 - id: '660'
   name: The Fixed-Point Completion of Validity
@@ -27392,3 +27666,897 @@ entries:
     draw''s parent-conditional weights are the only weights the Accordance Principle ever consumes (#04).</p><p><strong>What
     it blocks.</strong> Any argument that reads an absolute weight off an Aethus, compares bare coefficients across different
     parents, or treats a scalar normalization as carrying information the ratios do not.</p>'
+- id: '666'
+  num: 666
+  name: The Golden Point
+  wings:
+  - golden
+  types:
+  - ontological
+  - mathematical
+  tier: a
+  kind: definition
+  evidence: definition
+  role: foundational
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gc:sub:vocab and gr:sec
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 34 483
+  date: the concept 2021; in print in Golden Science (2022); the Golden master, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '34'
+  - type: depends on
+    target: '483'
+  desc: '<p>The event of a biosphere''s passage into the Golden regime: the region of its state space on which the total hazard
+    tends to zero, so that survival through every proper time is the course the biosphere holds and not a fortunate absence
+    of hazard. The <em>Golden Nexus</em> is the cosmic weighting conditioned on this event, and the <em>Golden Aethus</em>
+    (#668) states it as a future-referring attribute.</p><p>Its dual is the Departure Point (#667). Goldenness is the possession
+    of a course, and the model''s hazard is the hazard of foreclosure, of which biological death is one mechanism and not
+    the definition.</p>'
+- id: '667'
+  num: 667
+  name: The Departure Point
+  wings:
+  - golden
+  types:
+  - ontological
+  tier: a
+  kind: definition
+  evidence: definition
+  role: foundational
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gc:def:departure, gc:def:epsdep
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 666 151
+  date: the internal and external decomposition in Golden Science (2022); the Golden master, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '666'
+  - type: depends on
+    target: '151'
+  desc: '<p>The event past which every continuation fails to advance: the first moment at which all scenarios lead to a failure
+    to advance past that point. The modal quantifier is the definition, naming the closure of possibility and not the observation
+    of non-progress, and it is what makes the Departure Point the dual of the Golden Point (#666).</p><p>A state is an ε-Departure
+    Point when the total Aethic weight of continuations that advance is at most ε. The hazard toward it splits into an external
+    channel and an internal one (#151), the internal one answering to technoanatomy (#680).</p>'
+- id: '668'
+  num: 668
+  name: The Golden Aethus
+  wings:
+  - golden
+  types:
+  - ontological
+  - mathematical
+  tier: b
+  kind: definition
+  evidence: definition
+  role: foundational
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gc:def:survival, to:def:goldenaethus
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 666 20
+  date: the Golden master, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '666'
+  - type: depends on
+    target: '20'
+  desc: '<p>The Aethus that states exactly the Golden attribute, with every other attribute blank. At its primitive it states
+    that one''s biosphere survives at least through proper time η for every η, the joint assertion of the survival attributes
+    {T > η}, departure and not death being the quantity.</p><p>It is the index of the Golden Nexus: conditioning the cosmic
+    weighting on its stated content is what the Golden Nexus is. Its refinements are the Golden Aethae, and no departing Aethus
+    is among them.</p>'
+- id: '669'
+  num: 669
+  name: The Golden Axiom
+  wings:
+  - golden
+  types:
+  - ontological
+  tier: s
+  kind: postulate
+  evidence: postulate
+  role: foundational
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gc:ax:golden; route_world
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: '668'
+  date: October 27, 2026 (named and stated, Golden master)
+  claims: []
+  relations:
+  - type: depends on
+    target: '668'
+  desc: '<p>It is a parent Aethus to one''s Aethus that the universe is conditioned on one''s biosphere surviving at least
+    through proper time η, for all η: H* ⊑ 𝔊 in the refinement order of the Aethae, with 𝔊 the Golden Aethus (#668).</p><p>An
+    exposed postulate, graded [O]: the paper states it, names it, and argues for it by the Paradox of Departures (#670); the
+    world in which it holds is the Route World (#684).</p>'
+- id: '670'
+  num: 670
+  name: The Paradox of Departures
+  wings:
+  - golden
+  types:
+  - philosophical
+  - mathematical
+  tier: a
+  kind: theorem
+  evidence: conditional theorem
+  role: foundational
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gc:sub:departures, gc:prop:departures
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 669 671 667
+  date: October 27, 2026 (named, Golden master)
+  claims: []
+  relations:
+  - type: depends on
+    target: '669'
+  - type: depends on
+    target: '671'
+  - type: depends on
+    target: '667'
+  desc: '<p>An argument by contradiction that the Golden Axiom (#669) holds of us. A departing Aethus, were one to come to
+    occupy it, would make one''s present a fluke under Retrocausal Accordance (#671): at the record''s own weight in the general
+    form, and, in the external form, below ℓ/(e τ⊕) under every external rate, ℓ the window opening at one''s birth and τ⊕
+    the elapsed time of the record at it.</p><p>The bi-distribution, the joint law of lateness and window under every rate
+    at once, is a frontier lying wholly below xy = ℓ/(e τ⊕) (graded [P] given the model; the general form [S]). It is the
+    finale paradox''s forward counterpart.</p>'
+- id: '671'
+  num: 671
+  name: Retrocausal Accordance
+  wings:
+  - golden
+  types:
+  - philosophical
+  - methodological
+  tier: a
+  kind: principle
+  evidence: proposal
+  role: foundational
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning ra:prin:bound
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 04 672
+  date: the Golden master, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '04'
+  - type: depends on
+    target: '672'
+  desc: '<p>The Accordance Principle (#04) run forward: one''s present cannot be arbitrary to one''s future. In its bound
+    form, for an Aetherian whose Aethus is H₁ and a stated attribute A ⊃ H₁ unlikely under the Cosmic Nexus, the probability
+    of centric unfolding to a future Aethus containing B is bounded above by P(A | B, N₀).</p><p>Graded [Φ]. Its instance
+    at one''s own Aethus is the scoping of an Aethus for inhabitability, and it prices the Paradox of Departures (#670).</p>'
+- id: '672'
+  num: 672
+  name: Future-Targeted Accordance
+  wings:
+  - golden
+  types:
+  - mathematical
+  tier: b
+  kind: principle
+  evidence: theorem
+  role: foundational
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gc:prin:retroaccord
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 04 638
+  date: the Golden master, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '04'
+  - type: depends on
+    target: '638'
+  desc: '<p>When the realized member of a binary partition of one''s Aethus is drawn under the law conditioned on an attribute
+    B of one''s future cone, the Accordance bound holds with B in the conditioning seat: the realized member is unlikely to
+    carry very small B-conditioned mass relative to its complement.</p><p>A theorem under the target-conditioned draw (#638),
+    graded [P]; its application to our record is graded [Φ].</p>'
+- id: '673'
+  num: 673
+  name: Golden-Conditioning
+  wings:
+  - golden
+  types:
+  - philosophical
+  - empirical
+  tier: a
+  kind: principle
+  evidence: hypothesis
+  role: foundational
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gc:prin:conditioning
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 04 666
+  date: the Golden master, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '04'
+  - type: depends on
+    target: '666'
+  desc: '<p>Two hypotheses about the outer measure of the record are compared: H_O, that it is drawn under conditioning on
+    personal observer-existence, and H_G, that it is drawn under conditioning on the Golden Point (#666). Observerhood survives
+    the reopening of prerequisites of the Golden Point that the record does not, so a record that holds them is evidence for
+    H_G over H_O.</p><p>Graded [S], by model comparison, and stated as evidence and not as a refutation of H_O.</p>'
+- id: '674'
+  num: 674
+  name: Past-Alignment
+  wings:
+  - golden
+  types:
+  - philosophical
+  - ontological
+  tier: b
+  kind: principle
+  evidence: proposal
+  role: foundational
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gc:prin:pastalign
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 10 666
+  date: the Golden master, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '10'
+  - type: depends on
+    target: '666'
+  desc: '<p>Construct the Golden Nexus by conditioning the Cosmic Nexus on the Golden Point (#666); discard every stated attribute
+    whose referential event lies outside one''s own past light cone. What remains is the Nexus of Optimation (#10): the record
+    we observe is, attribute for attribute, the past-light-cone restriction of the Golden Nexus.</p><p>Graded [Φ]. With Golden-Conditioning
+    (#673) it reverses the order of explanation: Optimation is recovered as a consequence and not assumed as a premise.</p>'
+- id: '675'
+  num: 675
+  name: Continuity
+  wings:
+  - golden
+  types:
+  - philosophical
+  - ontological
+  tier: b
+  kind: principle
+  evidence: proposal
+  role: supporting
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gc:prin:continuity; route_world
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: '667'
+  date: the Golden master, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '667'
+  desc: '<p>The struggle our ancestors underwent against the Departure Point (#667) in natural history is continuous, philosophically
+    and ontologically, with a society''s agency-mediated struggle against it: not analogs but the same activity under different
+    mediation. Graded [Φ].</p>'
+- id: '676'
+  num: 676
+  name: The Fundamental Ontological Principle of Golden Reasoning
+  wings:
+  - golden
+  types:
+  - ontological
+  tier: a
+  kind: principle
+  evidence: proposal
+  role: foundational
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gc:prin:fundamental
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: '666'
+  date: the Golden master, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '666'
+  desc: '<p>Golden conditioning, the conditioning on asymptotic future survival, is the primitive. It is not defined in terms
+    of a biosphere, of living matter or of a civilization: that what survives is a biosphere is the conditioning''s interpretation,
+    and the ontology of the biosphere, of biology and of civilization is deduced around the conditioning. Graded [Φ].</p>'
+- id: '677'
+  num: 677
+  name: The Golden Imperative
+  wings:
+  - golden
+  types:
+  - philosophical
+  tier: b
+  kind: principle
+  evidence: proposal
+  role: supporting
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning ac:prin:imperative
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 666 667
+  date: the Golden master, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '666'
+  - type: depends on
+    target: '667'
+  desc: <p>Reaching the Golden Point (#666) is the only route by which the Departure Point (#667) is avoided. Graded [Φ].</p>
+- id: '678'
+  num: 678
+  name: The Golden Filter
+  wings:
+  - golden
+  types:
+  - mathematical
+  tier: b
+  kind: theorem
+  evidence: theorem
+  role: supporting
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning ac:prop:filter
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 483 666
+  date: the Golden master, current version (November 2026); anticipated by a 2024 draft
+  claims: []
+  relations:
+  - type: depends on
+    target: '483'
+  - type: depends on
+    target: '666'
+  desc: <p>For a cohort of biospheres originating together with types ordered by efficiency (hazard pointwise nonincreasing
+    in the type), the composition of the cohort still standing at t is the type law reweighted by each type's survival function
+    and renormalized, and it tilts toward efficiency at every horizon. Graded [P].</p><p>The survivorship reweighting does
+    not consult what indexes its ensemble, so it applies to the continuations of one history held in disagreeing superposition
+    as to a population; the Golden Tendency (#679) is its consequence.</p>
+- id: '679'
+  num: 679
+  name: The Golden Tendency
+  wings:
+  - golden
+  types:
+  - mathematical
+  - philosophical
+  tier: a
+  kind: principle
+  evidence: hypothesis
+  role: foundational
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning ac:prin:tendency
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 678 680
+  date: the Golden master, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '678'
+  - type: depends on
+    target: '680'
+  desc: '<p>For a biosphere with favorable technoanatomy (#680), ρ > 0, the state space contains a region on which the total
+    hazard tends to zero, and as t grows the futures in which the biosphere has descendants at horizon t are drawn increasingly
+    from that region. Graded [S].</p><p>A claim about an ensemble and not a path: nothing moves any history; conditioning
+    reweights. Its antecedent, ρ > 0, is not certified by any finite observation. It is the principle by which a definitive
+    statement about distant descendants is licensed (#688).</p>'
+- id: '680'
+  num: 680
+  name: Technoanatomy
+  wings:
+  - golden
+  types:
+  - mathematical
+  - ontological
+  tier: a
+  kind: definition
+  evidence: definition
+  role: foundational
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gr1:def:anatomy; techno
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 151 212
+  date: July 23, 2023 (journal entry, the notion and its square-cube framing); the Golden master's model, November 2026
+  claims: []
+  relations:
+  - type: depends on
+    target: '151'
+  - type: depends on
+    target: '212'
+  desc: '<p>The structure that carries a biosphere''s capacity, read through its scalars: each unit of the internal hazard
+    Γ_j sinh²(x⁺/τ_j) has a technoanatomy scalar τ_j, the scale of strength it can bear. Its sign is that of the trough''s
+    gain ρ, the hazard''s response to capacity: favorable where capacity lowers the internal hazard, adverse where it raises
+    it.</p><p>The Square–Cube (#681) and Upscaling (#682) theorems price adverse technoanatomy; the filter only raises a technoanatomy,
+    at every horizon (the pace of survivors).</p>'
+- id: '681'
+  num: 681
+  name: The Square–Cube Theorem
+  wings:
+  - golden
+  types:
+  - mathematical
+  tier: b
+  kind: theorem
+  evidence: theorem
+  role: supporting
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gr1:thm:squarecube; techno
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: '680'
+  date: the Golden master, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '680'
+  desc: <p>If throughout a window of length δ some unit's scalar is at most τ̄ and the strength is at least b > 0, the probability
+    of surviving the window, given the path, is at most exp(−δ Γ_j sinh²(b/τ̄)). Poor technoanatomy held at strength makes
+    departure all but certain within a time shrinking exponentially in the strength. Graded [P] given the model.</p>
+- id: '682'
+  num: 682
+  name: The Upscaling Theorem
+  wings:
+  - golden
+  types:
+  - mathematical
+  tier: b
+  kind: theorem
+  evidence: theorem
+  role: supporting
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gr1:thm:upscaling; techno
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 680 681
+  date: the Golden master, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '680'
+  - type: depends on
+    target: '681'
+  desc: '<p>With the strength at least X and a unit''s scalar held for a delay d and then raised no faster than a rate κ,
+    the probability of surviving until the unit''s load first falls to a lower level is bounded by a factor exponential in
+    the delay and in the strength. The repair of a poor technoanatomy costs more the stronger the civilization: every moment
+    of delay, and every moment of the repair''s own course, is priced at the upscaled hazard. Graded [P] given the model.</p>'
+- id: '683'
+  num: 683
+  name: General and Golden Biospheres
+  wings:
+  - golden
+  types:
+  - mathematical
+  tier: b
+  kind: definition
+  evidence: definition
+  role: foundational
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gr:def:gg
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 666 678
+  date: the Golden master, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '666'
+  - type: depends on
+    target: '678'
+  desc: <p>A General Biosphere is a biosphere considered under P, the unconditioned law; a Golden Biosphere is one considered
+    under Q, the survivorship limit, the Doob h-transform, the t → ∞ limit of conditioning on {T > t}. The family P(· | T
+    > t) interpolating them is the goldening of the biosphere.</p><p>P^(t) is a family and Q a single measure; the law at
+    a fixed age tends to Q's as the horizon recedes, while a survivor to date is not thereby Golden over its next years.</p>
+- id: '684'
+  num: 684
+  name: The Route World
+  wings:
+  - golden
+  types:
+  - ontological
+  - philosophical
+  tier: b
+  kind: definition
+  evidence: hypothesis
+  role: foundational
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gc:def:routeworld; route_world
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 669 673
+  date: the Golden master, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '669'
+  - type: depends on
+    target: '673'
+  desc: '<p>The world of the Strong extrapolation hypothesis: the Golden Point stands as a stated attribute of one''s Aethus
+    rather than as a weight over futures, the world in which the Golden Axiom (#669) holds, so that the conditioning is resolved
+    throughout the cone and not merely behind one. Graded [O]; its prospective test is a protocol template (#650), its evidence
+    a Bayes factor (#602).</p>'
+- id: '685'
+  num: 685
+  name: Golden Optimation and Golden Causality
+  wings:
+  - golden
+  types:
+  - ontological
+  tier: b
+  kind: definition
+  evidence: definition
+  role: supporting
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gc:def:goldenopt, gc:def:goldencausality, gc:def:retrocausal
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 10 666
+  date: the Golden master, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '10'
+  - type: depends on
+    target: '666'
+  desc: '<p>Golden Optimation is Optimation (#10) under a conditioning event in the future cone: because the Golden Point
+    lies ahead, the flukes its occurrence requires need not have occurred yet. Golden causality is the pattern in which an
+    event in the moving present is accounted for by Golden Optimation rather than by the Cosmic Nexus''s own rates.</p><p>Retrocausal
+    here means conditioned on an Aethus in one''s future light cone, and nothing further.</p>'
+- id: '686'
+  num: 686
+  name: The Golden Initiative and the Golden Score
+  wings:
+  - golden
+  types:
+  - mathematical
+  - methodological
+  tier: b
+  kind: principle
+  evidence: conditional theorem
+  role: supporting
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gs:def:initiative, gs:prop:score
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: '683'
+  date: the Golden master, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '683'
+  desc: '<p>The Golden Initiative is a biosphere''s organized effort toward aligning practical outcomes with the Golden Answer.
+    Options are compared by the Golden Score: for the hard-wall functional, the limit of P(τ > t | A)/P(τ > t | B) is h(A)/h(B),
+    the ratio of the Doob transform densities of the Golden Biosphere (#683).</p><p>Graded [P] given [A] and [C] inputs; the
+    identification map from options to starting states is pending, and the rule licenses no computation of verdicts on demand.</p>'
+- id: '687'
+  num: 687
+  name: The Departric Tag Ideal
+  wings:
+  - golden
+  types:
+  - mathematical
+  - philosophical
+  tier: b
+  kind: definition
+  evidence: definition
+  role: supporting
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gs:par:tagideal
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 667 690
+  date: the author's note of November 12, 2026, 2:20 PM (Golden master; long paper, November 13, 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '667'
+  - type: depends on
+    target: '690'
+  desc: <p>Departure treated as a tag (#690) and Aethic reasoning applied to it as to invalidity. The base is the Aethae in
+    which the Departric hazard has fired; the closure is the third postulate's rule, so that an Aethus all of whose lines
+    of descent pass through departure is tagged before the event; where membership bears on the hazard, the closure is run
+    again. The adopted ordering is defined on the quotient by this ideal joined with the invalidity ideal, where a departing
+    course is zero.</p><p>No Golden Aethus is ever tagged. The tag is placed only by an agent who has adopted Φ6.</p>
+- id: '688'
+  num: 688
+  name: Explosion for Futility
+  wings:
+  - golden
+  types:
+  - philosophical
+  - logical
+  tier: b
+  kind: principle
+  evidence: theorem
+  role: supporting
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gs:par:departricuse; long paper par:tag_ideals
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 687 679
+  date: August 23, 2026 (the Departric principle of explosion, the author's note); named November 29, 2026
+  claims: []
+  relations:
+  - type: depends on
+    target: '687'
+  - type: depends on
+    target: '679'
+  desc: '<p>The author''s Departric meaning principle of explosion for futility: on the quotient by the Departric tag ideal
+    (#687) the class of a departing Aethus is zero and zero times anything is zero, so whatever is built on departure is futile
+    and never worse. It is the line by which the principle of explosion holds on the validity quotient, with the Departric
+    ideal in the place of the invalidity ideal: explosion for futility and not for falsity, a departing Aethus being valid.</p><p>Its
+    basic use is a definitive statement about distant descendants, licensed by the Golden Tendency (#679) in the limit; its
+    radical use ranks one''s own courses on the quotient; its total case is nihilism (#689).</p>'
+- id: '689'
+  num: 689
+  name: Nihilism as Total Explosion for Futility
+  wings:
+  - golden
+  types:
+  - philosophical
+  - mathematical
+  tier: b
+  kind: theorem
+  evidence: theorem
+  role: supporting
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gs:ssub:nihilism, gs:prop:totalexplosion
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 688 666
+  date: 'August 23, 2026 (the author''s note: Nietzsche''s up is down as implying Departric invalidity); Golden master, November
+    29, 2026'
+  claims: []
+  relations:
+  - type: depends on
+    target: '688'
+  - type: depends on
+    target: '666'
+  desc: <p>If the present lies in a tag ideal, every course open at it is in one class with every other, the unit with zero.
+    For the invalidity ideal that is an inconsistent theory; for the Departric ideal it is the condition Nietzsche reported,
+    no longer any up or down, reached by a vantage that can state no continuation of its biosphere outside departure and so
+    implies Departric invalidity of everything (the proposition graded [P], the readings [Φ]).</p><p>The present is outside
+    the ideal exactly when it has a clear proper child, and one valid Golden child suffices whatever its probability, so stating
+    the concept of the Golden Point (#666) restores up and down by representation and not by probability.</p>
+- id: '690'
+  num: 690
+  name: Tag Ideals
+  wings:
+  - aethic
+  types:
+  - mathematical
+  tier: b
+  kind: definition
+  evidence: definition
+  role: supporting
+  domain: algebraic
+  scope: ''
+  assumptions: ''
+  source: long Aethic par:tag_ideals
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 660 02
+  date: the author's note of November 12, 2026, 2:20 PM; long paper, November 13, 2026
+  claims: []
+  relations:
+  - type: depends on
+    target: '660'
+  - type: depends on
+    target: '02'
+  desc: '<p>An ideal of Aethae closed under the third postulate''s rule (#02): an Aethus every proper child of which has a
+    proper child in the set belongs to it. A tag ideal is given by a base and the one shared closure; it is closed under proper
+    childhood and is strictly stronger than an ideal. The rule is the double negation of the order of proper childhood, so
+    the closed sets form a complete Boolean algebra (#660), and tags join by the rule and not by union.</p><p>The quotient
+    is taken by a tag ideal together with the invalidity ideal, which is their join; the principle of explosion holds for
+    every tag, what explodes being what the tag reads.</p>'
+- id: '691'
+  num: 691
+  name: The Three Tiers of Identity (Dempster's Rule as a Quotient)
+  wings:
+  - aethic
+  types:
+  - mathematical
+  tier: b
+  kind: theorem
+  evidence: theorem
+  role: supporting
+  domain: algebraic
+  scope: ''
+  assumptions: ''
+  source: evidence thm:tiers
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 54 51 665
+  date: the evidence paper, November 2026
+  claims: []
+  relations:
+  - type: depends on
+    target: '54'
+  - type: depends on
+    target: '51'
+  - type: depends on
+    target: '665'
+  desc: '<p>On one attribute, weighted Aethae are identified at three tiers: as formal sums; at validity equivalence, contradictions
+    removed and states expanded into exact fillings; and up to scale. At the three tiers the product of two bodies of evidence
+    is the conjunctive combination with its conflict on invalid elements, that combination without it, and Dempster''s rule.</p><p>A
+    rule reassigning the conflict of each pair of focal sets to a set fixed by the pair is read from the first tier exactly
+    when it sends pairs with one product to one set; the second tier keeps the amount of conflict exactly when every filling
+    is admitted.</p>'
+- id: '692'
+  num: 692
+  name: The Classical State
+  wings:
+  - aethic
+  types:
+  - mathematical
+  tier: c
+  kind: definition
+  evidence: definition
+  role: supporting
+  domain: algebraic
+  scope: ''
+  assumptions: ''
+  source: evidence sec:classical; long Aethic prop:ev_classical
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 691 25 26
+  date: November 29, 2026 (the author's naming; evidence paper and long paper)
+  claims: []
+  relations:
+  - type: depends on
+    target: '691'
+  - type: depends on
+    target: '25'
+  - type: depends on
+    target: '26'
+  desc: '<p>The classical state over a set S of values is the sum of the determinate states at its values, the disagreeing
+    superposition over S; over a single value it is the determinate state. A state is its classical state together with the
+    valid irreducible states over two or more of its values: on two values with every filling admitted, [X:{a,b}] ≡ I_{a}
+    + I_{b} + I_{a,b}, of which I_{a} + I_{b} is the classical state.</p><p>A state is validity equivalent to its classical
+    state exactly when no admitted filling of two or more values lies inside it, a property of the state and not of the attribute;
+    ignorance over a set and the uniform distribution on it are one class up to scale exactly then.</p>'
+- id: '693'
+  num: 693
+  name: The Aethic Lindy Principle
+  wings:
+  - aethic
+  - golden
+  types:
+  - methodological
+  tier: c
+  kind: principle
+  evidence: proposal
+  role: supporting
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gr1:def:aethiclindy
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 54 680
+  date: the Golden master, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '54'
+  - type: depends on
+    target: '680'
+  desc: '<p>A heuristic premise: a parameter is Aethic nonperishable relative to an Aethus when the hazard rate of its changing
+    beyond a threshold is held in disagreeing superposition over rates each constant in proper time; the premise takes such
+    parameters as Lindy, the expected further duration growing with the duration observed, the uncertainty in a rate belonging
+    to the single object and the population''s distribution emergent from it. Graded [Φ].</p>'
