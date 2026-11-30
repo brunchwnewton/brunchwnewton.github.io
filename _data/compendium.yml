@@ -4,7 +4,9 @@ about: 'THE single source for the compendium page, inline claim quotations, and 
   evidence (what supports it: postulate, definition, theorem, conditional theorem, representation, proposal, hypothesis, computed,
   illustrative, open, concept, unreviewed), role, domain, scope, verification, history_status. relations are typed edges by
   entry id; history keeps earlier formulations verbatim; claims are the public claims this entry owns. num is the integer
-  sort key (equal to the id). Run tools/check_compendium.py before pushing.'
+  sort key (equal to the id). Run tools/check_compendium.py before pushing. Resolution entries may carry a deviation: the
+  received view in its field and the framework''s departure from it (fields, shifts, received, held_by, aethic, direction,
+  kept, source), the fields and shifts drawn from deviation_fields and deviation_shifts.'
 tiers:
   s:
     title: The Irreducible Core
@@ -25,6 +27,60 @@ tiers:
     title: Empirical Postulates, Lemmas & Narrow Derivations
     desc: Formally numbered postulates, lemmas, definitions, and specific empirical claims that do supporting work in particular
       derivations but do not generalize beyond their immediate context.
+deviation_fields:
+- quantum foundations
+- philosophy of physics
+- philosophy of time
+- probability and evidence
+- logic
+- counterfactuals and modality
+- linguistics
+- causation
+- decision theory
+- epistemology
+- metaphysics
+- anthropic reasoning
+- astrobiology
+- evolutionary biology
+- paleontology
+- existential risk
+- AI alignment
+- meaning and value
+- philosophy of science
+- psychology and cognition
+deviation_shifts:
+- name: reversed
+  label: direction reversed
+  desc: What the received view takes to do the explaining is explained, and what it takes to be explained does the explaining.
+- name: indexed
+  label: indexed
+  desc: A one-place property or verdict becomes a relation to an information state, an Aethus.
+- name: relocated
+  label: relocated into structure
+  desc: A rule, a primitive or a dispute of the received theory becomes structure the objects themselves carry, which decides
+    it object by object.
+- name: dissolved
+  label: dissolved
+  desc: The question presupposes a distinction the framework does not draw; the rival answers answer differently indexed questions,
+    or none.
+- name: derived
+  label: derived
+  desc: What the received view posits comes out as a consequence, with its premises stated.
+- name: demoted
+  label: demoted to a reading
+  desc: What the received view takes as fundamental becomes a reading, a narration or a convention over deeper structure.
+- name: eliminated
+  label: eliminated
+  desc: A category or a parameter of the received view has no counterpart; its work is done by structure needed anyway.
+- name: unified
+  label: unified
+  desc: Things the received view keeps apart are one mechanism, or one confusion seen from two sides.
+- name: scoped
+  label: kept within a scope
+  desc: The received result stands, inside a scope the framework states.
+- name: replaced
+  label: replaced
+  desc: A component of the received view gives way to another that does its work differently.
 entries:
 - id: '571'
   name: The Aethic Axiomatization of Quantum Mechanics (Recovery Theorem)
@@ -119,7 +175,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: a
+  tier: b
   kind: lemma
   parent: '571'
   date: September 1, 2026 (long paper §14.3)
@@ -295,7 +351,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: a
+  tier: b
   kind: lemma
   parent: 442 03
   date: September 1, 2026 (long paper, the composite canon); ruling of August 29, 2026
@@ -393,7 +449,7 @@ entries:
   - aethic
   types:
   - logical
-  tier: a
+  tier: b
   kind: principle
   parent: 02 442
   date: August 29, 2026 (long paper, the counterfactual semantics)
@@ -465,7 +521,7 @@ entries:
   - aethic
   types:
   - ontological
-  tier: a
+  tier: b
   kind: resolution
   parent: 576 03 442
   date: February 2026 insight; installed September 2, 2026
@@ -549,13 +605,25 @@ entries:
   - type: unclassified (from the April parent edge)
     target: 08
   num: 579
+  deviation:
+    fields:
+    - epistemology
+    - philosophy of science
+    shifts:
+    - reversed
+    received: 'When a framework contradicts what a faculty reports, the faculty is defective: passage is an illusion, the
+      blanks are mere ignorance, free will is illusory.'
+    aethic: 'Index rather than deny: the framework gives up the world that could not accommodate the report, not the perceiver
+      who made it.'
+    direction: From the framework explaining away the report to the report constraining the framework.
+    source: long Aethic, the flank-importing subsubsection
 - id: '580'
   name: The Two-Tag Deduction and the Two Composition Laws (with the Generalization Note)
   wings:
   - aethic
   types:
   - mathematical
-  tier: a
+  tier: b
   kind: theorem
   parent: 571 08
   date: August–September 2026 (long paper §14 Bloch subsection; quant.tex; the Brief §9.1)
@@ -652,6 +720,19 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '571'
   num: 581
+  deviation:
+    fields:
+    - quantum foundations
+    shifts:
+    - scoped
+    received: A complete foundation should derive the quadratic form of quantum probability, from operational axioms or from
+      the theory's own postulates.
+    held_by: 'the reconstruction programs (Hardy; Chiribella–D''Ariano–Perinotti; Masanes–Müller), as #571 compares them'
+    aethic: The postulates are logical and the kernel kinematic; deriving the kernel from the postulates is a category mistake,
+      and the two sectors meet only at the agreeing superposition.
+    kept: The kernel's content is what the reconstruction programs seek; the postulates supply what those programs take as
+      primitive.
+    source: quant; long Aethic, the axiomatization's close
 - id: '582'
   name: The Measurement Problem Against Maudlin's Trilemma
   wings:
@@ -749,13 +830,26 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '582'
   num: 583
+  deviation:
+    fields:
+    - quantum foundations
+    - philosophy of science
+    shifts:
+    - reversed
+    received: The quantum state is primary, and the record of a measurement is one more correlation term inside it.
+    held_by: the standard formalism and the interpretations read from it; decoherence credited with the mechanism of appearance
+    aethic: 'Records come first: which alternatives are valid is fixed by the record structure, a modal grade distinct from
+      probability, before any weight is assigned.'
+    direction: From the state explaining the records to the records classifying the states.
+    kept: Each standard interpretation is credited with the piece of the ordering it held.
+    source: long Aethic §14.5; quant abstract
 - id: '584'
   name: The Ontology of Time, Reorganized (Geometry / Determinacy-Driving / Tense)
   wings:
   - aethic
   types:
   - ontological
-  tier: a
+  tier: b
   kind: resolution
   parent: 05 08
   date: September 2, 2026 (long paper introduction; the Clarification of Relativistic Time)
@@ -788,6 +882,19 @@ entries:
   - type: unclassified (from the April parent edge)
     target: 08
   num: 584
+  deviation:
+    fields:
+    - philosophy of time
+    - philosophy of physics
+    shifts:
+    - relocated
+    - dissolved
+    received: Time is one thing that carries geometry, the becoming of the present and tense together, so either passage is
+      real and relativity incomplete, or passage is an illusion.
+    aethic: Geometry stays with relativity's time dimension; determinacy-driving and tense go to the Aethus and its centric
+      unfolding, so the A-series and B-series standoff is dissolved by relocation, not settled by elimination.
+    kept: Relativity's time dimension, unaltered and relieved of what it was never built to carry.
+    source: long Aethic introduction; the Clarification of Relativistic Time
 - id: '585'
   name: 'For the Historian: The Three Dated Instruments'
   wings:
@@ -2309,7 +2416,7 @@ entries:
   types:
   - ontological
   - metaphysical
-  tier: a
+  tier: b
   kind: principle
   parent: 01 05
   date: Principle 10 of the comprehensive Aethic monograph · foundational Aethic-structure block (§§7–22)
@@ -2468,7 +2575,7 @@ entries:
   - nexic
   types:
   - ontological
-  tier: a
+  tier: b
   kind: principle
   parent: 04 539
   date: §1.4 of the Dec 2024 Nexic paper (licensing via the Indiscriminate Time Principle) · named as a distinct face in §6.4
@@ -2509,7 +2616,7 @@ entries:
   types:
   - methodological
   - mathematical
-  tier: a
+  tier: b
   kind: principle
   parent: 04 12 539
   date: §1.3 of the Dec 2024 Nexic paper (deployed in concrete inference) · named as a distinct face in §6.4 and §11.1
@@ -3609,6 +3716,16 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '241'
   num: 117
+  deviation:
+    fields:
+    - quantum foundations
+    shifts:
+    - derived
+    received: Interference, and its loss under which-path detection, are explained by postulated wave mechanics.
+    aethic: 'Both come from the postulates: a permanently unknowable which-path attribute stands in agreeing superposition
+      and survives; an accessible record invalidates it, leaving the one-slit alternatives in disagreeing superposition.'
+    direction: From wave mechanics explaining the pattern to the record structure deciding which regime the paths are in.
+    source: long Aethic §7
 - id: '118'
   name: The EPR Paradox Resolution
   wings:
@@ -3641,6 +3758,18 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '02'
   num: 118
+  deviation:
+    fields:
+    - quantum foundations
+    shifts:
+    - dissolved
+    - indexed
+    received: A measurement on one particle collapses the state of its distant partner, an influence that needs a preferred
+      foliation or a signal.
+    aethic: The measuring observer extrudes to a new block universe; relative to that Aethus the partner always was in the
+      correlated state, and no foliation or signal is needed.
+    direction: From Alice's measurement acting on Bob's particle to Alice's information selecting which block is hers.
+    source: long Aethic §2.2.8 and §9.1
 - id: '119'
   name: The Delayed-Choice Resolution
   wings:
@@ -3677,6 +3806,20 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '473'
   num: 119
+  deviation:
+    fields:
+    - quantum foundations
+    - philosophy of time
+    shifts:
+    - dissolved
+    received: A later choice of measurement seems to decide what the photon did earlier, so the experiment suggests backward
+      causation.
+    aethic: The observer extrudes into a block consistent with whatever information becomes available, and the reduced form
+      coupling is indifferent to temporal order; nothing acts backward.
+    direction: From the later choice reaching back to the earlier event to the information state selecting which block is
+      the observer's.
+    kept: The experiment, unrevised; only the assumption that before and after are ontologically primitive is given up.
+    source: long Aethic §7.2 and §9.4
 - id: '241'
   name: Derivation of the Third Postulate
   wings:
@@ -4068,6 +4211,16 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '02'
   num: 370
+  deviation:
+    fields:
+    - quantum foundations
+    shifts:
+    - derived
+    received: Many-worlds needs a preferred basis, supplied by decoherence or by a separate stipulation.
+    held_by: Hemmo–Shenker and the Everett–Wallace literature, as the entry cites them
+    aethic: The basis elements are the valid child Aethae that survive pruning, designated by the third postulate's invalidation
+      dynamics rather than stipulated.
+    source: long Aethic §10.2
 - id: '371'
   name: Dual Classical Limit Mechanisms
   wings:
@@ -4291,6 +4444,16 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '02'
   num: 405
+  deviation:
+    fields:
+    - metaphysics
+    - philosophy of time
+    shifts:
+    - dissolved
+    received: A time traveller could kill his grandfather, a contradiction that some mechanism must stop at each attempt.
+    aethic: 'The third postulate would prune each success, but the author''s preferred reading has the Accordance Principle
+      act earlier: a string of improbable failures is far less likely than never meeting the machine.'
+    source: long Aethic §9.12.1, footnote 130
 - id: '414'
   name: Past-Aethus Perspective on Aethic Updates
   wings:
@@ -4539,6 +4702,17 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '29'
   num: 462
+  deviation:
+    fields:
+    - quantum foundations
+    - probability and evidence
+    shifts:
+    - unified
+    - demoted
+    received: Quantum randomness is a truer randomness, different in kind from classical unpredictability.
+    aethic: Every event of centric unfolding is random in one strict sense, a blank attribute becoming stated; a measurement
+      outcome and the weather two weeks out differ only in the accessibility of their precursors.
+    source: long Aethic §9.19, Principle 37
 - id: '463'
   name: Aethic Resolution of Newcomb’s Paradox
   wings:
@@ -4612,6 +4786,19 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '119'
   num: 463
+  deviation:
+    fields:
+    - decision theory
+    shifts:
+    - indexed
+    - relocated
+    received: The prediction was fixed in the past, so dominance recommends two-boxing; or the act is evidence, so one-boxing;
+      and the parties dispute which rule is correct.
+    held_by: causal decision theory (Gibbard–Harper, Lewis, Joyce) and evidential decision theory (Jeffrey, Ahmed), with TDT
+      and FDT, as the entry names them
+    aethic: An unresolved outcome is open relative to the information state whatever its temporal location; which rule applies
+      turns on whether the settled law of the payoff-relevant attributes is the same for every act.
+    source: decision (Newcomb's Problem Without a Fixed Past); in brief, Disputes, Located
 - id: '249'
   name: Canonical Table of the Union Principle
   wings:
@@ -6123,6 +6310,15 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '36'
   num: 510
+  deviation:
+    fields:
+    - metaphysics
+    shifts:
+    - scoped
+    received: The completeness of physical causation settles the question of free will against it.
+    aethic: With independent causal modes, the question is invariant under perturbing the other mode; free will is relative
+      to the causal mode in question, and the argument neither establishes nor refutes it.
+    source: long Aethic, Principle 36
 - id: '515'
   name: Aethic Logic Proper as Structural Index from Sentential Logic
   wings:
@@ -7275,7 +7471,7 @@ entries:
   - aethic
   types:
   - definitional
-  tier: c
+  tier: b
   kind: definition
   parent: '20'
   date: §3.2.2 of main paper
@@ -7311,7 +7507,7 @@ entries:
   - aethic
   types:
   - definitional
-  tier: c
+  tier: b
   kind: definition
   parent: '44'
   date: §3.2.3 of main paper
@@ -7586,7 +7782,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: c
+  tier: b
   kind: concept
   parent: '44'
   date: §4 of main paper
@@ -7651,7 +7847,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: c
+  tier: b
   kind: definition
   parent: '44'
   date: §3.4.2 of main paper
@@ -7679,9 +7875,9 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: c
+  tier: b
   kind: theorem
-  parent: '337'
+  parent: 56 54
   date: §4.3.3 of main paper
   desc: <p>The union of the valid Aethae in an Aethic partition equals the union of all elements in the partition (since invalid
     Aethae contribute zero weight). A supporting theorem in the weighted-ring development that confirms the internal consistency
@@ -7698,8 +7894,10 @@ entries:
   history_status: current
   history: []
   relations:
-  - type: unclassified (from the April parent edge)
-    target: '337'
+  - type: depends on
+    target: '56'
+  - type: depends on
+    target: '54'
   num: 57
 - id: '58'
   name: Child (Refinement) and Proper Child
@@ -8497,6 +8695,15 @@ entries:
   - type: unclassified (from the April parent edge)
     target: 09
   num: 70
+  deviation:
+    fields:
+    - philosophy of physics
+    - philosophy of time
+    shifts:
+    - relocated
+    received: The arrow of time is an asymmetry in the underlying physics.
+    aethic: The thermodynamic arrow emerges from the directionality of information acquisition along the chain of Aethae.
+    source: long Aethic §9
 - id: '71'
   name: The High-Contrast Earth Hypothesis
   wings:
@@ -8833,7 +9040,7 @@ entries:
   types:
   - methodological
   - philosophical
-  tier: c
+  tier: b
   kind: concept
   parent: '10'
   date: §2.1 of Nexic paper
@@ -8856,6 +9063,16 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '10'
   num: 82
+  deviation:
+    fields:
+    - evolutionary biology
+    - paleontology
+    shifts:
+    - replaced
+    received: Evolution tends toward humans, and extinction shows ecological inferiority.
+    aethic: 'Both confuse Optimation with the Cosmic Nexus: the first misreads Optimation as teleology, the second ignores
+      that the dinosaurs were superior by every measure except the one fluke that mattered.'
+    source: the Nexic paper §2.1
 - id: '83'
   name: Wretched Evolution
   wings:
@@ -8896,6 +9113,17 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '72'
   num: 83
+  deviation:
+    fields:
+    - evolutionary biology
+    - anthropic reasoning
+    shifts:
+    - reversed
+    received: Catastrophes are obstacles that life's history had to overcome.
+    aethic: 'Under Optimation catastrophes are often prerequisites: a hostile phase with just enough risk to drive change
+      and just enough safety to survive, established Miracles often first appearing as tragedies.'
+    direction: From catastrophes standing in the way of what followed to catastrophes opening the way to it.
+    source: the Nexic paper §2.3 and Appendix A
 - id: '84'
   name: Counterfactual Quantification
   wings:
@@ -9018,6 +9246,15 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '86'
   num: 87
+  deviation:
+    fields:
+    - probability and evidence
+    shifts:
+    - replaced
+    received: Probabilities are long-run frequencies over repeated instances of the same event.
+    aethic: That two trials are instances of one event is a choice, Aethically arbitrary; probabilities are weights of Aethae
+      and need not correspond to any repeatable trial.
+    source: 'long Aethic §9; #168'
 - id: '88'
   name: Aethic Logical Determinism
   wings:
@@ -9109,6 +9346,15 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '93'
   num: 90
+  deviation:
+    fields:
+    - philosophy of physics
+    shifts:
+    - replaced
+    received: A system's state is fixed by initial conditions, from which dynamics produces the rest.
+    aethic: 'Initial conditions are Aethically arbitrary: what is fixed are informational fixities relative to an Aethus,
+      and two identical initial conditions look identical only from a particular perspective.'
+    source: 'long Aethic §9; developed as #565'
 - id: '91'
   name: The Constituent Matter Fallacy
   wings:
@@ -9138,6 +9384,16 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '93'
   num: 91
+  deviation:
+    fields:
+    - philosophy of physics
+    - metaphysics
+    shifts:
+    - reversed
+    received: Everything derives from the smallest particles, bottom up.
+    aethic: The Aethus is the arbiter of ontology; particle physics emerges as a limiting behavior of its fine structure.
+    direction: From particles explaining the macroscopic Aethus to the Aethus explaining the particle picture as a limit.
+    source: long Aethic §9
 - id: '92'
   name: Non-Western Epistemology (Jñāna)
   wings:
@@ -9173,7 +9429,7 @@ entries:
   - aethic
   types:
   - philosophical
-  tier: c
+  tier: b
   kind: concept
   parent: '01'
   date: §2 of main paper
@@ -9196,6 +9452,16 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '01'
   num: 93
+  deviation:
+    fields:
+    - epistemology
+    - metaphysics
+    shifts:
+    - indexed
+    received: To make reality relative to an observer is anti-realism.
+    aethic: 'It is relativism in the sense of relativity: the Aethus is an informational analogue of a reference frame, and
+      reality is real relative to it.'
+    source: long Aethic §2
 - id: '94'
   name: The Eliminative Mode of Deduction
   wings:
@@ -9494,6 +9760,15 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '06'
   num: 120
+  deviation:
+    fields:
+    - quantum foundations
+    shifts:
+    - indexed
+    received: Schrödinger's cat poses the question when, in one shared world, the superposition ends.
+    aethic: Checking the box moves the experimenter's worldline into a new block universe; in the prior block there is never
+      a collapse, and what is superposed is so relative to an Aethus.
+    source: long Aethic §2
 - id: '121'
   name: Mach-Zehnder Interferometer Resolution
   wings:
@@ -9525,6 +9800,16 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '03'
   num: 121
+  deviation:
+    fields:
+    - quantum foundations
+    shifts:
+    - derived
+    received: Whether light behaves as a wave or a particle at the second beam splitter depends on the apparatus, a complementarity
+      of behaviors.
+    aethic: 'Which-path information gives disagreeing superposition and particle behavior; permanent unknowability gives agreeing
+      superposition and interference: one criterion, two regimes.'
+    source: long Aethic §9.3
 - id: '122'
   name: Delayed-Choice Quantum Eraser Resolution
   wings:
@@ -9556,6 +9841,16 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '473'
   num: 122
+  deviation:
+    fields:
+    - quantum foundations
+    - philosophy of time
+    shifts:
+    - dissolved
+    received: Erasing which-path information after detection appears to change what the photon did before.
+    aethic: The erasure changes which Aethic substrate the observer extrudes into; the reduced form ignores temporal order,
+      so nothing acts backward.
+    source: long Aethic §9.4
 - id: '123'
   name: Quantum Suicide / Immortality Resolution
   wings:
@@ -9589,6 +9884,17 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '05'
   num: 123
+  deviation:
+    fields:
+    - quantum foundations
+    - anthropic reasoning
+    shifts:
+    - dissolved
+    received: If many-worlds holds, a participant in a quantum-suicide experiment should expect, from the inside, always to
+      survive.
+    aethic: 'The Accordance Principle acts as an earlier pruning agent: had survival by improbable outcomes been coming, one''s
+      history would have been steered away from the machine, so being at it is evidence that no bailout is coming.'
+    source: long Aethic §9.12
 - id: '124'
   name: Gettier Problem Resolution
   wings:
@@ -9630,6 +9936,15 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '92'
   num: 124
+  deviation:
+    fields:
+    - epistemology
+    shifts:
+    - indexed
+    received: Knowledge is justified true belief, and Gettier cases are its counterexamples.
+    aethic: Justification and truth are indexed to Aethae, and a Gettier case is one in which the two Aethae are not proper
+      children of one another; knowledge is Aethic consistency between them.
+    source: long Aethic §2.1.2
 - id: '125'
   name: Wave-Particle Duality Resolution
   wings:
@@ -9661,6 +9976,16 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '06'
   num: 125
+  deviation:
+    fields:
+    - quantum foundations
+    shifts:
+    - dissolved
+    - unified
+    received: A quantum object is a wave or a particle, or mysteriously both, depending on the experiment.
+    aethic: 'Wave behavior is agreeing superposition and particle behavior disagreeing superposition: two nestings of one
+      physical AND, fixed by the observer''s information state.'
+    source: corollary of the union principle and the double-slit derivation
 - id: '126'
   name: Sign on the Road Paradox
   wings:
@@ -10202,6 +10527,18 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '241'
   num: 137
+  deviation:
+    fields:
+    - quantum foundations
+    shifts:
+    - relocated
+    - reversed
+    received: Quantum rules give way to classical ones at some scale, the Heisenberg cut.
+    held_by: the Copenhagen interpretation, as the entry places it
+    aethic: No scale changes the rules; what changes with scale is the availability of information that invalidates agreeing
+      superposition, so a large system is classical because its clues are unavoidable.
+    direction: From size explaining classicality to accessible records explaining it.
+    source: long Aethic
 - id: '138'
   name: Powerset Invalidation Theorem (Four-Slit)
   wings:
@@ -10326,6 +10663,16 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '86'
   num: 141
+  deviation:
+    fields:
+    - probability and evidence
+    shifts:
+    - relocated
+    received: Monty Hall's two-thirds is computed by conditioning, and its counterintuitiveness is a mystery of intuition.
+    aethic: The same probabilities are what is left standing once the contradicted alternatives are crossed out and the weights
+      renormalized, an asymmetry between Aethae made structural.
+    kept: The probabilities, unchanged.
+    source: long Aethic §9; the Residue Principle (#567)
 - id: '142'
   name: Maria–Clark NDE Analysis
   wings:
@@ -10449,6 +10796,15 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '124'
   num: 143
+  deviation:
+    fields:
+    - epistemology
+    shifts:
+    - indexed
+    received: A true belief from a stopped clock fails to be knowledge, a fact about the world-independent truth of the belief.
+    aethic: Aethic truth is distinguished from mental truth; an Aethus can hold an attribute as structurally true from an
+      unreliable source, and the puzzle dissolves when truth is indexed to the Aethus.
+    source: long Aethic §9
 - id: '144'
   name: Hyperblock Wavefunction Unitarity
   wings:
@@ -10705,7 +11061,7 @@ entries:
   - nexic
   types:
   - ontological
-  tier: c
+  tier: b
   kind: concept
   parent: 11 111
   date: Nexic paper §8.2
@@ -10759,6 +11115,15 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '10'
   num: 152
+  deviation:
+    fields:
+    - evolutionary biology
+    shifts:
+    - derived
+    received: The lateness of eukaryotes is a puzzle about why complexity took so long.
+    aethic: The timing is where the internal-doomsday risk of compressing the prokaryotic phase balances the external risk
+      of extending it, a prediction rather than a puzzle.
+    source: the Nexic paper §8.2
 - id: '153'
   name: Origin of Life Post-Hadean Timing
   wings:
@@ -10791,6 +11156,16 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '111'
   num: 153
+  deviation:
+    fields:
+    - astrobiology
+    - evolutionary biology
+    shifts:
+    - derived
+    received: That life appeared almost as soon as the Hadean ended is a puzzle of origin-of-life research.
+    aethic: 'Doomsday pacing makes it expected: under a constant hazard of the world''s end, a follow-up event typically occurs
+      about as early as it can.'
+    source: the Nexic paper §8.2, footnote 43
 - id: '154'
   name: Biosphere as Solar System Property
   wings:
@@ -10889,7 +11264,7 @@ entries:
   - meta
   types:
   - philosophical
-  tier: c
+  tier: b
   kind: definition
   parent: '450'
   date: Nexic paper footnote 49 (§8.5)
@@ -11684,6 +12059,16 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '04'
   num: 283
+  deviation:
+    fields:
+    - anthropic reasoning
+    shifts:
+    - replaced
+    received: Mediocrity is a principle about our position in space and time.
+    held_by: Copernicus and Gott, as the entry names the standard principle
+    aethic: 'Mediocrity extends to contingent histories: our observed history is expected to be typical among the possible
+      histories that produced observers.'
+    source: the Nexic paper, the Accordance Principle's conceptual core
 - id: '284'
   name: Chess Analogy for the Third Postulate
   wings:
@@ -12104,6 +12489,18 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '450'
   num: 295
+  deviation:
+    fields:
+    - anthropic reasoning
+    - astrobiology
+    shifts:
+    - reversed
+    received: Somewhere a Great Filter stops civilizations, and the anxious question is whether it lies ahead.
+    held_by: the Great Filter literature on the Fermi paradox
+    aethic: A Miracle is a filter known to be passed, confirmed by our existence; the same structure read from the opposite
+      temporal direction.
+    direction: From a prospective barrier to a retrospective one.
+    source: the Nexic paper's framing
 - id: '296'
   name: Graham's Number Imagery (footnote 49, origin of the Nexic sublime)
   wings:
@@ -12293,6 +12690,16 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '450'
   num: 300
+  deviation:
+    fields:
+    - meaning and value
+    shifts:
+    - replaced
+    received: Directional significance is either given by an intending agent or projected by humans onto an indifferent cosmos.
+    held_by: theism and the Nietzschean settlement
+    aethic: 'A third option: the direction is derived from the Accordance Principle''s machinery over observer-compatible
+      histories and needs no agent to have set it up; derivable and felt, not given.'
+    source: the Nexic paper's framing; Miracleism
 - id: '302'
   name: Strong Aethic Alternate History Theorem
   wings:
@@ -12404,7 +12811,7 @@ entries:
   types:
   - philosophical
   - ontological
-  tier: c
+  tier: b
   kind: principle
   parent: 04 01
   date: Nexic paper §2
@@ -13396,7 +13803,7 @@ entries:
   - mathematical
   tier: c
   kind: concept
-  parent: 02 329
+  parent: 02 57 329
   date: Main paper §6.6
   desc: '<p>Ajax’s observation that the Aethic partition theorem and the Third Postulate behave “as if they were born of the
     same substance”—the two principles seem meant to cooperate with a naturalness that would be suspicious if it weren’t mathematically
@@ -13443,6 +13850,8 @@ entries:
     target: '02'
   - type: unclassified (from the April parent edge)
     target: '329'
+  - type: depends on
+    target: '57'
   num: 337
 - id: '338'
   name: Isomorphic Reasoning Constraint in Third Postulate Derivation
@@ -13939,7 +14348,7 @@ entries:
   types:
   - philosophical
   - ontological
-  tier: c
+  tier: b
   kind: concept
   parent: 01 06
   date: Main paper §9.27.1
@@ -14500,6 +14909,16 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '07'
   num: 365
+  deviation:
+    fields:
+    - quantum foundations
+    shifts:
+    - replaced
+    received: One density matrix carries a decohering system's physical state.
+    held_by: standard decoherence theory
+    aethic: Each valid agreeing superposition of paths has its own density matrix; the single matrix compresses a family,
+      its off-diagonal terms being sums over more elementary weights.
+    source: long Aethic §10.2
 - id: '366'
   name: Four-Slit Single-Detection Worked Example
   wings:
@@ -15042,6 +15461,16 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '347'
   num: 381
+  deviation:
+    fields:
+    - quantum foundations
+    shifts:
+    - eliminated
+    received: Definite trajectories need a nonlocal guiding wave to carry the correlations of separated measurements.
+    held_by: Bohmian mechanics
+    aethic: No entity carries the correlations; they are a structural feature of which block universes the observers can reach,
+      consistent records being required by the third postulate.
+    source: long Aethic §2.3
 - id: '382'
   name: RQM Five-Point Differentiation
   wings:
@@ -15085,6 +15514,17 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '347'
   num: 382
+  deviation:
+    fields:
+    - quantum foundations
+    shifts:
+    - replaced
+    received: Facts are relative to interacting systems, read off the existing quantum formalism, with cross-perspective consistency
+      left to added axioms.
+    held_by: Rovelli's relational quantum mechanics, which the entry credits as the nearest framework
+    aethic: Relativization runs through informational accessibility and inherited records, prior to the formalism; extrusion
+      supplies the mechanism of perspectival change, and the third postulate the consistency.
+    source: long Aethic §2.3; the inversion's coordinates
 - id: '248'
   name: Independence of Derivation from Rovelli / RQM
   wings:
@@ -15235,6 +15675,16 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '347'
   num: 383
+  deviation:
+    fields:
+    - quantum foundations
+    shifts:
+    - replaced
+    received: The quantum state is an agent's expectation, and the theory is silent on what the expectations are about.
+    held_by: QBism
+    aethic: 'The information states are real structure: collapse is ontic transit along the Aethic chain, not a revision of
+      credences, which keeps the agent-centered updating and drops the silence.'
+    source: long Aethic §2.3; the collapse-as-transit coordinates
 - id: '384'
   name: Logical Determinism vs Philosophical Indeterminism
   wings:
@@ -15866,6 +16316,15 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '387'
   num: 401
+  deviation:
+    fields:
+    - metaphysics
+    shifts:
+    - replaced
+    received: A dualism of the Aethus and reality is Cartesian substance dualism.
+    aethic: The intuition the Aethus-Reality Dualism Principle tracks is matched by Sāṃkhya, not by Descartes, whose dualism
+      the author rejects as insufficient to it.
+    source: long Aethic §9.28.1, footnote 182
 - id: '402'
   name: Canvas-Not-Overwrite Positioning on Non-Materialism
   wings:
@@ -16164,6 +16623,17 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '03'
   num: 409
+  deviation:
+    fields:
+    - epistemology
+    - metaphysics
+    shifts:
+    - dissolved
+    - indexed
+    received: In a stack of simulations, one occupies exactly one level, and only the top is real.
+    aethic: Unaware of the level, one occupies all of them in Aethic superposition, and each level is real relative to its
+      own Aethus; the Aethic tree has no existential top.
+    source: long Aethic §9.20
 - id: '410'
   name: Flatworm Consciousness Thought Experiment
   wings:
@@ -18544,6 +19014,15 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '46'
   num: 516
+  deviation:
+    fields:
+    - logic
+    shifts:
+    - replaced
+    received: The unit of fact is the proposition, which stores only a truth value.
+    aethic: The unit is the stated attribute, an attribute instantiated with a state; the attribute persists when its state
+      is unknown and carries its dependencies.
+    source: long Aethic §3.5.1
 - id: '517'
   name: 'Step 2: From Flat Theories to the 2-/3-/4-Aethus Hierarchy'
   wings:
@@ -18593,6 +19072,15 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '47'
   num: 517
+  deviation:
+    fields:
+    - logic
+    shifts:
+    - replaced
+    received: A theory is a flat set of propositions closed under consequence.
+    aethic: 'The container has three layers: what is written (the 2-Aethus), its closure (the 3-Aethus), and the class of
+      writings with one closure (the Aethus).'
+    source: long Aethic §3.5.2
 - id: '518'
   name: 'Step 3: From Direct Manipulation to Backend Manipulation via Aethic Retrieval'
   wings:
@@ -18643,6 +19131,15 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '23'
   num: 518
+  deviation:
+    fields:
+    - logic
+    shifts:
+    - relocated
+    received: The propositions one manipulates are the ones one observes.
+    aethic: Operations act on Aethae, the backend; what is observed is the block universe, the frontend; Aethic retrieval
+      bridges the two.
+    source: long Aethic §3.5.3
 - id: '519'
   name: 'Step 4: From Absence-as-Negation to Blank-as-Constructive-Primitive'
   wings:
@@ -18695,6 +19192,15 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '49'
   num: 519
+  deviation:
+    fields:
+    - logic
+    shifts:
+    - replaced
+    received: A proposition is asserted or denied, and absence from a theory has no role of its own.
+    aethic: An absent attribute is blank, a constructive primitive that retrieves as the set of its possible states, refined
+      by the decomposition trichotomy.
+    source: long Aethic §3.5.4
 - id: '520'
   name: 'Step 5: From Boolean Disjunction to Aethic Union with Agreeing-Disagreeing Split'
   wings:
@@ -18747,6 +19253,16 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '26'
   num: 520
+  deviation:
+    fields:
+    - logic
+    - quantum foundations
+    shifts:
+    - relocated
+    received: 'Disjunction does one thing uniformly: the union of truth conditions.'
+    aethic: Aethic union splits along an axis Boolean logic does not see, into agreeing and disagreeing superposition, the
+      exclusions being carried by the alternatives.
+    source: long Aethic §3.5.5
 - id: '521'
   name: 'Step 6: From Boolean Conjunction to Aethic Intersection with Directionality'
   wings:
@@ -18800,6 +19316,15 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '263'
   num: 521
+  deviation:
+    fields:
+    - logic
+    shifts:
+    - replaced
+    received: Conjunction and disjunction are duals on equal footing.
+    aethic: Intersection and union run in opposite directions along the parent–child structure, the first adding information
+      and the second removing it, with two pathways to physical AND.
+    source: long Aethic §3.5.6
 - id: '522'
   name: 'Step 7: From Standard Contradiction to Aethic Contradiction with Two-Step Invalidity'
   wings:
@@ -18854,6 +19379,15 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '50'
   num: 522
+  deviation:
+    fields:
+    - logic
+    shifts:
+    - replaced
+    received: A contradiction is a sentence both asserted and denied, and it entails everything.
+    aethic: An Aethic contradiction makes an Aethus invalid, and the invalidity propagates to every child; reading Aethic
+      features as classical contradictions is the pattern-matching pitfall.
+    source: long Aethic §3.5.7
 - id: '523'
   name: 'Step 8: From Static Truth Tables to Dynamic Validity Checks'
   wings:
@@ -18929,6 +19463,14 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '284'
   num: 523
+  deviation:
+    fields:
+    - logic
+    shifts:
+    - replaced
+    received: Semantics is a static truth table over all assignments.
+    aethic: Validity is a dynamic check over descent, the third postulate's existential-universal alternation.
+    source: long Aethic §3.5.8
 - id: '546'
   name: The Biospheric Categorical Convention
   wings:
@@ -19080,7 +19622,7 @@ entries:
   - nexic
   types:
   - empirical
-  tier: d
+  tier: b
   kind: postulate
   parent: '13'
   date: Postulate 1 of Nexic paper (§6.3)
@@ -19337,7 +19879,7 @@ entries:
   - nexic
   types:
   - empirical
-  tier: d
+  tier: b
   kind: concept
   parent: '11'
   date: §10.2 of Nexic paper
@@ -19653,6 +20195,16 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '370'
   num: 165
+  deviation:
+    fields:
+    - quantum foundations
+    - philosophy of physics
+    shifts:
+    - dissolved
+    received: Collapse is simultaneous across space, so a realist account must privilege a foliation of spacetime.
+    held_by: Bohmian mechanics and objective-collapse programs, as the papers place them
+    aethic: Collapse is an Aethus-indexed transition local to each observer's chain, so no universal time slice is needed.
+    source: long Aethic, the EPR treatment
 - id: '166'
   name: Shoe-on-the-Roof NDE Specific Case
   wings:
@@ -19850,6 +20402,15 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '67'
   num: 172
+  deviation:
+    fields:
+    - logic
+    - counterfactuals and modality
+    shifts:
+    - demoted
+    received: Event complements exist as first-class entities.
+    aethic: Complements are derived shadows of Aethic subtraction.
+    source: long Aethic
 - id: '173'
   name: Modal Logic Aethic Critique
   wings:
@@ -19878,6 +20439,16 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '06'
   num: 173
+  deviation:
+    fields:
+    - counterfactuals and modality
+    - logic
+    shifts:
+    - replaced
+    received: Possible worlds, with event complements as primitives, are the units of modal semantics.
+    aethic: The Aethus is the unit; possible-worlds semantics is the special case that treats complements as primitives, and
+      the modal trichotomy collapses to two statuses (#551).
+    source: long Aethic
 - id: '174'
   name: Newton Gravitational Inductive Analogue
   wings:
@@ -20404,6 +20975,15 @@ entries:
   - type: unclassified (from the April parent edge)
     target: 09
   num: 189
+  deviation:
+    fields:
+    - astrobiology
+    shifts:
+    - dissolved
+    received: The Drake equation multiplies rates of events unfolding on an objective backdrop.
+    aethic: Under the Indiscriminate Time Principle the sequential ontology it presumes is unavailable; modeled from the observer's
+      incomplete information, its variables lose their intended meaning.
+    source: the Nexic paper, Appendix A.2
 - id: '190'
   name: Red Dwarf-Aetherian IMD Case
   wings:
@@ -20803,6 +21383,19 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '199'
   num: 202
+  deviation:
+    fields:
+    - anthropic reasoning
+    - astrobiology
+    shifts:
+    - reversed
+    received: Since we should take ourselves as typical, life should be common among Earth-like planets.
+    held_by: the astrobiological Copernican principle
+    aethic: Typicality governs partial, observer-indexed states rather than complete histories; run to completion, the Copernican
+      method yields a finite test that rejects the abundance hypothesis under stated conditions, so the method turns against
+      the principle.
+    direction: From our typicality implying abundance to the record of our history's rare sides counting against abundance.
+    source: nexic (The Copernican Method Against the Copernican Principle); long Nexic
 - id: '203'
   name: Principle of Implying Events
   wings:
@@ -21066,7 +21659,7 @@ entries:
   - nexic
   types:
   - empirical
-  tier: d
+  tier: b
   kind: concept
   parent: '11'
   date: ''
@@ -21311,6 +21904,17 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '310'
   num: 220
+  deviation:
+    fields:
+    - psychology and cognition
+    - philosophy of science
+    shifts:
+    - reversed
+    received: The outlier possesses a rare gift.
+    aethic: The outlier lacks a common impediment, a tendency to extrapolate inferential structures incorrectly; the score
+      is divergence resistance.
+    direction: From a rare presence explaining the outlier to the absence of a common obstacle explaining them.
+    source: howlong (Sequential Achievement)
 - id: '221'
   name: Felt Compaction Factor
   wings:
@@ -22284,6 +22888,18 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '478'
   num: 479
+  deviation:
+    fields:
+    - quantum foundations
+    shifts:
+    - indexed
+    received: The friend's memory of the time before the measurement means the friend's present block contains that time,
+      with the particle's earlier quantum status, as its own proper-time past.
+    held_by: the reasoning of the Frauchiger–Renner argument, as the long paper reconstructs it
+    aethic: The memory is of the prior block universe, out of which the friend has extruded; it transits with the friend,
+      and the present block need not contain the earlier status, so nested observers share no single past to reason about
+      in lockstep.
+    source: long Aethic §9.3.2, the first of five
 - id: '661'
   name: 'Assumption 2: Agreeing-to-Disagreeing Transition at Measurement'
   wings:
@@ -22377,6 +22993,18 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '478'
   num: 661
+  deviation:
+    fields:
+    - quantum foundations
+    shifts:
+    - dissolved
+    received: An unobserved particle is in agreeing superposition until a measurement makes it disagreeing; interpretations
+      differ over what triggers the transition.
+    held_by: Copenhagen explicitly; many-worlds, Bohmian mechanics, spontaneous-collapse theories and QBism in their own forms,
+      as the entry lists them
+    aethic: 'There is no transition to trigger: an attribute whose information will become accessible is in disagreeing superposition
+      already, and the distinction that matters is eventual accessibility, not before and after.'
+    source: long Aethic §9.3.2, the second of five; the Aethic Sifting Principle (#362)
 - id: '662'
   name: 'Assumption 3: Vague Gesturing at “The Particle”'
   wings:
@@ -22483,6 +23111,15 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '478'
   num: 662
+  deviation:
+    fields:
+    - quantum foundations
+    shifts:
+    - replaced
+    received: The particle itself is what is in superposition or in a determinate state.
+    aethic: What can be superposed is an attribute, a declared aspect of the particle and perhaps its environment; a statement
+      about the particle as a whole has no definite referent until it is decomposed.
+    source: long Aethic §9.3.2, the third of five
 - id: '663'
   name: 'Assumption 4: Past-Future Asymmetry of Determinacy'
   wings:
@@ -22574,6 +23211,20 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '478'
   num: 663
+  deviation:
+    fields:
+    - quantum foundations
+    - philosophy of time
+    shifts:
+    - indexed
+    - reversed
+    received: The past is determinate in itself and the future open in itself.
+    aethic: Both are parts of a block; whether an attribute is superposed, and of which type, turns on whether its information
+      is ever accessible, quantified over all future child Aethae, so the unlearned past is as open as the unformed future.
+    direction: From observation producing determinacy, so that what has been observed is fixed, to eventual accessibility
+      deciding the type of every attribute, past or future.
+    kept: The felt asymmetry of time, accounted for by centric unfolding along the chain of Aethae.
+    source: long Aethic §9.3.2, the fourth of five; tense-free blankness (#560)
 - id: '664'
   name: 'Assumption 5: Single-Observer Privilege'
   wings:
@@ -22672,6 +23323,17 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '01'
   num: 664
+  deviation:
+    fields:
+    - quantum foundations
+    - epistemology
+    shifts:
+    - indexed
+    received: There must be one observer-independent fact whether the friend's measurement collapsed the state, or physics
+      is not objective.
+    aethic: 'Objectivity is reindexed, not abandoned: each statement is objective relative to an Aethus, Wigner and the friend
+      are each right relative to their own, and the first postulate forbids a higher tribunal.'
+    source: 'long Aethic §9.3.2, the fifth of five; #568'
 - id: '502'
   name: K-Pg 13% as a Projection-Unpacked Probability
   wings:
@@ -24116,6 +24778,16 @@ entries:
   - type: unclassified (from the April parent edge)
     target: 09
   num: 557
+  deviation:
+    fields:
+    - linguistics
+    shifts:
+    - demoted
+    received: 'Alternatives are elsewhere, past and future differ in determinacy, and alternatives exclude one another: defaults
+      encoded across human languages.'
+    aethic: The framework breaks each default (co-presence, two modal statuses, perturbation in place of departure, tense-free
+      blankness), so part of the resistance to it is grammatical rather than intellectual.
+    source: long Aethic §9.22
 - id: '558'
   name: The Single Inversion (Relocating the Index of Reality)
   wings:
@@ -24611,6 +25283,16 @@ entries:
   - type: unclassified (from the April parent edge)
     target: '01'
   num: 568
+  deviation:
+    fields:
+    - epistemology
+    - quantum foundations
+    shifts:
+    - indexed
+    received: Objective means observer-independent.
+    aethic: Objective means determinate relative to an Aethus by the framework's rules, no less checkable within its scope;
+      only the background the truth-value is indexed to changes.
+    source: long Aethic §9.4.1
 - id: '569'
   name: One Law, One Primitive (The Second Postulate Over Aethic Superposition)
   wings:
@@ -24711,7 +25393,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: b
+  tier: d
   kind: theorem
   parent: 02 574
   date: October 2026 (extraction papers, current versions)
@@ -24900,7 +25582,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: b
+  tier: c
   kind: theorem
   parent: '571'
   date: October 2026 (extraction papers, current versions)
@@ -24936,7 +25618,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: b
+  tier: c
   kind: theorem
   parent: '571'
   date: October 2026 (extraction papers, current versions)
@@ -24972,7 +25654,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: b
+  tier: d
   kind: theorem
   parent: 594 551
   date: October 2026 (extraction papers, current versions)
@@ -25083,7 +25765,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: b
+  tier: c
   kind: theorem
   parent: 620 576
   date: October 2026 (extraction papers, current versions)
@@ -25238,7 +25920,7 @@ entries:
   - golden
   types:
   - mathematical
-  tier: b
+  tier: c
   kind: theorem
   parent: 04 672
   date: October 2026 (extraction papers, current versions)
@@ -25276,7 +25958,7 @@ entries:
   - golden
   types:
   - mathematical
-  tier: b
+  tier: d
   kind: theorem
   parent: 683 646
   date: October 2026 (extraction papers, current versions)
@@ -25352,7 +26034,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: b
+  tier: c
   kind: theorem
   parent: 351 604
   date: October 2026 (extraction papers, current versions)
@@ -25431,7 +26113,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: b
+  tier: c
   kind: theorem
   parent: '571'
   date: October 2026 (extraction papers, current versions)
@@ -25464,7 +26146,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: b
+  tier: c
   kind: theorem
   parent: 571 581
   date: October 2026 (extraction papers, current versions)
@@ -25535,7 +26217,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: b
+  tier: c
   kind: theorem
   parent: 573 03
   date: October 2026 (extraction papers, current versions)
@@ -25570,7 +26252,7 @@ entries:
   - aethic
   types:
   - philosophical
-  tier: b
+  tier: c
   kind: principle
   parent: 01 573
   date: October 2026 (extraction papers, current versions)
@@ -25687,7 +26369,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: b
+  tier: c
   kind: theorem
   parent: 611 06
   date: October 2026 (extraction papers, current versions)
@@ -25725,7 +26407,7 @@ entries:
   - aethic
   types:
   - empirical
-  tier: b
+  tier: c
   kind: hypothesis
   parent: '25'
   date: October 2026 (extraction papers, current versions)
@@ -25797,7 +26479,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: b
+  tier: c
   kind: theorem
   parent: '594'
   date: October 2026 (extraction papers, current versions)
@@ -25832,7 +26514,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: b
+  tier: d
   kind: theorem
   parent: 594 551
   date: October 2026 (extraction papers, current versions)
@@ -25941,7 +26623,7 @@ entries:
   - aethic
   types:
   - empirical
-  tier: b
+  tier: c
   kind: hypothesis
   parent: '614'
   date: October 2026 (extraction papers, current versions)
@@ -26090,7 +26772,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: b
+  tier: c
   kind: theorem
   parent: 576 573
   date: October 2026 (extraction papers, current versions)
@@ -26165,7 +26847,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: b
+  tier: d
   kind: theorem
   parent: '595'
   date: October 2026 (extraction papers, current versions)
@@ -26198,7 +26880,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: b
+  tier: c
   kind: theorem
   parent: '595'
   date: October 2026 (extraction papers, current versions)
@@ -26231,6 +26913,16 @@ entries:
   - type: depends on
     target: '595'
   num: 626
+  deviation:
+    fields:
+    - decision theory
+    shifts:
+    - replaced
+    received: Ratifiability evaluates every alternative at the state of the chosen act.
+    held_by: standard ratifiability
+    aethic: Each act is evaluated at its own settled state, which gives a different static verdict and dynamics in Egan's
+      psychopath button, under a stated endpoint trait law.
+    source: decision prop:egan-self
 - id: '627'
   name: The Transparent-Box Cost
   wings:
@@ -26271,6 +26963,16 @@ entries:
   - type: depends on
     target: '463'
   num: 627
+  deviation:
+    fields:
+    - decision theory
+    shifts:
+    - scoped
+    received: In transparent Newcomb the policy with the higher ex-ante expected utility is the rational one.
+    held_by: policy-level and functional decision theories, as the comparison runs
+    aethic: Evaluation at the current settled state two-boxes when prediction error is positive, at a stated ex-ante cost;
+      the preference for that evaluation is a normative choice requiring defense.
+    source: decision, the transparent-box section
 - id: '628'
   name: The Stated-Relata Principle
   wings:
@@ -26315,7 +27017,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: b
+  tier: c
   kind: theorem
   parent: '595'
   date: October 2026 (extraction papers, current versions)
@@ -26345,6 +27047,15 @@ entries:
   - type: depends on
     target: '595'
   num: 629
+  deviation:
+    fields:
+    - decision theory
+    shifts:
+    - scoped
+    received: Evidential reasoning tells the smoker with the lesion correlation not to smoke.
+    aethic: Under the screening premise, which stating the resolve does not establish, settling the act leaves the lesion's
+      distribution unchanged, and the rule recommends smoking.
+    source: decision, the lesion verdict
 - id: '630'
   name: Binding-Path Sufficiency (Open)
   wings:
@@ -26384,7 +27095,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: b
+  tier: c
   kind: theorem
   parent: 55 06
   date: October 2026 (extraction papers, current versions)
@@ -26462,7 +27173,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: b
+  tier: c
   kind: theorem
   parent: 632 58
   date: October 2026 (extraction papers, current versions)
@@ -26500,7 +27211,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: b
+  tier: c
   kind: theorem
   parent: 505 632
   date: October 2026 (extraction papers, current versions)
@@ -26538,7 +27249,7 @@ entries:
   - aethic
   types:
   - mathematical
-  tier: b
+  tier: c
   kind: theorem
   parent: 55 632
   date: October 2026 (extraction papers, current versions)
@@ -26723,7 +27434,7 @@ entries:
   - nexic
   types:
   - mathematical
-  tier: b
+  tier: c
   kind: theorem
   parent: 639 485
   date: October 2026 (extraction papers, current versions)
@@ -26842,7 +27553,7 @@ entries:
   - nexic
   types:
   - mathematical
-  tier: b
+  tier: d
   kind: theorem
   parent: 642 641
   date: October 2026 (extraction papers, current versions)
@@ -26880,7 +27591,7 @@ entries:
   - nexic
   types:
   - mathematical
-  tier: b
+  tier: d
   kind: theorem
   parent: 597 638
   date: October 2026 (extraction papers, current versions)
@@ -26918,7 +27629,7 @@ entries:
   - nexic
   types:
   - mathematical
-  tier: b
+  tier: c
   kind: theorem
   parent: 271 484
   date: October 2026 (extraction papers, current versions)
@@ -27032,7 +27743,7 @@ entries:
   - golden
   types:
   - mathematical
-  tier: b
+  tier: d
   kind: theorem
   parent: '647'
   date: October 2026 (extraction papers, current versions)
@@ -27068,7 +27779,7 @@ entries:
   - golden
   types:
   - mathematical
-  tier: b
+  tier: d
   kind: theorem
   parent: 680 679
   date: October 2026 (extraction papers, current versions)
@@ -27147,7 +27858,7 @@ entries:
   - golden
   types:
   - mathematical
-  tier: b
+  tier: d
   kind: theorem
   parent: '680'
   date: October 2026 (extraction papers, current versions)
@@ -27221,7 +27932,7 @@ entries:
   - golden
   types:
   - mathematical
-  tier: b
+  tier: d
   kind: theorem
   parent: 680 652
   date: October 2026 (extraction papers, current versions)
@@ -27297,7 +28008,7 @@ entries:
   - golden
   types:
   - mathematical
-  tier: b
+  tier: c
   kind: theorem
   parent: 654 680
   date: October 2026 (extraction papers, current versions)
@@ -27687,7 +28398,8 @@ entries:
   history_status: current
   history: []
   parent: 34 483
-  date: the concept 2021; in print in Golden Science (2022); the Golden master, current version (November 2026)
+  date: mid-January 2021 (the grade-school idea journal); in print in Golden Science (2022); the Golden master, current version
+    (November 2026)
   claims: []
   relations:
   - type: depends on
@@ -27699,7 +28411,10 @@ entries:
     of hazard. The <em>Golden Nexus</em> is the cosmic weighting conditioned on this event, and the <em>Golden Aethus</em>
     (#668) states it as a future-referring attribute.</p><p>Its dual is the Departure Point (#667). Goldenness is the possession
     of a course, and the model''s hazard is the hazard of foreclosure, of which biological death is one mechanism and not
-    the definition.</p>'
+    the definition.</p><p><em>Provenance.</em> The author''s own, coined in mid-January 2021 in his grade-school idea journal
+    as "the point after which our society will be too capable in self preservation to regress past that point", a hazard-rate
+    concept, before both the Nexic and the technoanatomy (#680) unifications; its unit became the biosphere in the Nexic unification,
+    the author''s own, noticed together with the opening to bring Juliana''s non-extraction philosophy inside it (#680).</p>'
 - id: '667'
   num: 667
   name: The Departure Point
@@ -27802,7 +28517,7 @@ entries:
   types:
   - philosophical
   - mathematical
-  tier: a
+  tier: b
   kind: theorem
   evidence: conditional theorem
   role: foundational
@@ -28128,7 +28843,8 @@ entries:
   history_status: current
   history: []
   parent: 151 212
-  date: July 23, 2023 (journal entry, the notion and its square-cube framing); the Golden master's model, November 2026
+  date: about early 2022 (the notion, built to capture Juliana's non-extraction philosophy, on the author's notes of November
+    29, 2026); July 23, 2023 (journal entry, its square-cube framing); the Golden master's model, November 2026
   claims: []
   relations:
   - type: depends on
@@ -28139,7 +28855,15 @@ entries:
     Γ_j sinh²(x⁺/τ_j) has a technoanatomy scalar τ_j, the scale of strength it can bear. Its sign is that of the trough''s
     gain ρ, the hazard''s response to capacity: favorable where capacity lowers the internal hazard, adverse where it raises
     it.</p><p>The Square–Cube (#681) and Upscaling (#682) theorems price adverse technoanatomy; the filter only raises a technoanatomy,
-    at every horizon (the pace of survivors).</p>'
+    at every horizon (the pace of survivors).</p><p><em>Provenance.</em> The notion''s source is chiefly the non-extraction
+    philosophy of the author''s stepmother, Juliana: technoanatomy was built in about early 2022 to capture that philosophy
+    in an operable structure, fitting a qualitative recommended action to the hazard-rate concept of the Golden Point (#666),
+    and the author credits her with more of the idea than himself (his notes of November 29, 2026). The change of the Golden
+    Point''s unit from a society to the biosphere is the Nexic unification, the author''s own, noticed together with the opening
+    to bring her philosophy inside the Golden Point, each making the other more visible; his credit is the Nexic work and
+    the conceptual unifications throughout, and hers, especially, his exposure to feminist philosophy (his note of November
+    29, 2026, 2:34 PM). Its square–cube framing is in the journal entry of July 23, 2023; homeostasis as its condition is
+    #695.</p>'
 - id: '681'
   num: 681
   name: The Square–Cube Theorem
@@ -28425,6 +29149,15 @@ entries:
     implies Departric invalidity of everything (the proposition graded [P], the readings [Φ]).</p><p>The present is outside
     the ideal exactly when it has a clear proper child, and one valid Golden child suffices whatever its probability, so stating
     the concept of the Golden Point (#666) restores up and down by representation and not by probability.</p>
+  deviation:
+    fields:
+    - meaning and value
+    shifts:
+    - derived
+    received: The loss of up and down that Nietzsche reported is a fact about value after the death of God, a mood or a discovery.
+    aethic: It is the condition of a present inside a tag ideal, every course in one class with every other; stating one valid
+      Golden child restores up and down by representation, not by probability.
+    source: golden_reasoning gs:ssub:nihilism
 - id: '690'
   num: 690
   name: Tag Ideals
@@ -28560,3 +29293,2416 @@ entries:
     beyond a threshold is held in disagreeing superposition over rates each constant in proper time; the premise takes such
     parameters as Lindy, the expected further duration growing with the duration observed, the uncertainty in a rate belonging
     to the single object and the population''s distribution emergent from it. Graded [Φ].</p>'
+- id: '694'
+  num: 694
+  name: The Extraction Hypothesis (Φ3)
+  wings:
+  - golden
+  types:
+  - philosophical
+  - mathematical
+  tier: b
+  kind: hypothesis
+  evidence: hypothesis
+  role: supporting
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gr:sub:extraction, gr:phi3, gr:subsub:boundary
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: '680'
+  date: the Golden master, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '680'
+  desc: '<p>Organization built on unbounded extraction, consuming the resources of a locale and moving on, has negative technoanatomy
+    (#680), ρ &lt; 0: internal hazard rises with acquired capacity. Conjecture-grade, the master''s one load-bearing philosophical
+    premise in its section.</p><p>The argument from boundary cost: the extractive domain is volume-like, e^{αx}, the boundary
+    across which enforcement is exercised interface-like, e^{βx}; granted β &lt; α, internal hazard grows as e^{(α−β)x}, and
+    ρ = −(α−β). It fails as a general claim if some enforcement scales with the domain, β ≥ α, and Tainter''s series are the
+    evidence that would measure α − β.</p>'
+- id: '695'
+  num: 695
+  name: Homeostasis as a Condition of Technoanatomy (Juliana's Analogy)
+  wings:
+  - golden
+  types:
+  - philosophical
+  - structural
+  tier: b
+  kind: principle
+  evidence: proposal
+  role: supporting
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gr:subsub:homeostasis; techno gr:rem:homeostasis
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 680 694
+  date: November 29, 2026 (the author's notes, crediting the analogy to Juliana)
+  claims: []
+  relations:
+  - type: depends on
+    target: '680'
+  - type: depends on
+    target: '694'
+  desc: '<p>In an analogy due to Juliana, the author''s stepmother, three observations are unified: the atomic structure of
+    society under capitalism, as she sees it, is extraction; the extraction is self-similar across scales, not only at the
+    top, running until a threshold past which the whole cannot sustain it; and it is contrary to how homeostasis works in
+    biology, a breaking of homeostasis, as if all the blood in the body rushed to the feet. Human society then reads as a
+    special case of biology, the unit the Golden program takes, a biosphere and not a civilization.</p><p>The author takes
+    homeostasis as a necessary condition for technoanatomy, perhaps a sufficient one. In the boundary-cost scalings (#694)
+    homeostasis is regulation carried by the volume it regulates, β ≥ α: necessary for a technoanatomy that is not adverse,
+    and sufficient there for a gain ρ ≥ 0, graded [S]; a strictly positive gain needs β &gt; α, and sufficiency beyond the
+    scalings is open. Self-similarity reads as one exponent at every scale, the anatomy locked at a constant gain.</p>'
+- id: '696'
+  num: 696
+  name: The Kardashev Scale, Rejected
+  wings:
+  - golden
+  types:
+  - philosophical
+  - methodological
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gr:subsub:kardashev; techno sec:refutes
+  checked: '2026-11-29'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 680 694
+  date: the Golden master, current version (November 2026); objection (iv) November 29, 2026
+  claims: []
+  relations:
+  - type: depends on
+    target: '680'
+  - type: depends on
+    target: '694'
+  desc: '<p>Four objections stronger than the arbitrariness of its thresholds. (i) The terminal stage is gated by technoanatomy
+    (#680), which the scale cannot see: viability requires two conditions and the scale tracks at most one, a theorem. (ii)
+    The indexed quantity is not monotone. (iii) A magnitude index cannot represent categorical selection. (iv) The measure
+    presupposes the organization: stated in energy captured, the unit reads a biosphere as an extractor, an organization the
+    Extraction Hypothesis (#694) makes adverse (the author''s note of November 29, 2026); graded with that hypothesis.</p><p>Dyson
+    spheres read as a hypothesis about technoanatomy disguised as one about technostrength; the scale measures visibility,
+    not viability.</p>'
+  deviation:
+    fields:
+    - existential risk
+    shifts:
+    - replaced
+    received: Civilizational advancement is measured by energy captured, the Kardashev scale.
+    aethic: 'The scale cannot see technoanatomy, which gates the terminal stage; the indexed quantity is not monotone; a magnitude
+      cannot represent categorical selection; and the unit presupposes an extractive organization: the scale measures visibility,
+      not viability.'
+    source: golden_reasoning gr:subsub:kardashev; techno
+- id: '697'
+  num: 697
+  name: Collapse as an Event in Spacetime
+  wings:
+  - aethic
+  types:
+  - ontological
+  - philosophical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: quantum interpretation
+  scope: ''
+  assumptions: ''
+  source: long Aethic reframe_relativity, reframe_transit; in_brief abstract
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 05 372 165
+  date: June–August 2026 (the eighteen moves against their standard-literature coordinates); the long Aethic paper, current
+    version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '05'
+  - type: depends on
+    target: '372'
+  - type: depends on
+    target: '165'
+  desc: '<p>The received menu at this fork has two options: deny collapse outright, the Everettian route, or keep it as a
+    physical event and accept a tension with relativity, objective-collapse programs having to privilege a frame or foliation
+    for the collapse front. The framework keeps both relativity and collapse by relocating collapse out of spacetime: it is
+    transit between block universes along the Aethic chain, a change of index rather than an event, with the pre/post line
+    Aethus-valued and never a foliation.</p><p>The convergence is with epistemic and QBist-adjacent readings, which also treat
+    collapse as update; the deviation is that the update is ontic transit along a real genealogical structure, not a revision
+    of credences.</p>'
+  deviation:
+    fields:
+    - quantum foundations
+    - philosophy of physics
+    shifts:
+    - relocated
+    - indexed
+    received: 'Collapse is a physical event in spacetime: either it is denied, or it is kept at the price of a privileged
+      foliation.'
+    held_by: the Everettian route and objective-collapse programs, as the long paper sets the menu
+    aethic: 'Collapse is a change of index: transit between block universes along the Aethic chain, with the pre/post line
+      Aethus-valued, so relativity''s block survives with no preferred foliation.'
+    kept: Relativity's block universe, intact; the epistemic readings' point that collapse is update.
+    source: long Aethic reframe_relativity, reframe_transit
+- id: '698'
+  num: 698
+  name: Determinacy as a One-Place Property
+  wings:
+  - aethic
+  types:
+  - ontological
+  - philosophical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: quantum interpretation
+  scope: ''
+  assumptions: ''
+  source: realist abstract; long Aethic reframe_inversion
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 01 558 608
+  date: the realist paper (Determinacy as a Two-Place Relation), current version (November 2026); June–August 2026 (the eighteen
+    moves against their standard-literature coordinates); the long Aethic paper, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '01'
+  - type: depends on
+    target: '558'
+  - type: depends on
+    target: '608'
+  desc: '<p>Classical physics takes determinacy as a one-place property that spacetime-located facts have or lack. The framework
+    makes it a two-place relation between an attribute and an information state, and names the one-place reading the category
+    mistake in quantum interpretation. The nearest coordinates are Rovelli''s relational interpretation, on which facts obtain
+    relative to interacting systems, and the relative-state tradition.</p><p>Graded as the realist paper grades it: the internal
+    preservation lemma and the common-space corollary are results of limited scope; neither selects information-state indexing
+    from the alternatives that also reject the noncontextual completion class, so the case for the indexing is comparative.</p>'
+  deviation:
+    fields:
+    - quantum foundations
+    - metaphysics
+    shifts:
+    - indexed
+    received: A fact located in spacetime is determinate or not, simpliciter.
+    held_by: classical physics; the nearest coordinates Rovelli's relational interpretation and Everett's relative states
+    aethic: Determinacy is a relation between an attribute and an Aethus; relativization runs through informational accessibility
+      and inherited records, one intact block per Aethus, with the reduced form as the cross-perspective consistency relational
+      accounts are pressed to name.
+    source: realist; long Aethic reframe_inversion
+- id: '699'
+  num: 699
+  name: Openness Read as Ignorance (the Hidden-Value Completion)
+  wings:
+  - aethic
+  types:
+  - ontological
+  - mathematical
+  tier: c
+  kind: resolution
+  evidence: conditional theorem
+  role: application
+  domain: quantum interpretation
+  scope: ''
+  assumptions: ''
+  source: 'in_brief abstract; realist common-space corollary; #573'
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 573 03 658
+  date: September 1, 2026 (the deflation reductio); the brief and the realist paper, current versions (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '573'
+  - type: depends on
+    target: '03'
+  - type: depends on
+    target: '658'
+  desc: '<p>The received deflationary reading takes what a state leaves open as unknown: a determinate value is there and
+    the superposition records ignorance of it. In the framework what a state leaves open is open rather than unknown, and
+    the reading has a price stated as a theorem: a uniform, noncontextual, measurement-independent relabeling of openness
+    as ignorance forces a single sample space, which the Bell statistics exclude by Fine''s theorem; in the record-rich sector
+    a lossless deflation does exist, the classical filtration.</p>'
+  deviation:
+    fields:
+    - quantum foundations
+    - epistemology
+    shifts:
+    - dissolved
+    received: A superposition records ignorance of a value that is already there.
+    held_by: hidden-value completions and the deflationary reading of quantum blanks
+    aethic: A blank is open, not unknown; relabeling openness as ignorance, uniformly, noncontextually and measurement-independently,
+      forces one sample space for every blank, which the Bell statistics exclude.
+    kept: 'Where records are rich, the deflation exists: the classical filtration.'
+    source: 'in_brief; realist; #573'
+- id: '700'
+  num: 700
+  name: Plurality by Duplication (Many Worlds)
+  wings:
+  - aethic
+  types:
+  - ontological
+  - philosophical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: quantum interpretation
+  scope: ''
+  assumptions: ''
+  source: long Aethic reframe_plurality
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 05 274 131
+  date: June–August 2026 (the eighteen moves against their standard-literature coordinates); the long Aethic paper, current
+    version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '05'
+  - type: depends on
+    target: '274'
+  - type: depends on
+    target: '131'
+  desc: '<p>The alternatives are real but not elsewhere. Where the Everett interpretation multiplies branches and its modern
+    defenses multiply emergent worlds, the framework houses every alternative as co-present content of the one block, partitioned
+    by interior informational structure: the room contains the multiverse. Two deviations are sharp: there is no multiplication
+    of persons or worlds for probability to be distributed over, and co-present alternatives in agreeing superposition remain
+    capable of interacting, which no branch-separated plurality permits.</p>'
+  deviation:
+    fields:
+    - quantum foundations
+    - metaphysics
+    shifts:
+    - replaced
+    received: The alternatives of a measurement are realized in branching worlds, each with its own copy of the observer.
+    held_by: Everett; Wallace's emergent multiverse
+    aethic: The alternatives are co-present contents of one block, partitioned informationally; nothing is duplicated, and
+      agreeing alternatives can still interact.
+    kept: The reality of the alternatives.
+    source: long Aethic reframe_plurality
+- id: '701'
+  num: 701
+  name: Nonlocality as Influence at a Distance
+  wings:
+  - aethic
+  types:
+  - ontological
+  - philosophical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: quantum interpretation
+  scope: ''
+  assumptions: ''
+  source: long Aethic reframe_bilayer
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 564 555 592
+  date: June–August 2026 (the eighteen moves against their standard-literature coordinates); the long Aethic paper, current
+    version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '564'
+  - type: depends on
+    target: '555'
+  - type: depends on
+    target: '592'
+  desc: '<p>Bell-type correlations are read as something passing between distant wings. The framework runs two layers with
+    opposite signatures: information, local and bounded by the light cone; validity, global, tenseless and indifferent to
+    ordering. Quantum nonlocality is the shadow cast when a validity-layer fact is misread as an information-layer event,
+    no-signaling holds structurally rather than by fiat, and any question asking when a validity-layer fact happened has already
+    made the error. The long paper proposes this as a concrete instance of the exotic causal structure Spekkens has argued
+    a realist reconstruction will need.</p>'
+  deviation:
+    fields:
+    - quantum foundations
+    - causation
+    shifts:
+    - dissolved
+    - relocated
+    received: Entangled measurements influence one another across spacelike separation.
+    held_by: the reading of Bell's theorem as action at a distance
+    aethic: The correlation is validity structure, global and ordering-indifferent; signals are information-layer objects
+      and the correlation never was one, so no-signaling holds without conspiracy.
+    source: long Aethic reframe_bilayer
+- id: '702'
+  num: 702
+  name: Superposition as Amplitude Structure on a State Space
+  wings:
+  - aethic
+  types:
+  - ontological
+  - mathematical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: quantum
+  scope: ''
+  assumptions: ''
+  source: long Aethic reframe_one_law
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 569 03 25 26
+  date: June–August 2026 (the eighteen moves against their standard-literature coordinates); the long Aethic paper, current
+    version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '569'
+  - type: depends on
+    target: '03'
+  - type: depends on
+    target: '25'
+  - type: depends on
+    target: '26'
+  desc: <p>Standard quantum mechanics places the superposition principle at its head as amplitude structure on a state space.
+    The framework's primitive is informational blankness, the second postulate operating as one law over Aethic superposition,
+    with the agreeing/disagreeing distinction beneath it, a distinction standard superposition does not mark and on which
+    the classical–quantum interface turns. Quantum superposition is a special case of the agreeing form.</p>
+  deviation:
+    fields:
+    - quantum foundations
+    shifts:
+    - replaced
+    - unified
+    received: Superposition is the linear combination of state vectors, a primitive of the formalism.
+    held_by: Dirac's principle at the head of the standard theory
+    aethic: Superposition is blankness relative to an information state, one primitive under one law, split into an agreeing
+      and a disagreeing regime by the exclusions the alternatives carry.
+    source: long Aethic reframe_one_law
+- id: '703'
+  num: 703
+  name: Complementarity and the Duality Relation V² + D² ≤ 1
+  wings:
+  - aethic
+  types:
+  - mathematical
+  - empirical
+  tier: c
+  kind: resolution
+  evidence: conditional theorem
+  role: application
+  domain: quantum
+  scope: ''
+  assumptions: ''
+  source: quant thm:triangle, eq:chord, eq:circle; in_brief table of theories; long Aethic sec:two_tag_deduction
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 580 14 351 125
+  date: August–September 2026 (the two-tag deduction); the quantum paper, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '580'
+  - type: depends on
+    target: '14'
+  - type: depends on
+    target: '351'
+  - type: depends on
+    target: '125'
+  desc: '<p>The fringe visibility V and the which-path distinguishability D trade off, a trade-off read as wave–particle complementarity,
+    with the quantitative relations V² + D² ≤ 1 (Greenberger–Yasin; Englert) derived from the state formalism, and the dispute
+    whether duality is the uncertainty principle fought to a standstill and dissolved into entropic equivalence. The framework
+    splits the budget along its axiom line. Classical partial tagging gives the chord V + D = 1, and over orthogonal-marker
+    configurations the triangle V + D ≤ 1, from the validity rule and convex weights alone: the straight line is not an added
+    complementarity postulate but the geometry of mixing an interference-bearing agreeing sector with a record-bearing disagreeing
+    one, and no regime is selected anywhere, the record selects it. Coherent partial tagging reaches the circle, V² + D*²
+    = 1 for pure markers, as the Pythagorean identity of the marker expansion under the kernel: visibility is the marker overlap
+    c, D* = √(1 − c²).</p><p>Graded: the triangle is a theorem under stated optical assumptions; the circle is the kernel''s,
+    a posited axiom; D* is exhibited as a supremum over the analyzer family, its in-formalism definition still an open construction.
+    The which-way experiments that showed information rather than disturbance drawing the line are precedent; the deviation
+    claimed is the boundary''s modality, in-principle irretrievability.</p>'
+  deviation:
+    fields:
+    - quantum foundations
+    shifts:
+    - derived
+    - reversed
+    received: Complementarity is a principle of the theory, and the duality relation follows from the overlap of states in
+      the formalism.
+    held_by: Bohr's complementarity; Greenberger–Yasin and Englert for the relations; Scully–Englert–Walther and Dürr–Nonn–Rempe
+      for information over disturbance
+    aethic: The linear bound comes from records alone, the mixing of the two regimes; the quadratic lens between chord and
+      circle is the kernel's signature, the overlap of the markers.
+    direction: From the state's coherence explaining the trade-off to the record structure explaining it, with the kernel
+      adding only the lens.
+    kept: The relations themselves, and the which-way experiments' finding that information draws the line.
+    source: quant eq:chord, thm:triangle, eq:circle; in_brief
+- id: '704'
+  num: 704
+  name: The Born Rule as Postulate, or as Rational Choice over Branches
+  wings:
+  - aethic
+  types:
+  - mathematical
+  - philosophical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: quantum
+  scope: ''
+  assumptions: ''
+  source: 'long Aethic reframe_probability; quant thm:dictionary; #606'
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 606 572 14 54
+  date: June–August 2026 (the eighteen moves against their standard-literature coordinates); the long Aethic paper, current
+    version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '606'
+  - type: depends on
+    target: '572'
+  - type: depends on
+    target: '14'
+  - type: depends on
+    target: '54'
+  desc: '<p>The Born rule is either a separate postulate of the standard theory or, in decision-theoretic Everettian derivations,
+    what a rational agent must assign over branches. Here probability is structural weight on the Aethic tree, bookkeeping
+    for validity flow under pruning: no rational-agent axioms are invoked, no branch plurality is needed, and the Born statistics
+    are the squared-norm assignment the posited path kernel supplies, distinct from the reconstruction of amplitudes from
+    weights, which is local (#572).</p>'
+  deviation:
+    fields:
+    - quantum foundations
+    - probability and evidence
+    shifts:
+    - relocated
+    received: Quantum probabilities are fixed by a postulate, or derived from rational choice over branches.
+    held_by: the standard postulate; Wallace's decision-theoretic derivation
+    aethic: Probability is weight carried by the survivors of pruning; the Born statistics are what the kernel axiom assigns,
+      with no agent and no branches.
+    kept: The Born statistics, exactly.
+    source: long Aethic reframe_probability; quant
+- id: '705'
+  num: 705
+  name: The Projection Postulate as an Independent Axiom
+  wings:
+  - aethic
+  types:
+  - mathematical
+  tier: c
+  kind: resolution
+  evidence: representation
+  role: application
+  domain: quantum
+  scope: ''
+  assumptions: ''
+  source: 'quant abstract, thm:dictionary clause (v); #591'
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 591 571
+  date: October 2026 (the quantum paper, its recovery theorem); current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '591'
+  - type: depends on
+    target: '571'
+  desc: '<p>Standard quantum mechanics adds the projection postulate to the unitary dynamics as an axiom of its own. In the
+    recovery theorem it is the representation of a stipulated record-compatible restriction, realized as Lüders conditioning,
+    Φ(T ∩ E_j) = P_j Φ(T): relocated rather than eliminated, and not selected by the validity rule alone.</p>'
+  deviation:
+    fields:
+    - quantum foundations
+    shifts:
+    - relocated
+    received: On measurement the state is projected, an axiom beside the dynamics.
+    aethic: Projection is how a stipulated restriction to a record cell is represented on the Hilbert space; the restriction
+      is stipulated, its representation derived.
+    kept: The Lüders rule.
+    source: quant thm:dictionary (v)
+- id: '706'
+  num: 706
+  name: Quantum Logic's Revision of the Connectives
+  wings:
+  - aethic
+  types:
+  - logical
+  - mathematical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: composition
+  scope: ''
+  assumptions: ''
+  source: long Aethic reframe_exclusivity; union_principle
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 06 611 612 520
+  date: June–August 2026 (the eighteen moves against their standard-literature coordinates); the long Aethic paper, current
+    version (November 2026); the union paper (Exclusivity as Achievement)
+  claims: []
+  relations:
+  - type: depends on
+    target: '06'
+  - type: depends on
+    target: '611'
+  - type: depends on
+    target: '612'
+  - type: depends on
+    target: '520'
+  desc: '<p>Quantum logic locates the failure of classical disjunction in the structure of the theory by revising the connectives
+    themselves. The union principle locates it elsewhere: physical disjunction is not primitive, mutual exclusion is manufactured
+    by third-postulate pruning, and classical logic stays intact at the level of validity. The physical OR is derived, never
+    assumed; classical either/or is the manufactured case, and co-present interaction, interference, the unpruned default.</p>'
+  deviation:
+    fields:
+    - quantum foundations
+    - logic
+    shifts:
+    - relocated
+    received: Quantum phenomena show that the logic of disjunction itself must be revised.
+    held_by: Birkhoff and von Neumann's quantum logic
+    aethic: The connectives stay classical; exclusivity moves into the interior content of the alternatives, written where
+      the third postulate forces negations into place.
+    kept: Quantum logic's point that classical disjunction fails in the theory's structure.
+    source: long Aethic reframe_exclusivity; union_principle
+- id: '707'
+  num: 707
+  name: The Decoherence Boundary, For All Practical Purposes
+  wings:
+  - aethic
+  types:
+  - ontological
+  - philosophical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: quantum interpretation
+  scope: ''
+  assumptions: ''
+  source: long Aethic reframe_qc_boundary; quant thm:powerset
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 351 603 365 02
+  date: June–August 2026 (the eighteen moves against their standard-literature coordinates); the long Aethic paper, current
+    version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '351'
+  - type: depends on
+    target: '603'
+  - type: depends on
+    target: '365'
+  - type: depends on
+    target: '02'
+  desc: '<p>Decoherence relocates the quantum–classical boundary from scale to environmental monitoring, and stops short at
+    the and/or gap: its boundary is approximate, its irreversibility for all practical purposes, with revivals always outstanding
+    in principle. The Aethic boundary is exact, set by the third postulate''s accessibility trigger, and the conversion from
+    improper to proper mixture is licensed as law. The trigger is not that a scattered record can be recovered in practice
+    but that no Aethus ever resolves the possibility of recovering it to impossibility: the environment is a permanent possibility
+    dashboard, every proper child still carries it, and the agreeing form is pruned. Permanently unknowable means that some
+    Aethus resolves recovery to impossibility, as Heisenberg''s bound does for a conjugate quantity, not that recovery is
+    hard. The quantification is conditional on the trigger construction booked open.</p>'
+  deviation:
+    fields:
+    - quantum foundations
+    shifts:
+    - relocated
+    - scoped
+    received: The quantum–classical boundary is where environmental decoherence makes interference practically unrecoverable.
+    held_by: decoherence theory and einselection (Zurek)
+    aethic: 'The boundary is the record partition, exact: an alternative whose record no Aethus ever resolves as unrecoverable
+      is pruned by the third postulate, and the proper mixture is the verdict, not an approximation to it.'
+    kept: Decoherence's denial that scale is fundamental, and its account of the mechanism of appearance.
+    source: long Aethic reframe_qc_boundary; quant thm:powerset
+- id: '708'
+  num: 708
+  name: Laws as Generators of What Happens
+  wings:
+  - aethic
+  types:
+  - ontological
+  - philosophical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: aethic, unclassified
+  scope: ''
+  assumptions: ''
+  source: 'long Aethic reframe_residue; #567'
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 567 94 351
+  date: June–August 2026 (the eighteen moves against their standard-literature coordinates); the long Aethic paper, current
+    version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '567'
+  - type: depends on
+    target: '94'
+  - type: depends on
+    target: '351'
+  desc: '<p>Classical law is generative: initial conditions plus dynamics produce a trajectory. On the Residue Principle physical
+    law generates nothing; it eliminates, and what exists is what survives the pruning, with probability the weight carried
+    by the survivors. One mechanism at three scales: the eliminative mode of deduction; the toy models'' visible arithmetic,
+    Monty Hall''s two-thirds left standing after contradictions are crossed out; and the Quantum Nexus, interference being
+    the fine structure of what survived. The kinship is with Wheeler''s law without law and constraint-based accounts of law;
+    the deviation is that the filter is logical consistency relative to available information, not a dynamical or probabilistic
+    selection rule.</p>'
+  deviation:
+    fields:
+    - philosophy of physics
+    shifts:
+    - reversed
+    received: Laws produce what happens from initial conditions.
+    held_by: the generative picture of classical law
+    aethic: Laws forbid; what happens is the remainder of a maximal superposition after validity constraints, a residue rather
+      than a construction.
+    direction: From dynamics generating the world to consistency pruning a world down to what survives.
+    kept: Constraint-based and all-at-once accounts of law, as kin.
+    source: long Aethic reframe_residue
+- id: '709'
+  num: 709
+  name: 'How Ignorance Is Represented: the Uniform Distribution or Vacuous Belief'
+  wings:
+  - aethic
+  types:
+  - mathematical
+  - philosophical
+  tier: c
+  kind: resolution
+  evidence: theorem
+  role: application
+  domain: algebraic
+  scope: ''
+  assumptions: ''
+  source: 'evidence abstract, sec:classical; in_brief tab:core_disputes; #692'
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 692 691
+  date: November 2026 (the evidence paper; the brief's Disputes, Located, November 27, 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '692'
+  - type: depends on
+    target: '691'
+  desc: '<p>The Bayesian represents total ignorance over a set by the uniform distribution on it, Shafer by weight on the
+    whole set, and each side defends its representation as the correct one. In the weight algebra on one attribute, ignorance
+    over a set and the uniform distribution on it are one class up to scale exactly when no filling of two or more of the
+    values in question is valid: on an attribute whose valid fillings are its single pins the two coincide, and where wider
+    fillings are admitted they are two. What decides is the structure of the attribute, a property of the state, not a choice
+    of rule.</p>'
+  deviation:
+    fields:
+    - probability and evidence
+    shifts:
+    - relocated
+    - dissolved
+    received: Total ignorance is a uniform distribution, or else weight on the whole set, and one of the two representations
+      is correct.
+    held_by: the Bayesian tradition (the principle of indifference) and Shafer's theory of evidence
+    aethic: 'Which one is right is decided by the object: they are one class at the third tier of identity exactly when no
+      filling of two or more values is admitted.'
+    direction: From a rule chosen in advance deciding how ignorance looks to the attribute's admitted fillings deciding which
+      rule it obeys.
+    source: evidence; in_brief, Disputes, Located
+- id: '710'
+  num: 710
+  name: 'What Becomes of Conflicting Evidence: the Combination Rules'
+  wings:
+  - aethic
+  types:
+  - mathematical
+  tier: c
+  kind: resolution
+  evidence: theorem
+  role: application
+  domain: algebraic
+  scope: ''
+  assumptions: ''
+  source: 'evidence thm:tiers; in_brief tab:core_disputes; #691'
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 691 598 690
+  date: November 2026 (the evidence paper; the brief's Disputes, Located, November 27, 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '691'
+  - type: depends on
+    target: '598'
+  - type: depends on
+    target: '690'
+  desc: '<p>When two bodies of evidence conflict, Dempster''s rule removes the conflict and rescales the rest; the transferable
+    belief model keeps it on the empty set; Yager''s and Dubois and Prade''s rules reassign it; and each rule is defended
+    as the correct one. In the weight algebra the three are one product read at three tiers of identity: as formal sums, the
+    conjunctive combination with its conflict on invalid elements; with contradictions removed and states expanded into exact
+    fillings, that combination without it; and up to scale, Dempster''s rule. A reassignment rule is read from the first tier
+    exactly when it sends pairs with one product to one set, so Dubois and Prade''s rule is such a function where no focal
+    set is a single value, as Yager''s always is; the second tier keeps the amount of conflict exactly when every filling
+    is admitted.</p>'
+  deviation:
+    fields:
+    - probability and evidence
+    - logic
+    shifts:
+    - relocated
+    - unified
+    received: Conflict between bodies of evidence is to be kept, removed, rescaled away or reassigned, and the rules compete
+      for correctness.
+    held_by: Dempster; Smets's transferable belief model; Yager; Dubois and Prade
+    aethic: 'One product, three tiers of identity: kept, removed and rescaled are what the same combination is at each tier,
+      and the semiring keeps its contradictions as elements.'
+    direction: From the rule deciding what conflict is to the tier of identity deciding which rule one is using.
+    source: evidence thm:tiers; in_brief
+- id: '711'
+  num: 711
+  name: Probability as an Overlay on Determinate Fact
+  wings:
+  - aethic
+  types:
+  - philosophical
+  - mathematical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: aethic, unclassified
+  scope: ''
+  assumptions: ''
+  source: long Aethic reframe_probability, sec:bayes
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 54 86 461 567
+  date: June–August 2026 (the eighteen moves against their standard-literature coordinates); the long Aethic paper, current
+    version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '54'
+  - type: depends on
+    target: '86'
+  - type: depends on
+    target: '461'
+  - type: depends on
+    target: '567'
+  desc: '<p>Probability is usually an interpretive overlay added to a determinate physics: credence about facts already fixed,
+    in the subjective Bayesian reading. In the framework it is structural weight on the Aethic tree, the bookkeeping of validity
+    flow under pruning. The weights are not credences, though Bayesian updating is recovered as a pruning effect, conditioning
+    being pruning and renormalization over the surviving residue; and the weight structure is deliberately permitted to outrun
+    the reals.</p>'
+  deviation:
+    fields:
+    - probability and evidence
+    shifts:
+    - reversed
+    received: Probabilities are degrees of belief about facts that are already determinate.
+    held_by: subjective Bayesianism (de Finetti)
+    aethic: Probabilities are weights on states that are themselves open; belief tracks the weights, and conditioning is pruning
+      followed by renormalization.
+    direction: From belief about fixed facts to weight on open structure, with updating as what pruning does.
+    kept: Bayesian conditioning, recovered as the depaired-weighting case of the residue machine.
+    source: long Aethic reframe_probability
+- id: '712'
+  num: 712
+  name: The Reference Class Problem
+  wings:
+  - aethic
+  - nexic
+  types:
+  - philosophical
+  - methodological
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: anthropic
+  scope: ''
+  assumptions: ''
+  source: long Aethic sec:main_ideas_cluster, the epicyclic diagnosis; nexic abstract
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 04 638 693
+  date: the long Aethic paper, current version (November 2026); nexic and the Nexic paper, current versions (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '04'
+  - type: depends on
+    target: '638'
+  - type: depends on
+    target: '693'
+  desc: '<p>A single-case chance, and every anthropic inference, seems to need a reference class chosen first, and the choice
+    decides the answer: the standard literature''s deep recurring mystery. Two answers come from the framework. The uncertainty
+    a blank carries belongs to the single object and not to a population it is sampled from, so no reference class has to
+    be chosen before a chance can be stated, the Aethic Lindy law being the worked case. And in anthropic reasoning the problem
+    is diagnosed, as a proposal, as an artifact of reasoning over completed histories: a debate over which classical class
+    to sample from cannot close because the classical class was never the right unit, the space of Aethae being the reference
+    class natively. The choice of sampling measure and granularity remains, as an explicit problem in its place.</p>'
+  deviation:
+    fields:
+    - probability and evidence
+    - anthropic reasoning
+    shifts:
+    - dissolved
+    - reversed
+    received: A probability for a single case is a frequency in a reference class, and anthropic reasoning must first choose
+      the class of observers one is sampled from.
+    held_by: frequentist single-case reasoning; observation-selection theory (Bostrom)
+    aethic: The chance belongs to the object, a blank held by the item itself, with the population's distribution emergent
+      from it; in anthropic reasoning the unit is the information state, not a position in a completed history.
+    direction: From the population explaining the individual's chance to the individual's blank explaining the population's
+      distribution.
+    kept: The choice of sampling measure and granularity, as an explicit problem.
+    source: long Aethic; nexic abstract
+- id: '713'
+  num: 713
+  name: Gott's Lifetime Argument and the Lindy Effect
+  wings:
+  - aethic
+  types:
+  - mathematical
+  - philosophical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: aethic, unclassified
+  scope: ''
+  assumptions: ''
+  source: long Aethic sec:a_further_note_on_the_lindy_effect
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 693 03
+  date: October 28, 2026 (the author's note, quoted in the long paper's model); the long Aethic paper, current version (November
+    2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '693'
+  - type: depends on
+    target: '03'
+  desc: '<p>The formula t/(t + s) for surviving a further s at age t is J. Richard Gott''s, reached by supposing that the
+    present falls at a uniformly random point of the item''s lifetime, and the Lindy effect is usually stated over a population
+    of equally old items, its non-perishable kind defined circularly. In the long paper''s model the item''s nonperishable
+    Aethus is a disagreeing superposition over constant hazard rates; conditioning on survival is a Nexus effect that skews
+    the distribution toward the smaller rates while no pocket''s rate moves, and that skew is the whole of the Lindy effect.
+    The randomness is the item''s own blank hazard rate, held by the second postulate, and the observer''s apparently random
+    position is a consequence of it rather than an assumption. The author''s analogy: as light''s frequency became a property
+    of the photon, the superposition of constant hazard rates belongs already to the single object.</p>'
+  deviation:
+    fields:
+    - probability and evidence
+    shifts:
+    - reversed
+    - relocated
+    received: Lindy expectations come from the observer's random position within an item's lifetime, or from statistics over
+      a population of equally old items.
+    held_by: Gott; the Lindy effect as a population regularity
+    aethic: The randomness lives in the item's own blank hazard rate; survival skews which constant rate it has, and both
+      the observer's apparent randomness and the population's distribution follow.
+    direction: From the observer's random position explaining the formula to the item's hazard superposition explaining the
+      observer's position.
+    kept: Gott's formula t/(t + s).
+    source: long Aethic, A Further Note on the Lindy Effect
+- id: '714'
+  num: 714
+  name: 'The Doomsday Argument: a Date from One''s Place in a Total'
+  wings:
+  - nexic
+  - golden
+  types:
+  - philosophical
+  - methodological
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: anthropic
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning ra:rem:noroster, the remark on timing statements; long Nexic
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 04 638
+  date: the Golden master and the Nexic extraction, current versions (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '04'
+  - type: depends on
+    target: '638'
+  desc: '<p>Gott''s estimate and the doomsday argument draw a date from one''s place in a total, and they need a reference
+    class and an indifference principle to do it. The global birth-rank inference is not recovered: a position in a completed
+    roster has no attribute-wise translation, and making the position an attribute fails because its answer space presupposes
+    the roster it was to replace. The asymmetry is the normalizer: doomsday needs the total N, which includes what has not
+    occurred and is a blank, and a ratio whose denominator is blank has no answer space to draw over. What is refused is the
+    position in a total, not the cut at a time: an event before a stated time against after it is a pair of stated attributes,
+    priced like any other, and the one timing statement the Golden work licenses is a bound.</p>'
+  deviation:
+    fields:
+    - anthropic reasoning
+    - existential risk
+    shifts:
+    - dissolved
+    received: One's birth rank among all humans who will ever live is a random draw, so the total, and with it the date of
+      doom, can be estimated from one's position.
+    held_by: Carter, Leslie and Gott
+    aethic: The total is a blank and supplies no answer space; inference draws only over stated attributes, so the birth-rank
+      inference has no attribute-wise form, while a cut at a stated time remains priceable.
+    source: golden_reasoning ra:rem:noroster
+- id: '715'
+  num: 715
+  name: 'Explosion: Whether a Contradiction Implies Everything'
+  wings:
+  - aethic
+  types:
+  - logical
+  - mathematical
+  tier: c
+  kind: resolution
+  evidence: theorem
+  role: application
+  domain: algebraic
+  scope: ''
+  assumptions: ''
+  source: in_brief prop:core_implication (ii), tab:core_disputes; aethic_tree; evidence
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 690 598 522
+  date: the brief, current version (November 27, 2026, Disputes, Located); the algebra and evidence papers
+  claims: []
+  relations:
+  - type: depends on
+    target: '690'
+  - type: depends on
+    target: '598'
+  - type: depends on
+    target: '522'
+  desc: '<p>Classical logic has a contradiction imply everything; paraconsistent logics deny it, and the dispute is between
+    logics. In the weight algebra the pruning rule tags inconsistent structure invalid without deleting it, the tagged combinations
+    forming the invalidity ideal, and what can be realized is the quotient by it. Read at the tiers: as a weighted Aethus
+    a contradiction implies what its own content holds, and on the realizable Aethae it implies everything.</p>'
+  deviation:
+    fields:
+    - logic
+    shifts:
+    - relocated
+    - unified
+    received: Either a contradiction entails every proposition, or logic must be weakened so that it does not.
+    held_by: classical logic and the paraconsistent logics
+    aethic: 'Both hold, at different tiers of one algebra: the contradiction is an element with content of its own, and explosion
+      is what it does in the quotient of the realizable.'
+    source: in_brief, Disputes, Located
+- id: '716'
+  num: 716
+  name: The Color-Exclusion Problem of the Tractatus
+  wings:
+  - aethic
+  types:
+  - logical
+  - philosophical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: composition
+  scope: ''
+  assumptions: ''
+  source: union_principle sec:color
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 06 611 612
+  date: the union paper (Exclusivity as Achievement), current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '06'
+  - type: depends on
+    target: '611'
+  - type: depends on
+    target: '612'
+  desc: '<p>This is red and this is green, said of one point at one time, exclude each other, yet the exclusion is neither
+    a logical contradiction nor comfortably empirical. Wittgenstein promised in the Tractatus (6.3751) that analysis would
+    make it tautologous; Ramsey pressed the promise; the 1929 repair conceded that elementary propositions can exclude without
+    contradicting, and the concession is credited with collapsing the Tractarian program. Every response took for granted
+    that exclusion is a fixed feature of the alternatives'' nature. The union paper relocates it into their stated content:
+    the exclusion is stated structure, contingent in that the interiors could have been silent, structural in that, being
+    written, it is part of what the found alternatives are. The Tractarian instinct that exclusion had to be somewhere structural
+    was right; the inventory of structural locations was too poor, holding logical form and brute furniture and nothing between,
+    and the interior of an alternative is the between. The paper argues that the century of color exclusion and the century
+    of quantum-foundations bewilderment are the same confusion, exclusivity mistaken for the nature of or; whether actual
+    properties admit the variation is argued conditionally on how properties are individuated.</p>'
+  deviation:
+    fields:
+    - logic
+    - metaphysics
+    shifts:
+    - relocated
+    - unified
+    received: Color exclusion is either logical form, to be shown by analysis, or a brute fact of the world's furniture.
+    held_by: Wittgenstein (1921, 1929) and Ramsey, and the enriched-form and property-structure repairs that followed
+    aethic: 'It is stated structure, content the alternatives carry: necessary-feeling because constitutive of the alternatives
+      as constituted, removable because constitution by stated content could have been otherwise.'
+    source: union_principle sec:color
+- id: '717'
+  num: 717
+  name: Metaphysical Indeterminacy as Gaps, Gluts or Fusion
+  wings:
+  - aethic
+  types:
+  - ontological
+  - philosophical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: composition
+  scope: ''
+  assumptions: ''
+  source: union_principle, the determinable-based coordinates
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 06 612 613
+  date: the union paper (Exclusivity as Achievement), current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '06'
+  - type: depends on
+    target: '612'
+  - type: depends on
+    target: '613'
+  desc: <p>The determinable-based account of metaphysical indeterminacy (Darby; Skow; Wilson; Calosi) countenances states
+    in which a system has a determinable property and lacks any determinate value of it, the closest thing in print to the
+    framework's states; Darby and Pickup build indeterminacy from incomplete situations and their fusion with restrictions
+    on composition, and Calosi and Wilson apply the determinable program to double-slit interference with a glutty implementation.
+    Composition, fusion and determinable structure are all in print; the differentia is the kind of composition story. Those
+    accounts do their revisionary work through indeterminacy, gaps, gluts and restricted persistence of truth across the fusion;
+    the union paper makes the composition itself the place where exclusion is written or left silent, so that the agreeing
+    regime comes from the same composition without a regime-specific primitive. Whether the world instantiates that regime
+    is a separate physical proposal (#613).</p>
+  deviation:
+    fields:
+    - metaphysics
+    - quantum foundations
+    shifts:
+    - relocated
+    received: Quantum indeterminacy is a determinable without a determinate, handled by gaps, gluts or restricted persistence
+      of truth across a fusion.
+    held_by: the determinable-based account (Darby, Skow, Wilson, Calosi); Darby and Pickup's situation semantics
+    aethic: The composite is a composition whose exclusion profile varies with the stated content of the alternatives; the
+      agreeing regime is that composition with its interiors silent.
+    kept: Their structural kinship, credited as the nearest family.
+    source: union_principle
+- id: '718'
+  num: 718
+  name: The Similarity Ordering Between Worlds
+  wings:
+  - aethic
+  types:
+  - logical
+  - philosophical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: modal
+  scope: ''
+  assumptions: ''
+  source: in_brief sec:deletion; modal; long Aethic reframe_counterfactuals
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 614 551 594 619
+  date: June 11, 2026 (the attribute-perturbation reading); the brief and the counterfactual paper, current versions (November
+    2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '614'
+  - type: depends on
+    target: '551'
+  - type: depends on
+    target: '594'
+  - type: depends on
+    target: '619'
+  desc: '<p>The Lewis–Stalnaker tradition evaluates a counterfactual at the closest antecedent-worlds, closeness supplied
+    by a similarity ordering; fifty years of refinement adjusted the ordering''s weights without dislodging the complaint
+    that it is imposed rather than derived. In the clause the framework uses the evaluation point is an Aethus, the search
+    across worlds is an operation on its own structure, and the ordering appears nowhere. Since Lewis proved premise semantics
+    equivalent to ordering semantics, non-appearance is not the standard; non-recoverability is, and the considered claim
+    is calibrated: the ordering''s work is derived from and localized in the books'' dependency structure, with validity deciding
+    what survives the re-pruning and weight measuring the survivors, the recoverability contest split, one stage closed and
+    one posed. No world-similarity ordering is primitive, and the parameter is read as an artifact of housing alternatives
+    elsewhere. Lewis''s imaging, the probabilistic repair, consumes the ordering pointwise and is deleted with it.</p>'
+  deviation:
+    fields:
+    - counterfactuals and modality
+    shifts:
+    - eliminated
+    - replaced
+    received: A counterfactual is true when the closest antecedent-worlds, by a similarity ordering, satisfy the consequent.
+    held_by: Stalnaker and Lewis, with Lewis's imaging
+    aethic: 'No ordering is primitive: what a reopening holds is fixed by dependency structure, what survives by validity,
+      and how much by weight.'
+    kept: Lewis's indexical actuality, reread as Aethus-indexing.
+    source: in_brief sec:deletion; modal
+- id: '719'
+  num: 719
+  name: Whether a Counterfactual Backtracks
+  wings:
+  - aethic
+  types:
+  - logical
+  - philosophical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: modal
+  scope: ''
+  assumptions: ''
+  source: modal, Backtracking, and Morgenbesser's coin; in_brief tab:core_disputes
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 594 552 551
+  date: the counterfactual paper and the brief, current versions (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '594'
+  - type: depends on
+    target: '552'
+  - type: depends on
+    target: '551'
+  desc: '<p>Whether counterfactuals backtrack is disputed as a question about the right semantics: the standard resolution
+    holds the past fixed, and backtracking readings are treated as exceptions or errors. Here what a counterfactual holds
+    fixed is a declared parameter of the evaluation with a small menu of settings. Reopen narrowly and the past stays fixed,
+    the standard reading; let the reopening cascade into the antecedent''s recorded causal ancestry and the backtracking reading
+    appears: two residues, two readings, no hidden metric.</p>'
+  deviation:
+    fields:
+    - counterfactuals and modality
+    shifts:
+    - relocated
+    - dissolved
+    received: A counterfactual either holds the past fixed or backtracks, and one reading is the correct one.
+    held_by: the debate over the standard resolution and backtracking readings, Morgenbesser's coin among its cases
+    aethic: The scope at which the antecedent is reopened is a declared setting, and each reading is the residue of one setting.
+    source: modal; in_brief, Disputes, Located
+- id: '720'
+  num: 720
+  name: Supposition as Minimal Consistent Revision (Preferential Consequence)
+  wings:
+  - aethic
+  types:
+  - logical
+  - mathematical
+  tier: c
+  kind: resolution
+  evidence: conditional theorem
+  role: application
+  domain: modal
+  scope: ''
+  assumptions: ''
+  source: modal abstract, thm:nonpref; in_brief sec:deletion
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 593 594 616
+  date: the counterfactual paper, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '593'
+  - type: depends on
+    target: '594'
+  - type: depends on
+    target: '616'
+  desc: <p>Supposing an antecedent is usually modeled as the minimal revision that makes it consistent with what is kept,
+    after which the consequence relation is preferential and satisfies Cautious Monotony. Evaluation by reopening removes
+    enough stated content to leave the antecedent's attributes unresolved, retaining what the chosen scope protects, then
+    asserts the antecedent over the surviving consistent refinements. A conjunctive antecedent reopens each conjunct's ground,
+    so adding a supported conjunct can remove the grounds of another conclusion, and a four-attribute countermodel violates
+    Cautious Monotony, excluding any smooth preferential representation that keeps the evaluable verdicts. The result is scoped
+    to the uniform dual-pin reading of a conjunctive antecedent, an explicit commitment; whether English conjunction tracks
+    the operator is an empirical question.</p>
+  deviation:
+    fields:
+    - counterfactuals and modality
+    - logic
+    shifts:
+    - scoped
+    - replaced
+    received: To suppose an antecedent is to revise minimally for consistency, and counterfactual consequence is preferential.
+    held_by: the Ramsey test and AGM revision (Gärdenfors); premise semantics; the preferential logics
+    aethic: 'To suppose is to reopen: the antecedent''s attributes return to blank with their grounds, and the resulting consequence
+      relation is not preferential.'
+    kept: The perturbation is formally contraction then expansion in the AGM mold.
+    source: modal; in_brief
+- id: '721'
+  num: 721
+  name: Vacuous Truth at Impossible and Null Antecedents
+  wings:
+  - aethic
+  types:
+  - logical
+  - mathematical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: modal
+  scope: ''
+  assumptions: ''
+  source: 'long Aethic reframe_counterfactuals; #590'
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 551 590 54
+  date: June–August 2026 (the eighteen moves against their standard-literature coordinates); the long Aethic paper, current
+    version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '551'
+  - type: depends on
+    target: '590'
+  - type: depends on
+    target: '54'
+  desc: '<p>Standard semantics counts a counterfactual with an antecedent true at no world as vacuously true, and has nothing
+    finer below ordinary possibility. The weight structure extends the semantics there: an antecedent true only on a null
+    set of pockets is distinguishable from one true on none, giving graded counterfactuals where the standard account has
+    only a vacuity convention.</p>'
+  deviation:
+    fields:
+    - counterfactuals and modality
+    shifts:
+    - replaced
+    received: A counterfactual whose antecedent cannot hold is vacuously true, and that is the end of it.
+    held_by: the vacuity convention of Lewis–Stalnaker semantics
+    aethic: 'Below possibility the semantics still grades: an antecedent true on a null set of pockets differs from one true
+      on none.'
+    source: long Aethic reframe_counterfactuals
+- id: '722'
+  num: 722
+  name: Identity Across Worlds by Resemblance or by Stipulation
+  wings:
+  - aethic
+  types:
+  - ontological
+  - philosophical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: modal
+  scope: ''
+  assumptions: ''
+  source: 'long Aethic reframe_identity; #566'
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 566 21
+  date: June–August 2026 (the eighteen moves against their standard-literature coordinates); the long Aethic paper, current
+    version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '566'
+  - type: depends on
+    target: '21'
+  desc: '<p>What makes something in one world the same as something in another is, for counterpart theory, similarity, and
+    for rigid designation, stipulation. Throughout the framework it is neither qualitative similarity nor material continuity
+    but position in the parent–child inheritance structure of the Aethic tree: same lineage, same object, even where the carried
+    predicates differ completely. Genealogical identity can be read as a physicalized refinement of counterpart theory, and
+    what Kripke secures by stipulation the tree derives structurally. It is load-bearing: the reduced form couples the same
+    attribute across blocks and times, and without genealogical identity those relata are undefined.</p>'
+  deviation:
+    fields:
+    - counterfactuals and modality
+    - metaphysics
+    shifts:
+    - replaced
+    received: Sameness across worlds is a matter of resemblance, or is stipulated by a name.
+    held_by: Lewis's counterpart theory; Kripke's rigid designation
+    aethic: Sameness is inheritance position in the Aethic tree, with resemblance neither necessary nor sufficient.
+    source: long Aethic reframe_identity
+- id: '723'
+  num: 723
+  name: The Ordering Source of Modal Semantics
+  wings:
+  - aethic
+  types:
+  - philosophical
+  - logical
+  tier: c
+  kind: resolution
+  evidence: hypothesis
+  role: application
+  domain: modal
+  scope: ''
+  assumptions: ''
+  source: long Aethic reframe_grammar, sec:language_modality; in_brief sec:deletion
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 557 619 614
+  date: August 2026 (the seventeenth site); the long Aethic paper, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '557'
+  - type: depends on
+    target: '619'
+  - type: depends on
+    target: '614'
+  desc: '<p>Kratzer''s semantics for natural-language modals relativizes them to a modal base and an ordering source. On the
+    long paper''s diagnosis, human modal language is a conceptual piecewise function: genuinely Aethus-valued on its counterfactual
+    segment, governed on its categorical segment by a dropping convention that coerces each speaker to the terminal proper
+    child of their own progression, installed for coordination and never punished, being veridical wherever witnesses meet.
+    The ordering source is the splice''s artifact, what importing the categorical convention into the one ledger-suspending
+    region produces. The five modal universals are re-derived as theorems of the one convention rather than accommodated;
+    Stalnaker''s common ground is the seam independently sighted, Lewis''s theory of convention names the mechanism, and the
+    diagnosis is filed as defensive structure, never as evidence.</p>'
+  deviation:
+    fields:
+    - linguistics
+    - counterfactuals and modality
+    shifts:
+    - demoted
+    - derived
+    received: Natural-language modality is quantification over worlds ranked by an ordering source, and the modal universals
+      are facts to accommodate.
+    held_by: Kratzer; the typological work on evidentiality and engagement as the approaches that stop at the same wall
+    aethic: The ordering source is an artifact of a dropping convention spliced into modal language; the universals are theorems
+      of that convention.
+    source: long Aethic reframe_grammar
+- id: '724'
+  num: 724
+  name: One Objective Causal Graph, Directed by Time
+  wings:
+  - aethic
+  types:
+  - philosophical
+  - mathematical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: causal
+  scope: ''
+  assumptions: ''
+  source: long Aethic reframe_causality, sec:causality_without_the_triad; quant_causal
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 554 576 621 622
+  date: June–August 2026 (the eighteen moves against their standard-literature coordinates); the long Aethic paper, current
+    version (November 2026); the causality paper, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '554'
+  - type: depends on
+    target: '576'
+  - type: depends on
+    target: '621'
+  - type: depends on
+    target: '622'
+  desc: '<p>Interventionist accounts presuppose one objective causal graph on which interventions act, its arrows aligned
+    with the order of time. The framework indexes the graph to the Aethus: a causal coupling holds only relative to Aethae
+    containing the wiring. What it recovers is stated at three levels: for factorized states the statistical screening structure
+    of Reichenbach''s principle is proved; given directed mechanism histories, settling an attribute is a surgery and the
+    interventional calculus is inherited; and causal orientation is additional structure supplied by convention, not derived.
+    The direction is relocated into the input sets, not eliminated, and the time order was never the one doing the causal
+    work. The triad of signal, common cause and retrocause demotes to narration over the directionless constraint layer, and
+    the correlation–causation distinction is re-rendered as weight against structure, a proposal stated as one.</p>'
+  deviation:
+    fields:
+    - causation
+    shifts:
+    - indexed
+    - demoted
+    received: There is one causal graph, with arrows running forward in time, and causal claims are claims about it.
+    held_by: interventionist accounts (Woodward) and the structural-causal-model tradition
+    aethic: Graphs are readings of an indexed constraint layer; direction comes from supplied mechanism structure by convention,
+      and the time order does no causal work.
+    direction: From causes producing correlations to joint invalidity accounting for them, with causal stories read off the
+      constraints.
+    kept: Screening, proved for factorized states; Pearl's truncated factorization, inherited from settling a mechanism history.
+    source: long Aethic reframe_causality; quant_causal
+- id: '725'
+  num: 725
+  name: Explaining the Bell Correlations Within the Causal Triad
+  wings:
+  - aethic
+  types:
+  - philosophical
+  - mathematical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: causal
+  scope: ''
+  assumptions: ''
+  source: long Aethic sec:causality_without_the_triad; quant_causal, the Bell boundary and the comparison with the retrocausal
+    programs
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 623 576 564
+  date: August 2026 (the correlation–causation subsection); the causality paper, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '623'
+  - type: depends on
+    target: '576'
+  - type: depends on
+    target: '564'
+  desc: '<p>By the Wood–Spekkens diagnosis, Bell-violating correlations admit no fine-tuning-free explanation within the classical
+    triad, A causes B, B causes A, or a common antecedent causes both, so a means of causality is needed that privileges no
+    member. The long paper records, as a proposal, that the framework''s machinery is that means: correlation is accounted
+    for by joint invalidity on indexed states, not by a mechanism. The boundary is a theorem: in the agreeing regime no global
+    noncontextual, measurement-independent valuation extends the observed statistics; the record discipline, stated as a premise,
+    supplies the framework''s explanation of why no admissible state carries such a mediator, a restriction on admissible
+    states and not a further statistical exclusion. The retrocausal and all-at-once programs are kin, constraints on a block
+    rather than dynamics through it; the difference is that they constrain one determinate history, while here there is no
+    un-indexed content to fix, so reduced-form coupling is no more a retrocause than a common cause.</p>'
+  deviation:
+    fields:
+    - causation
+    - quantum foundations
+    shifts:
+    - dissolved
+    - replaced
+    received: 'The Bell correlations need a causal explanation: a signal, a common cause or a retrocause, each requiring fine-tuning.'
+    held_by: the causal-modeling diagnosis of Wood and Spekkens; the retrocausal programs (Price, Wharton, Sutherland) as
+      kin
+    aethic: 'They need none from the triad: joint invalidity on indexed states accounts for them, and no admissible state
+      carries a mediator for a causal story to name.'
+    source: long Aethic; quant_causal
+- id: '726'
+  num: 726
+  name: Observation Selection over Completed Timelines
+  wings:
+  - nexic
+  - aethic
+  types:
+  - methodological
+  - philosophical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: anthropic
+  scope: ''
+  assumptions: ''
+  source: long Aethic, the epicyclic diagnosis
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 04 15 84 638
+  date: 'the long Aethic paper, current version (November 2026) (Where Standard Anthropic Reasoning Is Lossy: An Epicyclic
+    Diagnosis)'
+  claims: []
+  relations:
+  - type: depends on
+    target: '04'
+  - type: depends on
+    target: '15'
+  - type: depends on
+    target: '84'
+  - type: depends on
+    target: '638'
+  desc: '<p>Standard observation-selection theory carries two commitments: the unit of reasoning is a complete, determinate
+    timeline with in effect a binary indicator of whether it houses observers, and the reference class is welded to positions
+    within such timelines. The relation of the Nexic machinery to it is projection, not extension, and the projection is lossy:
+    it flattens the graded P(H | A) landscape to a binary, survivorship bias being the coarse-grained shadow of the flattening;
+    it loses the attribute-by-attribute constraint structure; it loses counterfactual quantification; it loses the coupled
+    structure of improbabilities, Miracles arriving in linked sets; and it loses the grounding of typicality, derived on the
+    Nexic side from unfolding toward likelier children. Needing leverage over how things could have gone, a paradigm welded
+    to realized histories can only manufacture more of them, the role the simulation hypothesis plays, an epicycle in the
+    strict sense.</p>'
+  deviation:
+    fields:
+    - anthropic reasoning
+    shifts:
+    - replaced
+    - reversed
+    received: Anthropic reasoning conditions complete histories on a binary fact, whether they house observers, and corrects
+      for the resulting selection effect.
+    held_by: observation-selection theory (Bostrom)
+    aethic: The space of Aethae is the reference class natively; observer production is graded, and the standard apparatus
+      is recovered as an artificially completed limiting case, its paradoxes manufactured at the point of completion.
+    direction: From selection as a filter applied to histories after the fact to observer-conditioning as structure the reasoning
+      starts from.
+    source: long Aethic, the epicyclic diagnosis
+- id: '727'
+  num: 727
+  name: 'Sleeping Beauty: Halfers against Thirders'
+  wings:
+  - aethic
+  - nexic
+  types:
+  - philosophical
+  - thought-experiment
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: anthropic
+  scope: ''
+  assumptions: ''
+  source: long Aethic, the measure rule
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 01 638 04
+  date: the long Aethic paper, current version (November 2026) (the measure rule, and two cases it decides)
+  claims: []
+  relations:
+  - type: depends on
+    target: '01'
+  - type: depends on
+    target: '638'
+  - type: depends on
+    target: '04'
+  desc: '<p>A fair coin is tossed after Beauty sleeps; heads, she is woken once, tails twice with the first waking''s memory
+    erased. Halfers answer one half, thirders one third. The framework asks credence relative to which Aethus. Relative to
+    her Sunday Aethus, and every Aethus in which the coin and the awakenings are uncoupled, it is one half. Relative to her
+    waking Aethus the three ways the day may resolve are three distinct states, different in records whether or not she can
+    tell them apart, and the measure rule gives distinct states distinct measure: one third, the uniform weighting of the
+    three awakening tokens being one the indexation identifies but does not fix by their distinctness alone. The dispute is
+    over an un-indexed sentence; Lewis''s halfism attaches the right observation to the wrong index; and the betting variants
+    are the index made visible through the payoff.</p>'
+  deviation:
+    fields:
+    - anthropic reasoning
+    - probability and evidence
+    shifts:
+    - dissolved
+    - indexed
+    received: Beauty's credence in heads on waking is one half or one third, and one camp is right.
+    held_by: the halfer–thirder dispute after Elga, with Lewis's halfism
+    aethic: 'Both are right, relative to different Aethae: one half relative to Sunday''s, one third relative to the waking
+      state.'
+    source: long Aethic, the measure rule
+- id: '728'
+  num: 728
+  name: 'The Presumptuous Philosopher: Self-Sampling against Self-Indication'
+  wings:
+  - aethic
+  - nexic
+  types:
+  - philosophical
+  - thought-experiment
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: anthropic
+  scope: ''
+  assumptions: ''
+  source: long Aethic, the measure rule
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 638 04
+  date: the long Aethic paper, current version (November 2026) (the measure rule, and two cases it decides)
+  claims: []
+  relations:
+  - type: depends on
+    target: '638'
+  - type: depends on
+    target: '04'
+  desc: '<p>Two empirically equivalent cosmologies differ only in that one predicts a trillion times as many observers; the
+    self-indication assumption favors it by that factor, which is taken as a reductio. The measure rule, that a measure is
+    over states individuated by content, cuts the other way here: the larger universe''s observers occupy distinct records
+    and distinct Aethae, so they count, and the framework inherits the self-indicating verdict. Whether that verdict is the
+    absurdity it is taken to be is a question the framework must face rather than dissolve; what the rule supplies is a principled
+    statement of when additional observers carry weight, when they occupy distinct states, which is the distinction the self-sampling/self-indication
+    dispute has lacked.</p>'
+  deviation:
+    fields:
+    - anthropic reasoning
+    shifts:
+    - replaced
+    received: Whether more observers make a theory likelier is settled by choosing self-sampling or self-indication as a general
+      principle.
+    held_by: the self-sampling and self-indication assumptions (Bostrom)
+    aethic: 'Observers count exactly when they occupy distinct states: duplication that produces no new Aethus produces no
+      new measure, and here the extra observers are distinct, so the count is inherited.'
+    source: long Aethic, the measure rule
+- id: '729'
+  num: 729
+  name: Luck as Incidental to Our Existence (the Contingency Reading)
+  wings:
+  - nexic
+  types:
+  - philosophical
+  - empirical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: anthropic
+  scope: ''
+  assumptions: ''
+  source: long Nexic, the introduction and its Gould footnote
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 04 10 84 13
+  date: the long Nexic paper, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '04'
+  - type: depends on
+    target: '10'
+  - type: depends on
+    target: '84'
+  - type: depends on
+    target: '13'
+  desc: '<p>On the standard interpretation we are simply the beneficiaries of extraordinary luck: replay the tape of life
+    and the sequence leading to Homo sapiens would almost certainly not recur, a view read as establishing natural history''s
+    radical contingency. The Nexic paper agrees with Gould at the level of mechanism, and disagrees with the convergence competitors
+    on which evolution tends toward humans: evolution has no foresight, and no final cause pulls history toward us. What it
+    adds is the coupling of the Accordance Principle to that mechanism: our existence imposes a calculable system of retrospective
+    circumstantiality, so that the luck is not incidental to our existence but constitutive of it, counterfactual histories
+    are quantified rather than narrated, with bounds on how observer-productive an alternative could have been, and the record''s
+    improbabilities are coupled rather than tallied. The concentration claims are graded where they are proved (#597) and
+    conjectured where they are not (#13).</p>'
+  deviation:
+    fields:
+    - evolutionary biology
+    - anthropic reasoning
+    shifts:
+    - reversed
+    received: We are lucky outcomes of a contingent history, and alternative histories can only be narrated.
+    held_by: the standard reading of Gould's contingency; the convergence view (Conway Morris) rejected on the other side
+    aethic: 'We are the only kind of observer that could exist to notice: our existence constrains the realized history, and
+      alternatives are quantified by their observer productivity.'
+    direction: From the history explaining us as a lucky outcome to our existence constraining which history was realized.
+    kept: Gould's contingency at the level of mechanism.
+    source: long Nexic
+- id: '730'
+  num: 730
+  name: The End-Cretaceous Impact as a Lucky Break
+  wings:
+  - nexic
+  types:
+  - empirical
+  - thought-experiment
+  tier: c
+  kind: resolution
+  evidence: computed
+  role: application
+  domain: anthropic
+  scope: ''
+  assumptions: ''
+  source: long Nexic, the asteroid subsection and sec:counterfactual, sec:darkera; optimal_earth
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 103 72 13 597
+  date: the long Nexic paper, current version (November 2026); the Optimal Earth paper
+  claims: []
+  relations:
+  - type: depends on
+    target: '103'
+  - type: depends on
+    target: '72'
+  - type: depends on
+    target: '13'
+  - type: depends on
+    target: '597'
+  desc: '<p>People say the asteroid that ended the dinosaurs was the most important thing that ever happened, and the received
+    sense is narrative: a lucky break, a door held open for the mammals, an emblem of contingency. The Nexic paper takes the
+    sentence literally and quantitatively. The one-node application bounds the never-extinct scenario''s observer productivity
+    relative to ours at roughly fifteen percent, which makes the extinction an anthropic parameter; the two-node application
+    carries the price back through the dinosaurs'' origination and returns a statement the received reading does not contain,
+    that the never-dinosaur scenario is at most about six percent as observer-productive as ours, at the median rung of a
+    bound stated at every rung. The asteroid was not a lucky break on this reading but a structural requirement, as was the
+    existence of what it killed, coexistence with the dinosaurs having shaped our line. The Optimal Earth paper grades the
+    inputs: those now available, the retrospective selection of the attribute included, do not certify a high-confidence conclusion
+    at the scale the conjecture names.</p>'
+  deviation:
+    fields:
+    - paleontology
+    - evolutionary biology
+    shifts:
+    - reversed
+    - replaced
+    received: The impact was a lucky break for the mammals, contingency's emblem.
+    held_by: the received narrative reading of the end-Cretaceous extinction
+    aethic: 'It is an anthropic parameter, and so is the origination of the dinosaurs it ended: the Mesozoic is bounded by
+      two, and the world without dinosaurs is the less observer-productive one.'
+    direction: From the extinction as an accident that happened to help us to our existence pricing both the extinction and
+      the dinosaurs' origin.
+    source: long Nexic; optimal_earth
+- id: '731'
+  num: 731
+  name: The Fermi Paradox
+  wings:
+  - nexic
+  types:
+  - empirical
+  - methodological
+  tier: c
+  kind: resolution
+  evidence: conditional theorem
+  role: application
+  domain: anthropic
+  scope: ''
+  assumptions: ''
+  source: 'long Nexic, the four depths and the footnote on the unit of alternate history; nexic; #198'
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 202 198 189 295
+  date: the Fermi-paradox talk (October 19, 2023); the long Nexic paper and nexic, current versions (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '202'
+  - type: depends on
+    target: '198'
+  - type: depends on
+    target: '189'
+  - type: depends on
+    target: '295'
+  desc: '<p>If life is common, where is everybody? Standard accounts work through a multiplicative funnel of hand-picked factors,
+    beside the Copernican principle that funnel was thought to embarrass, or posit a filter. In the Nexic account the Copernican
+    method itself, run to completion, rejects abundance: compounded across the record, the observer constraint drives the
+    probability of a biosphere reaching observers down, deriving the Rare Earth hypothesis rather than positing it and handing
+    the paradox an answer it did not have to assume. The basic unit of alternate history is an Aethus of common-attribute
+    possibilities, not a lone determinate world. Graded as the papers grade it: the test rejects abundance at a level under
+    stated conditions, the 10⁻²⁷ figure is a conditional benchmark at illustrative inputs, and the status table does not yet
+    certify Earth''s inputs.</p>'
+  deviation:
+    fields:
+    - astrobiology
+    - anthropic reasoning
+    shifts:
+    - reversed
+    - dissolved
+    received: 'Our typicality implies that life is common, so the silence needs explaining: a filter, a hidden reason, or
+      a rare step.'
+    held_by: the Copernican and Drake-style accounts; the Great Filter literature
+    aethic: Observer-conditioned typicality over partial states rejects abundance under stated conditions, so Rare Earth is
+      derived and the silence is expected.
+    direction: From mediocrity implying abundance to the record of our own history's rare sides implying rarity.
+    source: long Nexic; nexic
+- id: '732'
+  num: 732
+  name: Teleology or Mere Coincidence
+  wings:
+  - nexic
+  - golden
+  types:
+  - philosophical
+  - ontological
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: anthropic
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning gc:rem:teleology; accord_gold abstract; long Nexic abstract
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 09 671 600 82
+  date: the Golden master, the remark that the conditioning is not teleological; the Nexic abstract; current versions (November
+    2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: 09
+  - type: depends on
+    target: '671'
+  - type: depends on
+    target: '600'
+  - type: depends on
+    target: '82'
+  desc: '<p>A history that fits the existence of its observers seems to offer two readings: design, a final cause arranging
+    its prerequisites, or coincidence. The Nexic and Golden papers take a third. Conditioning a law on a future event reweights
+    the whole path, the Doob transform being the standard form, so a future condition reshapes the statistical profile of
+    earlier events without anything in the future acting on the past: not by teleology but by survivorship. To the objection
+    that conditioning on the Golden Point is teleology, the Golden master answers from the indiscriminate time principle:
+    blanks lack tense, the Golden Point is a blank attribute relative to our Aethus exactly as an unread outcome of the deep
+    past is, and conditioning on it is the same operation as Newcomb''s conditioning on a sealed past placement, with the
+    direction no difference. The relation is evidential, not causal; no agent stands behind the conditioning.</p>'
+  deviation:
+    fields:
+    - evolutionary biology
+    - anthropic reasoning
+    - philosophy of time
+    shifts:
+    - reversed
+    - dissolved
+    received: If natural history fits its observers, either something arranged it toward them, or it is coincidence.
+    held_by: the design reading and the pure-coincidence reading of the fit
+    aethic: 'Neither: a law conditioned on a future target reweights the path, so the target accounts for the record''s profile
+      evidentially, with no agent and no backward influence.'
+    direction: From past causes or final causes explaining the record to a conditioning on the future accounting for it statistically.
+    source: golden_reasoning gc:rem:teleology; accord_gold
+- id: '733'
+  num: 733
+  name: 'The Weight Paradigm: Formidability Judged by Mass'
+  wings:
+  - nexic
+  types:
+  - empirical
+  tier: c
+  kind: resolution
+  evidence: hypothesis
+  role: application
+  domain: anthropic
+  scope: ''
+  assumptions: ''
+  source: dark_era_score_analysis
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 72 194
+  date: the Dark Era score analysis, revised October 2026; current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '72'
+  - type: depends on
+    target: '194'
+  desc: '<p>Two ways of ranking animal formidability are contrasted: a crowd weight paradigm, on which larger animals are
+    judged stronger, and an anatomy paradigm, on which weapon geometry, posture, leverage, armor and attack mechanics move
+    animals far from a mass-only expectation. The interpretive hypothesis is that modern intuitions are calibrated inside
+    a post-K–Pg Cenozoic ecology. In the Bradley–Terry refit of the crowd''s matchups, at equal body mass the crowd rates
+    carnivorous theropods at or below mammals (0.57× at 30 kg, 0.97× at 300 kg), the signature the weight-paradigm premise
+    predicts, consistent with the hypothesis without proving it. The exercise is a transparent sensitivity analysis, not an
+    empirical estimate of combat performance, with the anatomy correction an elicited parameter.</p>'
+  deviation:
+    fields:
+    - paleontology
+    shifts:
+    - replaced
+    received: How formidable an animal is goes with its mass, an intuition formed among Cenozoic animals.
+    held_by: the crowd's rankings, read as a Cenozoic-calibrated baseline
+    aethic: Anatomy can move formidability far from the mass expectation; the crowd's equal-mass ratings of theropods show
+      the weight paradigm's signature.
+    source: dark_era_score_analysis
+- id: '734'
+  num: 734
+  name: Capability as the Measure of Civilizational Survival
+  wings:
+  - golden
+  types:
+  - mathematical
+  - philosophical
+  tier: c
+  kind: resolution
+  evidence: conditional theorem
+  role: application
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: techno abstract; civ abstract; golden_reasoning abstract
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 680 654 647
+  date: the techno paper and the Golden master, current versions (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '680'
+  - type: depends on
+    target: '654'
+  - type: depends on
+    target: '647'
+  desc: '<p>Existential-risk practice prices events and indexes progress by accumulated capacity, and capability-first techno-optimism
+    holds that more capability is the answer. In the survivorship model viability requires a sign condition, technoanatomy,
+    the scalars that carry capacity outrunning it, together with favorable driver dynamics: where the sign is adverse viability
+    is identically zero, where favorable it is the indicator times the driver''s escape probability. No magnitude of capacity
+    substitutes for the sign; programmes that measure progress by capacity alone index the multiplicand and not the indicator.
+    Maximization is insufficient without favorable anatomy and is not thereby shown suboptimal.</p>'
+  deviation:
+    fields:
+    - existential risk
+    shifts:
+    - relocated
+    - replaced
+    received: Survival is a matter of how much capability a civilization has.
+    held_by: capability-first techno-optimism; progress indices of accumulated capacity
+    aethic: 'Survival is a sign, not a size: the race between technoanatomy and the strength it carries decides, and capability
+      multiplies a viability the sign must first allow.'
+    source: techno; civ; golden_reasoning
+- id: '735'
+  num: 735
+  name: 'Environmental Extinctionism: Civilization as Anti-Nature'
+  wings:
+  - golden
+  types:
+  - philosophical
+  - mathematical
+  tier: c
+  kind: resolution
+  evidence: conditional theorem
+  role: application
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: civ abstract, the anti-elimination argument; golden_reasoning
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 655 680 666
+  date: the civilization paper, current version (November 2026); the Golden master
+  claims: []
+  relations:
+  - type: depends on
+    target: '655'
+  - type: depends on
+    target: '680'
+  - type: depends on
+    target: '666'
+  desc: '<p>At one end of the spectrum about the human role, environmental extinctionism holds that human extinction would
+    serve the living world. For an agent who values the biosphere''s long-run persistence, under the paper''s normative premise
+    and the survivorship model, removing the mechanism that maintains its hazard-muffling capability cannot be an environmental
+    improvement: the total hazard then has a permanent floor and viability is exactly zero. Civilizational disappearance is
+    not the restoration of a self-sustaining biosphere but the removal of the realized route by which exogenous hazard can
+    be endogenously reduced; within the model, the lineage asking whether civilization can serve the living world is the biosphere''s
+    realized route to its own persistence. Technological civilization is then read as nature acquiring the capacity to protect
+    its own continuation: a possibility, not a guarantee.</p>'
+  deviation:
+    fields:
+    - existential risk
+    - meaning and value
+    shifts:
+    - reversed
+    received: Civilization is against nature, and its removal would serve the living world.
+    held_by: environmental extinctionism
+    aethic: Within the model, civilization is the biosphere's realized route to its own persistence, and its removal sets
+      viability to zero.
+    direction: From civilization as a threat to nature to civilization as nature's capacity to protect itself.
+    source: civ; golden_reasoning
+- id: '736'
+  num: 736
+  name: 'The Precipice: Risk per Century, a Time of Perils, and Certified Security'
+  wings:
+  - golden
+  types:
+  - philosophical
+  - mathematical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: techno sec:precipice
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 667 647 680
+  date: 'the techno paper, Application: the Precipice, engaged; current version (November 2026)'
+  claims: []
+  relations:
+  - type: depends on
+    target: '667'
+  - type: depends on
+    target: '647'
+  - type: depends on
+    target: '680'
+  desc: '<p>Ord''s periodization is the nearest neighbor of the framework''s losing condition, and the deltas are named exactly.
+    The quantity: the Precipice defines catastrophe as the destruction of humanity''s long-term potential, a configuration
+    property, but its arithmetic is risk per century of catastrophe events, and the two come apart in both directions, the
+    safest world the ledger can describe being a lost one. The shape of time: against a threshold crossed in 1945, continuity,
+    the Departure Point available at every moment of the biosphere''s history, the record''s Miracles earlier rounds of the
+    same engagement, with urgency kept by schedule-relative option value and no universal calendar ordering. The endpoint:
+    existential security decomposes into risk brought low, anatomy work that is never completed, and known to be low, a certification
+    the epistemic ceiling forbids to any finite observer.</p>'
+  deviation:
+    fields:
+    - existential risk
+    shifts:
+    - replaced
+    - scoped
+    received: Humanity entered a time of perils in 1945, risk is reckoned per century of catastrophe events, and the goal
+      is a certified existential security.
+    held_by: Ord's The Precipice
+    aethic: The losing condition is modal, departure, which event ledgers misorder; the gradient runs through all of history;
+      and security can be worked toward but never certified.
+    kept: Ord's definition of existential catastrophe, which the framework formalizes rather than rejects.
+    source: techno sec:precipice
+- id: '737'
+  num: 737
+  name: Alignment Without a Viability Constraint
+  wings:
+  - golden
+  types:
+  - philosophical
+  - mathematical
+  tier: c
+  kind: resolution
+  evidence: conditional theorem
+  role: application
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: civ abstract and introduction
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 680 647
+  date: the civilization paper, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '680'
+  - type: depends on
+    target: '647'
+  desc: <p>The alignment literature has treated as central the question of what an artificial agent should be aligned to.
+    The civilization paper does not answer it. It identifies a preference-independent viability boundary, which becomes a
+    constraint an aligned system must not violate exactly when the alignment objective is constrained to preserve biospheric
+    persistence, a necessary condition and not certifiable from finite observation of a trajectory; survival ranks none of
+    the things two viable policies can differ in.</p>
+  deviation:
+    fields:
+    - AI alignment
+    - existential risk
+    shifts:
+    - scoped
+    received: Alignment is a question of whose preferences an agent should satisfy.
+    held_by: the alignment literature's framing of the problem
+    aethic: For any objective constrained to preserve biospheric persistence, the model supplies a boundary independent of
+      preferences, necessary and uncertifiable from a finite record, leaving the question of values open.
+    source: civ
+- id: '738'
+  num: 738
+  name: The Vulnerable World and the Semi-Anarchic Default Condition
+  wings:
+  - golden
+  types:
+  - philosophical
+  - mathematical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: golden_reasoning, The vulnerable world and the macrostrategic situation
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 680 694
+  date: the Golden master, current version (November 29, 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '680'
+  - type: depends on
+    target: '694'
+  desc: '<p>Bostrom''s hypothesis holds that continued development will reach capabilities making devastation extremely likely
+    unless civilization exits the semi-anarchic default condition, stabilization requiring amplified preventive policing and
+    global governance. The mapping is direct: the semi-anarchic default condition is low technoanatomy, and the stabilization
+    conditions are the raising of ρ. What survives the comparison is narrow: the hypothesis is an existence claim about a
+    discrete draw, a black ball in the urn, whereas ρ is a continuous scaling relation with an exponent derived from boundary
+    geometry; and it is one-sided, development dangerous, where the two-driver theorem is two-sided, requiring the quantity
+    it makes lethal. The macrostrategic situation, Bostrom''s term, is read in a paradigm of the work''s own, inspired by
+    feminist philosophy against assumptions at the bedrock of the existential-risk literature, extraction left unquestioned
+    among them.</p>'
+  deviation:
+    fields:
+    - existential risk
+    shifts:
+    - replaced
+    received: Some technology may be a black ball, and safety requires exiting the semi-anarchic default condition by policing
+      and governance.
+    held_by: Bostrom's vulnerable world hypothesis
+    aethic: The default condition is low technoanatomy and stabilization is raising it; the danger is a two-sided scaling
+      relation, not a one-sided draw.
+    kept: Bostrom's term for the object, humanity's macrostrategic situation.
+    source: golden_reasoning
+- id: '739'
+  num: 739
+  name: Scientific Disenchantment
+  wings:
+  - golden
+  - meta
+  types:
+  - philosophical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: golden program
+  scope: ''
+  assumptions: ''
+  source: miracleism abstract and introduction
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 450 482 484 158
+  date: the Miracleism paper, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '450'
+  - type: depends on
+    target: '482'
+  - type: depends on
+    target: '484'
+  - type: depends on
+    target: '158'
+  desc: '<p>Scientific inquiry has undermined traditional cosmological warrants for human significance, and one response is
+    to author purpose ourselves, which by itself cannot reproduce the discovered warrant, since it preserves the feature the
+    loss exposed: the warrant''s source remains ourselves. Miracleism asks whether further inquiry could disclose an independently
+    existing structure supplying a different warrant, and argues conditionally that it can: if the realized natural history
+    occupies an extraordinarily narrow, target-accordant region of possibility space, coupled, with the observer a physical
+    continuation of it, then there is a discovered object to which significance can answer, participatory significance at
+    a point where its continuation can be preserved or forfeited. The inference is scientific, from the empirical record under
+    the probability calculus: meaning sought through science, not against it. Every empirical premise is imported at its stated
+    grade, and the bridges are philosophical premises marked as such.</p>'
+  deviation:
+    fields:
+    - meaning and value
+    shifts:
+    - reversed
+    received: Science removes the grounds of significance, which must then be authored or received.
+    held_by: the disenchantment narrative (Weber, among several threads) and the existentialist answer of self-authored purpose
+    aethic: Science may disclose an object that warrants it, exotic structure of which the discoverer is part, so meaning
+      is inferred.
+    direction: From science as what disenchants to science as how a warrant for significance is found.
+    source: miracleism
+- id: '740'
+  num: 740
+  name: The Discovery/Justification Firewall
+  wings:
+  - meta
+  types:
+  - methodological
+  - philosophical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: meta
+  scope: ''
+  assumptions: ''
+  source: phil_sci_positions abstract and introduction; phil_sci
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 659 38
+  date: the philosophy-of-science papers, current versions (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '659'
+  - type: depends on
+    target: '38'
+  desc: '<p>The separation of the context of discovery from the context of justification hardened into a publication genre
+    that discards real-time first-person records at the source, so that discovery has been studied mostly through reconstructions
+    from the notebooks of the dead. The position taken is split and exact: the separation is dropped for content, because
+    the context of discovery is evidence and discarding evidence is not rigor; and re-erected for normativity, because there
+    are no rules of discovery worth the name, while the rules of checking should be exacting. The papers practice both halves,
+    with the record graded rather than haloed and a companion auditing it claim by claim.</p>'
+  deviation:
+    fields:
+    - philosophy of science
+    shifts:
+    - scoped
+    received: How a theory was found is irrelevant to whether it is justified, so records of discovery are kept out of the
+      evidence.
+    held_by: the founding hygiene of the philosophy of science (Reichenbach's distinction)
+    aethic: Discovery context is evidence and is kept; normativity stays where the firewall put it, no rules for discovery
+      and exacting rules for checking.
+    source: phil_sci_positions; phil_sci
+- id: '741'
+  num: 741
+  name: 'A Logic of Discovery: Induction as Algorithm'
+  wings:
+  - meta
+  types:
+  - methodological
+  - philosophical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: meta
+  scope: ''
+  assumptions: ''
+  source: phil_sci_positions sec:art
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 38 326
+  date: the philosophy-of-science positions paper, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '38'
+  - type: depends on
+    target: '326'
+  desc: '<p>The art thesis: inductive reasoning is an art form, while deductive reasoning is part of the artwork; and inductive
+    reasoning is the art of editing one''s own faulty assumptions from new data. Stated at its defensible strength, conditional
+    and not categorical: current deep discovery appears to require open-ended representational revision that no fixed deductive
+    or inductive algorithm captures; machine discovery, Bayesian experimental design, automated conjecture generation, program
+    synthesis and evolutionary search all press on a categorical reading, and none presently reproduces the reframing in question;
+    the thesis is to be revised if a machine independently performs it. The best guidance for inductive practice is of the
+    kind of decentralized tips for writing fiction, not rules.</p>'
+  deviation:
+    fields:
+    - philosophy of science
+    shifts:
+    - replaced
+    - scoped
+    received: Discovery can in principle follow a method, inductive or deductive, that produces theories from data.
+    held_by: programs for a logic or algorithm of discovery
+    aethic: Discovery is an art of revising one's own assumptions; deduction belongs to the finished work, and the thesis
+      stands conditionally on no machine performing the reframing independently.
+    source: phil_sci_positions sec:art
+- id: '742'
+  num: 742
+  name: Confabulation and Hyperbolic Discounting as Malfunction
+  wings:
+  - aethic
+  types:
+  - philosophical
+  - empirical
+  tier: c
+  kind: resolution
+  evidence: proposal
+  role: application
+  domain: aethic, unclassified
+  scope: ''
+  assumptions: ''
+  source: long Aethic reframe_perception, sec:psychaethus
+  checked: '2026-11-30'
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  parent: 557 01
+  date: August 2026 (the eighteenth site); the long Aethic paper, current version (November 2026)
+  claims: []
+  relations:
+  - type: depends on
+    target: '557'
+  - type: depends on
+    target: '01'
+  desc: '<p>Perception delivers the terminal point as the world, and the framework models the delivery as machinery rather
+    than error: the submind, developed in a dedicated paper in preparation and used here only as far as the long paper consumes
+    it, is a hazard-gated tilt of weight toward settlement-relevant content, operating correctly over the books it has. The
+    confabulation record, split-brain narration and telling more than we can know, is read as the signature of gating rather
+    than of malfunction; hyperbolic discounting arrives as the superposition of exponential channels, a fingerprint the construction
+    predicts rather than fits; and predictive processing is the nearest neighbor, with the gate consuming a cost over indexed
+    books rather than prediction error over a world model. What the gate tracks is liveness, never existence: a tilt is a
+    snapshot, never a sentence.</p>'
+  deviation:
+    fields:
+    - psychology and cognition
+    shifts:
+    - reversed
+    - derived
+    received: Confabulation and hyperbolic discounting are failures, of self-knowledge and of rational choice.
+    held_by: the confabulation literature (Gazzaniga; Nisbett and Wilson) and the bias reading of discounting; predictive
+      processing (Clark, Hohwy) as nearest neighbor
+    aethic: 'Both are what correct gating over indexed books looks like: narration as the gate''s signature, hyperbolic discounting
+      as a sum of exponential channels.'
+    direction: From malfunction explaining the behavior to the behavior evidencing the machinery.
+    source: long Aethic reframe_perception
