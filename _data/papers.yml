@@ -1,15 +1,8 @@
 # ============================================================================
 # THE PAPER DIRECTORY — single source of truth
 # Used by _includes/paper-directory.html (the cards) and by index.html's
-# archive list, and published as /papers.json for the code site's download
-# page. Add a paper here and it appears in every place that draws from this
-# file; nothing else needs editing.
-#
-# `file:` (optional) names the paper's working source in the code repo's
-# development/papers/ folder: the stem, without .tex/.pdf. A list is allowed
-# when a source has had several names. The download page uses it to show the
-# paper's title and record link and to file it under the right wing; a paper
-# without `file:` still downloads, sorted by its filename instead.
+# archive list. Add a paper here and it appears in every place that draws
+# from this file; nothing else needs editing.
 #
 # Every link is built as {template}{code}, so a code appears exactly once.
 #   PDF    -> pp_pdf + code + ".pdf"
@@ -47,8 +40,8 @@ directory:
 rows:
   - id: overview
     label: "Start here"
-    note: "— the framework whole, at two lengths"
-    cols: 2
+    note: "— the framework whole, at three lengths"
+    cols: 3
     papers:
 
       # `feature: true` gives a card the attention treatment in the component's CSS
@@ -56,7 +49,6 @@ rows:
       # Reserved for the two entry points; adding it elsewhere dilutes it.
       - key: comprehensive
         code: "BENARA-5"
-        file: ["1_Aethic_Reasoning", "Aethic_Reasoning", "aethic_reasoning"]
         feature: true
         label: "Start here · The full treatment"
         title: "Aethic Reasoning"
@@ -76,7 +68,6 @@ rows:
 
       - key: inbrief
         code: "BENARI-3"
-        file: "in_brief"
         feature: true
         label: "Start here · Overview"
         title: "Aethic Reasoning in Brief"
@@ -94,6 +85,25 @@ rows:
         list_title: "Aethic Reasoning in Brief: From a Counterfactual Semantics to the Quantum Measurement Problem"
         list_meta: "First posted July 2026, revised · overview · the compressed companion · direct PDF"
 
+      # Added Dec 8, 2026, with the record code he gave (BENARA-10). Not a feature card: that treatment stays with the two above.
+      - key: pocketguide
+        code: "BENARA-10"
+        label: "Start here · Pocket guide"
+        title: "Aethic Reasoning"
+        subtitle: "A pocket guide"
+        blurb: >-
+          The framework at its shortest: one object, an information state that can leave an
+          attribute open; one algebra, in which a contradiction is an element; eight posits;
+          and the results that follow, each abridged from the paper that proves it and tagged
+          with that paper. Tables set each established theory beside what it is in the
+          framework and each dispute beside what decides it, and nine instances are worked by
+          hand. A field guide, not a formal paper; the arguments are in the brief and the
+          companions.
+        meta: "The field guide · the brief's core, abridged · first posted December 2026"
+        flag: "Start here · shortest"
+        list_title: "Aethic Reasoning: A Pocket Guide"
+        list_meta: "First posted December 2026 · field guide · the brief's core, abridged · direct PDF"
+
   - id: derivation
     label: "The derivation"
     note: "— three moves, in order"
@@ -102,7 +112,6 @@ rows:
 
       - key: semantics
         code: "BENCEB-2"
-        file: "modal"
         label: "№ 1 · Modality"
         title: "Counterfactual Evaluation by Perturbation of Information States"
         subtitle: "Deleting the world-similarity ordering, not refining it"
@@ -121,7 +130,6 @@ rows:
 
       - key: exclusivity
         code: "BENEAA-9"
-        file: "union_principle"
         label: "№ 2 · Logic"
         title: "Exclusivity as Achievement"
         subtitle: "Relocating mutual exclusion to the interior, and the composition regime that falls out"
@@ -139,7 +147,6 @@ rows:
 
       - key: boundary
         code: "BENTQB"
-        file: "quant"
         label: "№ 3 · Measurement"
         title: "Quantum Mechanics from Records"
         subtitle: "Measurement structure on a finite path-kernel domain"
@@ -165,7 +172,6 @@ rows:
 
       - key: determinacy
         code: "BENTRO-72"
-        file: "realist"
         label: "Quantum interpretation · the central proposal"
         title: "Determinacy as a Two-Place Relation"
         subtitle: "The category mistake in quantum interpretation, and the dissolution of the paradox set"
@@ -190,7 +196,6 @@ rows:
 
       - key: newcomb
         code: "BENNPW"
-        file: "decision"
         label: "Decision theory"
         title: "Newcomb's Problem Without a Fixed Past"
         subtitle: "A decision rule from observer-indexed determinacy"
@@ -207,7 +212,6 @@ rows:
 
       - key: causality
         code: "BENCWT-4"
-        file: "quant_causal"
         label: "Causation"
         title: "Causality from Indexed Information States"
         subtitle: "Screening, intervention, and the Bell obstruction"
@@ -225,7 +229,6 @@ rows:
 
       - key: copernican
         code: "BENTCM-7"
-        file: "nexic"
         wing: nexic
         label: "Anthropics · the Nexic wing · foundation"
         title: "The Copernican Method Against the Copernican Principle"
@@ -244,7 +247,6 @@ rows:
 
       - key: optimalearth
         code: "BENTOE-4"
-        file: "optimal_earth"
         wing: nexic
         label: "Anthropics · the Nexic wing · natural history"
         title: "The Optimal Earth"
@@ -264,13 +266,12 @@ rows:
   - id: apparatus
     label: "The apparatus"
     note: "— the formal face of the same states"
-    cols: 1
+    cols: 2
     modifier: "pdir-row-alt"
     papers:
 
       - key: weightalgebra
         code: "BENTWA-5"
-        file: "aethic_tree"
         label: "Algebra"
         title: "The Weight Algebra of Aethae"
         subtitle: "A two-layer commutative semiring for superposition and pruning"
@@ -286,6 +287,24 @@ rows:
         list_title: "The Weight Algebra of Aethae: A Two-Layer Commutative Semiring for Superposition and Pruning"
         list_meta: "First posted July 2026, revised · extraction paper · algebra · direct PDF"
 
+      # Added Dec 8, 2026, with the record code he gave (BENDRA-5).
+      - key: evidence
+        code: "BENDRA-5"
+        label: "Theory of evidence"
+        title: "Dempster's Rule as a Quotient"
+        subtitle: "Evidence combination in a semiring that keeps its contradictions"
+        blurb: >-
+          Once two bodies of evidence are combined, which of their disagreements can be
+          recovered? On one attribute the weight algebra identifies weighted states at three
+          tiers, and the product of two bodies of evidence is, tier by tier, the conjunctive
+          combination with its conflict kept on contradictions, the same combination without
+          it, and Dempster's rule. The paper characterizes the conflict-reallocating rules
+          that are functions of the first tier, Yager's among them, and shows that ignorance
+          is identified with indifference exactly where no agreeing filling is admitted.
+        meta: "Home field: theory of evidence · assumes no physics · first posted December 2026"
+        list_title: "Dempster's Rule as a Quotient: Evidence Combination in a Semiring That Keeps Its Contradictions"
+        list_meta: "First posted December 2026 · extraction paper · theory of evidence · direct PDF"
+
 # --- Longer works, linked by record page ----------------------------------
 companions:
   # inbrief and comprehensive BOTH carry cards in the overview row above (inbrief promoted
@@ -294,16 +313,3 @@ companions:
   inbrief: "BENARI-3"
   comprehensive: "BENARA-5"
   nexic: "BENNRD"
-
-# --- Known to the code site's download page, but not drawn as cards -------
-# Same fields as a card (code, file, wing, title, subtitle, blurb); nothing
-# here appears on the main site. Move an entry into `rows` when it gets a card.
-# `kind: main` files a paper under Main on the download page (default: Extraction).
-unlisted:
-  - key: nexiclong
-    code: "BENNRD"            # the same code as companions.nexic above
-    file: ["Nexic_Reasoning_long", "Nexic_Reasoning"]
-    wing: nexic
-    kind: main
-    title: "Nexic Reasoning"
-    subtitle: "Defining a generalized calculus over anthropic parameters"
