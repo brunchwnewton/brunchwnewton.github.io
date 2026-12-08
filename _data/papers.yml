@@ -49,6 +49,7 @@ rows:
       # Reserved for the two entry points; adding it elsewhere dilutes it.
       - key: comprehensive
         code: "BENARA-5"
+        file: "1_Aethic_Reasoning"
         feature: true
         label: "Start here · The full treatment"
         title: "Aethic Reasoning"
@@ -68,6 +69,7 @@ rows:
 
       - key: inbrief
         code: "BENARI-3"
+        file: "in_brief"
         feature: true
         label: "Start here · Overview"
         title: "Aethic Reasoning in Brief"
@@ -88,6 +90,7 @@ rows:
       # Added Dec 8, 2026, with the record code he gave (BENARA-10). Not a feature card: that treatment stays with the two above.
       - key: pocketguide
         code: "BENARA-10"
+        file: "short_core"
         label: "Start here · Pocket guide"
         title: "Aethic Reasoning"
         subtitle: "A pocket guide"
@@ -112,6 +115,7 @@ rows:
 
       - key: semantics
         code: "BENCEB-2"
+        file: "modal"
         label: "№ 1 · Modality"
         title: "Counterfactual Evaluation by Perturbation of Information States"
         subtitle: "Deleting the world-similarity ordering, not refining it"
@@ -130,6 +134,7 @@ rows:
 
       - key: exclusivity
         code: "BENEAA-9"
+        file: "union_principle"
         label: "№ 2 · Logic"
         title: "Exclusivity as Achievement"
         subtitle: "Relocating mutual exclusion to the interior, and the composition regime that falls out"
@@ -147,6 +152,7 @@ rows:
 
       - key: boundary
         code: "BENTQB"
+        file: "quant"
         label: "№ 3 · Measurement"
         title: "Quantum Mechanics from Records"
         subtitle: "Measurement structure on a finite path-kernel domain"
@@ -172,6 +178,7 @@ rows:
 
       - key: determinacy
         code: "BENTRO-72"
+        file: "realist"
         label: "Quantum interpretation · the central proposal"
         title: "Determinacy as a Two-Place Relation"
         subtitle: "The category mistake in quantum interpretation, and the dissolution of the paradox set"
@@ -196,6 +203,7 @@ rows:
 
       - key: newcomb
         code: "BENNPW"
+        file: "decision"
         label: "Decision theory"
         title: "Newcomb's Problem Without a Fixed Past"
         subtitle: "A decision rule from observer-indexed determinacy"
@@ -212,6 +220,7 @@ rows:
 
       - key: causality
         code: "BENCWT-4"
+        file: "quant_causal"
         label: "Causation"
         title: "Causality from Indexed Information States"
         subtitle: "Screening, intervention, and the Bell obstruction"
@@ -229,6 +238,7 @@ rows:
 
       - key: copernican
         code: "BENTCM-7"
+        file: "nexic"
         wing: nexic
         label: "Anthropics · the Nexic wing · foundation"
         title: "The Copernican Method Against the Copernican Principle"
@@ -247,6 +257,7 @@ rows:
 
       - key: optimalearth
         code: "BENTOE-4"
+        file: "optimal_earth"
         wing: nexic
         label: "Anthropics · the Nexic wing · natural history"
         title: "The Optimal Earth"
@@ -272,6 +283,7 @@ rows:
 
       - key: weightalgebra
         code: "BENTWA-5"
+        file: "aethic_tree"
         label: "Algebra"
         title: "The Weight Algebra of Aethae"
         subtitle: "A two-layer commutative semiring for superposition and pruning"
@@ -290,6 +302,7 @@ rows:
       # Added Dec 8, 2026, with the record code he gave (BENDRA-5).
       - key: evidence
         code: "BENDRA-5"
+        file: "evidence"
         label: "Theory of evidence"
         title: "Dempster's Rule as a Quotient"
         subtitle: "Evidence combination in a semiring that keeps its contradictions"
@@ -305,6 +318,10 @@ rows:
         list_title: "Dempster's Rule as a Quotient: Evidence Combination in a Semiring That Keeps Its Contradictions"
         list_meta: "First posted December 2026 · extraction paper · theory of evidence · direct PDF"
 
+# `file:` names the paper's stem in aethic-code's development/papers/ (its .pdf and .tex there). The download page at
+# development/papers/ reads it from /papers.json to show each file's title, the tooltip and the record link; nothing on
+# the main site uses it. Added Dec 8, 2026.
+
 # --- Longer works, linked by record page ----------------------------------
 companions:
   # inbrief and comprehensive BOTH carry cards in the overview row above (inbrief promoted
@@ -313,3 +330,83 @@ companions:
   inbrief: "BENARI-3"
   comprehensive: "BENARA-5"
   nexic: "BENNRD"
+
+# --- Papers in development/papers/ that the main site does not draw -----------
+# Read only by the download page at aethic-code's development/papers/ (as the `unlisted` list of /papers.json), for
+# titles, wings and record links. Nothing here appears on the main site. Titles are those of the files in the folder
+# as committed on Dec 8, 2026; a code is given only where the corpus already cites one. Added Dec 8, 2026.
+unlisted:
+  - key: nexicmaster
+    file: "3_Nexic_Reasoning"
+    code: "BENNRD"
+    wing: nexic
+    kind: main
+    title: "Nexic Reasoning"
+    subtitle: "Defining a generalized calculus over anthropic parameters"
+  - key: golden
+    file: "golden_reasoning"
+    wing: golden
+    kind: main
+    title: "Golden Reasoning"
+    subtitle: "The meaning of life rendered in the Aethic future"
+  - key: targetedaccordance
+    file: "accord_gold"
+    wing: golden
+    kind: extraction
+    title: "Conditioning a Record on Its Own Future"
+    subtitle: "Targeted accordance and survivorship-conditioned path measures"
+  - key: civilization
+    file: "civ"
+    wing: golden
+    kind: extraction
+    title: "Is Civilization Anti-Nature?"
+    subtitle: "A conditional argument against capability elimination, with capability's insufficiency and a viability constraint for alignment"
+  - key: miracleism
+    file: "miracleism"
+    wing: golden
+    kind: extraction
+    title: "Miracleism"
+    subtitle: "Exotic structure and meaning after scientific disenchantment"
+  - key: routeworld
+    file: "route_world"
+    wing: golden
+    kind: extraction
+    title: "The Route World"
+    subtitle: "A Golden-Reasoning hypothesis of biospheric natural history"
+  - key: survivorship
+    file: "surviv"
+    wing: golden
+    kind: extraction
+    title: "Survivorship Conditioning for Hazard Rates Driven at the Log-Derivative Level"
+    subtitle: "A two-channel model, a two-condition viability theorem, and the critical Doob limit"
+  - key: technoanatomy
+    file: "techno"
+    wing: golden
+    kind: extraction
+    title: "Technoanatomy"
+    subtitle: "Civilizational survival as a sign, not a size"
+  - key: outliers
+    file: "howlong"
+    code: "BENSAA-11"
+    wing: misc
+    title: "Sequential Achievement and the Sharp Crossover in Outlier Productivity"
+  - key: discoveryrecords
+    file: "phil_sci_extra"
+    wing: misc
+    title: "Auditable Discovery Records"
+    subtitle: "Telling development from reconstruction in a dated first-person archive"
+  - key: inductiveart
+    file: "phil_sci_positions"
+    wing: misc
+    title: "Inductive Reasoning as Art, Not Algorithm"
+    subtitle: "Criteria and a dated genealogy for inference-driven discovery"
+  - key: normcost
+    file: "norm_cost"
+    wing: misc
+    title: "Branches and Symmetry"
+    subtitle: "An ontology of how people resolve concepts, its principal case in neurodivergent classification, and the cost of interaction under governing norms"
+  - key: unconveyable
+    file: "unconveyable"
+    wing: misc
+    title: "The Unconveyable Situation"
+    subtitle: "Obstructed conveyance, second-order silence, and a single-root hypothesis for autistic masking"
