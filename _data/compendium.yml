@@ -313,14 +313,14 @@ entries:
     are the attribute space''s own grain. The Brief imports it rather than booking it as primitive.</p><p class="current-form"><em>Current
     form (2026): a coherent description is excluded only when every declared refinement of the state retains a separating
     record; a record that is merely possible does not exclude it, and sealing postpones access without making a refinement
-    safe.</em></p><p><strong>From the second postulate (December 10, 2026).</strong> With the second postulate in its child
-    form the lemma is also a consequence of the postulate, with no appeal to the record discipline: within a signature class
-    no valid child of the classifying Aethus separates the alternatives, so the Aethus asserts the agreeing superposition
-    over the class, and a coherence claim over a proper part of it is invalid against that pin. The record discipline then
-    says only how, in the physical instance, children come to separate alternatives (#03; long Aethic, the paragraph after
-    the lemma''s grade).</p>'
+    safe.</em></p><p><strong>From the second postulate (December 10, 2026).</strong> With the second postulate as restated
+    on December 10, 2026, the lemma is also a consequence of the postulate, with no appeal to the record discipline: within
+    a signature class no counted child of the classifying Aethus separates the alternatives, so the Aethus asserts the agreeing
+    superposition over the class, and a coherence claim over a proper part of it is invalid against that pin. The record discipline
+    then says only how, in the physical instance, children come to separate alternatives (#03; long Aethic, the paragraph
+    after the lemma''s grade).</p>'
   evidence: theorem
-  checked: '2026-12-10 (R1249: child form of the second postulate)'
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: ''
   source: ''
@@ -361,6 +361,28 @@ entries:
       form (2026): a coherent description is excluded only when every declared refinement of the state retains a separating
       record; a record that is merely possible does not exclude it, and sealing postpones access without making a refinement
       safe.</em></p>'
+  - version: December 10, 2026, morning
+    note: before the second postulate's converse fullblank form (R1259)
+    desc: '<p>The individuation principle the Powerset Invalidation Theorem''s second guard had booked — "no possible record,
+      no question" — derived. In the physical instance, two candidate alternatives with identical detector signatures relative
+      to an Aethus are separated by no attribute of that Aethus''s attribute space; they are not distinct alternatives of
+      any attribute, and a coherence claim over a proper subset of a signature class over-specifies. Proof: a stated-attribute
+      is content only as carried by some Aethus (P1); by the record discipline (the Sifting Principle), an Aethus of the physical
+      instance comes to state it only through a record that fixes it; a record separating the two would contradict identical
+      signatures; so the separating attribute is blank in every refinement and derivable in none; an alternative selectable
+      by no stated-attribute is not in the attribute space; and permanence closes "determinate but unaskable," a value fixed
+      in no Aethus ever being P1''s category error.</p><p>Grade: derived from P1 and the definition of an attribute, given
+      the record discipline — which is now the booked item in the principle''s place. It is what makes the Powerset theorem''s
+      P2 bin an <em>over-specification</em> rather than a contradiction, and it is the reason the recovery theorem''s observables
+      are the attribute space''s own grain. The Brief imports it rather than booking it as primitive.</p><p class="current-form"><em>Current
+      form (2026): a coherent description is excluded only when every declared refinement of the state retains a separating
+      record; a record that is merely possible does not exclude it, and sealing postpones access without making a refinement
+      safe.</em></p><p><strong>From the second postulate (December 10, 2026).</strong> With the second postulate in its child
+      form the lemma is also a consequence of the postulate, with no appeal to the record discipline: within a signature class
+      no valid child of the classifying Aethus separates the alternatives, so the Aethus asserts the agreeing superposition
+      over the class, and a coherence claim over a proper part of it is invalid against that pin. The record discipline then
+      says only how, in the physical instance, children come to separate alternatives (#03; long Aethic, the paragraph after
+      the lemma''s grade).</p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '01'
@@ -1250,42 +1272,53 @@ entries:
   kind: postulate
   parent: '01'
   date: Jan 16, 2022 (centric unfolding seed) · Aug 22, 2022 (proto-form) · Feb 8, 2023 (formalized) · Dec 10, 2026 (child
-    form)
-  desc: '<p><strong>Formal statement.</strong> <em>If an Aethus is valid, then any given attribute is in agreeing superposition
-    over its whole filling relative to it if and only if none of its valid proper children, taken from a decomposition of
-    it over an attribute independent of the given one, narrows that filling.</em> Read as a closure rule: an Aethus asserts,
-    as a parent to itself, the irreducibility pin of every attribute none of its valid children can tell apart, and every
-    term that splits the filling is then invalid against that pin. Children taken from the attribute''s own decomposition
-    are not counted, since they narrow it by fiat; they are also the only children whose existence depends on the pin, so
-    the postulate refers to itself through validity alone. A blank attribute some valid child narrows stays in its plain state,
-    a superposition of the general class, and the third postulate decides its agreeing terms. A blank is constructive, not
-    epistemic, and the openness is tense-free, an unlearned past exactly as open as an unformed future.</p><p><strong>The
-    pair.</strong> What an Aethus can never tell apart, it asserts as one (this postulate); what it can always come to tell
-    apart, it does not hold as one (the third, #02). Each decides from the verdicts of the Aethus''s children and neither
-    from the other''s, and the Powerset Invalidation Theorem is their joint reading over a partition of the alternatives (#138,
-    #351), the Record-Individuation Lemma (#574) a consequence. Restated in this form on December 10, 2026, at Ajax''s proposal
-    (nonpresence read through valid children, not records, which are no primitive), with the qualification on independent
-    decompositions supplied by the drafting collaboration; the earlier statement, that an attribute is in Aethic superposition
-    exactly when it is nonpresent, asked for a superposition the plain state already is and left nonpresence to be read (long
-    Aethic sec:stating_the_second_postulate_of_the_aethus, sec:conceptual_blankness_decoded).</p><p><strong>Three separate
-    questions.</strong> (1) Is the attribute stated? — stated versus unstated content. (2) Is its entire answer space open?
-    — blank versus partially constrained or mixed: for a composite attribute with one constituent stated and another blank,
-    the product answer space is not wholly open, so "unstated" and "blank" are not interchangeable. (3) How do its alternatives
-    compose? — agreeing versus disagreeing, which is regime content the state carries (#06), not a property of blankness as
-    such.</p><p><strong>Filling, carving, marker.</strong> A <em>filling</em> puts an attribute''s open values on the table
-    as content; a single-peg <em>carving</em> licenses the determinate alternatives as proper children (proper child (declared
-    refinement)s); an <em>irreducibility marker</em> states that the attribute takes no single value and excludes those determinate
-    refinements. A bare filling does not already have every property of irreducible agreeing superposition; the broad and
-    irreducible senses are distinct (long Aethic def:af_irreducible).</p><p><strong>A cross-reference the modal wing needs.</strong>
+    form) · Dec 10, 2026 (the converse, in the fullblank form)
+  desc: '<p><strong>Formal statement.</strong> <em>If an Aethus is valid, then every attribute that is fullblank relative
+    to it, and stays fullblank in each of its valid proper children that state a pin of an attribute independent of the given
+    one, is fullblank agreeing relative to it.</em> The other direction needs no postulate: an Aethus that holds an attribute
+    in the fullblank agreeing state has no valid proper child in which the attribute is not fullblank, since every child inherits
+    the irreducibility pin. The postulate is the converse of that tautological identity, the step from never told apart to
+    one. It covers every filling: if only some pins of an attribute remain open, those pins form an attribute of their own,
+    fullblank relative to the Aethus, and its fullblank agreeing state is the original attribute''s agreeing superposition
+    over them.</p><p><strong>Which children count.</strong> A counted child states one pin of an attribute independent of
+    the given one: no pin of that attribute forms a declared invalid set with a pin of the given attribute in the relation
+    structure. The attribute may be a composite of several attributes, whose pins are their joint pins, so a child that states
+    pins of several independent attributes at once is counted too. Children that state a pin of the given attribute itself,
+    or of an attribute whose pins form declared invalid sets with its pins, narrow it by construction and are valid until
+    the pin is asserted; counted, they would keep the postulate from ever firing. In the finished state they are invalid,
+    and what makes them invalid is the pin the postulate asserts. Independence is fixed by the relation structure before any
+    content or verdict, and the verdicts at an Aethus depend only on those of its children, so in a model with finitely many
+    attributes the postulate is applied level by level.</p><p><strong>Read as a closure rule.</strong> An Aethus asserts,
+    as a parent to itself, the irreducibility pin of every nonpresent attribute, and every term that splits the attribute
+    is then invalid against that pin. A blank attribute that some counted child narrows stays in its plain state, a superposition
+    of the general class, and the third postulate decides its agreeing terms. A blank is constructive, not epistemic, and
+    the openness is tense-free: an unlearned past is exactly as open as an unformed future.</p><p><strong>The pair.</strong>
+    What an Aethus can never tell apart, it asserts as one (this postulate); what it can always come to tell apart, it does
+    not hold as one (the third, #02). Each decides from the verdicts of the Aethus''s children and neither from the other''s.
+    The Powerset Invalidation Theorem is their joint reading over a partition of the alternatives (#138, #351), and the Record-Individuation
+    Lemma (#574) is a consequence. Restated on December 10, 2026: in the morning as a biconditional over any filling, at Ajax''s
+    proposal (nonpresence read through valid children, not records, which are no primitive), with the qualification on independent
+    attributes supplied by the drafting collaboration; then, at his direction, as the converse alone, in the fullblank form
+    and the grammar''s terms. The statement before December 10, that an attribute is in Aethic superposition exactly when
+    it is nonpresent, asked for a superposition the plain state already is and left nonpresence to be read (long Aethic sec:stating_the_second_postulate_of_the_aethus,
+    sec:conceptual_blankness_decoded).</p><p><strong>Three separate questions.</strong> (1) Is the attribute stated? — stated
+    versus unstated content. (2) Is its entire answer space open? — blank versus partially constrained or mixed: for a composite
+    attribute with one constituent stated and another blank, the product answer space is not wholly open, so "unstated" and
+    "blank" are not interchangeable. (3) How do its alternatives compose? — agreeing versus disagreeing, which is regime content
+    the state carries (#06), not a property of blankness as such.</p><p><strong>Filling, carving, marker.</strong> A <em>filling</em>
+    puts an attribute''s open values on the table as content; a single-pin <em>carving</em> licenses the determinate alternatives
+    as proper children; an <em>irreducibility pin</em> states that the attribute takes no single value and excludes those
+    determinate children. A bare filling does not already have every property of irreducible agreeing superposition; the broad
+    and irreducible senses are distinct (long Aethic def:af_irreducible).</p><p><strong>A cross-reference the modal wing needs.</strong>
     Agreeing composition is never paraphrased as the exclusive actualization of one alternative: the framework''s <em>would</em>
     is the zero-weight condition on the valid pockets, and an irreducible agreeing state meets it as fully as a stated value
     does (#590). Any use of "would" names the semantics and the regime it concerns.</p><p><strong>Retired gloss.</strong>
     "Everything unknown is in agreeing superposition by default" is withdrawn: blankness is indexed, the regime is content,
     and the uniform relabeling of openness as ignorance is what the conditional no-go (#573) excludes for the noncontextual,
-    measurement-independent case. The child form restores agreeing superposition as the default only for what no valid child
-    can narrow, not for what is merely unknown.</p>'
+    measurement-independent case. The present form restores agreeing superposition as the default only for what stays fullblank
+    in every counted child, not for what is merely unknown.</p>'
   evidence: postulate
-  checked: '2026-12-10 (R1249: child form of the second postulate)'
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims:
   - claim: blanks_as_superposition
     public_wording: An attribute no record of the state fixes is open relative to that state, not unknown, and is read as
@@ -1357,6 +1390,41 @@ entries:
       "Everything unknown is in agreeing superposition by default" is withdrawn: blankness is indexed, the regime is content,
       and the uniform relabeling of openness as ignorance is what the conditional no-go (#573) excludes for the noncontextual,
       measurement-independent case.</p>'
+  - version: December 10, 2026, morning
+    note: the child form as a biconditional over any filling, before the converse alone in the fullblank form (R1259)
+    desc: '<p><strong>Formal statement.</strong> <em>If an Aethus is valid, then any given attribute is in agreeing superposition
+      over its whole filling relative to it if and only if none of its valid proper children, taken from a decomposition of
+      it over an attribute independent of the given one, narrows that filling.</em> Read as a closure rule: an Aethus asserts,
+      as a parent to itself, the irreducibility pin of every attribute none of its valid children can tell apart, and every
+      term that splits the filling is then invalid against that pin. Children taken from the attribute''s own decomposition
+      are not counted, since they narrow it by fiat; they are also the only children whose existence depends on the pin, so
+      the postulate refers to itself through validity alone. A blank attribute some valid child narrows stays in its plain
+      state, a superposition of the general class, and the third postulate decides its agreeing terms. A blank is constructive,
+      not epistemic, and the openness is tense-free, an unlearned past exactly as open as an unformed future.</p><p><strong>The
+      pair.</strong> What an Aethus can never tell apart, it asserts as one (this postulate); what it can always come to tell
+      apart, it does not hold as one (the third, #02). Each decides from the verdicts of the Aethus''s children and neither
+      from the other''s, and the Powerset Invalidation Theorem is their joint reading over a partition of the alternatives
+      (#138, #351), the Record-Individuation Lemma (#574) a consequence. Restated in this form on December 10, 2026, at Ajax''s
+      proposal (nonpresence read through valid children, not records, which are no primitive), with the qualification on independent
+      decompositions supplied by the drafting collaboration; the earlier statement, that an attribute is in Aethic superposition
+      exactly when it is nonpresent, asked for a superposition the plain state already is and left nonpresence to be read
+      (long Aethic sec:stating_the_second_postulate_of_the_aethus, sec:conceptual_blankness_decoded).</p><p><strong>Three
+      separate questions.</strong> (1) Is the attribute stated? — stated versus unstated content. (2) Is its entire answer
+      space open? — blank versus partially constrained or mixed: for a composite attribute with one constituent stated and
+      another blank, the product answer space is not wholly open, so "unstated" and "blank" are not interchangeable. (3) How
+      do its alternatives compose? — agreeing versus disagreeing, which is regime content the state carries (#06), not a property
+      of blankness as such.</p><p><strong>Filling, carving, marker.</strong> A <em>filling</em> puts an attribute''s open
+      values on the table as content; a single-peg <em>carving</em> licenses the determinate alternatives as proper children
+      (proper child (declared refinement)s); an <em>irreducibility marker</em> states that the attribute takes no single value
+      and excludes those determinate refinements. A bare filling does not already have every property of irreducible agreeing
+      superposition; the broad and irreducible senses are distinct (long Aethic def:af_irreducible).</p><p><strong>A cross-reference
+      the modal wing needs.</strong> Agreeing composition is never paraphrased as the exclusive actualization of one alternative:
+      the framework''s <em>would</em> is the zero-weight condition on the valid pockets, and an irreducible agreeing state
+      meets it as fully as a stated value does (#590). Any use of "would" names the semantics and the regime it concerns.</p><p><strong>Retired
+      gloss.</strong> "Everything unknown is in agreeing superposition by default" is withdrawn: blankness is indexed, the
+      regime is content, and the uniform relabeling of openness as ignorance is what the conditional no-go (#573) excludes
+      for the noncontextual, measurement-independent case. The child form restores agreeing superposition as the default only
+      for what no valid child can narrow, not for what is merely unknown.</p>'
   relations:
   - type: assumes
     target: '20'
@@ -3142,14 +3210,16 @@ entries:
   kind: concept
   parent: 03 16 06
   date: Formalized 2023 alongside mathematical structure
-  desc: '<p>Every attribute relative to an Aethus falls into exactly one of three categories: <em>stated</em> (fully known),
-    <em>conceptually blank</em> (fully unknown, all sub-attributes blank), or <em>semiblank</em> (partially known, mixed decomposition).
-    Its power lies in the mixed-decomposable case—an attribute can be directly blank while not conceptually blank because
-    some sub-attributes are known. This distinction is the formal mechanism that distinguishes the detector-on from detector-off
-    case in the double-slit experiment: which-slit goes from blank-decomposable (agreeing superposition) to semiblank (disagreeing
-    superposition).</p>'
+  desc: '<p>Every attribute relative to an Aethus falls into exactly one of three categories: <em>stated</em> (determinate),
+    <em>fullblank</em> (every pin open, all sub-attributes blank; the 2024 presentation called this conceptually blank), or
+    <em>semiblank</em> (partly open, a mixed decomposition). Its power lies in the mixed-decomposable case: an attribute can
+    be directly blank while not fullblank, because some sub-attributes are stated. The trichotomy classifies coverage, how
+    much of an attribute is open. It does not by itself separate the detector-on from the detector-off case of the double
+    slit, since in both the unread slit is fullblank. What separates them is nonpresence: with the detector off the slit stays
+    fullblank in every counted child and the second postulate holds it agreeing; with the detector on, the children that state
+    the reading narrow it (#03, #747).</p>'
   evidence: concept
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: ''
   source: ''
@@ -3158,7 +3228,15 @@ entries:
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: Formalized 2023 to December 10, 2026
+    note: the blank-first reading of the second postulate, before its restatement of December 10, 2026 (R1259)
+    desc: '<p>Every attribute relative to an Aethus falls into exactly one of three categories: <em>stated</em> (fully known),
+      <em>conceptually blank</em> (fully unknown, all sub-attributes blank), or <em>semiblank</em> (partially known, mixed
+      decomposition). Its power lies in the mixed-decomposable case—an attribute can be directly blank while not conceptually
+      blank because some sub-attributes are known. This distinction is the formal mechanism that distinguishes the detector-on
+      from detector-off case in the double-slit experiment: which-slit goes from blank-decomposable (agreeing superposition)
+      to semiblank (disagreeing superposition).</p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '03'
@@ -6562,13 +6640,14 @@ entries:
   date: §2.2.5 of main paper
   desc: '<p>Two structurally distinct pathways yield the same physical result. <em>Additive pathway:</em> adding information
     to an Aethus instills a logical conjunction (Aethic intersection), directly asserting that multiple states coexist. <em>Subtractive
-    pathway:</em> subtracting information from an Aethus instills a logical disjunction (Aethic union), creating a conceptual
-    blank that becomes a superposition by the Second Postulate. Either pathway results in both possible options physically
-    occurring at once in the block universe—physical AND. This is the heart of the Union Principle’s power: quantum “and”
-    can be re-rendered as logical “or” via agreeing superposition while still replicating the empirical effect of coexisting
-    scenarios by means of its physical AND.</p>'
+    pathway:</em> subtracting information from an Aethus instills a logical disjunction (Aethic union), creating a blank.
+    As written the blank is a superposition, its plain state, and the Second Postulate makes it agreeing wherever it stays
+    fullblank in every counted child (#03). Either pathway results in both possible options physically occurring at once in
+    the block universe—physical AND. This is the heart of the Union Principle’s power: quantum “and” can be re-rendered as
+    logical “or” via agreeing superposition while still replicating the empirical effect of coexisting scenarios by means
+    of its physical AND.</p>'
   evidence: concept
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: ''
   source: ''
@@ -6577,7 +6656,16 @@ entries:
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: April 2026 to December 10, 2026
+    note: the blank-first reading of the second postulate, before its restatement of December 10, 2026 (R1259)
+    desc: '<p>Two structurally distinct pathways yield the same physical result. <em>Additive pathway:</em> adding information
+      to an Aethus instills a logical conjunction (Aethic intersection), directly asserting that multiple states coexist.
+      <em>Subtractive pathway:</em> subtracting information from an Aethus instills a logical disjunction (Aethic union),
+      creating a conceptual blank that becomes a superposition by the Second Postulate. Either pathway results in both possible
+      options physically occurring at once in the block universe—physical AND. This is the heart of the Union Principle’s
+      power: quantum “and” can be re-rendered as logical “or” via agreeing superposition while still replicating the empirical
+      effect of coexisting scenarios by means of its physical AND.</p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '249'
@@ -6958,13 +7046,14 @@ entries:
   date: Consequence of Aethic mathematical structure
   desc: <p>The Aethic tree has two structurally distinct directions. <em>Forward</em> traversal adds attributes, moving toward
     richer Aethae—this is the direction of classical knowledge-gain and produces logical intersections. <em>Backward</em>
-    traversal subtracts attributes, moving toward sparser Aethae—this is what generates conceptual blanks, which the Second
-    Postulate then materializes as agreeing superpositions. Although both forward and backward operations can yield the same
-    phenomenological physical AND, they are algebraically opposite and traverse opposite directions on the underlying tree.
-    Much of the Union Principle’s power comes from recognizing that these two routes exist and are genuinely distinct even
-    when empirically indistinguishable at the phenomenological level.</p>
+    traversal subtracts attributes, moving toward sparser Aethae—this is what creates blanks. As written a blank is a superposition,
+    its plain state, and the Second Postulate makes it agreeing wherever it stays fullblank in every counted child (#03).
+    Although both forward and backward operations can yield the same phenomenological physical AND, they are algebraically
+    opposite and traverse opposite directions on the underlying tree. Much of the Union Principle’s power comes from recognizing
+    that these two routes exist and are genuinely distinct even when empirically indistinguishable at the phenomenological
+    level.</p>
   evidence: concept
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: ''
   source: ''
@@ -6973,7 +7062,16 @@ entries:
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: April 2026 to December 10, 2026
+    note: the blank-first reading of the second postulate, before its restatement of December 10, 2026 (R1259)
+    desc: <p>The Aethic tree has two structurally distinct directions. <em>Forward</em> traversal adds attributes, moving
+      toward richer Aethae—this is the direction of classical knowledge-gain and produces logical intersections. <em>Backward</em>
+      traversal subtracts attributes, moving toward sparser Aethae—this is what generates conceptual blanks, which the Second
+      Postulate then materializes as agreeing superpositions. Although both forward and backward operations can yield the
+      same phenomenological physical AND, they are algebraically opposite and traverse opposite directions on the underlying
+      tree. Much of the Union Principle’s power comes from recognizing that these two routes exist and are genuinely distinct
+      even when empirically indistinguishable at the phenomenological level.</p>
   relations:
   - type: unclassified (from the April parent edge)
     target: '249'
@@ -7403,15 +7501,15 @@ entries:
   parent: '243'
   date: Consequence of Postulates 2 and 3 operating in concert
   desc: '<p>A structural observation often missed in presentations of the Third Postulate: the Third Postulate operates <em>over</em>
-    agreeing superpositions as its domain, not <em>upon</em> them as its output. Agreeing superposition is what the Second
-    Postulate produces by default for anything Aethically unknown; the Third Postulate prunes agreeing superpositions that
-    would lead to contradictions, forcing the system into disagreeing superposition where checkmate holds. This means the
-    Second and Third Postulates have a productive–retractive relationship: the Second generates, the Third selectively removes,
-    and the combined effect is the empirical Aethic state. Understanding this substrate relationship is essential for seeing
-    why the postulates are not redundant and why neither alone would suffice—the Second without the Third would produce agreeing
-    superposition universally, and the Third without the Second would have nothing to prune.</p>'
+    agreeing superpositions as its domain, not <em>upon</em> them as its output. A blank, as written, is a plain state, and
+    its agreeing terms are already there to be judged. The Second Postulate asserts the agreeing superposition wherever the
+    attribute stays fullblank in every counted child, which invalidates the terms that split it. The Third Postulate invalidates
+    the agreeing terms that some accessible record could contradict, leaving a disagreeing superposition where checkmate holds.
+    Neither alone suffices: without the Second, nothing would be held as one where no child can tell the alternatives apart;
+    without the Third, the agreeing terms of every recordable blank would stay in place. Agreeing superposition is not what
+    the Second Postulate produces for anything unknown; that gloss is retired (#03).</p>'
   evidence: concept
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: ''
   source: ''
@@ -7420,7 +7518,17 @@ entries:
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: April 2026 to December 10, 2026
+    note: the blank-first reading of the second postulate, before its restatement of December 10, 2026 (R1259)
+    desc: '<p>A structural observation often missed in presentations of the Third Postulate: the Third Postulate operates
+      <em>over</em> agreeing superpositions as its domain, not <em>upon</em> them as its output. Agreeing superposition is
+      what the Second Postulate produces by default for anything Aethically unknown; the Third Postulate prunes agreeing superpositions
+      that would lead to contradictions, forcing the system into disagreeing superposition where checkmate holds. This means
+      the Second and Third Postulates have a productive–retractive relationship: the Second generates, the Third selectively
+      removes, and the combined effect is the empirical Aethic state. Understanding this substrate relationship is essential
+      for seeing why the postulates are not redundant and why neither alone would suffice—the Second without the Third would
+      produce agreeing superposition universally, and the Third without the Second would have nothing to prune.</p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '243'
@@ -8589,10 +8697,11 @@ entries:
   parent: '63'
   date: §3.3.5 of main paper
   desc: '<p>The semiblank case of the Decomposition Trichotomy: an attribute is directly blank (not stated in a static Aethus)
-    while not conceptually blank (because some sub-attributes are known). This is the formal mechanism distinguishing disagreeing
-    superposition from agreeing superposition at the level of the Third Postulate’s checkmate condition.</p>'
+    while not fullblank (because some sub-attributes are stated). Its open factor is where superposition lives (#744). Whether
+    that open part is agreeing is a separate question, decided by nonpresence (#03) and not by the mixture, and the Third
+    Postulate’s checkmate condition then acts on its agreeing terms.</p>'
   evidence: concept
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: ''
   source: ''
@@ -8601,7 +8710,12 @@ entries:
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: April 2026 to December 10, 2026
+    note: the blank-first reading of the second postulate, before its restatement of December 10, 2026 (R1259)
+    desc: '<p>The semiblank case of the Decomposition Trichotomy: an attribute is directly blank (not stated in a static Aethus)
+      while not conceptually blank (because some sub-attributes are known). This is the formal mechanism distinguishing disagreeing
+      superposition from agreeing superposition at the level of the Third Postulate’s checkmate condition.</p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '63'
@@ -10623,14 +10737,14 @@ entries:
     matches some E_j), Second Postulate invalidation (T is a non-empty proper subset of a single class), or Third Postulate
     invalidation (T crosses classes in a way that creates reachable contradictions). The theorem generalizes the double-slit
     derivation to arbitrary configurations and was formalized with AI assistance (Claude Opus 4.6) in early 2026 from Ajax’s
-    detector-signature intuition.</p><p>Stated in the framework''s own terms (December 10, 2026), the classes are what no
-    valid proper child of the classifying Aethus, taken from a decomposition over an attribute independent of the slit attribute,
-    separates, the detector signature being how that is computed. The second postulate in child form asserts the agreeing
-    superposition over each class and so forbids splitting one; the third forbids fusing two; the valid terms neither split
-    nor fuse the classes (#03, #02). In the double slit each configuration uses one postulate: with the detector off the second
-    removes the single slits, with it on the third removes both slits at once.</p>'
+    detector-signature intuition.</p><p>Stated in the framework''s own terms (December 10, 2026), the classes are the sets
+    of slits that no valid proper child of the classifying Aethus separates, counting the children that state a pin of an
+    attribute independent of the slit attribute; the detector signature is how that is computed. The second postulate asserts
+    the agreeing superposition over each class and so forbids splitting one; the third forbids fusing two; the valid terms
+    neither split nor fuse the classes (#03, #02). In the double slit each configuration uses one postulate: with the detector
+    off the second removes the single slits, with it on the third removes both slits at once.</p>'
   evidence: theorem
-  checked: '2026-12-10 (R1249: child form of the second postulate)'
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: ''
   source: ''
@@ -10648,6 +10762,19 @@ entries:
       invalidation (T crosses classes in a way that creates reachable contradictions). The theorem generalizes the double-slit
       derivation to arbitrary configurations and was formalized with AI assistance (Claude Opus 4.6) in early 2026 from Ajax’s
       detector-signature intuition.</p>'
+  - version: December 10, 2026, morning
+    note: before the second postulate's converse fullblank form (R1259)
+    desc: '<p>For an n-slit experiment with a given detector configuration partitioning slits into equivalence classes E₁,
+      …, E_k, every element T of the powerset of slits falls into exactly one of three categories: valid (T is empty or exactly
+      matches some E_j), Second Postulate invalidation (T is a non-empty proper subset of a single class), or Third Postulate
+      invalidation (T crosses classes in a way that creates reachable contradictions). The theorem generalizes the double-slit
+      derivation to arbitrary configurations and was formalized with AI assistance (Claude Opus 4.6) in early 2026 from Ajax’s
+      detector-signature intuition.</p><p>Stated in the framework''s own terms (December 10, 2026), the classes are what no
+      valid proper child of the classifying Aethus, taken from a decomposition over an attribute independent of the slit attribute,
+      separates, the detector signature being how that is computed. The second postulate in child form asserts the agreeing
+      superposition over each class and so forbids splitting one; the third forbids fusing two; the valid terms neither split
+      nor fuse the classes (#03, #02). In the double slit each configuration uses one postulate: with the detector off the
+      second removes the single slits, with it on the third removes both slits at once.</p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '351'
@@ -12346,13 +12473,15 @@ entries:
   kind: concept
   parent: '03'
   date: Second Postulate operational form
-  desc: '<p>The simple operational reading of the Second Postulate: any attribute which is nonpresent to an Aethus is in Aethic
-    superposition relative to that Aethus, if and only if. This is the minimum condition on the postulate—there is no additional
-    criterion beyond nonpresence. The significance is that superposition is not a special state induced by something; it is
-    the default state of any unknown attribute. What would otherwise take a quantum-mechanical axiom to produce falls out
-    of a single definitional move: to not know an attribute is to hold it in superposition.</p>'
+  desc: '<p>The operational reading of the Second Postulate. A fullblank attribute is <em>nonpresent</em> to an Aethus when
+    it stays fullblank in each of the Aethus''s valid proper children that state a pin of an attribute independent of it,
+    and a nonpresent attribute is in the fullblank agreeing state relative to that Aethus (#03). Nonpresence is the whole
+    condition; nothing beyond it is required. Two earlier readings of this entry are retired: that every nonpresent attribute
+    is merely in Aethic superposition, which the plain state already is, and that superposition is the default state of any
+    unknown attribute. An unknown attribute is, as written, in its plain state, a superposition of the general class, and
+    it is agreeing only where it is nonpresent.</p>'
   evidence: concept
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: ''
   source: ''
@@ -12361,7 +12490,14 @@ entries:
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: April 2026 to December 10, 2026
+    note: the blank-first reading of the second postulate, before its restatement of December 10, 2026 (R1259)
+    desc: '<p>The simple operational reading of the Second Postulate: any attribute which is nonpresent to an Aethus is in
+      Aethic superposition relative to that Aethus, if and only if. This is the minimum condition on the postulate—there is
+      no additional criterion beyond nonpresence. The significance is that superposition is not a special state induced by
+      something; it is the default state of any unknown attribute. What would otherwise take a quantum-mechanical axiom to
+      produce falls out of a single definitional move: to not know an attribute is to hold it in superposition.</p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '03'
@@ -13065,15 +13201,15 @@ entries:
   parent: 07 16
   date: §3.4 of main paper
   desc: '<p>The three-way classification the Fundamental Theorem produces for any attribute retrievable from an Aethus. <em>Stated-decomposable:</em>
-    all component parts of the attribute are stated (present). <em>Blank-decomposable:</em> all component parts are blank
-    (nonpresent, hence superposed by the Second Postulate). <em>Mixed-decomposable (semiblank):</em> some components are stated,
-    others blank. The trichotomy is exhaustive—no fourth case exists—and mutually exclusive. It is the structural substrate
-    the Third Postulate acts on: without the trichotomy, there is no formal handle for distinguishing which superpositions
-    are agreeing (blank-decomposable) versus disagreeing (semiblank), and the entire double-slit derivation would lose its
-    footing. Classical logic has no analog because classical logic does not distinguish “unknown” from “unstated” at the formal
-    level.</p>'
+    all component parts of the attribute are stated (present). <em>Blank-decomposable:</em> all component parts are blank,
+    and the attribute is fullblank; as written its state is the plain state, and it is agreeing only where it is nonpresent
+    (#03). <em>Mixed-decomposable (semiblank):</em> some components are stated, others blank. The trichotomy is exhaustive—no
+    fourth case exists—and mutually exclusive. It classifies coverage, how much of an attribute is open. Which superpositions
+    are agreeing and which disagreeing is a separate question, of class, decided by nonpresence and the third postulate rather
+    than by the trichotomy (#743, #747). Classical logic has no analog because classical logic does not distinguish “unknown”
+    from “unstated” at the formal level.</p>'
   evidence: definition
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: ''
   source: ''
@@ -13082,7 +13218,17 @@ entries:
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: April 2026 to December 10, 2026
+    note: the blank-first reading of the second postulate, before its restatement of December 10, 2026 (R1259)
+    desc: '<p>The three-way classification the Fundamental Theorem produces for any attribute retrievable from an Aethus.
+      <em>Stated-decomposable:</em> all component parts of the attribute are stated (present). <em>Blank-decomposable:</em>
+      all component parts are blank (nonpresent, hence superposed by the Second Postulate). <em>Mixed-decomposable (semiblank):</em>
+      some components are stated, others blank. The trichotomy is exhaustive—no fourth case exists—and mutually exclusive.
+      It is the structural substrate the Third Postulate acts on: without the trichotomy, there is no formal handle for distinguishing
+      which superpositions are agreeing (blank-decomposable) versus disagreeing (semiblank), and the entire double-slit derivation
+      would lose its footing. Classical logic has no analog because classical logic does not distinguish “unknown” from “unstated”
+      at the formal level.</p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '07'
@@ -13100,15 +13246,15 @@ entries:
   kind: definition
   parent: 311 07
   date: §3.4 of main paper
-  desc: <p>A refinement within the trichotomy. An attribute that is either conceptually blank or semiblank is <em>directly
+  desc: <p>A further distinction within the trichotomy. An attribute that is either fullblank or semiblank is <em>directly
     blank</em>—its direct Aethic encoding contains blankness. An <em>impartially blank</em> attribute is a special case of
     direct blankness for which the Aethic intersection of any state of the attribute with the Aethus in question is not an
     abject invalidity. The distinction matters because impartially blank attributes can still yield valid child Aethae across
     their state space, whereas directly blank attributes that are not impartially blank are subject to additional invalidity
-    pruning under the Third Postulate. This two-layer refinement is what lets Aethic reasoning cleanly treat agreeing superpositions
-    as a distinct sub-case of blank-decomposable attributes rather than lumping all blank states together.</p>
+    pruning under the Third Postulate. The distinction concerns how blank an attribute is; whether a blank is agreeing is
+    decided separately, by nonpresence (#03).</p>
   evidence: definition
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: ''
   source: ''
@@ -13117,7 +13263,17 @@ entries:
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: April 2026 to December 10, 2026
+    note: the blank-first reading of the second postulate, before its restatement of December 10, 2026 (R1259)
+    desc: <p>A refinement within the trichotomy. An attribute that is either conceptually blank or semiblank is <em>directly
+      blank</em>—its direct Aethic encoding contains blankness. An <em>impartially blank</em> attribute is a special case
+      of direct blankness for which the Aethic intersection of any state of the attribute with the Aethus in question is not
+      an abject invalidity. The distinction matters because impartially blank attributes can still yield valid child Aethae
+      across their state space, whereas directly blank attributes that are not impartially blank are subject to additional
+      invalidity pruning under the Third Postulate. This two-layer refinement is what lets Aethic reasoning cleanly treat
+      agreeing superpositions as a distinct sub-case of blank-decomposable attributes rather than lumping all blank states
+      together.</p>
   relations:
   - type: unclassified (from the April parent edge)
     target: '311'
@@ -15018,16 +15174,17 @@ entries:
     the two specifically (the “single detection condition”). The full powerset of traversal combinations yields sixteen cases.
     Third Postulate invalidation removes all cases where (T_A ∨ T_B) ∧ (T_C ∨ T_D)—any mixture of “detector side” and “non-detector
     side” slits—because the detector firing would eventually produce a direct contradiction with the non-traversed portion.
-    Second Postulate invalidation then removes cases where the particle determinately goes through one slit among the remaining
-    allowed set, because quantum uncertainty forces the which-slit attribute to remain conceptually blank beyond the detection
-    condition.</p><p>Three cases survive in Aethic superposition: “no slits traversed,” “only A and B traversed,” and “only
-    C and D traversed.” These three equivalence classes are what the Quantum Nexus Integral’s A(T) terms reduce to after powerset
-    invalidation, and they correspond in the continuous-path limit to the surviving path clusters that compose the empirical
-    wavefunction. The example is significant because it shows Aethic pruning operating on a case where multiple slits are
-    physically real but informationally grouped—a situation standard treatments handle clumsily if at all, whereas the Aethic
-    treatment produces the surviving structure directly.</p>'
+    Second Postulate invalidation then removes the cases in which the particle goes through one slit alone within a pair the
+    detector does not separate: no counted child of the experimenter''s Aethus tells A from B, or C from D, so the second
+    postulate holds each pair in agreeing superposition, and a case that splits a pair is invalid against that pin.</p><p>Three
+    cases survive in Aethic superposition: “no slits traversed,” “only A and B traversed,” and “only C and D traversed.” These
+    three equivalence classes are what the Quantum Nexus Integral’s A(T) terms reduce to after powerset invalidation, and
+    they correspond in the continuous-path limit to the surviving path clusters that compose the empirical wavefunction. The
+    example is significant because it shows Aethic pruning operating on a case where multiple slits are physically real but
+    informationally grouped—a situation standard treatments handle clumsily if at all, whereas the Aethic treatment produces
+    the surviving structure directly.</p>'
   evidence: concept
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: ''
   source: ''
@@ -15036,7 +15193,23 @@ entries:
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: April 2026 to December 10, 2026
+    note: the blank-first reading of the second postulate, before its restatement of December 10, 2026 (R1259)
+    desc: '<p>The specific worked example Ajax uses in §10.1.1 to illustrate the Powerset Invalidation Theorem and the Aethic
+      sifting principle in concrete action. Setup: a four-slit variation of the double-slit experiment with slits A, B, C,
+      and D, plus a detector contraption that fires if the particle travels through slit A or slit B but without saving which
+      of the two specifically (the “single detection condition”). The full powerset of traversal combinations yields sixteen
+      cases. Third Postulate invalidation removes all cases where (T_A ∨ T_B) ∧ (T_C ∨ T_D)—any mixture of “detector side”
+      and “non-detector side” slits—because the detector firing would eventually produce a direct contradiction with the non-traversed
+      portion. Second Postulate invalidation then removes cases where the particle determinately goes through one slit among
+      the remaining allowed set, because quantum uncertainty forces the which-slit attribute to remain conceptually blank
+      beyond the detection condition.</p><p>Three cases survive in Aethic superposition: “no slits traversed,” “only A and
+      B traversed,” and “only C and D traversed.” These three equivalence classes are what the Quantum Nexus Integral’s A(T)
+      terms reduce to after powerset invalidation, and they correspond in the continuous-path limit to the surviving path
+      clusters that compose the empirical wavefunction. The example is significant because it shows Aethic pruning operating
+      on a case where multiple slits are physically real but informationally grouped—a situation standard treatments handle
+      clumsily if at all, whereas the Aethic treatment produces the surviving structure directly.</p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '351'
@@ -15188,17 +15361,18 @@ entries:
   desc: '<p>A subtle ontological observation from footnote 214. Basis elements in the Aethic preferred-basis resolution are
     not point-valued states but <em>agreeing superpositions of paths</em>—each valid term in the Quantum Nexus integral is
     an Aethus formed by agreeing superposition over paths, and decomposing one of these basis elements further into individual
-    paths would violate the Second Postulate (which demands that nonpresent attributes remain maximally in superposition).
-    The observables we see in experiments are then composed of these abstract superposition objects, even though the difference
-    between observables may be seen as the collapse of a disagreeing superposition at a higher layer of structure.</p><p>Ajax’s
-    reflection on the nesting: “so it is like abstraction on abstraction on abstraction.” The point is that the basis has
-    three distinguishable layers of abstract structure—the paths (most concrete), the agreeing superpositions of paths which
-    form the actual basis elements, and the disagreeing superpositions which collapse across basis elements to yield observables.
-    Standard treatments flatten these into a single basis level, losing the structural distinction. The Aethic treatment preserves
-    the layers explicitly, which is part of what makes the preferred basis resolution work: the basis elements have the right
-    kind of internal structure to be generated by the pruning mechanism rather than stipulated.</p>'
+    paths would violate the Second Postulate (which holds a nonpresent attribute in the fullblank agreeing state, so that
+    a term splitting it is invalid). The observables we see in experiments are then composed of these abstract superposition
+    objects, even though the difference between observables may be seen as the collapse of a disagreeing superposition at
+    a higher layer of structure.</p><p>Ajax’s reflection on the nesting: “so it is like abstraction on abstraction on abstraction.”
+    The point is that the basis has three distinguishable layers of abstract structure—the paths (most concrete), the agreeing
+    superpositions of paths which form the actual basis elements, and the disagreeing superpositions which collapse across
+    basis elements to yield observables. Standard treatments flatten these into a single basis level, losing the structural
+    distinction. The Aethic treatment preserves the layers explicitly, which is part of what makes the preferred basis resolution
+    work: the basis elements have the right kind of internal structure to be generated by the pruning mechanism rather than
+    stipulated.</p>'
   evidence: concept
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: ''
   source: ''
@@ -15207,7 +15381,21 @@ entries:
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: April 2026 to December 10, 2026
+    note: the blank-first reading of the second postulate, before its restatement of December 10, 2026 (R1259)
+    desc: '<p>A subtle ontological observation from footnote 214. Basis elements in the Aethic preferred-basis resolution
+      are not point-valued states but <em>agreeing superpositions of paths</em>—each valid term in the Quantum Nexus integral
+      is an Aethus formed by agreeing superposition over paths, and decomposing one of these basis elements further into individual
+      paths would violate the Second Postulate (which demands that nonpresent attributes remain maximally in superposition).
+      The observables we see in experiments are then composed of these abstract superposition objects, even though the difference
+      between observables may be seen as the collapse of a disagreeing superposition at a higher layer of structure.</p><p>Ajax’s
+      reflection on the nesting: “so it is like abstraction on abstraction on abstraction.” The point is that the basis has
+      three distinguishable layers of abstract structure—the paths (most concrete), the agreeing superpositions of paths which
+      form the actual basis elements, and the disagreeing superpositions which collapse across basis elements to yield observables.
+      Standard treatments flatten these into a single basis level, losing the structural distinction. The Aethic treatment
+      preserves the layers explicitly, which is part of what makes the preferred basis resolution work: the basis elements
+      have the right kind of internal structure to be generated by the pruning mechanism rather than stipulated.</p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '370'
@@ -17824,15 +18012,15 @@ entries:
     is structural: the Aethic derivation of the double-slit pattern is not from-scratch quantum mechanics but is rather a
     derivation of decoherence and interference <em>given</em> Heisenberg&rsquo;s uncertainty principle as input. This positions
     the Aethic resolution as a logical-relational reformulation of how HUP cashes out empirically, rather than as a competing
-    physical theory at the quantum-formal level. In the detector-off case, HUP being in effect means that any valid child
-    Aethus of the experimenter must hold the which-slit attribute as conceptually blank, forcing it into superposition by
-    the Second Postulate&mdash;and Cases 2 and 3 are then invalidated because they fail to maintain that superposition. In
-    the detector-on case, HUP no longer protects the which-slit attribute from determination, so the Third Postulate becomes
-    available to invalidate Case 4. The framework&rsquo;s honest acknowledgment that it leans on HUP rather than deriving
-    it is itself a methodological transparency move&mdash;the Aethic claim is about the logical structure that connects HUP
-    to the empirical patterns, not about replacing HUP with something more fundamental.</p>'
+    physical theory at the quantum-formal level. In the detector-off case, HUP being in effect means that the which-slit attribute
+    stays fullblank in every counted child of the experimenter&rsquo;s Aethus, so the Second Postulate holds it in agreeing
+    superposition; Cases 2 and 3, which split it, are then invalid against that pin. In the detector-on case, HUP no longer
+    protects the which-slit attribute from determination, so the Third Postulate becomes available to invalidate Case 4. The
+    framework&rsquo;s honest acknowledgment that it leans on HUP rather than deriving it is itself a methodological transparency
+    move&mdash;the Aethic claim is about the logical structure that connects HUP to the empirical patterns, not about replacing
+    HUP with something more fundamental.</p>'
   evidence: concept
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: ''
   source: ''
@@ -17841,7 +18029,24 @@ entries:
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: April 2026 to December 10, 2026
+    note: the blank-first reading of the second postulate, before its restatement of December 10, 2026 (R1259)
+    desc: '<p>The role Heisenberg&rsquo;s uncertainty principle plays in the §7 derivation as an empirical input to the Aethic
+      logic, not as something the Aethic framework derives or replaces. Specifically, Ajax characterizes HUP as providing
+      a &ldquo;lemma&rdquo; that &ldquo;quantum information, once not measured, may never again be attained.&rdquo; This is
+      the empirical fact that the Aethic postulates use as their seed condition; the postulates do not themselves entail it
+      but use it to determine which of the four slit permutation cases survive validity pruning.</p><p>The methodological
+      significance is structural: the Aethic derivation of the double-slit pattern is not from-scratch quantum mechanics but
+      is rather a derivation of decoherence and interference <em>given</em> Heisenberg&rsquo;s uncertainty principle as input.
+      This positions the Aethic resolution as a logical-relational reformulation of how HUP cashes out empirically, rather
+      than as a competing physical theory at the quantum-formal level. In the detector-off case, HUP being in effect means
+      that any valid child Aethus of the experimenter must hold the which-slit attribute as conceptually blank, forcing it
+      into superposition by the Second Postulate&mdash;and Cases 2 and 3 are then invalidated because they fail to maintain
+      that superposition. In the detector-on case, HUP no longer protects the which-slit attribute from determination, so
+      the Third Postulate becomes available to invalidate Case 4. The framework&rsquo;s honest acknowledgment that it leans
+      on HUP rather than deriving it is itself a methodological transparency move&mdash;the Aethic claim is about the logical
+      structure that connects HUP to the empirical patterns, not about replacing HUP with something more fundamental.</p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '436'
@@ -19189,13 +19394,13 @@ entries:
     world.</p><p>The load-bearing consequence is that <em>operations on Aethae need not preserve direct propositional readability</em>,
     because the read-out happens through the retrieval mapping rather than through inspection of the Aethus itself. The structure
     of an Aethus can be radically different from the structure of the block universe it retrieves to — Aethic unions can produce
-    superpositions, conceptually blank attributes can produce sets of all possible states, agreeing and disagreeing superpositions
-    can be algebraically nested in ways that have no direct propositional counterpart — and yet the resulting empirical content
-    is well-defined through the retrieval. The backend/frontend separation is what makes the rest of the Aethic apparatus
-    operationally well-formed: it lets the structural operations do the work they need to do without the constraint of preserving
-    propositional-readability at every step.</p>'
+    superpositions, fullblank attributes retrieve their whole filling, agreeing and disagreeing superpositions can be algebraically
+    nested in ways that have no direct propositional counterpart — and yet the resulting empirical content is well-defined
+    through the retrieval. The backend/frontend separation is what makes the rest of the Aethic apparatus operationally well-formed:
+    it lets the structural operations do the work they need to do without the constraint of preserving propositional-readability
+    at every step.</p>'
   evidence: concept
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: ''
   source: ''
@@ -19204,7 +19409,29 @@ entries:
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: April 2026 to December 10, 2026
+    note: the blank-first reading of the second postulate, before its restatement of December 10, 2026 (R1259)
+    desc: '<p>The third contrast in the §3.5 structural index (#515). <em>Sentential logic</em>: the propositions one manipulates
+      and the propositions one observes are the same object. There is no separation between the formal level at which logical
+      operations are performed and the level at which truth-value assignments are checked against the world. Whatever structural
+      moves are made at the logical level affect the propositions directly, with no intermediate translation step. <em>Aethic
+      logic</em>: the framework introduces a fundamental backend/frontend separation. Structural operations — union, intersection,
+      equivalence-class formation, blank manipulation, validity checks — are performed at the level of Aethae (the backend).
+      What is actually observed empirically, however, is the block universe (the frontend). The two layers are bridged by
+      the Aethic retrieval function, a mapping $R : \text{Aethus} \to \text{Block Universe}$.</p><p>The Aethic retrieval is
+      therefore not a notational convenience but the formal apparatus that licenses operating on Aethae structurally while
+      making contingent empirical claims about block universes. The First Postulate of the Aethus (#01) itself may be expressed
+      as the statement that this mapping is bijective — every Aethus corresponds to a unique block universe, and every block
+      universe corresponds to a unique Aethus. The retrieval function is the structural pivot at which the formal Aethic apparatus
+      meets the empirical world.</p><p>The load-bearing consequence is that <em>operations on Aethae need not preserve direct
+      propositional readability</em>, because the read-out happens through the retrieval mapping rather than through inspection
+      of the Aethus itself. The structure of an Aethus can be radically different from the structure of the block universe
+      it retrieves to — Aethic unions can produce superpositions, conceptually blank attributes can produce sets of all possible
+      states, agreeing and disagreeing superpositions can be algebraically nested in ways that have no direct propositional
+      counterpart — and yet the resulting empirical content is well-defined through the retrieval. The backend/frontend separation
+      is what makes the rest of the Aethic apparatus operationally well-formed: it lets the structural operations do the work
+      they need to do without the constraint of preserving propositional-readability at every step.</p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '515'
@@ -19236,25 +19463,27 @@ entries:
   desc: '<p>The fourth contrast in the §3.5 structural index (#515). <em>Sentential logic</em>: there is no third option between
     "proposition P is asserted" and "proposition P is denied" — absence of a proposition from the theory has no structural
     role of its own. <em>Aethic logic</em>: an attribute that is not present in an Aethus is <em>blank</em>, and the blank
-    is a constructive ontological primitive, not merely an absence. The blank participates in the Aethic retrieval via the
-    Second Postulate (#03): a stated attribute retrieves its single state, a blank attribute retrieves the set of all possible
-    states (materializing as a full superposition).</p><p>The crucial structural refinement is the <em>decomposition trichotomy</em>
-    (#24): Aethic logic refines blankness into three structural cases based on attribute decomposition. <em>Stated-Decomposable</em>
-    (Stated/present): all component parts of the attribute are stated. <em>Blank-Decomposable</em> (Conceptually Blank/nonpresent):
-    all component parts are blank — the strong condition under which the attribute itself is uniformly absent, materializing
-    as perfect agreeing superposition. <em>Mixed-Decomposable</em> (Semiblank): some components are stated, others are blank
-    — producing a constrained set of possibilities consistent with the stated components, a partial or collapsed superposition.
-    An attribute that is either Conceptually Blank or Semiblank is Directly Blank; an Impartially Blank attribute is the further
-    special case in which the Aethic intersection of any state of the attribute with the Aethus in question is not an abject
-    invalidity.</p><p>The load-bearing consequence is that <em>sentential logic has no apparatus for this trichotomy</em>.
-    The distinction between conceptual blankness, semiblankness, and statedness is invisible at the propositional level, yet
-    it does substantial work in Aethic logic: it is what allows the framework to track the difference between a full superposition
-    (all possibilities), a partial superposition (constrained possibilities), and a determinate state. Each category retrieves
-    differently, and the distinctions are structural, not merely terminological. This step is also what makes blankness a
-    building block of Aethic logic rather than a gap to be filled — blanks are genuine ontological primitives with their own
-    determinate retrieval behavior.</p>'
+    is a constructive ontological primitive, not merely an absence. The blank participates in the Aethic retrieval: a stated
+    attribute retrieves its single state, and a blank attribute retrieves its filling, the set of its open states. As written,
+    that filling stands as a superposition, the attribute''s plain state; wherever the attribute stays fullblank in every
+    counted child, the Second Postulate makes it agreeing (#03).</p><p>The crucial structural refinement is the <em>decomposition
+    trichotomy</em> (#24): Aethic logic refines blankness into three structural cases based on attribute decomposition. <em>Stated-Decomposable</em>
+    (Stated/present): all component parts of the attribute are stated. <em>Blank-Decomposable</em> (Fullblank): all component
+    parts are blank — the strong condition under which the attribute itself is uniformly absent; its state is the fullblank
+    plain state. The 2024 presentation called this grade conceptually blank, or nonpresent; in the present usage those words
+    name the further condition under which the Second Postulate makes it the perfect agreeing superposition of the attribute.
+    <em>Mixed-Decomposable</em> (Semiblank): some components are stated, others are blank — producing a constrained set of
+    possibilities consistent with the stated components, a partial or collapsed superposition. An attribute that is either
+    Fullblank or Semiblank is Directly Blank; an Impartially Blank attribute is the further special case in which the Aethic
+    intersection of any state of the attribute with the Aethus in question is not an abject invalidity.</p><p>The load-bearing
+    consequence is that <em>sentential logic has no apparatus for this trichotomy</em>. The distinction between fullblankness,
+    semiblankness, and statedness is invisible at the propositional level, yet it does substantial work in Aethic logic: it
+    is what allows the framework to track the difference between a full superposition (all possibilities), a partial superposition
+    (constrained possibilities), and a determinate state. Each category retrieves differently, and the distinctions are structural,
+    not merely terminological. This step is also what makes blankness a building block of Aethic logic rather than a gap to
+    be filled — blanks are genuine ontological primitives with their own determinate retrieval behavior.</p>'
   evidence: concept
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: ''
   source: ''
@@ -19263,7 +19492,29 @@ entries:
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: April 2026 to December 10, 2026
+    note: the blank-first reading of the second postulate, before its restatement of December 10, 2026 (R1259)
+    desc: '<p>The fourth contrast in the §3.5 structural index (#515). <em>Sentential logic</em>: there is no third option
+      between "proposition P is asserted" and "proposition P is denied" — absence of a proposition from the theory has no
+      structural role of its own. <em>Aethic logic</em>: an attribute that is not present in an Aethus is <em>blank</em>,
+      and the blank is a constructive ontological primitive, not merely an absence. The blank participates in the Aethic retrieval
+      via the Second Postulate (#03): a stated attribute retrieves its single state, a blank attribute retrieves the set of
+      all possible states (materializing as a full superposition).</p><p>The crucial structural refinement is the <em>decomposition
+      trichotomy</em> (#24): Aethic logic refines blankness into three structural cases based on attribute decomposition.
+      <em>Stated-Decomposable</em> (Stated/present): all component parts of the attribute are stated. <em>Blank-Decomposable</em>
+      (Conceptually Blank/nonpresent): all component parts are blank — the strong condition under which the attribute itself
+      is uniformly absent, materializing as perfect agreeing superposition. <em>Mixed-Decomposable</em> (Semiblank): some
+      components are stated, others are blank — producing a constrained set of possibilities consistent with the stated components,
+      a partial or collapsed superposition. An attribute that is either Conceptually Blank or Semiblank is Directly Blank;
+      an Impartially Blank attribute is the further special case in which the Aethic intersection of any state of the attribute
+      with the Aethus in question is not an abject invalidity.</p><p>The load-bearing consequence is that <em>sentential logic
+      has no apparatus for this trichotomy</em>. The distinction between conceptual blankness, semiblankness, and statedness
+      is invisible at the propositional level, yet it does substantial work in Aethic logic: it is what allows the framework
+      to track the difference between a full superposition (all possibilities), a partial superposition (constrained possibilities),
+      and a determinate state. Each category retrieves differently, and the distinctions are structural, not merely terminological.
+      This step is also what makes blankness a building block of Aethic logic rather than a gap to be filled — blanks are
+      genuine ontological primitives with their own determinate retrieval behavior.</p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '515'
@@ -19298,22 +19549,22 @@ entries:
     is true if at least one of $P, Q$ is true. Boolean disjunction does one thing uniformly: it produces the union of the
     propositions'' truth conditions. <em>Aethic logic</em>: the Aethic union, $A \cup B$, operates on Aethae rather than on
     propositions, and its structural behavior splits along an axis that Boolean logic does not see. When the Aethic union
-    yields a state that is conceptually blank to the resulting Aethus, the Second Postulate gives a superposition — but two
-    algebraically distinct kinds of superposition can result.</p><p>The two kinds are the <em>agreeing superposition</em>
-    (of which quantum coherence is an instance), in which states $A_i$ coexist and can interfere — mathematically elementary
-    as $C_1 = \bigcup_i A_i$, the double-slit interference pattern where the particle genuinely traverses both paths and the
-    paths interact; and the <em>disagreeing superposition</em> (classical appearance of mutual exclusivity), in which states
-    $A_i$ coexist but cannot interfere — mathematically a nested union over intersections with negations as $C_2 = \bigcup_i
-    \big(A_i \cap \bigcap_{j \ne i} \neg A_j\big)$, the classical "one outcome or the other" where each state exists together
-    with the explicit negation of all other states.</p><p>The load-bearing consequence is that <em>the agreeing/disagreeing
-    distinction is invisible to sentential logic</em>, which treats both as "or." Yet they have categorically different empirical
-    behavior: agreeing superpositions interfere; disagreeing superpositions do not. The Aethic Union Principle''s (#06) canonical
-    claim is that the difference lives in <em>algebraic nesting</em>, not in physical presence. Both types manifest as physical
-    co-occupation; only the nested structure distinguishes them. This step is what licenses the framework''s treatment of
-    classical mutual exclusivity and quantum coherence as two algebraic variants of the same underlying superposition phenomenon
-    — a unification that sentential logic''s flat-disjunction picture cannot reach.</p>'
+    leaves an attribute blank in the resulting Aethus, the attribute stands in superposition — but two algebraically distinct
+    kinds of superposition can result.</p><p>The two kinds are the <em>agreeing superposition</em> (of which quantum coherence
+    is an instance), in which states $A_i$ coexist and can interfere — mathematically elementary as $C_1 = \bigcup_i A_i$,
+    the double-slit interference pattern where the particle genuinely traverses both paths and the paths interact; and the
+    <em>disagreeing superposition</em> (classical appearance of mutual exclusivity), in which states $A_i$ coexist but cannot
+    interfere — mathematically a nested union over intersections with negations as $C_2 = \bigcup_i \big(A_i \cap \bigcap_{j
+    \ne i} \neg A_j\big)$, the classical "one outcome or the other" where each state exists together with the explicit negation
+    of all other states.</p><p>The load-bearing consequence is that <em>the agreeing/disagreeing distinction is invisible
+    to sentential logic</em>, which treats both as "or." Yet they have categorically different empirical behavior: agreeing
+    superpositions interfere; disagreeing superpositions do not. The Aethic Union Principle''s (#06) canonical claim is that
+    the difference lives in <em>algebraic nesting</em>, not in physical presence. Both types manifest as physical co-occupation;
+    only the nested structure distinguishes them. This step is what licenses the framework''s treatment of classical mutual
+    exclusivity and quantum coherence as two algebraic variants of the same underlying superposition phenomenon — a unification
+    that sentential logic''s flat-disjunction picture cannot reach.</p>'
   evidence: concept
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: ''
   source: ''
@@ -19322,7 +19573,27 @@ entries:
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: April 2026 to December 10, 2026
+    note: the blank-first reading of the second postulate, before its restatement of December 10, 2026 (R1259)
+    desc: '<p>The fifth contrast in the §3.5 structural index (#515). <em>Sentential logic</em>: the disjunction $P \vee Q$
+      is true if at least one of $P, Q$ is true. Boolean disjunction does one thing uniformly: it produces the union of the
+      propositions'' truth conditions. <em>Aethic logic</em>: the Aethic union, $A \cup B$, operates on Aethae rather than
+      on propositions, and its structural behavior splits along an axis that Boolean logic does not see. When the Aethic union
+      yields a state that is conceptually blank to the resulting Aethus, the Second Postulate gives a superposition — but
+      two algebraically distinct kinds of superposition can result.</p><p>The two kinds are the <em>agreeing superposition</em>
+      (of which quantum coherence is an instance), in which states $A_i$ coexist and can interfere — mathematically elementary
+      as $C_1 = \bigcup_i A_i$, the double-slit interference pattern where the particle genuinely traverses both paths and
+      the paths interact; and the <em>disagreeing superposition</em> (classical appearance of mutual exclusivity), in which
+      states $A_i$ coexist but cannot interfere — mathematically a nested union over intersections with negations as $C_2
+      = \bigcup_i \big(A_i \cap \bigcap_{j \ne i} \neg A_j\big)$, the classical "one outcome or the other" where each state
+      exists together with the explicit negation of all other states.</p><p>The load-bearing consequence is that <em>the agreeing/disagreeing
+      distinction is invisible to sentential logic</em>, which treats both as "or." Yet they have categorically different
+      empirical behavior: agreeing superpositions interfere; disagreeing superpositions do not. The Aethic Union Principle''s
+      (#06) canonical claim is that the difference lives in <em>algebraic nesting</em>, not in physical presence. Both types
+      manifest as physical co-occupation; only the nested structure distinguishes them. This step is what licenses the framework''s
+      treatment of classical mutual exclusivity and quantum coherence as two algebraic variants of the same underlying superposition
+      phenomenon — a unification that sentential logic''s flat-disjunction picture cannot reach.</p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '515'
@@ -19361,22 +19632,22 @@ entries:
     algebra. <em>Aethic logic</em>: the Aethic intersection, $A \cap B$, is ontologically asymmetric to the Aethic union along
     the parent-child Aethus structure. The intersection moves the informational state toward the child Aethus direction (adding
     information, directly asserting that multiple states coexist); the union moves the informational state toward the parent
-    Aethus direction (removing information, creating a conceptual blank that becomes a superposition upon retrieval via the
-    Second Postulate).</p><p>The central structural content is the <em>two-pathways-to-physical-AND</em> reframing of the
-    Union Principle. Both pathways result in both possible options physically occurring at once in the block universe (physical
-    AND). The difference between them is the direction traversed on the Aethic tree. <em>Additive pathway</em> (intersection):
-    more specification, child Aethus direction, both states asserted as present. <em>Subtractive pathway</em> (union): less
-    specification, parent Aethus direction, blank materializing as superposition by the Second Postulate. The two pathways
-    converge on the same phenomenal output (physical co-occupation), but they traverse opposite directions on the Aethic tree
-    to get there.</p><p>The load-bearing consequence is that <em>sentential logic flattens this directionality</em>. There
-    is no parent-child structure at the propositional level; conjunctions and disjunctions are symmetric duals. Aethic logic''s
+    Aethus direction (removing information, creating a blank: as written a superposition, which the Second Postulate makes
+    agreeing wherever it stays fullblank in every counted child).</p><p>The central structural content is the <em>two-pathways-to-physical-AND</em>
+    reframing of the Union Principle. Both pathways result in both possible options physically occurring at once in the block
+    universe (physical AND). The difference between them is the direction traversed on the Aethic tree. <em>Additive pathway</em>
+    (intersection): more specification, child Aethus direction, both states asserted as present. <em>Subtractive pathway</em>
+    (union): less specification, parent Aethus direction, a blank that stands as a superposition. The two pathways converge
+    on the same phenomenal output (physical co-occupation), but they traverse opposite directions on the Aethic tree to get
+    there.</p><p>The load-bearing consequence is that <em>sentential logic flattens this directionality</em>. There is no
+    parent-child structure at the propositional level; conjunctions and disjunctions are symmetric duals. Aethic logic''s
     directionality is what allows the agreeing superposition of $A$ and $B$ to be <em>not equivalent</em> to the intersection
     $A \cap B$, even though both render as physical AND. The agreeing superposition forces the common attribute''s encoding
     to be blank (subtractive pathway); the intersection forces both attributes into the Aethus (additive pathway). They traverse
     opposite directions and render identically. This is the specific flattening that Aethic logic recovers from sentential
     logic — the operational realization of the Union Principle''s "dual-edged constraint" reading.</p>'
   evidence: concept
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: ''
   source: ''
@@ -19385,7 +19656,28 @@ entries:
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: April 2026 to December 10, 2026
+    note: the blank-first reading of the second postulate, before its restatement of December 10, 2026 (R1259)
+    desc: '<p>The sixth contrast in the §3.5 structural index (#515). <em>Sentential logic</em>: the conjunction $P \wedge
+      Q$ is true if both $P$ and $Q$ are true. Conjunction and disjunction are dual operations on equal footing in the Boolean
+      algebra. <em>Aethic logic</em>: the Aethic intersection, $A \cap B$, is ontologically asymmetric to the Aethic union
+      along the parent-child Aethus structure. The intersection moves the informational state toward the child Aethus direction
+      (adding information, directly asserting that multiple states coexist); the union moves the informational state toward
+      the parent Aethus direction (removing information, creating a conceptual blank that becomes a superposition upon retrieval
+      via the Second Postulate).</p><p>The central structural content is the <em>two-pathways-to-physical-AND</em> reframing
+      of the Union Principle. Both pathways result in both possible options physically occurring at once in the block universe
+      (physical AND). The difference between them is the direction traversed on the Aethic tree. <em>Additive pathway</em>
+      (intersection): more specification, child Aethus direction, both states asserted as present. <em>Subtractive pathway</em>
+      (union): less specification, parent Aethus direction, blank materializing as superposition by the Second Postulate.
+      The two pathways converge on the same phenomenal output (physical co-occupation), but they traverse opposite directions
+      on the Aethic tree to get there.</p><p>The load-bearing consequence is that <em>sentential logic flattens this directionality</em>.
+      There is no parent-child structure at the propositional level; conjunctions and disjunctions are symmetric duals. Aethic
+      logic''s directionality is what allows the agreeing superposition of $A$ and $B$ to be <em>not equivalent</em> to the
+      intersection $A \cap B$, even though both render as physical AND. The agreeing superposition forces the common attribute''s
+      encoding to be blank (subtractive pathway); the intersection forces both attributes into the Aethus (additive pathway).
+      They traverse opposite directions and render identically. This is the specific flattening that Aethic logic recovers
+      from sentential logic — the operational realization of the Union Principle''s "dual-edged constraint" reading.</p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '515'
@@ -23585,9 +23877,9 @@ entries:
     ontological category. A blank state is the state-component of a stated-attribute whose attribute-component is present
     but whose state-component is unmarked, which is a structurally different object from "the proposition is denied" or "the
     proposition is absent from the theory." The Aethic apparatus is built around this distinction, with the decomposition
-    trichotomy (#24) refining it further into stated, conceptually blank, and semiblank cases.</p>
+    trichotomy (#24) dividing it further into stated, fullblank, and semiblank cases.</p>
   evidence: concept
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: ''
   source: ''
@@ -23596,7 +23888,23 @@ entries:
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: April 2026 to December 10, 2026
+    note: the blank-first reading of the second postulate, before its restatement of December 10, 2026 (R1259)
+    desc: <p>The structural property of Aethic attributes that the attribute and the state are <em>separable</em>, with the
+      attribute persisting as an object even when its state is unknown. The proposition "Topaz has Mohs hardness 8" in sentential
+      logic is identified entirely with its truth-value; the corresponding Aethic stated-attribute, ("Mohs hardness of topaz",
+      8), separates the attribute "Mohs hardness of topaz" from the state "8", such that the attribute can be referenced even
+      in Aethae where the state is blank.</p><p>The separability is the structural precondition for everything that follows
+      in Aethic logic. Without it, the framework would have no way to represent the absence of a state — absence would have
+      to be treated as merely the negation of presence, which is exactly the sentential-logic move the framework departs from.
+      With separability, the framework can represent the absence of a state as a primitive object (the blank), giving blankness
+      the constructive ontological character that the Second Postulate of the Aethus then makes operationally consequential.</p><p>The
+      principle thus does not merely permit Aethic blankness; it is what makes blankness <em>well-defined</em> as a distinct
+      ontological category. A blank state is the state-component of a stated-attribute whose attribute-component is present
+      but whose state-component is unmarked, which is a structurally different object from "the proposition is denied" or
+      "the proposition is absent from the theory." The Aethic apparatus is built around this distinction, with the decomposition
+      trichotomy (#24) refining it further into stated, conceptually blank, and semiblank cases.</p>
   relations:
   - type: unclassified (from the April parent edge)
     target: '516'
@@ -23667,20 +23975,20 @@ entries:
     are performed) and its frontend (the block universe, where empirical observation occurs). The Aethic retrieval is a mapping
     $R : \text{Aethus} \to \text{Block Universe}$ that takes an Aethus and produces the corresponding observable reality.
     It is not a notational convenience but the formal apparatus that licenses operating on Aethae structurally while making
-    contingent empirical claims about block universes.</p><p>The retrieval function operates under the Second Postulate of
-    the Aethus: a stated attribute retrieves its single state; a conceptually blank attribute retrieves the set of all possible
-    states (materializing as a full superposition); a semiblank attribute retrieves a constrained set of possibilities consistent
-    with its stated components (materializing as a partial or collapsed superposition). The retrieval is thus the place where
-    Aethic structural categories meet empirical content — where "blank" stops being an abstract feature of an Aethus and starts
-    being a superposition in the observer''s block universe.</p><p>The structural significance of the retrieval is that it
-    lets the framework''s formal operations have radically different structure from their empirical consequences. Aethic unions
-    can produce superpositions; conceptually blank attributes can produce sets of all possible states; agreeing and disagreeing
+    contingent empirical claims about block universes.</p><p>The retrieval reads blanks as superpositions: a stated attribute
+    retrieves its single state; a fullblank attribute retrieves its whole filling, which as written is its plain state and
+    which is agreeing where the attribute is nonpresent (#03); a semiblank attribute retrieves a constrained set of possibilities
+    consistent with its stated components (materializing as a partial or collapsed superposition). The retrieval is thus the
+    place where Aethic structural categories meet empirical content — where "blank" stops being an abstract feature of an
+    Aethus and starts being a superposition in the observer''s block universe.</p><p>The structural significance of the retrieval
+    is that it lets the framework''s formal operations have radically different structure from their empirical consequences.
+    Aethic unions can produce superpositions; fullblank attributes retrieve their whole filling; agreeing and disagreeing
     superpositions can be algebraically nested in ways that have no direct propositional counterpart — and yet the resulting
     empirical content is well-defined through the retrieval. The bridge is what makes the backend operations operationally
     well-formed: it lets them do the structural work they need to do without the constraint of preserving propositional-readability
     at every step.</p>'
   evidence: concept
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: ''
   source: ''
@@ -23689,7 +23997,25 @@ entries:
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: April 2026 to December 10, 2026
+    note: the blank-first reading of the second postulate, before its restatement of December 10, 2026 (R1259)
+    desc: '<p>The structural object that bridges the Aethic apparatus''s backend (the level of Aethae, where structural operations
+      are performed) and its frontend (the block universe, where empirical observation occurs). The Aethic retrieval is a
+      mapping $R : \text{Aethus} \to \text{Block Universe}$ that takes an Aethus and produces the corresponding observable
+      reality. It is not a notational convenience but the formal apparatus that licenses operating on Aethae structurally
+      while making contingent empirical claims about block universes.</p><p>The retrieval function operates under the Second
+      Postulate of the Aethus: a stated attribute retrieves its single state; a conceptually blank attribute retrieves the
+      set of all possible states (materializing as a full superposition); a semiblank attribute retrieves a constrained set
+      of possibilities consistent with its stated components (materializing as a partial or collapsed superposition). The
+      retrieval is thus the place where Aethic structural categories meet empirical content — where "blank" stops being an
+      abstract feature of an Aethus and starts being a superposition in the observer''s block universe.</p><p>The structural
+      significance of the retrieval is that it lets the framework''s formal operations have radically different structure
+      from their empirical consequences. Aethic unions can produce superpositions; conceptually blank attributes can produce
+      sets of all possible states; agreeing and disagreeing superpositions can be algebraically nested in ways that have no
+      direct propositional counterpart — and yet the resulting empirical content is well-defined through the retrieval. The
+      bridge is what makes the backend operations operationally well-formed: it lets them do the structural work they need
+      to do without the constraint of preserving propositional-readability at every step.</p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '518'
@@ -24014,22 +24340,22 @@ entries:
   date: Step 6 sub-concept · §3.5.6 of the comprehensive Aethic monograph · second of two pathways to physical AND
   desc: '<p>The second of the two pathways the Union Principle''s "two pathways to physical AND" reframing identifies. The
     Aethic union of two Aethae moves the informational state toward the parent Aethus direction: less specification, less
-    information, a conceptual blank materializing where stated information previously sat. The union operation instills logical
-    disjunction by removing the stated content from the resulting Aethus, leaving a blank that becomes a superposition upon
-    retrieval via the Second Postulate.</p><p>The pathway is "subtractive" because it operates by removal of information from
-    the static Aethus. Where each input Aethus carried one specific state of the attribute, the union product carries neither
-    state explicitly — the attribute becomes blank in the resulting Aethus, and upon retrieval the Second Postulate gives
-    the set of all possible states (or the relevant subset, depending on whether the blankness is conceptual or semiblank).
-    The product Aethus is therefore a proper parent of either input Aethus, sitting shallower in the Aethic tree than where
-    the operation started.</p><p>The pathway''s phenomenal output in the block universe is physical AND: both possible options
-    of the attribute physically occurring at once. This is the surprising structural fact the Union Principle names: removal
-    of information from the Aethus produces a phenomenal state in which both options are physically realized — the opposite
-    of what classical thinking would predict from "less information means less reality." The subtractive pathway is the one
-    classical thinking cannot easily reach; it depends on the Second Postulate''s constructive treatment of blankness (#519)
-    and on the recognition that the block universe corresponding to a blank attribute contains <em>all</em> states of that
-    attribute simultaneously, not zero states.</p>'
+    information, a blank appearing where stated information previously sat. The union operation instills logical disjunction
+    by removing the stated content from the resulting Aethus, leaving a blank, which as written is a superposition and which
+    the Second Postulate makes agreeing wherever it stays fullblank in every counted child.</p><p>The pathway is "subtractive"
+    because it operates by removal of information from the static Aethus. Where each input Aethus carried one specific state
+    of the attribute, the union product carries neither state explicitly — the attribute becomes blank in the resulting Aethus,
+    and upon retrieval the attribute gives its filling, all its possible states or the relevant subset, depending on whether
+    it is fullblank or semiblank. The product Aethus is therefore a proper parent of either input Aethus, sitting shallower
+    in the Aethic tree than where the operation started.</p><p>The pathway''s phenomenal output in the block universe is physical
+    AND: both possible options of the attribute physically occurring at once. This is the surprising structural fact the Union
+    Principle names: removal of information from the Aethus produces a phenomenal state in which both options are physically
+    realized — the opposite of what classical thinking would predict from "less information means less reality." The subtractive
+    pathway is the one classical thinking cannot easily reach; it depends on the Second Postulate''s constructive treatment
+    of blankness (#519) and on the recognition that the block universe corresponding to a blank attribute contains <em>all</em>
+    states of that attribute simultaneously, not zero states.</p>'
   evidence: concept
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: ''
   source: ''
@@ -24038,7 +24364,25 @@ entries:
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: April 2026 to December 10, 2026
+    note: the blank-first reading of the second postulate, before its restatement of December 10, 2026 (R1259)
+    desc: '<p>The second of the two pathways the Union Principle''s "two pathways to physical AND" reframing identifies. The
+      Aethic union of two Aethae moves the informational state toward the parent Aethus direction: less specification, less
+      information, a conceptual blank materializing where stated information previously sat. The union operation instills
+      logical disjunction by removing the stated content from the resulting Aethus, leaving a blank that becomes a superposition
+      upon retrieval via the Second Postulate.</p><p>The pathway is "subtractive" because it operates by removal of information
+      from the static Aethus. Where each input Aethus carried one specific state of the attribute, the union product carries
+      neither state explicitly — the attribute becomes blank in the resulting Aethus, and upon retrieval the Second Postulate
+      gives the set of all possible states (or the relevant subset, depending on whether the blankness is conceptual or semiblank).
+      The product Aethus is therefore a proper parent of either input Aethus, sitting shallower in the Aethic tree than where
+      the operation started.</p><p>The pathway''s phenomenal output in the block universe is physical AND: both possible options
+      of the attribute physically occurring at once. This is the surprising structural fact the Union Principle names: removal
+      of information from the Aethus produces a phenomenal state in which both options are physically realized — the opposite
+      of what classical thinking would predict from "less information means less reality." The subtractive pathway is the
+      one classical thinking cannot easily reach; it depends on the Second Postulate''s constructive treatment of blankness
+      (#519) and on the recognition that the block universe corresponding to a blank attribute contains <em>all</em> states
+      of that attribute simultaneously, not zero states.</p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '521'
@@ -24072,10 +24416,10 @@ entries:
     for the empirical phenomena the framework addresses. Sentential logic offers only one schema for representing the joint
     presence of contradictory-seeming content ($P \wedge \neg P$), and that schema renders the content as contradictory by
     construction. Aethic logic supplies the alternative structural readings — agreeing superposition (#25), disagreeing superposition
-    (#26), conceptual blankness (#519) — that resolve the apparent contradiction without abandoning logical realism. The pitfall
-    is what makes the alternative readings necessary; without it, the classical schema would suffice.</p>'
+    (#26), blankness (#519) — that resolve the apparent contradiction without abandoning logical realism. The pitfall is what
+    makes the alternative readings necessary; without it, the classical schema would suffice.</p>'
   evidence: concept
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: ''
   source: ''
@@ -24084,7 +24428,25 @@ entries:
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: April 2026 to December 10, 2026
+    note: the blank-first reading of the second postulate, before its restatement of December 10, 2026 (R1259)
+    desc: '<p>The methodological hazard that, under a classical-reductionist view, many Aethic features observed in nature
+      would be effectively misclassified as contradictions by simple pattern-matching to the sentential-logic schema $P \wedge
+      \neg P$. The canonical example is quantum coherence itself: an electron simultaneously traversing both slits in a double-slit
+      experiment can be read, under the classical paradigm, as a textbook contradiction — the electron went through Slit A
+      and the electron did not go through Slit A.</p><p>The Bohr tradition has long recognized this misclassification, articulating
+      that quantum superposition is neither logical "and" nor logical "or." But the resolution available within that tradition
+      leaves quantum epistemic antirealism (#507) as the price to be paid — the position that the quantum-superposition phenomenon
+      is irreconcilable by any thinking agent of the mortal-human variety, which the framework treats as a third-order form
+      of epistemic antirealism the Forbidden-Epistemic Antirealism Principle prohibits. The classical paradigm''s pattern-matching
+      misclassification can be flagged but cannot be structurally repaired at the level of the underlying logic itself.</p><p>The
+      pitfall is therefore both a methodological warning and a diagnostic of why classical logic is structurally inadequate
+      for the empirical phenomena the framework addresses. Sentential logic offers only one schema for representing the joint
+      presence of contradictory-seeming content ($P \wedge \neg P$), and that schema renders the content as contradictory
+      by construction. Aethic logic supplies the alternative structural readings — agreeing superposition (#25), disagreeing
+      superposition (#26), conceptual blankness (#519) — that resolve the apparent contradiction without abandoning logical
+      realism. The pitfall is what makes the alternative readings necessary; without it, the classical schema would suffice.</p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '522'
@@ -24405,9 +24767,9 @@ entries:
     behind your back — the Aethus you are picturing is <em>inequivalent</em> to your actual Aethus, and is most likely an
     <em>invalid</em> one. The mechanism has three moving parts. <strong>First</strong>, the imagined scene makes the standing
     disagreeing superposition <em>state-decomposable</em>: it illegitimately picks out one pocket (one parking spot) and states
-    it as determinate, when relative to your real Aethus that attribute is blank and retrieves as the full superposition.
-    <strong>Second</strong>, there is no telling what else the act of stating that one attribute silently changes downstream
-    — the picture carries "extra hypothetical information that your Aethus does not have access to." <strong>Third</strong>,
+    it as determinate, when relative to your real Aethus that attribute is blank and retrieves as the whole superposition
+    of its pockets. <strong>Second</strong>, there is no telling what else the act of stating that one attribute silently
+    changes downstream — the picture carries "extra hypothetical information that your Aethus does not have access to." <strong>Third</strong>,
     and most honestly, the thing you articulate probably fails to be a proper child Aethus of your actual Aethus <em>anyway</em>,
     because constructing a genuinely valid neighboring Aethus would require nailing the full Aethic arithmetic, which is not
     feasible so long as one is still reasoning inside the classical counterfactual-semantics paradigm.</p><p>This is the entry
@@ -24427,7 +24789,7 @@ entries:
     form (2026): &quot;proper child&quot; is read as declared refinement, the splittings each Aethus admits, which is distinct
     from the lattice order; invalidity is a tag, never a deletion.</em></p>'
   evidence: concept
-  checked: 2026-10-04 (current-form note appended; prose unrevised)
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: ''
   source: ''
@@ -24463,6 +24825,34 @@ entries:
       the arithmetic right from inside the classical paradigm. The companion descriptive entry is #427 (Imagination as Potentially
       Invalid Aethus); the rigorous repair — what one <em>should</em> do instead of casually imagining — is the perturbation
       operator of the modal-semantics cluster (#551–#552), which performs the auditable version of exactly this move.</p>'
+  - version: October 4, 2026 to December 10, 2026
+    note: the blank-first reading of the second postulate, before its restatement of December 10, 2026 (R1259)
+    desc: '<p>The specific instantiated offshoot of the cross-Aethus prohibition (#549) that does the actual work in the parking-lot
+      passage. The claim: when you imagine what is happening somewhere you cannot see — your friend''s car at a definite spot
+      behind your back — the Aethus you are picturing is <em>inequivalent</em> to your actual Aethus, and is most likely an
+      <em>invalid</em> one. The mechanism has three moving parts. <strong>First</strong>, the imagined scene makes the standing
+      disagreeing superposition <em>state-decomposable</em>: it illegitimately picks out one pocket (one parking spot) and
+      states it as determinate, when relative to your real Aethus that attribute is blank and retrieves as the full superposition.
+      <strong>Second</strong>, there is no telling what else the act of stating that one attribute silently changes downstream
+      — the picture carries "extra hypothetical information that your Aethus does not have access to." <strong>Third</strong>,
+      and most honestly, the thing you articulate probably fails to be a proper child Aethus of your actual Aethus <em>anyway</em>,
+      because constructing a genuinely valid neighboring Aethus would require nailing the full Aethic arithmetic, which is
+      not feasible so long as one is still reasoning inside the classical counterfactual-semantics paradigm.</p><p>This is
+      the entry that converts ordinary mental imagery from innocent simulation into a candidate ontological error, and it
+      is why Ajax flags it (in #427) as "very well may be the single most jarring consequence of Aethic reasoning." By the
+      First Postulate alone, a pictured reality whose specific attributions do not correspond to your Aethus "is therefore
+      not real in the most blatant sense of the word." The careful scope limit matters: this is <em>not</em> the claim that
+      your friend''s reality is unreal, only that "the particular attribution which has them at an objective location is not
+      real." There is an actual situation — your friend in genuine disagreeing superposition relative to your Aethus — and
+      the imagined determinate scene is a different, probably-invalid object that your mind has substituted for it.</p><p>The
+      offshoot relationship to #549 is the template the framework uses throughout: the root (#549) explains why cross-Aethus
+      inheritance is forbidden <em>in principle</em>; this entry explains what specifically goes wrong when a human <em>tries</em>
+      it — the state-decomposition of a superposition, the uncontrolled side-effects, and the practical impossibility of getting
+      the arithmetic right from inside the classical paradigm. The companion descriptive entry is #427 (Imagination as Potentially
+      Invalid Aethus); the rigorous repair — what one <em>should</em> do instead of casually imagining — is the perturbation
+      operator of the modal-semantics cluster (#551–#552), which performs the auditable version of exactly this move.</p><p
+      class="current-form"><em>Current form (2026): &quot;proper child&quot; is read as declared refinement, the splittings
+      each Aethus admits, which is distinct from the lattice order; invalidity is a tag, never a deletion.</em></p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '549'
@@ -31939,22 +32329,24 @@ entries:
   parent: 03 351
   date: Nov 14, 2024 (the case layer, PhilArchive v1) · Dec 9, 2026 (decoded) · Dec 10, 2026 (the second postulate in child
     form)
-  desc: <p>The 2024 term <em>conceptually blank</em> (blank in some decomposition all the way down) fused two readings. As
+  desc: '<p>The 2024 term <em>conceptually blank</em> (blank in some decomposition all the way down) fused two readings. As
     a statement that an attribute is unstated in an Aethus it names the fullblank plain state, every nonempty set of pins
-    a term at weight one, nothing stated of how they stand to one another. As a statement of nonpresence, that no valid child
-    of the Aethus taken from a decomposition over an independent attribute can narrow it, it names the fullblank agreeing
-    state, which the second postulate in child form asserts (#03). Blankness gives the first; nonpresence gives the second.</p><p>The
+    a term at weight one, nothing stated of how they stand to one another. As a statement of nonpresence, that the attribute
+    stays fullblank in each valid proper child of the Aethus that states a pin of an independent attribute, it names the fullblank
+    agreeing state, which the second postulate asserts (#03). Blankness gives the first; nonpresence gives the second.</p><p>The
     double-slit derivation of 2024 read the second postulate as taking a conceptually blank attribute to agreeing superposition.
     With the detector off that is right. With the detector on the unread slit is blank and not nonpresent, since the children
-    stating the detector's reading narrow it; trying the agreeing superposition and watching the third postulate invalidate
-    it is sound, that superposition being both slits at once stated outright. The patch was the next step, an agreeing superposition
-    moved up onto the cases with an attribute naming which case holds; those children tell the cases apart too, so the cases
-    stand in a plain state validity equivalent to their classical superposition. Decoded on December 9, 2026, when Ajax pointed
-    the drafting collaboration to his footnote of the case layer and diagnosed it as blank-first; the pin formalism that decodes
-    it and the plain/agreeing split (November 30, 2026) are his, the sorting at the step the collaboration's, and the child
-    form of the second postulate, December 10, his proposal with the collaboration's qualification (long Aethic sec:conceptual_blankness_decoded).</p>
+    stating the detector''s reading narrow it; trying the agreeing superposition and watching the third postulate invalidate
+    it is sound, since that superposition is both slits at once stated outright. The patch was the next step: an agreeing
+    superposition moved up onto the cases, with an attribute naming which case holds. The children that state the detector''s
+    reading tell the cases apart too, so the cases stand in a plain state validity equivalent to their classical superposition.
+    Decoded on December 9, 2026, when Ajax pointed the drafting collaboration to his footnote of the case layer and diagnosed
+    it as blank-first. The pin formalism that decodes it and the plain/agreeing split (November 30, 2026) are his, and the
+    sorting at the step is the collaboration''s. The restatement of the second postulate on December 10 was his proposal,
+    with the collaboration''s qualification on independent attributes, and its converse fullblank form his direction (long
+    Aethic sec:conceptual_blankness_decoded).</p>'
   evidence: concept
-  checked: '2026-12-10 (R1249: child form of the second postulate); tier proposed, his to change'
+  checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
   claims: []
   assumptions: the second postulate in child form; the third postulate; the Powerset Invalidation Theorem
   source: long Aethic sec:conceptual_blankness_decoded, sec:stating_the_second_postulate_of_the_aethus, sec:solution_to_the_double_slit_paradox
@@ -31963,7 +32355,24 @@ entries:
   scope: ''
   verification: formal statement reconciled
   history_status: current
-  history: []
+  history:
+  - version: December 10, 2026, morning
+    note: before the second postulate's converse fullblank form and the readability pass of R1258 (R1259)
+    desc: <p>The 2024 term <em>conceptually blank</em> (blank in some decomposition all the way down) fused two readings.
+      As a statement that an attribute is unstated in an Aethus it names the fullblank plain state, every nonempty set of
+      pins a term at weight one, nothing stated of how they stand to one another. As a statement of nonpresence, that no valid
+      child of the Aethus taken from a decomposition over an independent attribute can narrow it, it names the fullblank agreeing
+      state, which the second postulate in child form asserts (#03). Blankness gives the first; nonpresence gives the second.</p><p>The
+      double-slit derivation of 2024 read the second postulate as taking a conceptually blank attribute to agreeing superposition.
+      With the detector off that is right. With the detector on the unread slit is blank and not nonpresent, since the children
+      stating the detector's reading narrow it; trying the agreeing superposition and watching the third postulate invalidate
+      it is sound, that superposition being both slits at once stated outright. The patch was the next step, an agreeing superposition
+      moved up onto the cases with an attribute naming which case holds; those children tell the cases apart too, so the cases
+      stand in a plain state validity equivalent to their classical superposition. Decoded on December 9, 2026, when Ajax
+      pointed the drafting collaboration to his footnote of the case layer and diagnosed it as blank-first; the pin formalism
+      that decodes it and the plain/agreeing split (November 30, 2026) are his, the sorting at the step the collaboration's,
+      and the child form of the second postulate, December 10, his proposal with the collaboration's qualification (long Aethic
+      sec:conceptual_blankness_decoded).</p>
   relations:
   - type: depends on
     target: '03'
