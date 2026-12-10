@@ -1296,24 +1296,26 @@ entries:
   parent: '01'
   date: Jan 16, 2022 (centric unfolding seed) · Aug 22, 2022 (proto-form) · Feb 8, 2023 (formalized) · Dec 10, 2026 (child
     form) · Dec 10, 2026 (the converse, in the fullblank form)
-  desc: '<p><strong>Formal statement.</strong> <em>If an Aethus is valid, then it implies the fullblank agreeing state of
-    every attribute that is fullblank relative to it and stays fullblank in each of its valid proper children that state a
-    pin of an attribute independent of the given one.</em> The conclusion is Aethic implication, A ≡<sub>V</sub> A·e<sub>X:X</sub>,
-    and not parenthood, A = A·e<sub>X:X</sub>: the Aethus is not said to hold the irreducibility pin as content, only to be
-    validity equivalent to the Aethus that does, so the pin is never carried into a product. The other direction needs no
-    postulate: an Aethus that implies an attribute''s fullblank agreeing state has no valid proper child in which the attribute
-    is not fullblank, since that child''s counterpart under the pin is a contradiction. The postulate is the converse of that
-    tautological identity, the step from never told apart to one. It covers every filling: if only some pins of an attribute
-    remain open, those pins form an attribute of their own, fullblank relative to the Aethus, and its fullblank agreeing state
-    is the original attribute''s agreeing superposition over them.</p><p><strong>Which children count.</strong> A counted
-    child states one pin of an attribute independent of the given one: no pin of that attribute forms a declared invalid set
-    with a pin of the given attribute in the relation structure. The attribute may be a composite of several attributes, whose
-    pins are their joint pins, so a child that states pins of several independent attributes at once is counted too. Children
-    that state a pin of the given attribute itself, or of an attribute whose pins form declared invalid sets with its pins,
-    narrow it by construction and are valid until the postulate concludes; counted, they would keep the postulate from ever
-    firing. In the finished state they are invalid, and what makes them invalid is the implication the postulate concludes.
-    Independence is fixed by the relation structure before any content or verdict, and the verdicts at an Aethus depend only
-    on those of its children, so in a model with finitely many attributes the postulate is applied level by level.</p><p><strong>Read
+  desc: '<p><strong>Formal statement.</strong> <em>Every Aethus implies the fullblank agreeing state of each attribute that
+    is fullblank in all of its valid proper children that state a pin of an attribute independent of it, itself included.</em>
+    In symbols: (∀B ≤<sub>⊥X</sub> A: V[B] ⇒ F<sub>B</sub>(X) = X) ⟹ A ≡<sub>V</sub> A·e<sub>X:X</sub>. Counting A among its
+    own children absorbs the hypotheses that A is valid and X fullblank in it; an invalid A meets the conclusion trivially,
+    as a contradiction implies everything. The conclusion is Aethic implication, A ≡<sub>V</sub> A·e<sub>X:X</sub>, and not
+    parenthood, A = A·e<sub>X:X</sub>: the Aethus is not said to hold the irreducibility pin as content, only to be validity
+    equivalent to the Aethus that does, so the pin is never carried into a product. The other direction needs no postulate:
+    an Aethus that implies an attribute''s fullblank agreeing state has no valid proper child in which the attribute is not
+    fullblank, since that child''s counterpart under the pin is a contradiction. The postulate is the converse of that tautological
+    identity, the step from never told apart to one. It covers every filling: if only some pins of an attribute remain open,
+    those pins form an attribute of their own, fullblank relative to the Aethus, and its fullblank agreeing state is the original
+    attribute''s agreeing superposition over them.</p><p><strong>Which children count.</strong> A counted child is the Aethus
+    itself or a child that states one pin of an attribute independent of the given one: no pin of that attribute forms a declared
+    invalid set with a pin of the given attribute in the relation structure. The attribute may be a composite of several attributes,
+    whose pins are their joint pins, so a child that states pins of several independent attributes at once is counted too.
+    Children that state a pin of the given attribute itself, or of an attribute whose pins form declared invalid sets with
+    its pins, narrow it by construction and are valid until the postulate concludes; counted, they would keep the postulate
+    from ever firing. In the finished state they are invalid, and what makes them invalid is the implication the postulate
+    concludes. Independence is fixed by the relation structure before any content or verdict, and the verdicts at an Aethus
+    depend only on those of its children, so in a model with finitely many attributes the postulate is applied level by level.</p><p><strong>Read
     as implication.</strong> A valid Aethus implies the irreducibility pin of every nonpresent attribute, and every term that
     splits the attribute is then invalid, its counterpart under the pin being a contradiction. The postulate says which Aethae
     imply themselves agreeing in a given attribute, on the same validity quotient on which a contradiction implies everything.
@@ -1328,8 +1330,9 @@ entries:
     attributes supplied by the drafting collaboration; then, at his direction, as the converse alone, in the fullblank form
     and the grammar''s terms; and shortly after noon, at his direction, with its conclusion weakened from equality to validity
     equivalence, on the grounds of hypotheses non fingo, any deeper root of the postulate being expected in the freedom of
-    that relation. The statement before December 10, that an attribute is in Aethic superposition exactly when it is nonpresent,
-    asked for a superposition the plain state already is and left nonpresence to be read (long Aethic sec:stating_the_second_postulate_of_the_aethus,
+    that relation; and last, at his direction, as one implication, the Aethus counting as its own proper child. The statement
+    before December 10, that an attribute is in Aethic superposition exactly when it is nonpresent, asked for a superposition
+    the plain state already is and left nonpresence to be read (long Aethic sec:stating_the_second_postulate_of_the_aethus,
     sec:conceptual_blankness_decoded).</p><p><strong>Three separate questions.</strong> (1) Is the attribute stated? — stated
     versus unstated content. (2) Is its entire answer space open? — blank versus partially constrained or mixed: for a composite
     attribute with one constituent stated and another blank, the product answer space is not wholly open, so "unstated" and
@@ -1347,7 +1350,7 @@ entries:
     measurement-independent case. The present form restores agreeing superposition as the default only for what stays fullblank
     in every counted child, not for what is merely unknown.</p>'
   evidence: postulate
-  checked: '2026-12-10 (R1261: the second postulate''s conclusion as implication, validity equivalence)'
+  checked: '2026-12-10 (R1262: the second postulate as one implication, the Aethus counting as its own proper child)'
   claims:
   - claim: blanks_as_superposition
     public_wording: An attribute no record of the state fixes is open relative to that state, not unknown, and is read as
@@ -1486,6 +1489,59 @@ entries:
       direction, as the converse alone, in the fullblank form and the grammar''s terms. The statement before December 10,
       that an attribute is in Aethic superposition exactly when it is nonpresent, asked for a superposition the plain state
       already is and left nonpresence to be read (long Aethic sec:stating_the_second_postulate_of_the_aethus, sec:conceptual_blankness_decoded).</p><p><strong>Three
+      separate questions.</strong> (1) Is the attribute stated? — stated versus unstated content. (2) Is its entire answer
+      space open? — blank versus partially constrained or mixed: for a composite attribute with one constituent stated and
+      another blank, the product answer space is not wholly open, so "unstated" and "blank" are not interchangeable. (3) How
+      do its alternatives compose? — agreeing versus disagreeing, which is regime content the state carries (#06), not a property
+      of blankness as such.</p><p><strong>Filling, carving, marker.</strong> A <em>filling</em> puts an attribute''s open
+      values on the table as content; a single-pin <em>carving</em> licenses the determinate alternatives as proper children;
+      an <em>irreducibility pin</em> states that the attribute takes no single value and excludes those determinate children.
+      A bare filling does not already have every property of irreducible agreeing superposition; the broad and irreducible
+      senses are distinct (long Aethic def:af_irreducible).</p><p><strong>A cross-reference the modal wing needs.</strong>
+      Agreeing composition is never paraphrased as the exclusive actualization of one alternative: the framework''s <em>would</em>
+      is the zero-weight condition on the valid pockets, and an irreducible agreeing state meets it as fully as a stated value
+      does (#590). Any use of "would" names the semantics and the regime it concerns.</p><p><strong>Retired gloss.</strong>
+      "Everything unknown is in agreeing superposition by default" is withdrawn: blankness is indexed, the regime is content,
+      and the uniform relabeling of openness as ignorance is what the conditional no-go (#573) excludes for the noncontextual,
+      measurement-independent case. The present form restores agreeing superposition as the default only for what stays fullblank
+      in every counted child, not for what is merely unknown.</p>'
+  - version: December 10, 2026, early afternoon
+    note: before the hypotheses of validity and fullblankness were absorbed into the condition (R1262)
+    desc: '<p><strong>Formal statement.</strong> <em>If an Aethus is valid, then it implies the fullblank agreeing state of
+      every attribute that is fullblank relative to it and stays fullblank in each of its valid proper children that state
+      a pin of an attribute independent of the given one.</em> The conclusion is Aethic implication, A ≡<sub>V</sub> A·e<sub>X:X</sub>,
+      and not parenthood, A = A·e<sub>X:X</sub>: the Aethus is not said to hold the irreducibility pin as content, only to
+      be validity equivalent to the Aethus that does, so the pin is never carried into a product. The other direction needs
+      no postulate: an Aethus that implies an attribute''s fullblank agreeing state has no valid proper child in which the
+      attribute is not fullblank, since that child''s counterpart under the pin is a contradiction. The postulate is the converse
+      of that tautological identity, the step from never told apart to one. It covers every filling: if only some pins of
+      an attribute remain open, those pins form an attribute of their own, fullblank relative to the Aethus, and its fullblank
+      agreeing state is the original attribute''s agreeing superposition over them.</p><p><strong>Which children count.</strong>
+      A counted child states one pin of an attribute independent of the given one: no pin of that attribute forms a declared
+      invalid set with a pin of the given attribute in the relation structure. The attribute may be a composite of several
+      attributes, whose pins are their joint pins, so a child that states pins of several independent attributes at once is
+      counted too. Children that state a pin of the given attribute itself, or of an attribute whose pins form declared invalid
+      sets with its pins, narrow it by construction and are valid until the postulate concludes; counted, they would keep
+      the postulate from ever firing. In the finished state they are invalid, and what makes them invalid is the implication
+      the postulate concludes. Independence is fixed by the relation structure before any content or verdict, and the verdicts
+      at an Aethus depend only on those of its children, so in a model with finitely many attributes the postulate is applied
+      level by level.</p><p><strong>Read as implication.</strong> A valid Aethus implies the irreducibility pin of every nonpresent
+      attribute, and every term that splits the attribute is then invalid, its counterpart under the pin being a contradiction.
+      The postulate says which Aethae imply themselves agreeing in a given attribute, on the same validity quotient on which
+      a contradiction implies everything. A blank attribute that some counted child narrows stays in its plain state, a superposition
+      of the general class, and the third postulate decides its agreeing terms. A blank is constructive, not epistemic, and
+      the openness is tense-free: an unlearned past is exactly as open as an unformed future.</p><p><strong>The pair.</strong>
+      What an Aethus can never tell apart, it asserts as one (this postulate); what it can always come to tell apart, it does
+      not hold as one (the third, #02). Each decides from the verdicts of the Aethus''s children and neither from the other''s.
+      The Powerset Invalidation Theorem is their joint reading over a partition of the alternatives (#138, #351), and the
+      Record-Individuation Lemma (#574) is a consequence. Restated on December 10, 2026: in the morning as a biconditional
+      over any filling, at Ajax''s proposal (nonpresence read through valid children, not records, which are no primitive),
+      with the qualification on independent attributes supplied by the drafting collaboration; then, at his direction, as
+      the converse alone, in the fullblank form and the grammar''s terms; and shortly after noon, at his direction, with its
+      conclusion weakened from equality to validity equivalence, on the grounds of hypotheses non fingo, any deeper root of
+      the postulate being expected in the freedom of that relation. The statement before December 10, that an attribute is
+      in Aethic superposition exactly when it is nonpresent, asked for a superposition the plain state already is and left
+      nonpresence to be read (long Aethic sec:stating_the_second_postulate_of_the_aethus, sec:conceptual_blankness_decoded).</p><p><strong>Three
       separate questions.</strong> (1) Is the attribute stated? — stated versus unstated content. (2) Is its entire answer
       space open? — blank versus partially constrained or mixed: for a composite attribute with one constituent stated and
       another blank, the product answer space is not wholly open, so "unstated" and "blank" are not interchangeable. (3) How
