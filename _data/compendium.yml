@@ -313,9 +313,14 @@ entries:
     are the attribute space''s own grain. The Brief imports it rather than booking it as primitive.</p><p class="current-form"><em>Current
     form (2026): a coherent description is excluded only when every declared refinement of the state retains a separating
     record; a record that is merely possible does not exclude it, and sealing postpones access without making a refinement
-    safe.</em></p>'
+    safe.</em></p><p><strong>From the second postulate (December 10, 2026).</strong> With the second postulate in its child
+    form the lemma is also a consequence of the postulate, with no appeal to the record discipline: within a signature class
+    no valid child of the classifying Aethus separates the alternatives, so the Aethus asserts the agreeing superposition
+    over the class, and a coherence claim over a proper part of it is invalid against that pin. The record discipline then
+    says only how, in the physical instance, children come to separate alternatives (#03; long Aethic, the paragraph after
+    the lemma''s grade).</p>'
   evidence: theorem
-  checked: 2026-10-04 (current-form note appended; prose unrevised)
+  checked: '2026-12-10 (R1249: child form of the second postulate)'
   claims: []
   assumptions: ''
   source: ''
@@ -339,6 +344,23 @@ entries:
       the record discipline — which is now the booked item in the principle''s place. It is what makes the Powerset theorem''s
       P2 bin an <em>over-specification</em> rather than a contradiction, and it is the reason the recovery theorem''s observables
       are the attribute space''s own grain. The Brief imports it rather than booking it as primitive.</p>'
+  - version: September 1 to December 9, 2026
+    note: before the child form of the second postulate
+    desc: '<p>The individuation principle the Powerset Invalidation Theorem''s second guard had booked — "no possible record,
+      no question" — derived. In the physical instance, two candidate alternatives with identical detector signatures relative
+      to an Aethus are separated by no attribute of that Aethus''s attribute space; they are not distinct alternatives of
+      any attribute, and a coherence claim over a proper subset of a signature class over-specifies. Proof: a stated-attribute
+      is content only as carried by some Aethus (P1); by the record discipline (the Sifting Principle), an Aethus of the physical
+      instance comes to state it only through a record that fixes it; a record separating the two would contradict identical
+      signatures; so the separating attribute is blank in every refinement and derivable in none; an alternative selectable
+      by no stated-attribute is not in the attribute space; and permanence closes "determinate but unaskable," a value fixed
+      in no Aethus ever being P1''s category error.</p><p>Grade: derived from P1 and the definition of an attribute, given
+      the record discipline — which is now the booked item in the principle''s place. It is what makes the Powerset theorem''s
+      P2 bin an <em>over-specification</em> rather than a contradiction, and it is the reason the recovery theorem''s observables
+      are the attribute space''s own grain. The Brief imports it rather than booking it as primitive.</p><p class="current-form"><em>Current
+      form (2026): a coherent description is excluded only when every declared refinement of the state retains a separating
+      record; a record that is merely possible does not exclude it, and sealing postpones access without making a refinement
+      safe.</em></p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '01'
@@ -1227,28 +1249,43 @@ entries:
   tier: s
   kind: postulate
   parent: '01'
-  date: Jan 16, 2022 (centric unfolding seed) · Aug 22, 2022 (proto-form) · Feb 8, 2023 (formalized)
-  desc: '<p><strong>Formal statement.</strong> <em>If an Aethus is valid, then any given attribute will be in Aethic superposition
-    relative to it if and only if it is nonpresent to it.</em> A blank is constructive, not epistemic: an attribute the Aethus
-    holds no record of is superposition content over its answer space relative to that Aethus, and the openness is tense-free,
-    an unlearned past exactly as open as an unformed future.</p><p><strong>Three separate questions.</strong> (1) Is the attribute
-    stated? — stated versus unstated content. (2) Is its entire answer space open? — blank versus partially constrained or
-    mixed: for a composite attribute with one constituent stated and another blank, the product answer space is not wholly
-    open, so "unstated" and "blank" are not interchangeable. (3) How do its alternatives compose? — agreeing versus disagreeing,
-    which is regime content the state carries (#06), not a property of blankness as such.</p><p><strong>Filling, carving,
-    marker.</strong> A <em>filling</em> puts an attribute''s open values on the table as content; a single-peg <em>carving</em>
-    licenses the determinate alternatives as proper children (proper child (declared refinement)s); an <em>irreducibility
-    marker</em> states that the attribute takes no single value and excludes those determinate refinements. A bare filling
-    does not already have every property of irreducible agreeing superposition; the broad and irreducible senses are distinct
-    (long Aethic def:af_irreducible).</p><p><strong>A cross-reference the modal wing needs.</strong> Agreeing composition
-    is never paraphrased as the exclusive actualization of one alternative: the framework''s <em>would</em> is the zero-weight
-    condition on the valid pockets, and an irreducible agreeing state meets it as fully as a stated value does (#590). Any
-    use of "would" names the semantics and the regime it concerns.</p><p><strong>Retired gloss.</strong> "Everything unknown
-    is in agreeing superposition by default" is withdrawn: blankness is indexed, the regime is content, and the uniform relabeling
-    of openness as ignorance is what the conditional no-go (#573) excludes for the noncontextual, measurement-independent
-    case.</p>'
+  date: Jan 16, 2022 (centric unfolding seed) · Aug 22, 2022 (proto-form) · Feb 8, 2023 (formalized) · Dec 10, 2026 (child
+    form)
+  desc: '<p><strong>Formal statement.</strong> <em>If an Aethus is valid, then any given attribute is in agreeing superposition
+    over its whole filling relative to it if and only if none of its valid proper children, taken from a decomposition of
+    it over an attribute independent of the given one, narrows that filling.</em> Read as a closure rule: an Aethus asserts,
+    as a parent to itself, the irreducibility pin of every attribute none of its valid children can tell apart, and every
+    term that splits the filling is then invalid against that pin. Children taken from the attribute''s own decomposition
+    are not counted, since they narrow it by fiat; they are also the only children whose existence depends on the pin, so
+    the postulate refers to itself through validity alone. A blank attribute some valid child narrows stays in its plain state,
+    a superposition of the general class, and the third postulate decides its agreeing terms. A blank is constructive, not
+    epistemic, and the openness is tense-free, an unlearned past exactly as open as an unformed future.</p><p><strong>The
+    pair.</strong> What an Aethus can never tell apart, it asserts as one (this postulate); what it can always come to tell
+    apart, it does not hold as one (the third, #02). Each decides from the verdicts of the Aethus''s children and neither
+    from the other''s, and the Powerset Invalidation Theorem is their joint reading over a partition of the alternatives (#138,
+    #351), the Record-Individuation Lemma (#574) a consequence. Restated in this form on December 10, 2026, at Ajax''s proposal
+    (nonpresence read through valid children, not records, which are no primitive), with the qualification on independent
+    decompositions supplied by the drafting collaboration; the earlier statement, that an attribute is in Aethic superposition
+    exactly when it is nonpresent, asked for a superposition the plain state already is and left nonpresence to be read (long
+    Aethic sec:stating_the_second_postulate_of_the_aethus, sec:conceptual_blankness_decoded).</p><p><strong>Three separate
+    questions.</strong> (1) Is the attribute stated? — stated versus unstated content. (2) Is its entire answer space open?
+    — blank versus partially constrained or mixed: for a composite attribute with one constituent stated and another blank,
+    the product answer space is not wholly open, so "unstated" and "blank" are not interchangeable. (3) How do its alternatives
+    compose? — agreeing versus disagreeing, which is regime content the state carries (#06), not a property of blankness as
+    such.</p><p><strong>Filling, carving, marker.</strong> A <em>filling</em> puts an attribute''s open values on the table
+    as content; a single-peg <em>carving</em> licenses the determinate alternatives as proper children (proper child (declared
+    refinement)s); an <em>irreducibility marker</em> states that the attribute takes no single value and excludes those determinate
+    refinements. A bare filling does not already have every property of irreducible agreeing superposition; the broad and
+    irreducible senses are distinct (long Aethic def:af_irreducible).</p><p><strong>A cross-reference the modal wing needs.</strong>
+    Agreeing composition is never paraphrased as the exclusive actualization of one alternative: the framework''s <em>would</em>
+    is the zero-weight condition on the valid pockets, and an irreducible agreeing state meets it as fully as a stated value
+    does (#590). Any use of "would" names the semantics and the regime it concerns.</p><p><strong>Retired gloss.</strong>
+    "Everything unknown is in agreeing superposition by default" is withdrawn: blankness is indexed, the regime is content,
+    and the uniform relabeling of openness as ignorance is what the conditional no-go (#573) excludes for the noncontextual,
+    measurement-independent case. The child form restores agreeing superposition as the default only for what no valid child
+    can narrow, not for what is merely unknown.</p>'
   evidence: postulate
-  checked: '2026-10-04'
+  checked: '2026-12-10 (R1249: child form of the second postulate)'
   claims:
   - claim: blanks_as_superposition
     public_wording: An attribute no record of the state fixes is open relative to that state, not unknown, and is read as
@@ -1299,6 +1336,27 @@ entries:
       ontology for what the superpositions were really doing. Provides the substrate the Third Postulate then operates on:
       the Second Postulate generates the field of agreeing superpositions; the Third Postulate is the validity rule that prunes
       the field down to what is physically realizable.</p>'
+  - version: October 4, 2026 to December 9, 2026
+    note: the reconciled statement, before the child form of December 10, 2026
+    desc: '<p><strong>Formal statement.</strong> <em>If an Aethus is valid, then any given attribute will be in Aethic superposition
+      relative to it if and only if it is nonpresent to it.</em> A blank is constructive, not epistemic: an attribute the
+      Aethus holds no record of is superposition content over its answer space relative to that Aethus, and the openness is
+      tense-free, an unlearned past exactly as open as an unformed future.</p><p><strong>Three separate questions.</strong>
+      (1) Is the attribute stated? — stated versus unstated content. (2) Is its entire answer space open? — blank versus partially
+      constrained or mixed: for a composite attribute with one constituent stated and another blank, the product answer space
+      is not wholly open, so "unstated" and "blank" are not interchangeable. (3) How do its alternatives compose? — agreeing
+      versus disagreeing, which is regime content the state carries (#06), not a property of blankness as such.</p><p><strong>Filling,
+      carving, marker.</strong> A <em>filling</em> puts an attribute''s open values on the table as content; a single-peg
+      <em>carving</em> licenses the determinate alternatives as proper children (proper child (declared refinement)s); an
+      <em>irreducibility marker</em> states that the attribute takes no single value and excludes those determinate refinements.
+      A bare filling does not already have every property of irreducible agreeing superposition; the broad and irreducible
+      senses are distinct (long Aethic def:af_irreducible).</p><p><strong>A cross-reference the modal wing needs.</strong>
+      Agreeing composition is never paraphrased as the exclusive actualization of one alternative: the framework''s <em>would</em>
+      is the zero-weight condition on the valid pockets, and an irreducible agreeing state meets it as fully as a stated value
+      does (#590). Any use of "would" names the semantics and the regime it concerns.</p><p><strong>Retired gloss.</strong>
+      "Everything unknown is in agreeing superposition by default" is withdrawn: blankness is indexed, the regime is content,
+      and the uniform relabeling of openness as ignorance is what the conditional no-go (#573) excludes for the noncontextual,
+      measurement-independent case.</p>'
   relations:
   - type: assumes
     target: '20'
@@ -1543,7 +1601,8 @@ entries:
   tier: a
   kind: principle
   parent: 01 03
-  date: Late 2022 – early 2023 (inner knowing) · late 2024 (named) · late 2025 (canonical table)
+  date: 'Late 2022 – early 2023 (inner knowing) · late 2024 (named) · late 2025 (canonical table) · Dec 9, 2026 (placed: the
+    step from the axis of coverage to the axis of class)'
   desc: '<p>Formally: <em>jointness is primitive and exclusion is an achievement.</em> A classical <em>or</em> is a jointness
     whose alternatives carry declared mutual exclusions; a superposition is a jointness whose alternatives do not; and the
     difference between them is written in the alternatives, not in the logic that composes them. This is the one posit the
@@ -2739,23 +2798,33 @@ entries:
   tier: b
   kind: theorem
   parent: 03 241
-  date: 2022–2023 (developed) · §3.4.1 of main paper
-  desc: '<p>Any attribute retrievable from an Aethus can be decomposed into a state-decomposable component (states known)
-    and a blank-decomposable component (states unknown, therefore superposed). It is what gives the Third Postulate something
-    to act on: without the dichotomy, there is no formal way to distinguish blank-decomposable attributes (which become agreeing
-    superpositions) from semiblank attributes (which become disagreeing superpositions). The double-slit derivation depends
-    on it directly.</p>'
+  date: Aug 22, 2022 (the attribute hybrid, journal) · Oct 23, 2022 (Rule 4 of the five rules) · Jun 16, 2024 (named) · Oct
+    30, 2026 (decomposition form) · Dec 9, 2026 (product form, entry 744)
+  desc: '<p>Any attribute retrievable from an Aethus decomposes into a state-decomposable component, its settled content,
+    and a blank-decomposable component, its open content; in product form, a determinate plain state times a fullblank one
+    (entry 744). It is what gives the Third Postulate something to act on: the open factor is where superposition lives. The
+    decomposition fixes coverage alone. Whether the open content is agreeing, classical or hybrid is a separate axis (entry
+    743), stated or settled by validity, and not fixed by whether the attribute is fully or partly open. The double-slit derivation
+    depends on it directly.</p>'
   evidence: theorem
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: 2026-12-09 (revision drafted for the author; not merged)
   claims: []
   assumptions: ''
-  source: ''
+  source: long Aethic sec:dichotomy_pins, prop:dichotomy_decomposition, prop:dichotomy_product
   role: supporting
   domain: aethic, unclassified
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: April to December 2026
+    note: the wording before the grammar of December 9, 2026; it tied class to coverage, blank-decomposable to agreeing and
+      semiblank to disagreeing, which the grammar separates
+    desc: '<p>Any attribute retrievable from an Aethus can be decomposed into a state-decomposable component (states known)
+      and a blank-decomposable component (states unknown, therefore superposed). It is what gives the Third Postulate something
+      to act on: without the dichotomy, there is no formal way to distinguish blank-decomposable attributes (which become
+      agreeing superpositions) from semiblank attributes (which become disagreeing superpositions). The double-slit derivation
+      depends on it directly.</p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '03'
@@ -10554,9 +10623,14 @@ entries:
     matches some E_j), Second Postulate invalidation (T is a non-empty proper subset of a single class), or Third Postulate
     invalidation (T crosses classes in a way that creates reachable contradictions). The theorem generalizes the double-slit
     derivation to arbitrary configurations and was formalized with AI assistance (Claude Opus 4.6) in early 2026 from Ajax’s
-    detector-signature intuition.</p>'
+    detector-signature intuition.</p><p>Stated in the framework''s own terms (December 10, 2026), the classes are what no
+    valid proper child of the classifying Aethus, taken from a decomposition over an attribute independent of the slit attribute,
+    separates, the detector signature being how that is computed. The second postulate in child form asserts the agreeing
+    superposition over each class and so forbids splitting one; the third forbids fusing two; the valid terms neither split
+    nor fuse the classes (#03, #02). In the double slit each configuration uses one postulate: with the detector off the second
+    removes the single slits, with it on the third removes both slits at once.</p>'
   evidence: theorem
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2026-12-10 (R1249: child form of the second postulate)'
   claims: []
   assumptions: ''
   source: ''
@@ -10565,7 +10639,15 @@ entries:
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: early 2026 to December 9, 2026
+    note: before the intrinsic statement of the partition
+    desc: '<p>For an n-slit experiment with a given detector configuration partitioning slits into equivalence classes E₁,
+      …, E_k, every element T of the powerset of slits falls into exactly one of three categories: valid (T is empty or exactly
+      matches some E_j), Second Postulate invalidation (T is a non-empty proper subset of a single class), or Third Postulate
+      invalidation (T crosses classes in a way that creates reachable contradictions). The theorem generalizes the double-slit
+      derivation to arbitrary configurations and was formalized with AI assistance (Claude Opus 4.6) in early 2026 from Ajax’s
+      detector-signature intuition.</p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '351'
@@ -31706,3 +31788,185 @@ entries:
       as a sum of exponential channels.'
     direction: From malfunction explaining the behavior to the behavior evidencing the machinery.
     source: long Aethic reframe_perception
+- id: '743'
+  name: 'The Grammar of Superposition: Coverage and Class'
+  wings:
+  - aethic
+  types:
+  - mathematical
+  tier: a
+  kind: definition
+  parent: 25 26 16 06
+  date: Aug 22, 2022 to Nov 14, 2024 (values held and named) · Oct 30 to Dec 9, 2026 (assembled; the axis of class named Dec
+    8, the axis of coverage Dec 9)
+  desc: '<p>What a state leaves open about an attribute varies along two independent axes. <em>Coverage</em> is which pins
+    are open: determinate for one, blank for two or more, fullblank when none of the attribute’s pins is excluded and semiblank
+    otherwise. <em>Class</em> is how the open pins stand to one another, read from how the terms of a superposition overlap:
+    agreeing when they stand in one term, disagreeing when no pin stands in two terms, classical when each pin is its own
+    term (the complete disagreeing superposition), hybrid when some pin stands in two terms, plain when every nonempty set
+    of the open pins stands at weight one, and general when no class is stated. Weight, Archimedean or not, and the suffix,
+    state or superposition, are further axes. The two axes move separately: learning narrows coverage, and a record re-fences
+    class at fixed coverage.</p>'
+  evidence: definition
+  checked: 2026-12-09 (drafted for the author’s tiering; not merged)
+  claims: []
+  assumptions: ''
+  source: long Aethic def:af_irreducible, def:grades_of_blankness, tab:two_dials; union_principle sec:grammar; in_brief tab:brief_dials;
+    aethic_tree tab:tree_dials
+  role: supporting
+  domain: composition
+  scope: ''
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  relations:
+  - type: depends on
+    target: '25'
+  - type: depends on
+    target: '26'
+  - type: depends on
+    target: '16'
+  - type: depends on
+    target: '06'
+  num: 743
+- id: '744'
+  name: The Dichotomy in Product Form
+  wings:
+  - aethic
+  types:
+  - mathematical
+  tier: b
+  kind: theorem
+  parent: 16 743
+  date: Aug 22, 2022 (the attribute hybrid, journal) · Oct 23, 2022 (Rule 4) · Jun 16, 2024 (named) · Oct 30, 2026 (decomposition
+    form) · Dec 9, 2026 (product form)
+  desc: '<p>Every plain state with a nonempty filling is validity equivalent to the product of a determinate plain state,
+    its settled factor, and a fullblank plain state, its open factor. It is determinate exactly when the open factor is trivial,
+    fullblank exactly when the settled factor alone is trivial, and semiblank exactly when neither is: the attribute hybrid
+    of August 22, 2022. Every exclusion a plain state states sits in its settled factor.</p>'
+  evidence: theorem
+  checked: 2026-12-09 (drafted for the author’s tiering; not merged)
+  claims: []
+  assumptions: ''
+  source: long Aethic prop:dichotomy_product
+  role: supporting
+  domain: aethic
+  scope: ''
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  relations:
+  - type: depends on
+    target: '16'
+  - type: depends on
+    target: '743'
+  num: 744
+- id: '745'
+  name: 'Two Motions: Narrowing and Re-fencing'
+  wings:
+  - aethic
+  types:
+  - mathematical
+  - methodological
+  tier: b
+  kind: principle
+  parent: 743 07
+  date: Dec 9, 2026 (named, with the axes)
+  desc: <p>A state changes along the axis of coverage when it learns, narrowing the open pins toward one; it changes along
+    the axis of class at fixed coverage when a record re-fences its open pins, as decoherence takes an agreeing superposition
+    to a classical one. Ordinary talk of collapse runs the two motions together; the grammar keeps them apart, and selection
+    is a narrowing while decoherence is a re-fencing.</p>
+  evidence: definition
+  checked: 2026-12-09 (drafted for the author’s tiering; not merged)
+  claims: []
+  assumptions: ''
+  source: long Aethic tab:two_dials, sec:retrospective_record_first; in_brief, Two dials
+  role: supporting
+  domain: quantum
+  scope: ''
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  relations:
+  - type: depends on
+    target: '743'
+  - type: depends on
+    target: '07'
+  num: 745
+- id: '746'
+  name: Bodies of Evidence in the Grammar
+  wings:
+  - aethic
+  types:
+  - mathematical
+  tier: b
+  kind: theorem
+  parent: 743 691
+  date: Dec 9, 2026
+  desc: <p>With every nonempty set of values valid, a mass function is, in the quotient of the evidence splitting theorem,
+    the sum of irreducible states weighted by its commonality function. Its coverage is the union of its focal sets; it is
+    classical exactly when Bayesian and hybrid otherwise, and the plain fullblank state exactly when vacuous; since commonality
+    never increases from a set to a larger one, no mass function is agreeing over two or more values or disagreeing without
+    being classical. Total ignorance over a set of values is identified with the uniform distribution exactly when no agreeing
+    superposition of two or more of them is valid.</p>
+  evidence: theorem
+  checked: 2026-12-09 (drafted for the author’s tiering; not merged)
+  claims: []
+  assumptions: ''
+  source: aethic_tree prop:evidence-grammar; evidence, the paragraph after Shafer’s objection
+  role: supporting
+  domain: algebraic
+  scope: ''
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  relations:
+  - type: depends on
+    target: '743'
+  - type: depends on
+    target: '691'
+  num: 746
+- id: '747'
+  name: Conceptual Blankness, Read Blank-First and Pin-First
+  wings:
+  - aethic
+  - meta
+  types:
+  - logical
+  - terminological
+  tier: b
+  kind: interpretation
+  parent: 03 351
+  date: Nov 14, 2024 (the case layer, PhilArchive v1) · Dec 9, 2026 (decoded) · Dec 10, 2026 (the second postulate in child
+    form)
+  desc: <p>The 2024 term <em>conceptually blank</em> (blank in some decomposition all the way down) fused two readings. As
+    a statement that an attribute is unstated in an Aethus it names the fullblank plain state, every nonempty set of pins
+    a term at weight one, nothing stated of how they stand to one another. As a statement of nonpresence, that no valid child
+    of the Aethus taken from a decomposition over an independent attribute can narrow it, it names the fullblank agreeing
+    state, which the second postulate in child form asserts (#03). Blankness gives the first; nonpresence gives the second.</p><p>The
+    double-slit derivation of 2024 read the second postulate as taking a conceptually blank attribute to agreeing superposition.
+    With the detector off that is right. With the detector on the unread slit is blank and not nonpresent, since the children
+    stating the detector's reading narrow it; trying the agreeing superposition and watching the third postulate invalidate
+    it is sound, that superposition being both slits at once stated outright. The patch was the next step, an agreeing superposition
+    moved up onto the cases with an attribute naming which case holds; those children tell the cases apart too, so the cases
+    stand in a plain state validity equivalent to their classical superposition. Decoded on December 9, 2026, when Ajax pointed
+    the drafting collaboration to his footnote of the case layer and diagnosed it as blank-first; the pin formalism that decodes
+    it and the plain/agreeing split (November 30, 2026) are his, the sorting at the step the collaboration's, and the child
+    form of the second postulate, December 10, his proposal with the collaboration's qualification (long Aethic sec:conceptual_blankness_decoded).</p>
+  evidence: concept
+  checked: '2026-12-10 (R1249: child form of the second postulate); tier proposed, his to change'
+  claims: []
+  assumptions: the second postulate in child form; the third postulate; the Powerset Invalidation Theorem
+  source: long Aethic sec:conceptual_blankness_decoded, sec:stating_the_second_postulate_of_the_aethus, sec:solution_to_the_double_slit_paradox
+  role: supporting
+  domain: aethic, foundational
+  scope: ''
+  verification: formal statement reconciled
+  history_status: current
+  history: []
+  relations:
+  - type: depends on
+    target: '03'
+  - type: applies
+    target: '138'
+  num: 747
