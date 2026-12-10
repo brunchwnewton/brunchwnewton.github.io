@@ -1317,40 +1317,42 @@ entries:
     concludes. Independence is fixed by the relation structure before any content or verdict, and the verdicts at an Aethus
     depend only on those of its children, so in a model with finitely many attributes the postulate is applied level by level.</p><p><strong>Read
     as implication.</strong> A valid Aethus implies the irreducibility pin of every nonpresent attribute, and every term that
-    splits the attribute is then invalid, its counterpart under the pin being a contradiction. The postulate says which Aethae
-    imply themselves agreeing in a given attribute, on the same validity quotient on which a contradiction implies everything.
-    A blank attribute that some counted child narrows stays in its plain state, a superposition of the general class, and
-    the third postulate decides its agreeing terms. A blank is constructive, not epistemic, and the openness is tense-free:
-    an unlearned past is exactly as open as an unformed future.</p><p><strong>The pair.</strong> What an Aethus can never
-    tell apart, it asserts as one (this postulate); what it can always come to tell apart, it does not hold as one (the third,
-    #02). Each decides from the verdicts of the Aethus''s children and neither from the other''s. The Powerset Invalidation
-    Theorem is their joint reading over a partition of the alternatives (#138, #351), and the Record-Individuation Lemma (#574)
-    is a consequence. Restated on December 10, 2026: in the morning as a biconditional over any filling, at Ajax''s proposal
-    (nonpresence read through valid children, not records, which are no primitive), with the qualification on independent
-    attributes supplied by the drafting collaboration; then, at his direction, as the converse alone, in the fullblank form
-    and the grammar''s terms; and shortly after noon, at his direction, with its conclusion weakened from equality to validity
-    equivalence, on the grounds of hypotheses non fingo, any deeper root of the postulate being expected in the freedom of
-    that relation; and last, at his direction, as one implication, the Aethus counting as its own proper child. The statement
-    before December 10, that an attribute is in Aethic superposition exactly when it is nonpresent, asked for a superposition
-    the plain state already is and left nonpresence to be read (long Aethic sec:stating_the_second_postulate_of_the_aethus,
-    sec:conceptual_blankness_decoded).</p><p><strong>Three separate questions.</strong> (1) Is the attribute stated? — stated
-    versus unstated content. (2) Is its entire answer space open? — blank versus partially constrained or mixed: for a composite
-    attribute with one constituent stated and another blank, the product answer space is not wholly open, so "unstated" and
-    "blank" are not interchangeable. (3) How do its alternatives compose? — agreeing versus disagreeing, which is regime content
-    the state carries (#06), not a property of blankness as such.</p><p><strong>Filling, carving, marker.</strong> A <em>filling</em>
-    puts an attribute''s open values on the table as content; a single-pin <em>carving</em> licenses the determinate alternatives
-    as proper children; an <em>irreducibility pin</em> states that the attribute takes no single value and excludes those
-    determinate children. A bare filling does not already have every property of irreducible agreeing superposition; the broad
-    and irreducible senses are distinct (long Aethic def:af_irreducible).</p><p><strong>A cross-reference the modal wing needs.</strong>
-    Agreeing composition is never paraphrased as the exclusive actualization of one alternative: the framework''s <em>would</em>
-    is the zero-weight condition on the valid pockets, and an irreducible agreeing state meets it as fully as a stated value
-    does (#590). Any use of "would" names the semantics and the regime it concerns.</p><p><strong>Retired gloss.</strong>
-    "Everything unknown is in agreeing superposition by default" is withdrawn: blankness is indexed, the regime is content,
-    and the uniform relabeling of openness as ignorance is what the conditional no-go (#573) excludes for the noncontextual,
-    measurement-independent case. The present form restores agreeing superposition as the default only for what stays fullblank
-    in every counted child, not for what is merely unknown.</p>'
+    splits the attribute is then invalid, its counterpart under the pin being a contradiction. In symbols, for a child B =
+    A·I that narrows X: B ≡<sub>V</sub> B·e<sub>X:X</sub>·I ≡<sub>V</sub> 0, validity equivalence being a congruence for products
+    because the invalid Aethae form an ideal. What reads conceptually as the postulate''s contrapositive is this product landing
+    on zero. The postulate says which Aethae imply themselves agreeing in a given attribute, on the same validity quotient
+    on which a contradiction implies everything. A blank attribute that some counted child narrows stays in its plain state,
+    a superposition of the general class, and the third postulate decides its agreeing terms. A blank is constructive, not
+    epistemic, and the openness is tense-free: an unlearned past is exactly as open as an unformed future.</p><p><strong>The
+    pair.</strong> What an Aethus can never tell apart, it asserts as one (this postulate); what it can always come to tell
+    apart, it does not hold as one (the third, #02). Each decides from the verdicts of the Aethus''s children and neither
+    from the other''s. The Powerset Invalidation Theorem is their joint reading over a partition of the alternatives (#138,
+    #351), and the Record-Individuation Lemma (#574) is a consequence. Restated on December 10, 2026: in the morning as a
+    biconditional over any filling, at Ajax''s proposal (nonpresence read through valid children, not records, which are no
+    primitive), with the qualification on independent attributes supplied by the drafting collaboration; then, at his direction,
+    as the converse alone, in the fullblank form and the grammar''s terms; and shortly after noon, at his direction, with
+    its conclusion weakened from equality to validity equivalence, on the grounds of hypotheses non fingo, any deeper root
+    of the postulate being expected in the freedom of that relation; and last, at his direction, as one implication, the Aethus
+    counting as its own proper child. The statement before December 10, that an attribute is in Aethic superposition exactly
+    when it is nonpresent, asked for a superposition the plain state already is and left nonpresence to be read (long Aethic
+    sec:stating_the_second_postulate_of_the_aethus, sec:conceptual_blankness_decoded).</p><p><strong>Three separate questions.</strong>
+    (1) Is the attribute stated? — stated versus unstated content. (2) Is its entire answer space open? — blank versus partially
+    constrained or mixed: for a composite attribute with one constituent stated and another blank, the product answer space
+    is not wholly open, so "unstated" and "blank" are not interchangeable. (3) How do its alternatives compose? — agreeing
+    versus disagreeing, which is regime content the state carries (#06), not a property of blankness as such.</p><p><strong>Filling,
+    carving, marker.</strong> A <em>filling</em> puts an attribute''s open values on the table as content; a single-pin <em>carving</em>
+    licenses the determinate alternatives as proper children; an <em>irreducibility pin</em> states that the attribute takes
+    no single value and excludes those determinate children. A bare filling does not already have every property of irreducible
+    agreeing superposition; the broad and irreducible senses are distinct (long Aethic def:af_irreducible).</p><p><strong>A
+    cross-reference the modal wing needs.</strong> Agreeing composition is never paraphrased as the exclusive actualization
+    of one alternative: the framework''s <em>would</em> is the zero-weight condition on the valid pockets, and an irreducible
+    agreeing state meets it as fully as a stated value does (#590). Any use of "would" names the semantics and the regime
+    it concerns.</p><p><strong>Retired gloss.</strong> "Everything unknown is in agreeing superposition by default" is withdrawn:
+    blankness is indexed, the regime is content, and the uniform relabeling of openness as ignorance is what the conditional
+    no-go (#573) excludes for the noncontextual, measurement-independent case. The present form restores agreeing superposition
+    as the default only for what stays fullblank in every counted child, not for what is merely unknown.</p>'
   evidence: postulate
-  checked: '2026-12-10 (R1262: the second postulate as one implication, the Aethus counting as its own proper child)'
+  checked: '2026-12-10 (R1263: over-specification as a computation on the validity quotient)'
   claims:
   - claim: blanks_as_superposition
     public_wording: An attribute no record of the state fixes is open relative to that state, not unknown, and is read as
@@ -1542,6 +1544,62 @@ entries:
       the postulate being expected in the freedom of that relation. The statement before December 10, that an attribute is
       in Aethic superposition exactly when it is nonpresent, asked for a superposition the plain state already is and left
       nonpresence to be read (long Aethic sec:stating_the_second_postulate_of_the_aethus, sec:conceptual_blankness_decoded).</p><p><strong>Three
+      separate questions.</strong> (1) Is the attribute stated? — stated versus unstated content. (2) Is its entire answer
+      space open? — blank versus partially constrained or mixed: for a composite attribute with one constituent stated and
+      another blank, the product answer space is not wholly open, so "unstated" and "blank" are not interchangeable. (3) How
+      do its alternatives compose? — agreeing versus disagreeing, which is regime content the state carries (#06), not a property
+      of blankness as such.</p><p><strong>Filling, carving, marker.</strong> A <em>filling</em> puts an attribute''s open
+      values on the table as content; a single-pin <em>carving</em> licenses the determinate alternatives as proper children;
+      an <em>irreducibility pin</em> states that the attribute takes no single value and excludes those determinate children.
+      A bare filling does not already have every property of irreducible agreeing superposition; the broad and irreducible
+      senses are distinct (long Aethic def:af_irreducible).</p><p><strong>A cross-reference the modal wing needs.</strong>
+      Agreeing composition is never paraphrased as the exclusive actualization of one alternative: the framework''s <em>would</em>
+      is the zero-weight condition on the valid pockets, and an irreducible agreeing state meets it as fully as a stated value
+      does (#590). Any use of "would" names the semantics and the regime it concerns.</p><p><strong>Retired gloss.</strong>
+      "Everything unknown is in agreeing superposition by default" is withdrawn: blankness is indexed, the regime is content,
+      and the uniform relabeling of openness as ignorance is what the conditional no-go (#573) excludes for the noncontextual,
+      measurement-independent case. The present form restores agreeing superposition as the default only for what stays fullblank
+      in every counted child, not for what is merely unknown.</p>'
+  - version: December 10, 2026, early afternoon
+    note: before the second postulate's contrapositive was stated as a computation on the validity quotient (R1263)
+    desc: '<p><strong>Formal statement.</strong> <em>Every Aethus implies the fullblank agreeing state of each attribute that
+      is fullblank in all of its valid proper children that state a pin of an attribute independent of it, itself included.</em>
+      In symbols: (∀B ≤<sub>⊥X</sub> A: V[B] ⇒ F<sub>B</sub>(X) = X) ⟹ A ≡<sub>V</sub> A·e<sub>X:X</sub>. Counting A among
+      its own children absorbs the hypotheses that A is valid and X fullblank in it; an invalid A meets the conclusion trivially,
+      as a contradiction implies everything. The conclusion is Aethic implication, A ≡<sub>V</sub> A·e<sub>X:X</sub>, and
+      not parenthood, A = A·e<sub>X:X</sub>: the Aethus is not said to hold the irreducibility pin as content, only to be
+      validity equivalent to the Aethus that does, so the pin is never carried into a product. The other direction needs no
+      postulate: an Aethus that implies an attribute''s fullblank agreeing state has no valid proper child in which the attribute
+      is not fullblank, since that child''s counterpart under the pin is a contradiction. The postulate is the converse of
+      that tautological identity, the step from never told apart to one. It covers every filling: if only some pins of an
+      attribute remain open, those pins form an attribute of their own, fullblank relative to the Aethus, and its fullblank
+      agreeing state is the original attribute''s agreeing superposition over them.</p><p><strong>Which children count.</strong>
+      A counted child is the Aethus itself or a child that states one pin of an attribute independent of the given one: no
+      pin of that attribute forms a declared invalid set with a pin of the given attribute in the relation structure. The
+      attribute may be a composite of several attributes, whose pins are their joint pins, so a child that states pins of
+      several independent attributes at once is counted too. Children that state a pin of the given attribute itself, or of
+      an attribute whose pins form declared invalid sets with its pins, narrow it by construction and are valid until the
+      postulate concludes; counted, they would keep the postulate from ever firing. In the finished state they are invalid,
+      and what makes them invalid is the implication the postulate concludes. Independence is fixed by the relation structure
+      before any content or verdict, and the verdicts at an Aethus depend only on those of its children, so in a model with
+      finitely many attributes the postulate is applied level by level.</p><p><strong>Read as implication.</strong> A valid
+      Aethus implies the irreducibility pin of every nonpresent attribute, and every term that splits the attribute is then
+      invalid, its counterpart under the pin being a contradiction. The postulate says which Aethae imply themselves agreeing
+      in a given attribute, on the same validity quotient on which a contradiction implies everything. A blank attribute that
+      some counted child narrows stays in its plain state, a superposition of the general class, and the third postulate decides
+      its agreeing terms. A blank is constructive, not epistemic, and the openness is tense-free: an unlearned past is exactly
+      as open as an unformed future.</p><p><strong>The pair.</strong> What an Aethus can never tell apart, it asserts as one
+      (this postulate); what it can always come to tell apart, it does not hold as one (the third, #02). Each decides from
+      the verdicts of the Aethus''s children and neither from the other''s. The Powerset Invalidation Theorem is their joint
+      reading over a partition of the alternatives (#138, #351), and the Record-Individuation Lemma (#574) is a consequence.
+      Restated on December 10, 2026: in the morning as a biconditional over any filling, at Ajax''s proposal (nonpresence
+      read through valid children, not records, which are no primitive), with the qualification on independent attributes
+      supplied by the drafting collaboration; then, at his direction, as the converse alone, in the fullblank form and the
+      grammar''s terms; and shortly after noon, at his direction, with its conclusion weakened from equality to validity equivalence,
+      on the grounds of hypotheses non fingo, any deeper root of the postulate being expected in the freedom of that relation;
+      and last, at his direction, as one implication, the Aethus counting as its own proper child. The statement before December
+      10, that an attribute is in Aethic superposition exactly when it is nonpresent, asked for a superposition the plain
+      state already is and left nonpresence to be read (long Aethic sec:stating_the_second_postulate_of_the_aethus, sec:conceptual_blankness_decoded).</p><p><strong>Three
       separate questions.</strong> (1) Is the attribute stated? — stated versus unstated content. (2) Is its entire answer
       space open? — blank versus partially constrained or mixed: for a composite attribute with one constituent stated and
       another blank, the product answer space is not wholly open, so "unstated" and "blank" are not interchangeable. (3) How
@@ -5739,8 +5797,8 @@ entries:
     key procedural observation that distinguishes coupling from classical correlation: Aethic invalidities typically do not
     localize to individual stated-attributes. It is not that <em>X</em> = <em>x</em><sub>1</sub> is invalid nor that <em>Y</em>
     = <em>y</em><sub>2</sub> is invalid &mdash; it is that the intersection (<em>X</em> = <em>x</em><sub>1</sub>) &cap; (<em>Y</em>
-    = <em>y</em><sub>2</sub>) itself is what contains the downstream contradiction (or, alternatively, the over-specification
-    handled by the Second Postulate&rsquo;s contrapositive). The survivors are the joint combinations for which no such joint
+    = <em>y</em><sub>2</sub>) itself is what contains the downstream contradiction (or, alternatively, an over-specification
+    under the Second Postulate, validity equivalent to zero). The survivors are the joint combinations for which no such joint
     invalidity arises. This cross-attribute character of the invalidity is what makes the coupling <em>correlational</em>
     rather than merely restrictive of individual values (see #475 for the full structural observation).</p><p>The unification
     across domains is the payload. This same procedural operation, varying only in the identities of the coupled attributes
@@ -5779,7 +5837,7 @@ entries:
     class="current-form"><em>Current form (2026): &quot;proper child&quot; is read as declared refinement, the splittings
     each Aethus admits, which is distinct from the lattice order; invalidity is a tag, never a deletion.</em></p>'
   evidence: concept
-  checked: 2026-10-04 (current-form note appended; prose unrevised)
+  checked: '2026-12-10 (R1263: over-specification as a computation on the validity quotient)'
   claims: []
   assumptions: ''
   source: ''
@@ -5843,6 +5901,62 @@ entries:
       that would otherwise produce downstream contradictions. The causal picture is exotic &mdash; A-causes-B, B-causes-A,
       and common cause are all inadequate &mdash; but structurally intelligible, with no primitive appeal beyond the third
       postulate operating over the joint space of stated-attributes.</p>'
+  - version: December 10, 2026, early afternoon
+    note: before the second postulate's contrapositive was stated as a computation on the validity quotient (R1263)
+    desc: '<p>The attribute-level correlation that emerges as a structural residue when the reduced form (#329) prunes joint
+      configurations whose intersections contain downstream contradictions. Given an Aethus with two or more attributes whose
+      states could otherwise freely combine &mdash; a slit-traversal and a detector outcome, two distant measurements, a past
+      prediction and a present action &mdash; the reduced form operation eliminates precisely those joint configurations that
+      would produce Aethic contradictions in some eventual child or grandchild Aethus. The survivors of this pruning are the
+      combinations for which no such cross-attribute invalidity arises, and those combinations collectively exhibit the coupling:
+      the permitted values of each attribute now depend on the value of the others, purely because the alternative joint configurations
+      were eliminated. No causal interaction, no hidden common cause, no Aethus-external principle is invoked to produce this
+      correlation &mdash; the coupling is simply what remains once the second and third postulates&rsquo; validity-preserving
+      pruning has run its course. Ajax identifies this in the paper as Concept 4: &ldquo;certain stated-attributes are only
+      allowed to be accompanied by certain others as an Aethic intersection, so long as the total Aethus is to remain valid.&rdquo;</p><p>The
+      key procedural observation that distinguishes coupling from classical correlation: Aethic invalidities typically do
+      not localize to individual stated-attributes. It is not that <em>X</em> = <em>x</em><sub>1</sub> is invalid nor that
+      <em>Y</em> = <em>y</em><sub>2</sub> is invalid &mdash; it is that the intersection (<em>X</em> = <em>x</em><sub>1</sub>)
+      &cap; (<em>Y</em> = <em>y</em><sub>2</sub>) itself is what contains the downstream contradiction (or, alternatively,
+      the over-specification handled by the Second Postulate&rsquo;s contrapositive). The survivors are the joint combinations
+      for which no such joint invalidity arises. This cross-attribute character of the invalidity is what makes the coupling
+      <em>correlational</em> rather than merely restrictive of individual values (see #475 for the full structural observation).</p><p>The
+      unification across domains is the payload. This same procedural operation, varying only in the identities of the coupled
+      attributes and the weights governing the coupling, appears across multiple apparently-unrelated regions of the framework:
+      (1) <em>quantum entanglement</em>, the Feynman-weighted case where Bell-type correlations between spacelike-separated
+      measurements arise from the Quantum Nexus integral&rsquo;s imposition of the Feynman kernel on the dual paths (Principle
+      41; see #474); (2) <em>multi-slit experimental outcomes</em>, where the Powerset Invalidation Theorem (#351) is the
+      pedagogically clearest combinatorial expression of coupling, with the coupling operating between which-slit and detector-firing
+      attributes; (3) <em>delayed-choice experiments</em> (#119), where the coupling&rsquo;s indifference to the proper-time
+      ordering of the coupled attributes is what dissolves apparent retrocausality; (4) <em>Wigner&rsquo;s friend and Frauchiger&ndash;Renner</em>
+      (#127), where cross-observer consistency survives as a structural residue after pockets of mutual report-contradiction
+      are pruned; (5) <em>the Newcomb coin-flip resolution</em> (#465), where the coupling forces agreement between a past
+      prediction and a present quantum-random outcome under the stipulated predictive near-certainty. These are not five engineered
+      explanations of five phenomena but five surface presentations of a single procedural operation, differing only in which
+      attributes are coupled and what weights the coupling carries.</p><p>The methodological direction matters. The reduced
+      form itself was not defined with this unification in mind. It was defined procedurally, as the supremum by Aethic parentage
+      of the set of proper child Aethae for which all further proper child Aethae are valid &mdash; simply what the Third
+      Postulate structurally requires when expressed positively. The coupling is a side-effect of this procedural definition,
+      in the sense that once the reduced form eliminates joint combinations containing further-descendant contradictions,
+      the correlation between the surviving combinations is left behind as a structural residue. That this residue then turns
+      out to reproduce entanglement, delayed choice, the powerset classification, Wigner&rsquo;s friend consistency, and the
+      Newcomb coin-flip resolution &mdash; none of which were built in as targeted explananda &mdash; is a discovery-rather-than-design
+      relationship much harder to manufacture than to recognize. Ajax frames it in the paper as &ldquo;the framework&rsquo;s
+      unification engine in compressed form,&rdquo; with the compactness of the expression (so many phenomena falling out
+      of a single definition only one deductive move from the postulates) granting it a claim to ontological fundamentality
+      distinct from the derivative status quantum entanglement has historically occupied.</p><p>The convergence with Wood
+      and Spekkens&rsquo;s program on quantum causal models (#347, #369) is particularly notable. Their formal demonstrations
+      that Bell-inequality violations resist all classical causal explanation have pointed toward the need for an &ldquo;exotic
+      but realist&rdquo; form of causation beyond the A-causes-B / B-causes-A / common-cause triad. Allen et al. extend this
+      into a formal program of quantum causal models aimed at supplying exactly the kind of generalized causal framework the
+      quantum case demands, though their programs largely treat this as a target for mathematical formalization rather than
+      as an ontologically grounded proposal. Reduced form coupling supplies precisely that ontological grounding: the coupling
+      is sourced neither by signal exchange nor by shared antecedent, but by the validity-preserving pruning of joint configurations
+      that would otherwise produce downstream contradictions. The causal picture is exotic &mdash; A-causes-B, B-causes-A,
+      and common cause are all inadequate &mdash; but structurally intelligible, with no primitive appeal beyond the third
+      postulate operating over the joint space of stated-attributes.</p><p class="current-form"><em>Current form (2026): &quot;proper
+      child&quot; is read as declared refinement, the splittings each Aethus admits, which is distinct from the lattice order;
+      invalidity is a tag, never a deletion.</em></p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '329'
@@ -14150,17 +14264,17 @@ entries:
     to a single root Aethus A, effectively searches the entire Aethic tree beneath A—not merely the immediate children and
     grandchildren. The reason is that the ¬V[C] appearing in the grandchild layer can itself be established by the same two-generational
     condition applied one level deeper, which in turn references its own grandchildren, and so on. The recursion terminates
-    at base cases: direct Aethic contradictions (conflicting stated-attributes in intersection), violations of the Second
-    Postulate’s contrapositive (over-specification of observationally indistinguishable states), and any other non-recursive
-    mode of Aethic invalidity. These base cases serve as the leaves of the recursive search, and the two-generational rule
-    propagates their invalidity upward through the graph level by level until the full reduced form of the root is determined.
-    A single application of the reduced-form operation on A therefore implicitly traverses the entire descendant structure,
-    with the two-generational window functioning as the recursive step and the elementary modes of invalidity functioning
-    as its grounding cases.</p><p class="current-form"><em>Current form (2026): &quot;proper child&quot; is read as declared
-    refinement, the splittings each Aethus admits, which is distinct from the lattice order; invalidity is a tag, never a
-    deletion.</em></p>'
+    at base cases: direct Aethic contradictions (conflicting stated-attributes in intersection), over-specifications under
+    the Second Postulate (children that narrow an attribute whose fullblank agreeing state their parent implies, each validity
+    equivalent to zero; conceptually, violations of the postulate’s contrapositive), and any other non-recursive mode of Aethic
+    invalidity. These base cases serve as the leaves of the recursive search, and the two-generational rule propagates their
+    invalidity upward through the graph level by level until the full reduced form of the root is determined. A single application
+    of the reduced-form operation on A therefore implicitly traverses the entire descendant structure, with the two-generational
+    window functioning as the recursive step and the elementary modes of invalidity functioning as its grounding cases.</p><p
+    class="current-form"><em>Current form (2026): &quot;proper child&quot; is read as declared refinement, the splittings
+    each Aethus admits, which is distinct from the lattice order; invalidity is a tag, never a deletion.</em></p>'
   evidence: concept
-  checked: 2026-10-04 (current-form note appended; prose unrevised)
+  checked: '2026-12-10 (R1263: over-specification as a computation on the validity quotient)'
   claims: []
   assumptions: ''
   source: ''
@@ -14204,6 +14318,42 @@ entries:
       form of the root is determined. A single application of the reduced-form operation on A therefore implicitly traverses
       the entire descendant structure, with the two-generational window functioning as the recursive step and the elementary
       modes of invalidity functioning as its grounding cases.</p>'
+  - version: December 10, 2026, early afternoon
+    note: before the second postulate's contrapositive was stated as a computation on the validity quotient (R1263)
+    desc: '<p>A deep structural observation about why the Third Postulate takes the specific quantifier form ∀B ⊂ A, ∃C ⊂
+      B rather than a simpler one-generational rule. Ajax identifies that the two-generational condition serves <em>two structurally
+      distinct roles</em>, and both roles independently demand the same shape.</p><p><em>Role 1 (Direct Invalidation / Checkmate):</em>
+      When an Aethus asserts an agreeing superposition whose generating attribute is accessible to every proper child Aethus—as
+      with the which-slit attribute in the detector-on case—the two-generational condition finds no valid B in the supremum
+      and the Aethus is declared invalid. This is the checkmate rule derived empirically from Oliver’s soccer field. The <em>empirical
+      self-similar structure</em> of an Oliver’s Aethus—the fact that each proper child Aethus of an Oliver’s Aethus is <em>itself</em>
+      an Oliver’s Aethus, so the same invalidity constraint recurs at every descent level—is what forces the quantifier alternation
+      ∀B, ∃C rather than a simpler one-generational rule. (An earlier version of this section described the same thing as
+      “the escape-route structure of check versus checkmate”; the clarification is that what really does the work is the self-similarity
+      of the recursively-present Oliver’s-Aethus type at each level.)</p><p><em>Role 2 (Reduced Form as Escape-Route Catalog):</em>
+      The reduced form is, by construction, the collection of all proper child Aethae B that constitute valid escape routes—children
+      from which no further path leads to invalidity. The very desire for the reduced form to represent this totality is itself
+      a constraint requiring two generations: one must examine the children (the candidate escape routes) and then verify
+      that their own children are all clean (that the escape route is genuine rather than merely deferred). When computing
+      Ā, the condition does not interrogate <em>why</em> a grandchild is invalid—only <em>whether</em> it is. The reduced
+      form thereby functions as a single convergence point through which all sources of invalidity propagate upward.</p><p>The
+      convergence of Role 1 and Role 2 on the same two-generational structure is an internal consistency check: Role 1 derives
+      ∀B ∃C from the empirical constraint of macroscopic decoherence, Role 2 arrives at the same structure from the qualitative
+      requirement that the reduced form exhaustively catalog escape routes, and both demand exactly the same quantifier nesting.
+      This is what makes the two-generational shape feel like a discovered feature rather than a fitted parameter.</p><p>There
+      is also an important recursive graph-theoretic character worth drawing out explicitly. The two-generational condition,
+      when applied to a single root Aethus A, effectively searches the entire Aethic tree beneath A—not merely the immediate
+      children and grandchildren. The reason is that the ¬V[C] appearing in the grandchild layer can itself be established
+      by the same two-generational condition applied one level deeper, which in turn references its own grandchildren, and
+      so on. The recursion terminates at base cases: direct Aethic contradictions (conflicting stated-attributes in intersection),
+      violations of the Second Postulate’s contrapositive (over-specification of observationally indistinguishable states),
+      and any other non-recursive mode of Aethic invalidity. These base cases serve as the leaves of the recursive search,
+      and the two-generational rule propagates their invalidity upward through the graph level by level until the full reduced
+      form of the root is determined. A single application of the reduced-form operation on A therefore implicitly traverses
+      the entire descendant structure, with the two-generational window functioning as the recursive step and the elementary
+      modes of invalidity functioning as its grounding cases.</p><p class="current-form"><em>Current form (2026): &quot;proper
+      child&quot; is read as declared refinement, the splittings each Aethus admits, which is distinct from the lattice order;
+      invalidity is a tag, never a deletion.</em></p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '329'
@@ -15184,16 +15334,16 @@ entries:
   date: Main paper §10.1
   desc: '<p>The general principle that the reduced form of a system Aethus sifts the full space of possible cases through
     the two-generational condition, leaving in superposition exactly those cases that are not invalidated by any applicable
-    rule (direct Aethic contradiction, Second Postulate contrapositive, Third Postulate pruning, or the recursive application
-    of any of these). In the multi-slit context, the Aethic sifting principle is what produces the three surviving equivalence
-    classes after powerset invalidation acts on the full sixteen-case powerset of four slits; more generally, it is the operational
-    name for what the reduced form does dynamically when applied to a concrete system. The sifting terminology matters because
-    it captures a specific feature of the operation: it does not invalidate by exhaustive case-by-case inspection but by a
-    categorical rule that automatically rules out entire equivalence classes at once, with the sifting process terminating
-    when no further rule-application produces new invalidities. Named explicitly in §10.1 but operative throughout the derivations
-    wherever reduced forms are computed on concrete Aethae.</p>'
+    rule (direct Aethic contradiction, over-specification under the Second Postulate (its contrapositive, conceptually), Third
+    Postulate pruning, or the recursive application of any of these). In the multi-slit context, the Aethic sifting principle
+    is what produces the three surviving equivalence classes after powerset invalidation acts on the full sixteen-case powerset
+    of four slits; more generally, it is the operational name for what the reduced form does dynamically when applied to a
+    concrete system. The sifting terminology matters because it captures a specific feature of the operation: it does not
+    invalidate by exhaustive case-by-case inspection but by a categorical rule that automatically rules out entire equivalence
+    classes at once, with the sifting process terminating when no further rule-application produces new invalidities. Named
+    explicitly in §10.1 but operative throughout the derivations wherever reduced forms are computed on concrete Aethae.</p>'
   evidence: concept
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2026-12-10 (R1263: over-specification as a computation on the validity quotient)'
   claims: []
   assumptions: ''
   source: ''
@@ -15202,7 +15352,19 @@ entries:
   scope: ''
   verification: source reconciliation pending
   history_status: current
-  history: []
+  history:
+  - version: December 10, 2026, early afternoon
+    note: before the second postulate's contrapositive was stated as a computation on the validity quotient (R1263)
+    desc: '<p>The general principle that the reduced form of a system Aethus sifts the full space of possible cases through
+      the two-generational condition, leaving in superposition exactly those cases that are not invalidated by any applicable
+      rule (direct Aethic contradiction, Second Postulate contrapositive, Third Postulate pruning, or the recursive application
+      of any of these). In the multi-slit context, the Aethic sifting principle is what produces the three surviving equivalence
+      classes after powerset invalidation acts on the full sixteen-case powerset of four slits; more generally, it is the
+      operational name for what the reduced form does dynamically when applied to a concrete system. The sifting terminology
+      matters because it captures a specific feature of the operation: it does not invalidate by exhaustive case-by-case inspection
+      but by a categorical rule that automatically rules out entire equivalence classes at once, with the sifting process
+      terminating when no further rule-application produces new invalidities. Named explicitly in §10.1 but operative throughout
+      the derivations wherever reduced forms are computed on concrete Aethae.</p>'
   relations:
   - type: unclassified (from the April parent edge)
     target: '329'
