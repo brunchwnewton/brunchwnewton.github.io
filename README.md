@@ -1,6 +1,12 @@
 # aethus.org main directory, cleaned (December 11, 2026)
 
-Replace the files in the site's main directory with the ones here, then do the three steps below.
+Replace the files in the site's main directory with the ones here, then do the four steps below. This copy also carries the changes made later the same day: a less repetitive homepage, fixes to Start Here, and the shine on the pocket guide card. They are listed first.
+
+## Later the same day
+
+- **index.html**: the paper directory now sits at the foot of the page, in place of the archive list there. That list drew the same papers from the same data file, and it listed In Brief and the comprehensive paper twice. The three papers only the list carried (the Nexic paper, Extrusion Without Duplication, and the August 2025 companion) are kept below the directory, with the provenance note. The shareable-page line now sits beside them. The hero button reads "Start here — the papers ↓" and still jumps to the directory. Two repeated phrases are trimmed, and each is still said once on the page.
+- **start-here.html**: three places still named the "three constraints" that the page no longer lists (the page description, a heading, and the double-slit paragraph). They now name the commitments and the validity rule. The posted price adds the bridge, which the page lists among the nine posits. The provenance sentence uses the page's own name for the rule. The "One click down" grid gets an eighth door, the pocket guide, so its two columns close. The relation determinacy( q ∣ A ) no longer breaks across lines, and the table on detectors and friends gets rules and left-aligned headings.
+- **_data/papers.yml**: the pocket guide card now has `feature: true`, so all three Start here cards carry the shine. Its blurb says nine posits, as the paper does.
 
 ## Steps on the site
 
@@ -13,6 +19,7 @@ Replace the files in the site's main directory with the ones here, then do the t
    ```
 
    Send the layout file and the link can be put in directly, matched to the bar's own markup.
+4. **Replace** `_data/papers.yml` (in the site's `_data/` folder) with the copy in `_data/` here.
 
 ## What changed, by file
 
