@@ -1285,7 +1285,7 @@ entries:
     target: '03'
   num: 2
 - id: '03'
-  name: The Second Postulate — Constructive Blanks
+  name: The Second Postulate — Agreeing Unity
   wings:
   - aethic
   types:
@@ -1307,71 +1307,78 @@ entries:
     fullblank, since that child''s counterpart under the pin is a contradiction. The postulate is the converse of that tautological
     identity, the step from never told apart to one. It covers every filling: if only some pins of an attribute remain open,
     those pins form an attribute of their own, fullblank relative to the Aethus, and its fullblank agreeing state is the original
-    attribute''s agreeing superposition over them.</p><p><strong>Which children count.</strong> A counted child is the Aethus
-    itself or a child that states one pin of an attribute independent of the given one: no pin of that attribute forms a declared
-    invalid set with a pin of the given attribute in the relation structure. The attribute may be a composite of several attributes,
-    whose pins are their joint pins, so a child that states pins of several independent attributes at once is counted too.
-    Children that state a pin of the given attribute itself, or of an attribute whose pins form declared invalid sets with
-    its pins, narrow it by construction and are valid until the postulate concludes; counted, they would keep the postulate
-    from ever firing. In the finished state they are invalid, and what makes them invalid is the implication the postulate
-    concludes. Independence is fixed by the relation structure before any content or verdict, and the verdicts at an Aethus
-    depend only on those of its children, so in a model with finitely many attributes the postulate is applied level by level.</p><p><strong>Read
-    as implication.</strong> A valid Aethus implies the irreducibility pin of every nonpresent attribute, and every term that
-    splits the attribute is then invalid, its counterpart under the pin being a contradiction. In symbols, for a child B =
-    A·I that narrows X: B ≡<sub>V</sub> B·e<sub>X:X</sub>·I ≡<sub>V</sub> 0, validity equivalence being a congruence for products
-    because the invalid Aethae form an ideal. What reads conceptually as the postulate''s contrapositive is this product landing
-    on zero. The postulate says which Aethae imply themselves agreeing in a given attribute, on the same validity quotient
-    on which a contradiction implies everything. A blank attribute that some counted child narrows stays in its plain state,
-    a superposition of the general class, and the third postulate decides its agreeing terms. A blank is constructive, not
-    epistemic, and the openness is tense-free: an unlearned past is exactly as open as an unformed future.</p><p><strong>The
-    pair.</strong> What an Aethus can never tell apart, it asserts as one (this postulate); what it can always come to tell
-    apart, it does not hold as one (the third, #02). Each decides from the verdicts of the Aethus''s children and neither
-    from the other''s. The Powerset Invalidation Theorem is their joint reading over a partition of the alternatives (#138,
-    #351), and the Record-Individuation Lemma (#574) is a consequence. Restated on December 10, 2026: in the morning as a
-    biconditional over any filling, at Ajax''s proposal (nonpresence read through valid children, not records, which are no
-    primitive), with the qualification on independent attributes supplied by the drafting collaboration; then, at his direction,
-    as the converse alone, in the fullblank form and the grammar''s terms; and shortly after noon, at his direction, with
-    its conclusion weakened from equality to validity equivalence, on the grounds of hypotheses non fingo, any deeper root
-    of the postulate being expected in the freedom of that relation; and last, at his direction, as one implication, the Aethus
-    counting as its own proper child. The statement before December 10, that an attribute is in Aethic superposition exactly
-    when it is nonpresent, asked for a superposition the plain state already is and left nonpresence to be read (long Aethic
-    sec:stating_the_second_postulate_of_the_aethus, sec:conceptual_blankness_decoded).</p><p><strong>Provenance.</strong>
-    The child form makes rigorous what Ajax had noticed as an identity by May 2023. Read blank-first, he had generalized the
-    statement so that it would also capture the existence and propagation of the plain state''s terms. His journal entry of
-    August 22, 2022 already reasons by the child form, informally. Its clues are content about something other than the door,
-    such as footprints or a subject''s answer, from which the door is deduced: in the postulate''s terms, valid children that
-    state pins of independent attributes. The electrons leave none, and the entry takes that as proof that the superposition
-    existed. The human subjects leave clues in abundance, so their superposition cannot stand. The Anti-Ethus, what cannot
-    tell you anything about the Ethus, is in superposition only if no future iteration of the Ethus can come to contain it.
-    The entry''s Ethus/Anti-Ethus hybrid, fixed in its Ethus components and in superposition in the rest, is explicitly the
-    dichotomy theorem (#16): the settled factor and the open factor, the second postulate reading the open one (long Aethic
-    sec:original_journal_entry_from_august_2022_ab, sec:conceptual_blankness_decoded).</p><p><strong>In context.</strong>
-    In shape the postulate is Leibniz''s principle of the identity of indiscernibles, with three differences: it concerns
-    the pins of an attribute and not objects; it is indexed, the pins being told apart or not by the valid children of a given
-    Aethus; and it concludes not that the pins are one pin but that the Aethus implies one state over them. In both settings
-    the direction from oneness to indiscernibility needs no principle, and the direction from indiscernibility to oneness
-    is the substantive one. The implication the postulate concludes is read off an algebra: A ⇒ B exactly when A·B ≡<sub>V</sub>
-    A, as x ≤ y exactly when xy = x in a Boolean algebra; explosion is 0·B = 0; and no negation is primitive. The structure
-    over Aethae, which the first postulate leaves un-indexed, therefore rests on an algebra, in the tradition Boole began
-    in 1847, and not on a classical logic assumed in advance (long Aethic sec:second_postulate_history).</p><p><strong>Three
-    separate questions.</strong> (1) Is the attribute stated? — stated versus unstated content. (2) Is its entire answer space
-    open? — blank versus partially constrained or mixed: for a composite attribute with one constituent stated and another
-    blank, the product answer space is not wholly open, so "unstated" and "blank" are not interchangeable. (3) How do its
-    alternatives compose? — agreeing versus disagreeing, which is regime content the state carries (#06), not a property of
-    blankness as such.</p><p><strong>Filling, carving, marker.</strong> A <em>filling</em> puts an attribute''s open values
-    on the table as content; a single-pin <em>carving</em> licenses the determinate alternatives as proper children; an <em>irreducibility
-    pin</em> states that the attribute takes no single value and excludes those determinate children. A bare filling does
-    not already have every property of irreducible agreeing superposition; the broad and irreducible senses are distinct (long
-    Aethic def:af_irreducible).</p><p><strong>A cross-reference the modal wing needs.</strong> Agreeing composition is never
-    paraphrased as the exclusive actualization of one alternative: the framework''s <em>would</em> is the zero-weight condition
-    on the valid pockets, and an irreducible agreeing state meets it as fully as a stated value does (#590). Any use of "would"
-    names the semantics and the regime it concerns.</p><p><strong>Retired gloss.</strong> "Everything unknown is in agreeing
-    superposition by default" is withdrawn: blankness is indexed, the regime is content, and the uniform relabeling of openness
-    as ignorance is what the conditional no-go (#573) excludes for the noncontextual, measurement-independent case. The present
-    form restores agreeing superposition as the default only for what stays fullblank in every counted child, not for what
-    is merely unknown.</p>'
+    attribute''s agreeing superposition over them.</p><p><strong>Name.</strong> The law of agreeing unity, in the papers''
+    short names for the postulates. Until December 11, 2026 this entry was named Constructive Blanks. The constructive reading
+    of blanks, that a blank is an entry of the Aethus and not ignorance of a value, is now a posit of its own, carried with
+    the extrusion principle (#05), and the postulate keeps the claim about agreeing states alone.</p><p><strong>Which children
+    count.</strong> A counted child is the Aethus itself or a child that states one pin of an attribute independent of the
+    given one: no pin of that attribute forms a declared invalid set with a pin of the given attribute in the relation structure.
+    The attribute may be a composite of several attributes, whose pins are their joint pins, so a child that states pins of
+    several independent attributes at once is counted too. Children that state a pin of the given attribute itself, or of
+    an attribute whose pins form declared invalid sets with its pins, narrow it by construction and are valid until the postulate
+    concludes; counted, they would keep the postulate from ever firing. In the finished state they are invalid, and what makes
+    them invalid is the implication the postulate concludes. Independence is fixed by the relation structure before any content
+    or verdict, and the verdicts at an Aethus depend only on those of its children, so in a model with finitely many attributes
+    the postulate is applied level by level.</p><p><strong>Read as implication.</strong> A valid Aethus implies the irreducibility
+    pin of every nonpresent attribute, and every term that splits the attribute is then invalid, its counterpart under the
+    pin being a contradiction. In symbols, for a child B = A·I that narrows X: B ≡<sub>V</sub> B·e<sub>X:X</sub>·I ≡<sub>V</sub>
+    0, validity equivalence being a congruence for products because the invalid Aethae form an ideal. What reads conceptually
+    as the postulate''s contrapositive is this product landing on zero. The postulate says which Aethae imply themselves agreeing
+    in a given attribute, on the same validity quotient on which a contradiction implies everything. A blank attribute that
+    some counted child narrows stays in its plain state, a superposition of the general class, and the third postulate decides
+    its agreeing terms. A blank is constructive, not epistemic, and the openness is tense-free: an unlearned past is exactly
+    as open as an unformed future.</p><p><strong>The pair.</strong> What an Aethus can never tell apart, it asserts as one
+    (this postulate); what it can always come to tell apart, it does not hold as one (the third, #02). Each decides from the
+    verdicts of the Aethus''s children and neither from the other''s. The Powerset Invalidation Theorem is their joint reading
+    over a partition of the alternatives (#138, #351), and the Record-Individuation Lemma (#574) is a consequence. Restated
+    on December 10, 2026: in the morning as a biconditional over any filling, at Ajax''s proposal (nonpresence read through
+    valid children, not records, which are no primitive), with the qualification on independent attributes supplied by the
+    drafting collaboration; then, at his direction, as the converse alone, in the fullblank form and the grammar''s terms;
+    and shortly after noon, at his direction, with its conclusion weakened from equality to validity equivalence, on the grounds
+    of hypotheses non fingo, any deeper root of the postulate being expected in the freedom of that relation; and last, at
+    his direction, as one implication, the Aethus counting as its own proper child. The statement before December 10, that
+    an attribute is in Aethic superposition exactly when it is nonpresent, asked for a superposition the plain state already
+    is and left nonpresence to be read (long Aethic sec:stating_the_second_postulate_of_the_aethus, sec:conceptual_blankness_decoded).</p><p><strong>Provenance.</strong>
+    The child form makes rigorous what Ajax had noticed as an identity by May 2023. In his account of December 11, 2026 he
+    held the postulate''s exact relation to agreeing superposition operatively from May 2023 and used it explicitly throughout,
+    without the explicit constraint of judging it by attribute-wise proper children. The statement of December 2026 supplied
+    a mathematical frame rich enough to state explicitly what was already in use, as the formal mathematics did in 2024 and
+    the canonical table did for the union principle in late 2025. Read blank-first, he had generalized the statement so that
+    it would also capture the existence and propagation of the plain state''s terms. His journal entry of August 22, 2022
+    already reasons by the child form, informally. Its clues are content about something other than the door, such as footprints
+    or a subject''s answer, from which the door is deduced: in the postulate''s terms, valid children that state pins of independent
+    attributes. The electrons leave none, and the entry takes that as proof that the superposition existed. The human subjects
+    leave clues in abundance, so their superposition cannot stand. The Anti-Ethus, what cannot tell you anything about the
+    Ethus, is in superposition only if no future iteration of the Ethus can come to contain it. The entry''s Ethus/Anti-Ethus
+    hybrid, fixed in its Ethus components and in superposition in the rest, is explicitly the dichotomy theorem (#16): the
+    settled factor and the open factor, the second postulate reading the open one (long Aethic sec:original_journal_entry_from_august_2022_ab,
+    sec:conceptual_blankness_decoded).</p><p><strong>In context.</strong> In shape the postulate is Leibniz''s principle of
+    the identity of indiscernibles, with three differences: it concerns the pins of an attribute and not objects; it is indexed,
+    the pins being told apart or not by the valid children of a given Aethus; and it concludes not that the pins are one pin
+    but that the Aethus implies one state over them. In both settings the direction from oneness to indiscernibility needs
+    no principle, and the direction from indiscernibility to oneness is the substantive one. The implication the postulate
+    concludes is read off an algebra: A ⇒ B exactly when A·B ≡<sub>V</sub> A, as x ≤ y exactly when xy = x in a Boolean algebra;
+    explosion is 0·B = 0; and no negation is primitive. The structure over Aethae, which the first postulate leaves un-indexed,
+    therefore rests on an algebra, in the tradition Boole began in 1847, and not on a classical logic assumed in advance (long
+    Aethic sec:second_postulate_history).</p><p><strong>Three separate questions.</strong> (1) Is the attribute stated? —
+    stated versus unstated content. (2) Is its entire answer space open? — blank versus partially constrained or mixed: for
+    a composite attribute with one constituent stated and another blank, the product answer space is not wholly open, so "unstated"
+    and "blank" are not interchangeable. (3) How do its alternatives compose? — agreeing versus disagreeing, which is regime
+    content the state carries (#06), not a property of blankness as such.</p><p><strong>Filling, carving, marker.</strong>
+    A <em>filling</em> puts an attribute''s open values on the table as content; a single-pin <em>carving</em> licenses the
+    determinate alternatives as proper children; an <em>irreducibility pin</em> states that the attribute takes no single
+    value and excludes those determinate children. A bare filling does not already have every property of irreducible agreeing
+    superposition; the broad and irreducible senses are distinct (long Aethic def:af_irreducible).</p><p><strong>A cross-reference
+    the modal wing needs.</strong> Agreeing composition is never paraphrased as the exclusive actualization of one alternative:
+    the framework''s <em>would</em> is the zero-weight condition on the valid pockets, and an irreducible agreeing state meets
+    it as fully as a stated value does (#590). Any use of "would" names the semantics and the regime it concerns.</p><p><strong>Retired
+    gloss.</strong> "Everything unknown is in agreeing superposition by default" is withdrawn: blankness is indexed, the regime
+    is content, and the uniform relabeling of openness as ignorance is what the conditional no-go (#573) excludes for the
+    noncontextual, measurement-independent case. The present form restores agreeing superposition as the default only for
+    what stays fullblank in every counted child, not for what is merely unknown.</p>'
   evidence: postulate
-  checked: '2026-12-10 (R1265: the August 22, 2022 Ethus/Anti-Ethus hybrid as the dichotomy theorem)'
+  checked: '2026-12-11 (R1286: the names brought to the nine posits; the constructive blank carried with the extrusion principle,
+    the second postulate as agreeing unity)'
   claims:
   - claim: blanks_as_superposition
     public_wording: An attribute no record of the state fixes is open relative to that state, not unknown, and is read as
@@ -1768,6 +1775,87 @@ entries:
       and the uniform relabeling of openness as ignorance is what the conditional no-go (#573) excludes for the noncontextual,
       measurement-independent case. The present form restores agreeing superposition as the default only for what stays fullblank
       in every counted child, not for what is merely unknown.</p>'
+  - version: December 11, 2026
+    note: before the constructive blank was made a posit of its own and the postulate renamed for what it states (R1280 in
+      the papers, R1286 here), and before his account of Dec 11, 2026 that he held the postulate's exact relation to agreeing
+      superposition operatively from May 2023; the description gains the paragraph on the name and two sentences of provenance
+      and is otherwise unchanged
+    desc: '<p><strong>Formal statement.</strong> <em>Every Aethus implies the fullblank agreeing state of each attribute that
+      is fullblank in all of its valid proper children that state a pin of an attribute independent of it, itself included.</em>
+      In symbols: (∀B ≤<sub>⊥X</sub> A: V[B] ⇒ F<sub>B</sub>(X) = X) ⟹ A ≡<sub>V</sub> A·e<sub>X:X</sub>. Counting A among
+      its own children absorbs the hypotheses that A is valid and X fullblank in it; an invalid A meets the conclusion trivially,
+      as a contradiction implies everything. The conclusion is Aethic implication, A ≡<sub>V</sub> A·e<sub>X:X</sub>, and
+      not parenthood, A = A·e<sub>X:X</sub>: the Aethus is not said to hold the irreducibility pin as content, only to be
+      validity equivalent to the Aethus that does, so the pin is never carried into a product. The other direction needs no
+      postulate: an Aethus that implies an attribute''s fullblank agreeing state has no valid proper child in which the attribute
+      is not fullblank, since that child''s counterpart under the pin is a contradiction. The postulate is the converse of
+      that tautological identity, the step from never told apart to one. It covers every filling: if only some pins of an
+      attribute remain open, those pins form an attribute of their own, fullblank relative to the Aethus, and its fullblank
+      agreeing state is the original attribute''s agreeing superposition over them.</p><p><strong>Which children count.</strong>
+      A counted child is the Aethus itself or a child that states one pin of an attribute independent of the given one: no
+      pin of that attribute forms a declared invalid set with a pin of the given attribute in the relation structure. The
+      attribute may be a composite of several attributes, whose pins are their joint pins, so a child that states pins of
+      several independent attributes at once is counted too. Children that state a pin of the given attribute itself, or of
+      an attribute whose pins form declared invalid sets with its pins, narrow it by construction and are valid until the
+      postulate concludes; counted, they would keep the postulate from ever firing. In the finished state they are invalid,
+      and what makes them invalid is the implication the postulate concludes. Independence is fixed by the relation structure
+      before any content or verdict, and the verdicts at an Aethus depend only on those of its children, so in a model with
+      finitely many attributes the postulate is applied level by level.</p><p><strong>Read as implication.</strong> A valid
+      Aethus implies the irreducibility pin of every nonpresent attribute, and every term that splits the attribute is then
+      invalid, its counterpart under the pin being a contradiction. In symbols, for a child B = A·I that narrows X: B ≡<sub>V</sub>
+      B·e<sub>X:X</sub>·I ≡<sub>V</sub> 0, validity equivalence being a congruence for products because the invalid Aethae
+      form an ideal. What reads conceptually as the postulate''s contrapositive is this product landing on zero. The postulate
+      says which Aethae imply themselves agreeing in a given attribute, on the same validity quotient on which a contradiction
+      implies everything. A blank attribute that some counted child narrows stays in its plain state, a superposition of the
+      general class, and the third postulate decides its agreeing terms. A blank is constructive, not epistemic, and the openness
+      is tense-free: an unlearned past is exactly as open as an unformed future.</p><p><strong>The pair.</strong> What an
+      Aethus can never tell apart, it asserts as one (this postulate); what it can always come to tell apart, it does not
+      hold as one (the third, #02). Each decides from the verdicts of the Aethus''s children and neither from the other''s.
+      The Powerset Invalidation Theorem is their joint reading over a partition of the alternatives (#138, #351), and the
+      Record-Individuation Lemma (#574) is a consequence. Restated on December 10, 2026: in the morning as a biconditional
+      over any filling, at Ajax''s proposal (nonpresence read through valid children, not records, which are no primitive),
+      with the qualification on independent attributes supplied by the drafting collaboration; then, at his direction, as
+      the converse alone, in the fullblank form and the grammar''s terms; and shortly after noon, at his direction, with its
+      conclusion weakened from equality to validity equivalence, on the grounds of hypotheses non fingo, any deeper root of
+      the postulate being expected in the freedom of that relation; and last, at his direction, as one implication, the Aethus
+      counting as its own proper child. The statement before December 10, that an attribute is in Aethic superposition exactly
+      when it is nonpresent, asked for a superposition the plain state already is and left nonpresence to be read (long Aethic
+      sec:stating_the_second_postulate_of_the_aethus, sec:conceptual_blankness_decoded).</p><p><strong>Provenance.</strong>
+      The child form makes rigorous what Ajax had noticed as an identity by May 2023. Read blank-first, he had generalized
+      the statement so that it would also capture the existence and propagation of the plain state''s terms. His journal entry
+      of August 22, 2022 already reasons by the child form, informally. Its clues are content about something other than the
+      door, such as footprints or a subject''s answer, from which the door is deduced: in the postulate''s terms, valid children
+      that state pins of independent attributes. The electrons leave none, and the entry takes that as proof that the superposition
+      existed. The human subjects leave clues in abundance, so their superposition cannot stand. The Anti-Ethus, what cannot
+      tell you anything about the Ethus, is in superposition only if no future iteration of the Ethus can come to contain
+      it. The entry''s Ethus/Anti-Ethus hybrid, fixed in its Ethus components and in superposition in the rest, is explicitly
+      the dichotomy theorem (#16): the settled factor and the open factor, the second postulate reading the open one (long
+      Aethic sec:original_journal_entry_from_august_2022_ab, sec:conceptual_blankness_decoded).</p><p><strong>In context.</strong>
+      In shape the postulate is Leibniz''s principle of the identity of indiscernibles, with three differences: it concerns
+      the pins of an attribute and not objects; it is indexed, the pins being told apart or not by the valid children of a
+      given Aethus; and it concludes not that the pins are one pin but that the Aethus implies one state over them. In both
+      settings the direction from oneness to indiscernibility needs no principle, and the direction from indiscernibility
+      to oneness is the substantive one. The implication the postulate concludes is read off an algebra: A ⇒ B exactly when
+      A·B ≡<sub>V</sub> A, as x ≤ y exactly when xy = x in a Boolean algebra; explosion is 0·B = 0; and no negation is primitive.
+      The structure over Aethae, which the first postulate leaves un-indexed, therefore rests on an algebra, in the tradition
+      Boole began in 1847, and not on a classical logic assumed in advance (long Aethic sec:second_postulate_history).</p><p><strong>Three
+      separate questions.</strong> (1) Is the attribute stated? — stated versus unstated content. (2) Is its entire answer
+      space open? — blank versus partially constrained or mixed: for a composite attribute with one constituent stated and
+      another blank, the product answer space is not wholly open, so "unstated" and "blank" are not interchangeable. (3) How
+      do its alternatives compose? — agreeing versus disagreeing, which is regime content the state carries (#06), not a property
+      of blankness as such.</p><p><strong>Filling, carving, marker.</strong> A <em>filling</em> puts an attribute''s open
+      values on the table as content; a single-pin <em>carving</em> licenses the determinate alternatives as proper children;
+      an <em>irreducibility pin</em> states that the attribute takes no single value and excludes those determinate children.
+      A bare filling does not already have every property of irreducible agreeing superposition; the broad and irreducible
+      senses are distinct (long Aethic def:af_irreducible).</p><p><strong>A cross-reference the modal wing needs.</strong>
+      Agreeing composition is never paraphrased as the exclusive actualization of one alternative: the framework''s <em>would</em>
+      is the zero-weight condition on the valid pockets, and an irreducible agreeing state meets it as fully as a stated value
+      does (#590). Any use of "would" names the semantics and the regime it concerns.</p><p><strong>Retired gloss.</strong>
+      "Everything unknown is in agreeing superposition by default" is withdrawn: blankness is indexed, the regime is content,
+      and the uniform relabeling of openness as ignorance is what the conditional no-go (#573) excludes for the noncontextual,
+      measurement-independent case. The present form restores agreeing superposition as the default only for what stays fullblank
+      in every counted child, not for what is merely unknown.</p>'
+    name: The Second Postulate — Constructive Blanks
   relations:
   - type: assumes
     target: '20'
@@ -1934,7 +2022,7 @@ entries:
     target: '04'
   num: 450
 - id: '05'
-  name: The Extrusion Principle (Persistence of Earlier Indices)
+  name: The Extrusion Principle and the Constructive Blank (Persistence of Earlier Indices)
   wings:
   - aethic
   types:
@@ -1944,15 +2032,21 @@ entries:
   parent: 01 02 03
   date: Week of August 10–19, 2022 (epiphany on college campus)
   desc: '<p><strong>Short explanation.</strong> Learning does not change the past; it moves the observer to a new index whose
-    content is consistent with the new record, while the earlier index remains an object of evaluation.</p><p><strong>Three
-    things kept separate.</strong> <em>Proper time</em>: the ordering of events and what the metric measures, which stays
-    with relativity''s time dimension. <em>Information-state transitions</em>: the change of index as records arrive, which
-    is what collapse is (#02) and which carries no event in spacetime. <em>Persistence of earlier indices</em>: the prior
-    Aethus is retained rather than overwritten, so that a counterfactual can reopen it and earlier attributions remain evaluable.
-    The older "overwrite" rival is not required to be the hidden-variable model; what the no-go (#573) excludes is the uniform
-    noncontextual, measurement-independent relabeling of openness as ignorance, and contextual readings remain open.</p>'
+    content is consistent with the new record, while the earlier index remains an object of evaluation.</p><p><strong>The
+    constructive blank.</strong> Carried with this principle as one posit since December 11, 2026, as the author reads them:
+    a blank is an entry of the Aethus and not ignorance of a value. The alternatives of a blank attribute are co-present relative
+    to the Aethus, whether or not they exclude one another; the openness is tense-free, an unlearned past being as open as
+    an unformed future, and no later Aethus overwrites it. The second postulate (#03) works over blanks read this way and
+    says when open pins form one agreeing state.</p><p><strong>Three things kept separate.</strong> <em>Proper time</em>:
+    the ordering of events and what the metric measures, which stays with relativity''s time dimension. <em>Information-state
+    transitions</em>: the change of index as records arrive, which is what collapse is (#02) and which carries no event in
+    spacetime. <em>Persistence of earlier indices</em>: the prior Aethus is retained rather than overwritten, so that a counterfactual
+    can reopen it and earlier attributions remain evaluable. The older "overwrite" rival is not required to be the hidden-variable
+    model; what the no-go (#573) excludes is the uniform noncontextual, measurement-independent relabeling of openness as
+    ignorance, and contextual readings remain open.</p>'
   evidence: postulate
-  checked: '2026-10-04'
+  checked: '2026-12-11 (R1286: the names brought to the nine posits; the constructive blank carried with the extrusion principle,
+    the second postulate as agreeing unity)'
   claims: []
   assumptions: none; it is the persistence commitment
   source: ''
@@ -1992,6 +2086,18 @@ entries:
       the framework can then sail off the resulting “theoretic voltage.” The downstream tree includes the Aethic Multiverse,
       the Past-Aethus Perspective interpretation, the entire ladder ontology, and the resolution machinery for the Double-Slit,
       EPR, and Delayed-Choice problems.</p>'
+  - version: December 11, 2026
+    note: before the constructive blank was stated here as the posit carried with this principle (R1280 in the papers, R1286
+      here)
+    desc: '<p><strong>Short explanation.</strong> Learning does not change the past; it moves the observer to a new index
+      whose content is consistent with the new record, while the earlier index remains an object of evaluation.</p><p><strong>Three
+      things kept separate.</strong> <em>Proper time</em>: the ordering of events and what the metric measures, which stays
+      with relativity''s time dimension. <em>Information-state transitions</em>: the change of index as records arrive, which
+      is what collapse is (#02) and which carries no event in spacetime. <em>Persistence of earlier indices</em>: the prior
+      Aethus is retained rather than overwritten, so that a counterfactual can reopen it and earlier attributions remain evaluable.
+      The older "overwrite" rival is not required to be the hidden-variable model; what the no-go (#573) excludes is the uniform
+      noncontextual, measurement-independent relabeling of openness as ignorance, and contextual readings remain open.</p>'
+    name: The Extrusion Principle (Persistence of Earlier Indices)
   relations:
   - type: assumes
     target: '01'
@@ -14957,7 +15063,7 @@ entries:
     a realist quantum interpretation should satisfy. Footnote 176 states: “Altogether though, to be clear what happened here
     was specifically a convergence in theoretical commitments between me and Spekkens, based on a perhaps striking convergence
     in intuition—that is, I did not just copy Spekkens outright, the simple reason being that I did not even hear of him until
-    a good while after 2023. However once I did, I quickly became impressed with the borderline uncanny similarity between
+    2025. However once I did, I quickly became impressed with the borderline uncanny similarity between
     his view for what a realist quantum interpretation would provide and the nuances of my own goals in Aethic reasoning.
     Hence, I wrote this section as an extra addition in early 2026, meant to in part represent a deliberate response to his
     proposed structuring of a realist quantum framework.” The convergence matters sociologically because it establishes external
@@ -14978,7 +15084,7 @@ entries:
     to an Aethus. His open problems are named, the Wigner''s-friend type addressed and fermions and quantum electrodynamics
     not treated.</p>'
   evidence: concept
-  checked: '2026-12-10 (R1268: the sudoku as the field''s epistemological structure)'
+  checked: '2026-12-11 (R1276: the footnote quoted as it now reads)'
   claims: []
   assumptions: ''
   source: ''
@@ -14988,6 +15094,32 @@ entries:
   verification: source reconciliation pending
   history_status: current
   history:
+  - version: December 11, 2026, morning
+    note: before the quotation of the footnote was brought to the paper's present wording, 'until 2025' (R1276)
+    desc: '<p>Ajax’s explicit documentation of his independent theoretical convergence with Robert Spekkens on the commitments
+      a realist quantum interpretation should satisfy. Footnote 176 states: “Altogether though, to be clear what happened here
+      was specifically a convergence in theoretical commitments between me and Spekkens, based on a perhaps striking convergence
+      in intuition—that is, I did not just copy Spekkens outright, the simple reason being that I did not even hear of him until
+      a good while after 2023. However once I did, I quickly became impressed with the borderline uncanny similarity between
+      his view for what a realist quantum interpretation would provide and the nuances of my own goals in Aethic reasoning.
+      Hence, I wrote this section as an extra addition in early 2026, meant to in part represent a deliberate response to his
+      proposed structuring of a realist quantum framework.” The convergence matters sociologically because it establishes external
+      corroboration for Ajax’s commitments from a senior figure in the foundations-of-quantum-mechanics community, and matters
+      historically because the timing (post-2023 exposure) rules out influence in the causal direction Spekkens → Ajax. It is
+      a rare case of independent convergence in this particular philosophical corner, and is exactly the sort of signal that
+      reception dynamics literature would predict as a leading indicator of eventual uptake.</p><p><strong>Point by point (December
+      10, 2026).</strong> The long paper now reads Spekkens''s program claim by claim from his Perimeter public lecture, a long
+      interview and his paper on Leibniz''s methodological principle (long Aethic sec:spekkens_point_by_point). His sudoku image
+      is the epistemological structure of the field of quantum foundations, an early category mistake carried forward, and another
+      image for Jaynes''s scrambled omelette; the paper locates the entry, in Ajax''s own statement, in standard practice''s
+      staking of its axioms on the human ascription of measurement rather than on the ontological joints of the powerset invalidation
+      theorem, and the union principle''s canonical table is the key that translates the resulting paradoxes away. His hieroglyph
+      analogy maps consistently with the paper''s reading of the Quantum Rosetta Stone as the union principle''s canonical table:
+      the cartouches are the sector where every correlation obeys the Bell bounds and a blank may be read as an unknown without
+      loss. His justification of noncontextuality and locality by Leibniz''s principle, with the framework of ontological models
+      given up rather than the principle, is the second postulate''s own route: the principle inside the framework, indexed
+      to an Aethus. His open problems are named, the Wigner''s-friend type addressed and fermions and quantum electrodynamics
+      not treated.</p>'
   - version: December 10, 2026, afternoon
     note: before the point-by-point reading of Spekkens's program was added (R1267)
     desc: '<p>Ajax’s explicit documentation of his independent theoretical convergence with Robert Spekkens on the commitments
