@@ -46,7 +46,9 @@ rows:
 
       # `feature: true` gives a card the attention treatment in the component's CSS
       # (a resting garnet wash, and a lit border, sheen, and pulse on mouse-over).
-      # Reserved for the two entry points; adding it elsewhere dilutes it.
+      # Reserved for the three Start here cards; adding it elsewhere dilutes it.
+      # R1288 (Opus 5.5, Dec 11 2026), at the author's direction (his message of Dec 11, 2026, time not recorded: the pocket guide card given the shine of the other two Start here cards): the reservation widened to the pocket guide.
+      # was: Reserved for the two entry points; adding it elsewhere dilutes it.
       - key: comprehensive
         code: "BENARA-5"
         file: "1_Aethic_Reasoning"
@@ -87,21 +89,27 @@ rows:
         list_title: "Aethic Reasoning in Brief: From a Counterfactual Semantics to the Quantum Measurement Problem"
         list_meta: "First posted July 2026, revised · overview · the compressed companion · direct PDF"
 
-      # Added Dec 8, 2026, with the record code he gave (BENARA-10). Not a feature card: that treatment stays with the two above.
+      # Added Dec 8, 2026, with the record code he gave (BENARA-10).
+      # R1288 (Opus 5.5, Dec 11 2026), at the author's direction (his message of Dec 11, 2026, time not recorded: the pocket guide card given the shine of the other two Start here cards): a feature card now.
+      # was: Added Dec 8, 2026, with the record code he gave (BENARA-10). Not a feature card: that treatment stays with the two above.
       - key: pocketguide
         code: "BENARA-10"
         file: "short_core"
+        feature: true
+        # R1288 (Opus 5.5, Dec 11 2026), at the author's direction (his message of Dec 11, 2026, time not recorded: the pocket guide card given the shine of the other two Start here cards): feature: true added.
         label: "Start here · Pocket guide"
         title: "Aethic Reasoning"
         subtitle: "A pocket guide"
         blurb: >-
           The framework at its shortest: one object, an information state that can leave an
-          attribute open; one algebra, in which a contradiction is an element; eight posits;
+          attribute open; one algebra, in which a contradiction is an element; nine posits;
           and the results that follow, each abridged from the paper that proves it and tagged
           with that paper. Tables set each established theory beside what it is in the
           framework and each dispute beside what decides it, and nine instances are worked by
           hand. A field guide, not a formal paper; the arguments are in the brief and the
           companions.
+        # R1288 (Opus 5.5, Dec 11 2026), made while giving this card its shine at the author's direction (his message of Dec 11, 2026, time not recorded): the posit count brought to the paper's (short_core.tex says Nine posits).
+        # was: one algebra, in which a contradiction is an element; eight posits;
         meta: "The field guide · the brief's core, abridged · first posted December 2026"
         flag: "Start here · shortest"
         list_title: "Aethic Reasoning: A Pocket Guide"
