@@ -6,6 +6,7 @@ extra_head: |
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,300..900,0..100,0..1&family=JetBrains+Mono:wght@400;500;700&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&display=swap" rel="stylesheet">
 ---
+<!-- R1287 (Opus 5.5, Dec 11 2026), at the author's direction (his messages of Dec 11, 2026, times not recorded: the site's main directory cleaned up): the November 2026 version of this page (the deviation blocks and their filters, R1130; one golden filter button in place of four) brought to the site, its date line moved to December 2026, and the two Aethic labels of the architecture snapshot named as the nine posits name them; the header line kept from overflowing a phone screen. -->
 <style>
   :root {
     --bg: #0d0b10;
@@ -1227,6 +1228,32 @@ details.history summary{cursor:pointer;font-family:var(--mono,monospace);font-si
 .tag.evidence{border-style:dashed}
 .claim-wording{border-left:3px solid currentColor;padding-left:.7rem;margin:.6rem 0 0}
 .claim-id{font-family:var(--mono,monospace);font-size:.7rem;opacity:.7}
+.deviation{margin:.35rem 0 .75rem;padding:.6rem .85rem;border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:6px;background:var(--bg-elev);font-size:.88rem;line-height:1.5}
+.deviation .dev-head{font-family:var(--mono,monospace);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:.35rem}
+.deviation .dev-row{display:grid;grid-template-columns:7.2rem minmax(0,1fr);gap:.7rem;margin:.22rem 0}
+.deviation .dev-k{font-family:var(--mono,monospace);font-size:.7rem;color:var(--ink-faint);padding-top:.15rem}
+.deviation .dev-v{color:var(--ink)}
+.deviation .dev-held{color:var(--ink-dim)}
+.deviation .dev-src{font-family:var(--mono,monospace);font-size:.72rem;color:var(--ink-dim)}
+.deviation .tag.shift{margin:0 .35rem .2rem 0}
+.tag.shift{color:var(--accent);border-style:dotted}
+details.filter-more{margin:0 0 .5rem}
+details.filter-more>summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .7rem}
+details.filter-more>summary::-webkit-details-marker{display:none}
+details.filter-more>summary::after{content:"▸";color:var(--ink-dim);font-size:.75rem}
+details.filter-more[open]>summary::after{content:"▾"}
+details.filter-more .filter-more-hint{font-family:var(--mono,monospace);font-size:.7rem;color:var(--ink-faint)}
+details.filter-more[open]>summary{margin-bottom:.5rem}
+body.filters-collapsed nav.filters > details.filter-more,
+body.mode-graph nav.filters > details.filter-more{display:none}
+details.dev-legend{margin:.4rem 0 0}
+details.dev-legend summary{cursor:pointer;font-family:var(--mono,monospace);font-size:.75rem;color:var(--ink-dim)}
+details.dev-legend dl{margin:.5rem 0 0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:.3rem 1rem;font-size:.85rem}
+details.dev-legend dt{color:var(--accent)}
+details.dev-legend dd{margin:0;color:var(--ink-dim)}
+@media (max-width:600px){.deviation .dev-row{grid-template-columns:minmax(0,1fr);gap:.05rem}details.dev-legend dl{grid-template-columns:minmax(0,1fr)}details.dev-legend dd{margin-bottom:.4rem}}
+
+@media (max-width:640px){.masthead-meta{flex-direction:column;align-items:flex-start}.masthead-meta>span{max-width:100%;min-width:0;overflow-wrap:anywhere}}
 </style>
 
 <div class="container">
@@ -1237,8 +1264,8 @@ details.history summary{cursor:pointer;font-family:var(--mono,monospace);font-si
   <p class="subtitle">A filterable encyclopedia of the principles, postulates, theorems, definitions, thought experiments, and mathematical objects that constitute Ajax Benander’s solution to the quantum measurement problem and his program of anthropic reasoning over natural history.</p>
   <div class="masthead-meta">
     <span><strong>Tiers:</strong> S / A / B / C / D</span>
-    <span><strong>Frameworks:</strong> Aethic · Nexic · Golden · Both · Meta</span><span><strong>Axes:</strong> tier = dependency importance · kind = what the entry is · evidence = what supports it</span>
-    <span><strong>Updated:</strong> October 2026 — claim statements reconciled with the current paper versions; entry-level revision dates to follow</span>
+    <span><strong>Frameworks:</strong> Aethic · Nexic · Golden · Both · Meta</span><span><strong>Axes:</strong> tier = dependency importance · kind = what the entry is · evidence = what supports it · deviation = how a resolution departs from the received view</span>
+    <span><strong>Updated:</strong> December 2026 — entries named as the nine posits name them (the second postulate as agreeing unity; the extrusion principle carried with the constructive blank); the received views of the fields the framework touches, each resolution with its deviation from them; entry-level revision dates to follow</span>
   </div>
 </header>
 
@@ -1246,6 +1273,8 @@ details.history summary{cursor:pointer;font-family:var(--mono,monospace);font-si
   <p>The operational criterion for placement is <em>how much of the framework would collapse if this item were removed?</em> Tier S contains irreducible axioms; Tier A contains load-bearing structural principles; Tier B contains major supporting principles and mathematical infrastructure; Tier C contains supporting definitions, operations, and interpretations; Tier D contains highly specific empirical postulates, lemmas, and narrow derivations.</p>
   <p>Ajax has written that he “literally had not named any of the principles until late 2024 while trying to put arbitrary fences in the framework for needed pedagogical effectiveness.” Dates track <em>conceptual discovery</em>, not formal naming. Both frameworks were conceptually complete by mid-2023; the formal papers were published in late 2024.</p>
   <p>Use the filter bar to cut the content down to what you want to see. Each filter group supports multi-select: clicking “all” resets the group, clicking any individual button switches to selecting just that one, and additional clicks add more items to the active set. Clicking an active item again removes it (and reverts to “all” if nothing remains selected). The “both” button under Framework is special—it filters strictly to entries that span <em>both</em> Aethic and Nexic frameworks, encoded as entries carrying both tags simultaneously rather than a separate “both” tag. All filter groups compose with AND logic across groups.</p>
+  <p>Entries of kind <em>resolution</em> take an idea or an assumption received in a field the framework touches and state what the framework does with it. Most carry a <em>deviation</em> block: the field, the received view and who holds it, the resolution, the direction of explanation where it changes, what is kept, and the kind of shift. The Field and Shift filters select them, and the search reads the blocks too.</p>
+  <details class="dev-legend"><summary>The kinds of shift</summary><dl>{% for s in site.data.compendium.deviation_shifts %}<dt>{{ s.label | escape }}</dt><dd>{{ s.desc | escape }}</dd>{% endfor %}</dl></details>
 </section>
 
 <nav class="filters">
@@ -1260,10 +1289,6 @@ details.history summary{cursor:pointer;font-family:var(--mono,monospace);font-si
     <button class="filter-btn" data-group="fw" data-value="nexic">nexic</button>
     <button class="filter-btn" data-group="fw" data-value="both">both</button>
     <button class="filter-btn" data-group="fw" data-value="golden">golden</button>
-      <button class="filter-btn" data-group="fw" data-value="golden">golden</button>
-      <button class="filter-btn" data-group="fw" data-value="golden">golden</button>
-      <button class="filter-btn" data-group="fw" data-value="golden">golden</button>
-      <button class="filter-btn" data-group="fw" data-value="golden">golden</button>
       <button class="filter-btn" data-group="fw" data-value="meta">meta</button>
   </div>
   <div class="filter-group">
@@ -1317,6 +1342,23 @@ details.history summary{cursor:pointer;font-family:var(--mono,monospace);font-si
     <button class="filter-btn" data-group="status" data-value="concept">concept</button>
     <button class="filter-btn" data-group="status" data-value="resolution">resolution</button>
   </div>
+  <details class="filter-more">
+  <summary><span class="filter-label">Resolutions</span><span class="filter-more-hint">select by the field of the received view, or by the kind of shift</span></summary>
+  <div class="filter-group">
+    <span class="filter-label">Field</span>
+    <button class="filter-btn active" data-group="field" data-value="all">all</button>
+{%- for f in site.data.compendium.deviation_fields %}
+    <button class="filter-btn" data-group="field" data-value="{{ f | replace: ' ', '-' }}">{{ f | escape }}</button>
+{%- endfor %}
+  </div>
+  <div class="filter-group">
+    <span class="filter-label">Shift</span>
+    <button class="filter-btn active" data-group="shift" data-value="all">all</button>
+{%- for s in site.data.compendium.deviation_shifts %}
+    <button class="filter-btn" data-group="shift" data-value="{{ s.name }}" title="{{ s.desc | escape }}">{{ s.label | escape }}</button>
+{%- endfor %}
+  </div>
+  </details>
   <div class="filter-bar-controls">
     <div class="count-line">Showing <strong><span id="count-visible">—</span></strong> of <strong><span id="count-total">—</span></strong> entries</div>
     <div class="tier-indicator" id="tierIndicator"><span class="tier-indicator-label">Tier</span><span class="tier-indicator-pill" id="currentTierPill" data-tier="s">S</span></div>
@@ -1405,7 +1447,7 @@ details.history summary{cursor:pointer;font-family:var(--mono,monospace);font-si
   </g>
   <g class="graph-node fw-aethic tier-s" data-id="03" onclick="jumpToEntry('03')">
     <rect x="450" y="53" width="220" height="64" rx="6" ry="6"/>
-    <text x="560" y="82" text-anchor="middle" class="node-label">Second Postulate</text>
+    <text x="560" y="82" text-anchor="middle" class="node-label">Agreeing Unity (P2)</text>
     <text x="560" y="101" text-anchor="middle" class="node-id">#03</text>
   </g>
   <g class="graph-node fw-aethic tier-s" data-id="02" onclick="jumpToEntry('02')">
@@ -1415,7 +1457,7 @@ details.history summary{cursor:pointer;font-family:var(--mono,monospace);font-si
   </g>
   <g class="graph-node fw-aethic tier-a" data-id="05" onclick="jumpToEntry('05')">
     <rect x="90" y="193" width="220" height="64" rx="6" ry="6"/>
-    <text x="200" y="222" text-anchor="middle" class="node-label">Extrusion Principle</text>
+    <text x="200" y="222" text-anchor="middle" class="node-label">Extrusion &amp; Blank</text>
     <text x="200" y="241" text-anchor="middle" class="node-id">#05</text>
   </g>
   <g class="graph-node fw-aethic tier-a" data-id="06" onclick="jumpToEntry('06')">
@@ -1552,13 +1594,30 @@ details.history summary{cursor:pointer;font-family:var(--mono,monospace);font-si
   </div>
   <div class="entries">
 {%- for e in tier_entries %}
-<article id="e{{ e.id }}" class="entry fw-{{ e.wings | first }}" data-fw="{{ e.wings | join: ' ' }}" data-type="{{ e.types | join: ' ' }}" data-tier="{{ e.tier }}" data-status="{{ e.kind }}" data-evidence="{{ e.evidence | replace: ' ', '-' }}"{% if e.parent %} data-parent="{{ e.parent }}"{% endif %}>
+<article id="e{{ e.id }}" class="entry fw-{{ e.wings | first }}" data-fw="{{ e.wings | join: ' ' }}" data-type="{{ e.types | join: ' ' }}" data-tier="{{ e.tier }}" data-status="{{ e.kind }}" data-evidence="{{ e.evidence | replace: ' ', '-' }}"{% if e.parent %} data-parent="{{ e.parent }}"{% endif %}{% if e.deviation %} data-field="{% for f in e.deviation.fields %}{{ f | replace: ' ', '-' }}{% unless forloop.last %} {% endunless %}{% endfor %}" data-shift="{{ e.deviation.shifts | join: ' ' }}"{% endif %}>
   <div class="entry-top"><span class="entry-num" data-id="{{ e.id }}">{{ e.id }}</span><h3>{{ e.name | escape }}</h3></div>
   <div class="tags">{% for w in e.wings %}<span class="tag fw-{{ w }}">{{ w | capitalize }}</span>{% endfor %}{% for ty in e.types %}<span class="tag type">{{ ty | replace: '-', ' ' | capitalize }}</span>{% endfor %}<span class="tag status">{{ e.kind | capitalize }}</span><span class="tag evidence ev-{{ e.evidence | replace: ' ', '-' }}">Evidence: {{ e.evidence }}</span></div>
   <div class="date">{{ e.date | escape }}</div>
   <div class="status-line">{% if e.evidence %}<span><strong>Evidence:</strong> {{ e.evidence | escape }}</span>{% endif %}{% if e.role %}<span><strong>Role:</strong> {{ e.role | escape }}</span>{% endif %}{% if e.domain %}<span><strong>Domain:</strong> {{ e.domain | escape }}</span>{% endif %}{% if e.scope %}<span><strong>Scope:</strong> {{ e.scope | escape }}</span>{% endif %}{% if e.assumptions %}<span><strong>Assumptions:</strong> {{ e.assumptions | escape }}</span>{% endif %}{% if e.source %}<span><strong>Source:</strong> {{ e.source | escape }}</span>{% endif %}{% if e.verification %}<span><strong>Verification:</strong> {{ e.verification | escape }}</span>{% endif %}{% if e.checked %}<span><strong>Checked:</strong> {{ e.checked | escape }}</span>{% endif %}</div>
   {%- if e.relations.size > 0 %}
   <div class="relations-line"><strong>Relations:</strong> {% for r in e.relations %}{{ r.type | escape }} <a href="#e{{ r.target }}">#{{ r.target }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</div>
+  {%- endif %}
+  {%- if e.deviation %}
+  <div class="deviation"><div class="dev-head">Deviation from the received view</div>
+    <div class="dev-row"><span class="dev-k">Field</span><span class="dev-v">{% for f in e.deviation.fields %}{{ f | escape }}{% unless forloop.last %} · {% endunless %}{% endfor %}</span></div>
+    <div class="dev-row"><span class="dev-k">Received view</span><span class="dev-v">{{ e.deviation.received | escape }}{% if e.deviation.held_by %} <span class="dev-held">— {{ e.deviation.held_by | escape }}</span>{% endif %}</span></div>
+    <div class="dev-row"><span class="dev-k">Resolution</span><span class="dev-v">{{ e.deviation.aethic | escape }}</span></div>
+    {%- if e.deviation.direction %}
+    <div class="dev-row"><span class="dev-k">Direction</span><span class="dev-v">{{ e.deviation.direction | escape }}</span></div>
+    {%- endif %}
+    {%- if e.deviation.kept %}
+    <div class="dev-row"><span class="dev-k">Kept</span><span class="dev-v">{{ e.deviation.kept | escape }}</span></div>
+    {%- endif %}
+    <div class="dev-row"><span class="dev-k">Shift</span><span class="dev-v">{% for s in e.deviation.shifts %}{% assign sh = site.data.compendium.deviation_shifts | where: "name", s | first %}<span class="tag shift" title="{{ sh.desc | escape }}">{{ sh.label | escape }}</span>{% endfor %}</span></div>
+    {%- if e.deviation.source %}
+    <div class="dev-row"><span class="dev-k">Source</span><span class="dev-v dev-src">{{ e.deviation.source | escape }}</span></div>
+    {%- endif %}
+  </div>
   {%- endif %}
   <div class="desc">{{ e.desc }}{% for c in e.claims %}{% unless e.desc contains c.public_wording %}<p class="claim-wording"><strong>Public claim ·</strong> {{ c.public_wording | escape }} <span class="claim-id">[{{ c.claim }}]</span></p>{% endunless %}{% endfor %}</div>
   {%- for h in e.history %}
@@ -1591,11 +1650,9 @@ details.history summary{cursor:pointer;font-family:var(--mono,monospace);font-si
     type:   { mode: 'all', selected: new Set() },
     tier:   { mode: 'all', selected: new Set() },
     status: { mode: 'all', selected: new Set() },
-      evidence: { mode: 'all', selected: new Set() },
-      evidence: { mode: 'all', selected: new Set() },
-      evidence: { mode: 'all', selected: new Set() },
-      evidence: { mode: 'all', selected: new Set() },
-      evidence: { mode: 'all', selected: new Set() }
+    evidence: { mode: 'all', selected: new Set() },
+    field:  { mode: 'all', selected: new Set() },
+    shift:  { mode: 'all', selected: new Set() }
   };
   // mode values: 'all' | 'individual' | 'both-special' (only fw uses 'both-special')
 
@@ -1635,7 +1692,9 @@ details.history summary{cursor:pointer;font-family:var(--mono,monospace);font-si
     const desc = entry.querySelector('.desc');
     const titleText = (title ? title.textContent : '').toLowerCase();
     const descText = (desc ? desc.textContent : '').toLowerCase();
-    return titleText.includes(searchQuery) || descText.includes(searchQuery);
+    const dev = entry.querySelector('.deviation');
+    const devText = (dev ? dev.textContent : '').toLowerCase();
+    return titleText.includes(searchQuery) || descText.includes(searchQuery) || devText.includes(searchQuery);
   }
 
   function applyFilters() {
@@ -1647,10 +1706,8 @@ details.history summary{cursor:pointer;font-family:var(--mono,monospace);font-si
         entryMatchesGroup(entry, filterState.tier, 'tier') &&
         entryMatchesGroup(entry, filterState.status, 'status') &&
         entryMatchesGroup(entry, filterState.evidence, 'evidence') &&
-        entryMatchesGroup(entry, filterState.evidence, 'evidence') &&
-        entryMatchesGroup(entry, filterState.evidence, 'evidence') &&
-        entryMatchesGroup(entry, filterState.evidence, 'evidence') &&
-        entryMatchesGroup(entry, filterState.evidence, 'evidence') &&
+        entryMatchesGroup(entry, filterState.field, 'field') &&
+        entryMatchesGroup(entry, filterState.shift, 'shift') &&
         entryMatchesSearch(entry);
       entry.style.display = matches ? '' : 'none';
       if (matches) visible++;
