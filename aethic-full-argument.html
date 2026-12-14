@@ -1,0 +1,1165 @@
+---
+layout: default
+title: "Aethic Reasoning: The Full Argument — Five Essays, From a Museum Exhibit to Four Quantum Paths | aethus.org"
+description: "The full argument for Aethic reasoning in five essays of 2,200 words: a museum exhibit, a fact about yesterday, the structure of alternatives, the joint fixed point, and the classification of four quantum paths."
+---
+<!-- R1348 (Fable 5.2, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, time not recorded, with a file of 25 pitches attached and a ChatGPT summary of it: "By the way, if helpful please create a bunch of compelling displays for this for the website now, including like html files say. Should it more be its own thing, or should it be woven into the existing files??? Latex including for that matter, unless you think it would be more irrelevant to that anyway! Thanks!"; and his message sent while the round ran, time not recorded, with two more files attached, the full grid of 45 pieces and a selection of 25 of them: "Here's the next response from ChatGPT too, thanks!"): new page. Row I of the 45 pieces, the five longest, read in order. The pieces are the text of the attached file (r1348/input2/chatgpt_pitches_full.md, written by ChatGPT), converted from markdown and not otherwise altered, each word count checked by script; the guiding questions of the five levels are from the first attached file. The notes on where the papers work each piece out, every other sentence of the page, its figures, layout and script are by Claude (Fable 5.2), who read the pieces against the papers and recomputed their worked numbers. Built by r1348/work/build_pieces.py. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340;9..144,420;9..144,560&family=Spectral:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+/* ============ KIT — "Reality, Indexed" ============ */
+:root{
+  --ink:#E7ECF5;--ink-2:#B9C3D6;--ink-3:#8593AD;
+  --paper:#0B1220;--paper-2:#111A2C;--paper-3:#182338;
+  --rule:#243250;--rule-2:#1C2740;
+  --garnet:#6FA8FF;--garnet-2:#8FBCFF;--garnet-wash:rgba(111,168,255,.10);
+  --block:#060A12;--block-2:#0D1522;--on-block:#E7ECF5;--on-block-2:#9AA8C4;--on-block-3:#6E7C99;
+  --gold:#D7B56D;--gold-2:#E7C77E;--sel:#243250;--measure:39rem;
+  --display:"Fraunces",Georgia,serif;--body:"Spectral",Georgia,serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+*{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth;}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:19px;line-height:1.66;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;font-optical-sizing:auto;}
+::selection{background:var(--sel);}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{font-family:var(--display);font-weight:400;letter-spacing:-.012em;line-height:1.08;margin:0;}
+em,i{font-style:italic;}strong,b{font-weight:600;}sup{font-size:.66em;line-height:0;}
+.wrap{max-width:var(--measure);margin:0 auto;padding:0 1.6rem;}
+.wide{max-width:66rem;margin:0 auto;padding:0 1.6rem;}
+.mid{max-width:52rem;margin:0 auto;padding:0 1.6rem;}
+.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--garnet);font-weight:500;}
+.eyebrow-dim{font-family:var(--mono);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);font-weight:500;}
+a.link{color:var(--garnet);background-image:linear-gradient(var(--garnet),var(--garnet));background-size:0 1px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .25s ease;}
+a.link:hover{background-size:100% 1px;}
+a:focus-visible{outline:2px solid var(--garnet);outline-offset:3px;border-radius:1px;}
+.rel{font-family:var(--mono);white-space:nowrap;}
+.rel .bar{color:var(--garnet);padding:0 .12em;font-weight:600;}
+.mono{font-family:var(--mono);}
+
+/* ---- top nav bar ---- */
+.topbar{position:sticky;top:0;z-index:40;background:rgba(6,10,18,.94);backdrop-filter:saturate(140%) blur(6px);border-bottom:1px solid #1C2740;}
+.topbar .in{max-width:72rem;margin:0 auto;padding:.62rem 1.6rem;display:flex;align-items:center;gap:1.4rem;}
+.topbar a{color:var(--on-block-2);font-family:var(--mono);font-size:.74rem;letter-spacing:.05em;transition:color .15s;}
+.topbar a:hover{color:var(--on-block);}
+.topbar .brand{color:var(--on-block);letter-spacing:.14em;text-transform:uppercase;font-size:.72rem;}
+.topbar .brand b{color:#fff;font-weight:600;}
+.topbar .brand .bar{color:var(--garnet-2);}
+.topbar nav{margin-left:auto;display:flex;gap:1.3rem;flex-wrap:wrap;}
+@media(max-width:680px){.topbar nav{display:none;}}
+
+/* ---- hero / masthead ---- */
+.hero{background:var(--block);color:var(--on-block);position:relative;overflow:hidden;padding:clamp(3.4rem,9vw,6.5rem) 0 clamp(3rem,7vw,5rem);}
+.hero::after{content:"";position:absolute;left:calc(50% - 33rem);top:0;bottom:0;width:1px;background:var(--garnet);opacity:.9;}
+@media(max-width:1090px){.hero::after{left:1.6rem;}}
+.hero .wide{position:relative;z-index:2;}
+.hero .site-id{font-family:var(--mono);font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--on-block-2);}
+.hero .site-id b{color:var(--on-block);font-weight:500;}
+.hero-formula{font-family:var(--mono);font-size:clamp(1.05rem,3.2vw,1.6rem);color:var(--on-block-2);margin:2.2rem 0 1.2rem;letter-spacing:.02em;}
+.hero-formula .lit{color:var(--on-block);}
+.hero-formula .bar{color:var(--garnet-2);font-weight:600;}
+.hero h1{font-size:clamp(2.6rem,8vw,5.1rem);color:var(--on-block);letter-spacing:-.02em;line-height:.98;font-weight:340;}
+.hero h1 em{font-style:italic;color:var(--on-block);}
+.hero-sub{max-width:34rem;margin:1.6rem 0 0;font-size:clamp(1.02rem,2.3vw,1.24rem);color:var(--on-block);line-height:1.5;}
+.hero-sub .dim{color:var(--on-block-2);}
+.hero-by{margin-top:1.6rem;font-family:var(--mono);font-size:.76rem;letter-spacing:.05em;color:var(--on-block-3);line-height:1.7;}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2.3rem;}
+.btn{font-family:var(--mono);font-size:.8rem;letter-spacing:.04em;padding:.72rem 1.15rem;border:1px solid var(--ink-3);color:var(--ink);transition:.2s;display:inline-flex;align-items:center;gap:.6ch;cursor:pointer;background:none;}
+.btn:hover{border-color:var(--ink);background:var(--paper-2);}
+.mast .btn,.demo-head .btn{border-color:var(--on-block-3);color:var(--on-block);}
+.mast .btn:hover,.demo-head .btn:hover{border-color:var(--ink);background:var(--paper-2);}
+.btn.pri{background:var(--garnet);border-color:var(--garnet);color:#fff;}
+.btn.pri:hover{background:var(--garnet-2);border-color:var(--garnet-2);}
+.btn.dark{border-color:var(--rule);color:var(--ink);}
+.btn.dark:hover{border-color:var(--ink);background:var(--paper-2);}
+.mast .btn,.band .btn,.demo-head .btn{border-color:var(--on-block-3);color:var(--on-block);}
+.mast .btn:hover,.band .btn:hover,.demo-head .btn:hover{border-color:var(--on-block);background:rgba(255,255,255,.04);}
+
+/* ---- paper masthead variant (reading pages) ---- */
+.mast{position:relative;padding:clamp(2.8rem,7vw,5rem) 0 clamp(2rem,4vw,3rem);border-bottom:1px solid var(--rule);}
+.mast .wide{position:relative;}
+.mast .kicker{font-family:var(--mono);font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--garnet);}
+.mast h1{font-size:clamp(2.4rem,6.4vw,4.4rem);margin:1.1rem 0 0;letter-spacing:-.02em;line-height:1.0;max-width:20ch;}
+.mast h1 em{font-style:italic;}
+.mast .standfirst{max-width:42rem;margin:1.5rem 0 0;font-size:clamp(1.1rem,2.2vw,1.32rem);line-height:1.5;color:var(--ink-2);}
+.mast .meta{margin-top:1.6rem;font-family:var(--mono);font-size:.75rem;letter-spacing:.04em;color:var(--ink-3);display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;}
+.mast .meta .rel{color:var(--ink-2);}
+.mast.indexed{padding-left:0;}
+.mast.indexed::before{content:"";position:absolute;left:calc(50% - 33rem);top:clamp(2.8rem,7vw,5rem);bottom:1.5rem;width:2px;background:var(--garnet);}
+@media(max-width:1120px){.mast.indexed::before{left:1.6rem;}}
+
+/* ---- sections ---- */
+section{padding:clamp(3rem,7vw,5rem) 0;border-bottom:1px solid var(--rule);}
+section.tight{padding:clamp(2.2rem,5vw,3.4rem) 0;}
+.sec-head{margin-bottom:2.2rem;}
+.sec-head .eyebrow,.sec-head .eyebrow-dim{display:block;margin-bottom:.9rem;}
+.sec-head h2{font-size:clamp(1.7rem,4vw,2.4rem);letter-spacing:-.015em;}
+.sec-head p{max-width:40rem;margin:1rem 0 0;color:var(--ink-2);font-size:1.06rem;line-height:1.55;}
+
+/* ---- prose ---- */
+.prose p{margin:0 0 1.15em;color:var(--ink-2);}
+.prose p.lead{font-size:1.24rem;line-height:1.52;color:var(--ink);}
+.prose h3{font-size:1.34rem;margin:2.2em 0 .5em;color:var(--ink);letter-spacing:-.01em;}
+.prose h4{font-size:1.06rem;margin:1.8em 0 .4em;color:var(--ink);font-family:var(--body);font-weight:600;letter-spacing:0;}
+.prose strong{color:var(--ink);}
+.prose em{color:inherit;}
+.prose a{color:var(--garnet);background-image:linear-gradient(var(--garnet),var(--garnet));background-size:100% 1px;background-repeat:no-repeat;background-position:0 100%;}
+.prose ul,.prose ol{margin:0 0 1.15em;padding-left:1.3em;color:var(--ink-2);}
+.prose li{margin:.3em 0;}
+.prose ul li::marker{color:var(--garnet);}
+.prose>*:first-child{margin-top:0;}
+
+/* ---- numbered reading sections with index rail ---- */
+.chapter{padding:clamp(2.6rem,6vw,4.2rem) 0;border-bottom:1px solid var(--rule);}
+.chapter .wide{display:grid;grid-template-columns:4.5rem 1fr;gap:0;align-items:start;}
+.chapter .idx{font-family:var(--mono);font-size:.82rem;color:var(--garnet);font-weight:600;letter-spacing:.06em;position:relative;padding-top:.35rem;}
+.chapter .idx::after{content:"";position:absolute;left:.05rem;top:2.2rem;bottom:-4.2rem;width:1px;background:var(--rule);}
+.chapter:last-of-type .idx::after{display:none;}
+.chapter .body{max-width:39rem;}
+.chapter h2{font-size:clamp(1.55rem,3.6vw,2.15rem);letter-spacing:-.015em;margin-bottom:1.1rem;}
+.chapter .body>.prose>p:first-child{margin-top:0;}
+@media(max-width:720px){
+  .chapter .wide{grid-template-columns:1fr;gap:0;}
+  .chapter .idx{padding-top:0;margin-bottom:.7rem;}
+  .chapter .idx::after{display:none;}
+}
+
+/* ---- callouts / figures / ledger ---- */
+.callout{border-left:2px solid var(--garnet);background:var(--garnet-wash);padding:1.15rem 1.3rem;margin:1.7rem 0;font-size:.99rem;line-height:1.58;color:var(--ink-2);}
+.callout .h{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--garnet);display:block;margin-bottom:.5rem;font-weight:600;}
+.callout p{margin:0 0 .7em;}.callout p:last-child{margin-bottom:0;}
+.callout strong{color:var(--ink);}
+
+.note{border-left:2px solid var(--rule);padding:1.05rem 1.25rem;margin:1.7rem 0;font-family:var(--mono);font-size:.82rem;line-height:1.62;color:var(--ink-3);}
+.note b{color:var(--ink-2);font-weight:600;}
+.notebar{font-family:var(--mono);font-size:.82rem;color:var(--ink-3);line-height:1.6;border-left:2px solid var(--rule);padding-left:1.1rem;margin-top:1.4rem;}
+
+.formula{font-family:var(--mono);background:var(--paper-2);border:1px solid var(--rule);padding:1.1rem 1.3rem;margin:1.6rem 0;font-size:.92rem;line-height:1.7;color:var(--ink);overflow-x:auto;}
+.formula .c{color:var(--ink-3);}
+.formula .g{color:var(--garnet);font-weight:600;}
+.formula .lbl{display:block;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin-bottom:.55rem;}
+
+.figure{margin:1.8rem 0;border:1px solid var(--rule);background:var(--paper-2);}
+.figure .cap{font-family:var(--mono);font-size:.74rem;color:var(--ink-3);line-height:1.55;padding:.85rem 1.1rem;border-top:1px solid var(--rule);}
+.figure .cap b{color:var(--ink-2);}
+.figure svg{display:block;width:100%;height:auto;}
+
+/* ---- attribute tokens (blank vs stated) ---- */
+.tok{font-family:var(--mono);font-size:.82em;padding:.08em .5ch;border:1px solid var(--garnet);white-space:nowrap;}
+.tok.blank{color:var(--garnet);border-style:dashed;background:none;}
+.tok.stated{color:#fff;background:var(--garnet);border-color:var(--garnet);}
+
+/* ---- three-up / two-up grids ---- */
+.moves,.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:1rem;}
+.move,.grid3>div{background:var(--paper-2);padding:1.7rem 1.5rem;}
+.move .n,.grid3 .n{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;color:var(--garnet);}
+.move h3,.grid3 h3{font-size:1.16rem;margin:.7rem 0 .5rem;letter-spacing:0;}
+.move p,.grid3 p{margin:0;font-size:.97rem;color:var(--ink-2);line-height:1.55;}
+.split,.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);}
+.split>div,.grid2>div{background:var(--paper-2);padding:1.7rem 1.5rem;}
+.split h3,.grid2 h3{font-size:1.14rem;margin:.6rem 0 .7rem;letter-spacing:0;}
+.split p,.grid2 p{margin:0 0 .8em;font-size:.97rem;color:var(--ink-2);line-height:1.55;}
+.split p:last-child,.grid2 p:last-child{margin-bottom:0;}
+
+/* ---- tables ---- */
+.tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;}
+.tbl{width:100%;border-collapse:collapse;font-family:var(--mono);font-size:.78rem;min-width:44rem;}
+.tbl th,.tbl td{text-align:left;padding:.62rem .75rem;border-bottom:1px solid var(--rule-2);vertical-align:top;}
+.tbl thead th{border-bottom:1.5px solid var(--ink);font-weight:600;}
+.tbl tbody tr:last-child td{border-bottom:none;}
+.tbl .me{background:var(--garnet-wash);}
+.tbl .me td:first-child{color:var(--garnet);font-weight:600;}
+.tbl-cap{font-family:var(--mono);font-size:.74rem;color:var(--ink-3);margin-top:.9rem;line-height:1.5;max-width:44rem;}
+
+/* ---- ledger (posted price list) ---- */
+.ledger{border-top:1.5px solid var(--ink);margin:1.4rem 0;}
+.ledger .row{display:grid;grid-template-columns:2.4rem 1fr auto;gap:1rem;align-items:baseline;padding:.72rem 0;border-bottom:1px solid var(--rule);}
+.ledger .q{font-family:var(--mono);font-size:.8rem;color:var(--garnet);font-weight:600;}
+.ledger .d{color:var(--ink-2);font-size:.98rem;line-height:1.45;}
+.ledger .d b{color:var(--ink);}
+.ledger .t{font-family:var(--mono);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);white-space:nowrap;text-align:right;}
+@media(max-width:600px){.ledger .row{grid-template-columns:2rem 1fr;}.ledger .t{grid-column:2;text-align:left;margin-top:.15rem;}}
+
+/* ---- papers ---- */
+.papers{border-top:1.5px solid var(--ink);}
+.paper{display:block;border-bottom:1px solid var(--rule);padding:1.25rem 0;transition:.15s;}
+.paper:hover{background:var(--paper-2);padding-left:.6rem;padding-right:.6rem;}
+.paper .pt{font-family:var(--display);font-size:1.14rem;color:var(--ink);line-height:1.25;letter-spacing:-.01em;}
+.paper .pm{font-family:var(--mono);font-size:.74rem;letter-spacing:.03em;color:var(--ink-3);margin-top:.45rem;}
+.paper.newest .pt{color:var(--garnet);}
+.paper .flag{display:inline-block;font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--garnet);padding:.12em .55ch;margin-left:.6ch;vertical-align:middle;}
+
+/* ---- nav grid ---- */
+.navgrid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);}
+.navgrid a{background:var(--paper-2);padding:1.4rem 1.4rem;transition:.15s;}
+.navgrid a:hover{background:var(--paper-3);}
+.navgrid .nt{font-family:var(--display);font-size:1.12rem;color:var(--ink);letter-spacing:-.01em;}
+.navgrid .nd{font-size:.92rem;color:var(--ink-3);margin-top:.35rem;line-height:1.5;}
+.navgrid .arr{color:var(--garnet);}
+
+/* ---- dark band (nexic / deep-time) ---- */
+.band{background:var(--block);color:var(--on-block);border-bottom:none;}
+.band .eyebrow{color:var(--gold-2);}
+.band h2,.band h3{color:var(--on-block);}
+.band .sec-head p,.band .prose p{color:var(--on-block-2);}
+.band .prose strong{color:var(--on-block);}
+.band .stat{font-family:var(--mono);color:var(--gold-2);}
+.band a.link{color:var(--gold-2);}
+.band .btn{border-color:var(--on-block-3);color:var(--on-block);}
+.band .btn:hover{border-color:var(--gold-2);}
+.band .callout{border-left-color:var(--gold);background:rgba(154,123,51,.09);color:var(--on-block-2);}
+.band .callout .h{color:var(--gold-2);}
+.band .callout strong{color:var(--on-block);}
+
+/* ---- disclosure ---- */
+details.disc{border-top:1px solid var(--rule);}
+details.disc>summary{cursor:pointer;list-style:none;padding:1rem 0;display:flex;gap:.9rem;align-items:baseline;font-family:var(--display);font-size:1.1rem;color:var(--ink);transition:color .15s;}
+details.disc>summary:hover{color:var(--garnet);}
+details.disc>summary::-webkit-details-marker{display:none;}
+details.disc>summary .qn{font-family:var(--mono);font-size:.78rem;color:var(--garnet);font-weight:600;flex:none;width:2.4rem;}
+details.disc>summary .mk{margin-left:auto;font-family:var(--mono);color:var(--ink-3);flex:none;transition:transform .2s;}
+details.disc[open]>summary .mk{transform:rotate(45deg);}
+details.disc .ans{padding:0 0 1.5rem 3.3rem;max-width:42rem;}
+details.disc .ans>.prose>p:first-child{margin-top:0;}
+@media(max-width:600px){details.disc .ans{padding-left:0;}}
+
+/* ---- pull quote ---- */
+.pull{font-family:var(--display);font-size:clamp(1.5rem,3.6vw,2.1rem);line-height:1.24;letter-spacing:-.015em;color:var(--ink);max-width:30ch;margin:2.2rem 0;padding-left:1.3rem;border-left:2px solid var(--garnet);}
+.pull em{font-style:italic;}
+
+/* ---- footer ---- */
+footer.site{background:var(--block);color:var(--on-block-2);padding:3.2rem 0 2.4rem;font-size:.9rem;border-top:1px solid #1C2740;}
+footer.site a{color:var(--on-block);}footer.site a:hover{color:#fff;}
+footer.site .foot-grid{display:flex;flex-wrap:wrap;gap:2.4rem 3.5rem;justify-content:space-between;}
+footer.site h4{font-family:var(--mono);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--on-block-3);margin:0 0 .9rem;font-weight:500;}
+footer.site ul{list-style:none;margin:0;padding:0;line-height:2;}
+footer.site .foot-note{color:var(--on-block-3);margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid #1C2740;font-size:.82rem;line-height:1.6;max-width:52rem;}
+
+/* ---- utility ---- */
+.stack>*+*{margin-top:1.1rem;}
+hr.div{border:none;border-top:1px solid var(--rule);margin:2.4rem 0;}
+@media(max-width:820px){.moves,.grid3,.split,.grid2,.navgrid{grid-template-columns:1fr;}}
+@media(max-width:720px){body{font-size:17.5px;}}
+[hidden]{display:none !important;}
+</style>
+
+<style>
+/* masthead: shorter than the kit's, so the page's content starts higher; text set clear of the rule on narrow screens */
+.mast{padding:clamp(2.2rem,5vw,3.4rem) 0 clamp(1.6rem,3vw,2.3rem);}
+.mast.indexed::before{top:clamp(2.2rem,5vw,3.4rem);bottom:clamp(1.6rem,3vw,2.3rem);}
+.mast h1{max-width:none;font-size:clamp(2.1rem,5vw,3.5rem);line-height:1.04;}
+.mast .standfirst{margin-top:1.1rem;}
+.mast .standfirst strong{color:var(--ink);font-weight:500;}
+@media(max-width:1120px){.mast.indexed .wide{padding-left:2.7rem;}}
+/* a piece: paragraphs, and in the longer ones headings, tables, lists, quoted questions and mathematics */
+.piece p{margin:0 0 .95em;color:var(--ink);}
+.piece>*:last-child{margin-bottom:0;}
+.piece h3{font-family:var(--display);font-weight:400;font-size:1.36rem;line-height:1.2;letter-spacing:-.01em;color:var(--ink);margin:2.1em 0 .6em;}
+.piece>h3:first-child{margin-top:0;}
+.piece strong{font-weight:600;color:var(--ink);}
+.piece ul,.piece ol{margin:0 0 1em;padding-left:1.35em;}
+.piece li{margin:.4em 0;color:var(--ink);}
+.piece ul li::marker{color:var(--garnet);}
+.piece ol li::marker{color:var(--ink-3);font-family:var(--mono);font-size:.84em;}
+.piece blockquote{margin:1.4em 0;padding:.15em 0 .15em 1.1rem;border-left:2px solid var(--garnet);}
+.piece blockquote p{font-family:var(--display);font-size:1.16em;line-height:1.36;letter-spacing:-.006em;margin-bottom:.4em;}
+.piece .tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.3em 0;}
+.piece table{border-collapse:collapse;width:100%;font-size:.9em;line-height:1.45;}
+.piece th,.piece td{text-align:left;padding:.5rem .8rem .5rem 0;border-bottom:1px solid var(--rule-2);vertical-align:top;color:var(--ink-2);}
+.piece thead th{border-bottom:1.5px solid var(--ink-3);font-weight:600;color:var(--ink);}
+.piece tbody tr:last-child td{border-bottom:1px solid var(--rule);}
+.piece math{font-family:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Sans Math",math;font-size:1.04em;}
+.piece math[display="block"]{display:block;margin:.2em 0;overflow-x:auto;overflow-y:hidden;max-width:100%;padding:.2em 0;}
+.pnote{margin-top:1.8rem;border-left:2px solid var(--rule);padding:.15rem 0 .15rem 1.1rem;font-size:.9rem;line-height:1.55;color:var(--ink-3);max-width:38rem;}
+.pnote .h{display:block;font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin-bottom:.4rem;}
+.pnote a{color:var(--garnet);}
+.pnote a:hover{text-decoration:underline;}
+.pnote q{font-style:italic;}
+/* ==== the full argument ==== */
+.steps{padding:1.1rem 0;border-bottom:1px solid var(--rule);}
+.steps ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.3rem 1.6rem;font-family:var(--mono);font-size:.76rem;color:var(--ink-3);}
+.steps a{color:var(--ink-2);}
+.steps a:hover{color:var(--garnet);}
+.steps b{color:var(--garnet);font-weight:600;margin-right:.6ch;}
+.chapter{scroll-margin-top:3.4rem;}
+/* the text column may shrink below the width of a wide formula or table, which then scrolls inside its own box */
+.chapter .body{min-width:0;}
+.chapter .start{font-family:var(--mono);font-size:.74rem;letter-spacing:.05em;color:var(--ink-3);margin:0 0 .6rem;}
+.chapter h2{margin-bottom:1.6rem;}
+.inside{margin:0 0 2rem;padding:0;list-style:none;font-family:var(--mono);font-size:.74rem;line-height:1.9;color:var(--ink-3);columns:2;column-gap:2rem;}
+.inside a{color:var(--ink-2);}
+.inside a:hover{color:var(--garnet);}
+@media(max-width:640px){.inside{columns:1;}}
+.piece h3{scroll-margin-top:4rem;}
+.short{border-left:2px solid var(--gold);background:rgba(215,181,109,.07);padding:1.05rem 1.25rem;margin:2.2rem 0 0;}
+.short .h{display:block;font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem;font-weight:600;}
+.short p{margin:0;font-family:var(--display);font-size:1.16rem;line-height:1.36;color:var(--ink);letter-spacing:-.008em;}
+.short .more{font-family:var(--mono);font-size:.74rem;color:var(--ink-3);margin-top:.75rem;letter-spacing:.02em;line-height:1.9;}
+.short .more a{color:var(--garnet);margin-left:1ch;white-space:nowrap;}
+.short .more a:hover{text-decoration:underline;}
+.nextstep{margin:1.6rem 0 0;font-family:var(--mono);font-size:.78rem;}
+.nextstep a{color:var(--garnet);}
+.nextstep a:hover{text-decoration:underline;}
+@media print{
+  :root{--paper:#fff;--paper-2:#fff;--paper-3:#fff;--ink:#111;--ink-2:#222;--ink-3:#555;--rule:#bbb;--rule-2:#ccc;--garnet:#1d4f9c;--gold:#6b5210;--garnet-wash:#fff;}
+  body{background:#fff;color:#111;font-size:11pt;}
+  .topbar,footer.site,.noprint{display:none !important;}
+  .piece h3{break-after:avoid;}
+  .short{break-inside:avoid;}
+}
+</style>
+
+<header class="mast indexed">
+  <div class="wide">
+    <div class="kicker">Five essays &middot; 11,000 words &middot; about fifty minutes</div>
+    <h1>Aethic reasoning: the full argument</h1>
+    <p class="standfirst">Follow two visitors through a museum, ask when a fact about yesterday becomes definite, build the alternatives, test which descriptions can survive together, then use the result to classify four quantum paths. Each essay builds on the ones before it.</p>
+    <div class="meta">
+      <span>Row I of <a class="link" href="/aethic-pitches.html">the 45 pieces</a></span>
+      <span>by Ajax Benander</span>
+      <span>not yet peer-reviewed</span>
+    </div>
+  </div>
+</header>
+
+<nav class="steps noprint" aria-label="The five essays">
+  <div class="wide">
+    <ol>
+      <li><a href="#essay-1"><b>1</b>Intuition</a></li>
+      <li><a href="#essay-2"><b>2</b>Philosophy</a></li>
+      <li><a href="#essay-3"><b>3</b>Structure</a></li>
+      <li><a href="#essay-4"><b>4</b>Logic</a></li>
+      <li><a href="#essay-5"><b>5</b>Quantum foundations</a></li>
+    </ol>
+  </div>
+</nav>
+
+<section class="chapter" id="essay-1">
+  <div class="wide">
+    <div class="idx">1 / 5</div>
+    <div class="body">
+      <p class="start">Intuition</p>
+      <h2>What could a record change before anyone reads it?</h2>
+      <ol class="inside noprint"><li><a href="#e1-1">A puzzle for the walk home</a></li><li><a href="#e1-2">What the cameras saw</a></li><li><a href="#e1-3">The tourist who never collected the pictures</a></li><li><a href="#e1-4">An experiment you can do with two coins</a></li><li><a href="#e1-5">The obvious objection</a></li><li><a href="#e1-6">A light that comes back when you block it</a></li><li><a href="#e1-7">Mark the route without blocking it</a></li><li><a href="#e1-8">What does the framework add?</a></li><li><a href="#e1-9">A better sign</a></li><li><a href="#e1-10">On the walk home</a></li></ol>
+      <div class="piece" data-id="I1">
+        <h3 id="e1-1">A puzzle for the walk home</h3>
+        <p>On your way out of a science museum, you pass a sign.</p>
+        <blockquote>
+        <p><strong>We have recorded which way you went. Neither of our two cameras can tell us.</strong></p>
+        </blockquote>
+        <p>You stop. A museum employee named Mira is sitting behind a desk with two stacks of photographs. You’ve just walked through an exhibit with four passages. Each led to the same room. Inside, you were free to take the arch, the bridge, the canal walk or the path beside the dock. You chose the bridge.</p>
+        <p>“Which one did I take?” you ask.</p>
+        <p>Mira picks up the first photograph. It shows a white circle. She picks up the second. Another white circle.</p>
+        <p>“You were on the water side,” she says. “The canal or the dock.”</p>
+        <p>You tell her she’s wrong.</p>
+        <p>“Good,” she says, and turns over the instruction card. “I had the key upside down.”</p>
+        <p>It’s an odd way to start a conversation about quantum mechanics. Give her five minutes.</p>
+        <h3 id="e1-2">What the cameras saw</h3>
+        <p>At the entrance, a machine randomly assigned you a badge showing a circle or a triangle. The first camera took a picture of it.</p>
+        <p>The passages were divided into two pairs. If you took the arch or the bridge, a machine at the exit left your badge alone. If you took the canal walk or the dock path, it swapped the shape. The second camera photographed the badge as you left.</p>
+        <p>Here is Mira’s card, the right way up.</p>
+        <div class="tw"><table>
+        <thead>
+        <tr>
+        <th>Entrance</th>
+        <th>Exit</th>
+        <th>Possible passages</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td>Circle</td>
+        <td>Circle</td>
+        <td>Arch or bridge</td>
+        </tr>
+        <tr>
+        <td>Triangle</td>
+        <td>Triangle</td>
+        <td>Arch or bridge</td>
+        </tr>
+        <tr>
+        <td>Circle</td>
+        <td>Triangle</td>
+        <td>Canal or dock</td>
+        </tr>
+        <tr>
+        <td>Triangle</td>
+        <td>Circle</td>
+        <td>Canal or dock</td>
+        </tr>
+        </tbody>
+        </table></div>
+        <p>Suppose people pick their passages without regard to the badge. Show Mira just the first photograph. There’s no route information there. Show her just the second photograph. Whichever route you took, she’s equally likely to see either shape.</p>
+        <p>Put the photographs together and a fact appears. Did the shape change?</p>
+        <p>That fact rules out half the passages.</p>
+        <p>You point out that she still hasn’t answered your question. She can’t tell the arch from the bridge. She agrees and crosses out a few words on the sign.</p>
+        <blockquote>
+        <p><strong>We have recorded which pair of passages you used.</strong></p>
+        </blockquote>
+        <p>This is the first lesson of Aethic reasoning. If you want to understand what a record establishes, you need to specify the question. The very same photographs can be decisive about one question, silent about another and useless in isolation.</p>
+        <h3 id="e1-3">The tourist who never collected the pictures</h3>
+        <p>A man called Eli comes out behind you. He puts both photographs face down in an envelope and hands it to his daughter. She goes home with it. Mira never learns whether the two shapes matched.</p>
+        <p>Did the cameras record anything about Eli’s route?</p>
+        <p>You probably think they did. His daughter has a perfectly good way to answer the question about the pair of passages. She might wait until Sunday. She might even forget the envelope in the bottom of her bag. It would be strange to say the camera needed her attention to finish taking a photograph.</p>
+        <p>Still, there is a difference between the daughter before she opens the envelope and the daughter afterward. On Saturday she may have four routes in mind. On Sunday she may have just two.</p>
+        <p>Notice how many things are happening in this easy example.</p>
+        <ul>
+        <li>Eli takes a route.</li>
+        <li>A pair of physical traces carries information about it.</li>
+        <li>Someone can use those traces to settle a question.</li>
+        <li>Someone actually does, perhaps much later.</li>
+        </ul>
+        <p>In everyday life, these events fit together so comfortably that we give several of them the same name. We say that someone “found out” which way Eli went. A theory of measurement has to be more careful.</p>
+        <h3 id="e1-4">An experiment you can do with two coins</h3>
+        <p>Mira keeps two coins on the counter for visitors who find the cameras a little too clever. She invites you to play the role of the entrance machine.</p>
+        <p>Flip one coin and keep the result covered. Choose one of the two pairs of passages. If you picked the arch and bridge pair, place the second coin under a cup with the same face up as the first. If you picked the canal and dock pair, place it under the cup the other way up.</p>
+        <p>Now ask a friend to guess which pair you chose.</p>
+        <p>Give your friend the first coin. She sees heads. She knows you followed the rules. Can she win? You could have covered another heads or a tails. Either choice fits the evidence.</p>
+        <p>Take the first coin away and let her see only the second. Tails. If she had never seen the first, this would be just as unhelpful. But she remembers heads. She calls out the canal and dock pair.</p>
+        <p>Ask her where the answer was stored.</p>
+        <p>You can turn both coins over and she’ll still give the same answer. You can replace heads and tails with the sounds of two bells, one high and one low. Keep the rule about matching and she’ll be just as good at the game. What survived all those changes was a relation between two readings.</p>
+        <p>There is a lovely variation. Have one friend in London look at the first coin and another in Paris look at the second. Tell each the rules. Give them no way to communicate during the game. Each has a perfectly definite fact to report. Neither can tell you the pair. Bring them together afterward and the answer follows as soon as they compare notes.</p>
+        <p>Keep that game in mind whenever someone tells you that no instrument could possibly distinguish two alternatives because every instrument on the list is individually silent. Ask what happens when you put two of the readings together. It is a wonderfully cheap way to find a missing assumption.</p>
+        <h3 id="e1-5">The obvious objection</h3>
+        <p>You know exactly which way you went. You remember the view from the bridge. You held the rail. There’s a small patch of green paint on your cuff. Why go through all this trouble over a pair of photographs?</p>
+        <p>Because the cameras were never the only possible witnesses.</p>
+        <p>The bridge shook a little. The door into the arch stayed shut. Another visitor saw you wave. You might have sent a text. You almost certainly left evidence that the exhibit designer never thought to list. If Mira is trying to reconstruct your walk, it would be foolish to stop at the two official cameras.</p>
+        <p>This is where an early thought experiment behind Aethic reasoning becomes useful. Imagine sending people through two openings on a playing field and asking, once the field has emptied, which person went through which opening. Ask the walkers, inspect the grass, look for a photograph. Every time you remove a clue, you can think of another.</p>
+        <p>The surprising question comes when you turn that search around.</p>
+        <p><strong>What would it take to arrange a choice of routes so thoroughly undivided that even in principle there was no trace distinguishing them in the experiment?</strong></p>
+        <p>With people on grass, that’s an awfully tall order. With light, it’s a good afternoon in a laboratory.</p>
+        <h3 id="e1-6">A light that comes back when you block it</h3>
+        <p>Mira takes you into the next room. On a table a beam of light reaches a device that sends it along two routes. Mirrors bring the routes together again. Two small screens catch the light leaving the apparatus. One screen shines. The other looks black.</p>
+        <p>She slides a card across the upper route. A spot appears on the black screen.</p>
+        <p>She removes the card. Darkness.</p>
+        <p>She covers the lower route instead. The spot returns.</p>
+        <p>You try it yourself. The effect is so reliable that after a minute it starts to feel obvious. Then you try explaining it to somebody who hasn’t seen it.</p>
+        <div class="tw"><table>
+        <thead>
+        <tr>
+        <th>Route allowed</th>
+        <th>What happens at the screen you’re watching?</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td>Upper alone</td>
+        <td>Light</td>
+        </tr>
+        <tr>
+        <td>Lower alone</td>
+        <td>Light</td>
+        </tr>
+        <tr>
+        <td>Both together</td>
+        <td>Darkness</td>
+        </tr>
+        </tbody>
+        </table></div>
+        <p>If you had two water taps draining into a bucket, opening either could fill the bucket. Opening both would hardly leave it empty. But waves have another possibility. A crest from one route can meet a trough from the other. The contributions cancel here and reinforce elsewhere.</p>
+        <p>Now turn down the source until individual arrivals can be counted. Wait a long time. With the apparatus adjusted carefully, the same dark exit can stay dark. The problem of what belongs together has survived the trip from a continuous beam to individual detections.</p>
+        <h3 id="e1-7">Mark the route without blocking it</h3>
+        <p>Mira leaves both routes open. This time she arranges for the light coming down each route to carry a different tag. For example, the two routes can have different, perfectly distinguishable polarizations. Imagine that the screen records the arrivals without separating those tags.</p>
+        <p>Light can now reach the previously dark exit.</p>
+        <p>You look for the monitor that tells her which route was taken. She hasn’t installed one. She could add a reader, but the effect is there before she does.</p>
+        <p>You ask her to cover the labels on the controls. She does. Nothing changes. You ask her to remove the physical difference between the tags while keeping the routes aligned. With the rest of the setup restored, the screen goes dark again.</p>
+        <p>This gives you two quite different ways of making a visitor unable to answer the question “Which route?”</p>
+        <ol type="1">
+        <li>You can keep a perfectly good distinction in the apparatus and hide the answer from the visitor.</li>
+        <li>You can arrange the apparatus so the routes leave no distinguishing tag and their contributions can cancel.</li>
+        </ol>
+        <p>The visitor can be equally puzzled in both situations. The screen behaves differently.</p>
+        <h3 id="e1-8">What does the framework add?</h3>
+        <p>The wave calculation has been available all along. Aethic reasoning takes on a different job. It asks what sort of description of reality makes sense of the distinction you’ve just seen, including the ordinary business of learning the result afterward.</p>
+        <p>Start with the things an observer has established. Include whatever follows from them. Some questions now have just one answer. Others have several answers left open. The proposal says that this pattern of settlement and openness describes how things actually stand relative to that body of information.</p>
+        <p>The difficult part is the word <em>open</em>. It can mean that separate alternatives remain available in your description. It can also mean that the alternatives stand together in a way that forbids splitting them into individual cases while keeping that description intact.</p>
+        <p>Take the light on the table. A list with “upper” and “lower” on it tells you which routes were available. It cannot tell you whether the two contributions can cancel. You need to know how those routes belong together.</p>
+        <p>That gives the theory two questions to answer about an experiment. What makes it legitimate to draw a distinction? What makes it impossible to keep denying one? Aethic reasoning puts a rule on each side and asks which descriptions survive both.</p>
+        <p>The list of available routes can stay unchanged throughout testing. What changes is what those two names are allowed to describe together.</p>
+        <h3 id="e1-9">A better sign</h3>
+        <p>Back at the desk you try to write a sign that would work for the whole museum. You get as far as “We know which way you went” before Mira points out that the staff might never read the photographs. “We can tell which way you went” has the old problem with the arch and the bridge.</p>
+        <p>You suggest this instead.</p>
+        <blockquote>
+        <p><strong>Ask us which differences the exhibit preserves.</strong></p>
+        </blockquote>
+        <p>It works for the photographs. A change of shape preserves a distinction between pairs. It works for the light. A tag can preserve a distinction between routes even when the visitor never learns the answer. And it invites exactly the right objection from the person with paint on a sleeve. Which part of the exhibit did you include when you counted the clues?</p>
+        <p>That objection will follow us all the way to the mathematics. The model has to say where the experiment ends, which records can be combined and which changes to the description are legitimate. Otherwise any inconvenient trace could simply be left off the list.</p>
+        <h3 id="e1-10">On the walk home</h3>
+        <p>Imagine Eli’s daughter opening the envelope on Sunday. She sees a triangle and a circle. The shapes differ, so she can rule out the bridge and the arch. Then she remembers that her father sent a picture from the canal. The two pieces of information fit. She smiles and puts the photographs away.</p>
+        <p>Now ask a question that sounds almost absurdly simple.</p>
+        <p>When did the canal become definite?</p>
+        <p>You could give the time Eli stepped onto the path. You could give the time he took the picture. You could give the time his daughter connected the picture to the envelope. Each answer picks out something real. Each leaves out part of the story.</p>
+        <p>Aethic reasoning starts by asking you to complete the question. Definite <strong>for which information state</strong>, and on the strength of <strong>which distinction</strong>?</p>
+        <p>That is a small change to an ordinary sentence. Follow it far enough and it leads to a proposal about the reality of the past, a way to reason about what might have happened instead, and a rule for deciding which paths in a quantum experiment have to be treated as one.</p>
+      </div>
+      <div class="short"><span class="h">The same essay in 25 words</span><p data-id="A1">If a detector reliably records which slit an electron took, what changes before anyone looks? Aethic reasoning says the two paths have become distinguishable alternatives.</p><div class="more">At other lengths:<a href="/aethic-pitches.html#B1">50 words</a> <a href="/aethic-pitches.html#C1">100 words</a> <a href="/aethic-pitches.html#D1">175 words</a> <a href="/aethic-pitches.html#E1">300 words</a> <a href="/aethic-pitches.html#F1">500 words</a> <a href="/aethic-pitches.html#G1">825 words</a> <a href="/aethic-pitches.html#H1">1,350 words</a></div></div>
+      <div class="pnote"><span class="h">Where the papers work this out</span><span class="pnote-body">The two cameras are a joint reading: neither photograph alone separates the pairs of passages, and their comparison does. The papers count such a composite as one reading. The playing field is the author&rsquo;s soccer-field thought experiment of late August 2022, and the marked routes are the third postulate applied to a record that stays available. See <a href="/aethic-reasoning-guide.html#sec-3">the probe</a> and <a href="/aethic-reasoning-guide.html#sec-5">the third postulate</a> in the Guide, and <a href="/aethic_genealogy.html">the genealogy</a>.</span></div>
+      <p class="nextstep noprint">Next: <a href="#essay-2">2. Can something in the past still be open?</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="essay-2">
+  <div class="wide">
+    <div class="idx">2 / 5</div>
+    <div class="body">
+      <p class="start">Philosophy</p>
+      <h2>Can something in the past still be open?</h2>
+      <ol class="inside noprint"><li><a href="#e2-1">Sunday’s discovery about Saturday</a></li><li><a href="#e2-2">A fact with a second place to fill</a></li><li><a href="#e2-3">Who gets to choose an Aethus?</a></li><li><a href="#e2-4">What a blank says</a></li><li><a href="#e2-5">Time enters twice</a></li><li><a href="#e2-6">The clock on the ferry</a></li><li><a href="#e2-7">An open value can have a perfectly good record</a></li><li><a href="#e2-8">What happens when people compare notes?</a></li><li><a href="#e2-9">The strongest objection</a></li><li><a href="#e2-10">A question to take into the next room</a></li></ol>
+      <div class="piece" data-id="I2">
+        <h3 id="e2-1">Sunday’s discovery about Saturday</h3>
+        <p>Set the photographs on the kitchen table. One triangle, one circle. The two shapes tell Eli’s daughter that her father took one of the two waterside paths. Beside them lies the picture he sent from the canal. She knows the picture came from this visit and could only have been taken on that path.</p>
+        <p>On Sunday she can say, “He took the canal on Saturday.”</p>
+        <p>What should she say about herself on Saturday evening, before she put those clues together?</p>
+        <p>The familiar answer is that the world had settled the question and she hadn’t caught up. That answer gives us an attractive picture. Somewhere there is a single complete account of what happened. Each person carries a copy with a few pages missing. Learning fills in the copies. All the real work has already happened in the complete account.</p>
+        <p>Aethic reasoning takes a different starting point. Give the daughter’s information state a name. Ask what is settled there. Now give the father’s information state a name and ask the same question there. Keep both answers. Then see how far you can get without appointing a third, completed account to supply hidden answers wherever either state is open.</p>
+        <p>The proposal becomes interesting when you take the last step seriously.</p>
+        <h3 id="e2-2">A fact with a second place to fill</h3>
+        <p>Consider the sentence “The harbor is to the left.” You can spend a long time arguing about whether the harbor really is to the left before somebody asks which way you’re facing.</p>
+        <p>Suppose you and I are back to back. We give opposite answers. The town hasn’t moved. We have been leaving a reference direction out of our sentences. Once we put it back, there are two perfectly good statements we can check against the same map.</p>
+        <p>The analogy has limits. We know how to change directions on a map. Whether the definiteness of a contingent fact calls for a second argument at all is exactly what’s at issue here. Aethic reasoning makes that move explicit in its <strong>first postulate</strong>.</p>
+        <p>A property has its actual form relative to an information state, called an <em>Aethus</em>. To ask about the route, supply the route question and the Aethus at which to retrieve its answer. The answer might contain one value. It might have a structured collection of open values. Either way, the relation has both places filled.</p>
+        <p>This is a claim about contingent features of a world. It gives no reason for elementary arithmetic to vary from person to person. The rules that specify which states are consistent and how the experiment is built can themselves be shared.</p>
+        <h3 id="e2-3">Who gets to choose an Aethus?</h3>
+        <p>Suppose the daughter insists her father took the bridge because that’s where she would have gone. Her photographs show different symbols. Can she simply declare a bridge state and get a reality of her own?</p>
+        <p>The relevant state has to incorporate the photographs, the key and the fact that the badge equipment worked. Put all that together and the bridge is excluded. A preference for the view cannot reopen it. If she has good evidence that the machine was broken, she can question the reliability assumption. Then we are comparing different accounts of the equipment.</p>
+        <p>An information state in this framework is <strong>closed under its declared rules</strong>. It carries what follows from its contents. We do not have to wait for somebody to say the conclusion aloud.</p>
+        <p>This matters for the story. If the daughter already held both photographs, the code and the authenticated canal picture on Saturday, and their relevance followed from her stated information, then her route question was settled at that index on Saturday. A Sunday flash of recognition would be a poor example of changing index. For the intended case, let Sunday bring genuinely new information. Perhaps that morning the museum finally confirms the date and location of the picture.</p>
+        <p>The distinction between human attention and the contents of a state saves us from turning every forgotten password or delayed calculation into an event in the foundations of physics.</p>
+        <h3 id="e2-4">What a blank says</h3>
+        <p>In a spreadsheet an empty cell can mean that someone hasn’t typed the answer yet. The application may have a perfectly good value in another database. Aethic reasoning puts more into its blanks.</p>
+        <p>Suppose the daughter has the two badge readings but lacks the authenticated picture. Her route attribute has two open values, canal and dock. That openness is itself part of the state. If you add a field saying “The one secretly actual route at this same index is canal,” you have added a selection. You can build a more specific state that way when the model allows it. You have changed what the original state held open.</p>
+        <p>This is the idea of a <strong>constructive blank</strong>. One can be realistic about the alternatives in an open entry. Their coexistence at that index is a feature the theory describes.</p>
+        <p>It is worth asking exactly what this argument proves. If you insist on preserving a blank in that constructive sense, you cannot simultaneously replace it by a unique answer in the same respect. That follows from the meaning assigned to the blank. A critic can still ask why we should adopt that meaning. The proposal must earn its keep in the distinctions it helps us make.</p>
+        <h3 id="e2-5">Time enters twice</h3>
+        <p>Draw a line from Saturday morning to Sunday evening. Mark the walk on Saturday and the authentication on Sunday. Those dates are part of the story whichever account we favor.</p>
+        <p>Now draw two columns. In the left column put the daughter’s information state before the authentication. In the right put the state after it. Ask about the same Saturday event in both.</p>
+        <div class="tw"><table>
+        <thead>
+        <tr>
+        <th>Question</th>
+        <th>Earlier index</th>
+        <th>Later index</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td>Did Eli visit the museum on Saturday?</td>
+        <td>Yes</td>
+        <td>Yes</td>
+        </tr>
+        <tr>
+        <td>Did he take a waterside passage?</td>
+        <td>Yes</td>
+        <td>Yes</td>
+        </tr>
+        <tr>
+        <td>Was it the canal or the dock?</td>
+        <td>Both remain open</td>
+        <td>Canal</td>
+        </tr>
+        <tr>
+        <td>Has the museum confirmed the picture in the information held here?</td>
+        <td>No</td>
+        <td>Yes</td>
+        </tr>
+        </tbody>
+        </table></div>
+        <p>The walk has one date and two descriptions. The two descriptions differ in what they settle. A change across columns need never amount to an event propagating backward along the line.</p>
+        <p>In the language of the framework, <em>extrusion</em> is the move to a new index while the earlier index retains the content it had. The daughter doesn’t have to go back and erase the dock from the old column. She can point to that column and accurately describe what stood open there.</p>
+        <p>Now turn the page around. At the earlier index, the museum’s reply was an unresolved event in the future. At the later one, the history of the walk has become more definite. We can use the same language of open and settled attributes for both. A blank has no grammatical tense of its own.</p>
+        <p><strong>Tense-free blankness</strong> leaves the order of the events intact. It denies the date an automatic right to fill a cell.</p>
+        <h3 id="e2-6">The clock on the ferry</h3>
+        <p>Try the idea on a less exotic example. The last ferry is supposed to leave at six. At five the harbor closes for the evening and the operator announces that all remaining departures are canceled. Your model takes the closure and the cancellation as binding. You can already give a definite answer about the six o’clock sailing.</p>
+        <p>At the same time you’re trying to find out whether the noon ferry carried a particular bicycle. The loading sheet hasn’t arrived. Two manifests are consistent with the reports in your hands. One lists the bicycle and the other doesn’t.</p>
+        <p>The future question has one answer in your state. The past question has two. Make room for a possible emergency reopening of the harbor and the future question can become open again. Authenticate a photograph of the bicycle on the noon crossing and the past question can settle.</p>
+        <p>The assumptions are doing the work in all four verdicts. A timetable alone would rarely guarantee an actual departure. A cancellation under an explicitly binding rule gives us a cleaner case. We need that care because it is tempting to mistake confidence for determinacy. A ferry that almost certainly won’t sail can still have two live alternatives. A bicycle that probably traveled can remain unresolved.</p>
+        <p>There’s no need to imagine that the future ferry has sent back a message or that the noon crossing awaits your permission to finish. We are asking what follows in a specified state.</p>
+        <h3 id="e2-7">An open value can have a perfectly good record</h3>
+        <p>Eli remembers the canal. His phone has a picture. His daughter may acquire both records. At her earlier index the route is open, but the picture can separate the two answers. We have a reason to keep the alternatives distinct.</p>
+        <p>This is why “I don’t know” cannot by itself license the claim that a human being moved through two passages in a single coherent physical state. We have to examine the records available in the experiment, including records the person asking has yet to read.</p>
+        <p>Return to the light in the museum. The visitor can have two paths on the list when they carry distinct tags and when the device leaves them indistinguishable. The optical outputs can differ. If your account of openness carries only the list of answers, you have lost exactly what would explain why two calculations are appropriate.</p>
+        <p>So the framework makes an unusual demand on realism. Be realistic about the contents of the blank, and then tell us which kind of blank it is. We’ll need a language for that second job.</p>
+        <h3 id="e2-8">What happens when people compare notes?</h3>
+        <p>Imagine two visitors receive different reports. One has a reliable entrance image of the circle. The other has a reliable exit image of the triangle. Separately neither can exclude any path. Together they can exclude the arch and the bridge.</p>
+        <p>A common state has to close under the code. It can therefore settle a question that neither visitor could settle alone. This is one sense in which sharing evidence creates an objective constraint.</p>
+        <p>There’s another. Suppose two visitors each say they have the unique reading of the very same camera at the very same instant. One states circle and one states triangle. If the model declares those readings mutually exclusive, no valid common refinement can preserve both claims. A person investigating the disagreement has a familiar job. Check the time stamps, look for duplicate cameras, inspect the reliability assumptions.</p>
+        <p>The qualification about a <em>valid common refinement</em> matters. The theory doesn’t promise that every pair of accounts can be merged. It tells us what follows when the records can be combined consistently.</p>
+        <p>That gives the proposal a public standard. Anyone who wants to dispute the shared conclusion has to identify the record or assumption they think should change.</p>
+        <h3 id="e2-9">The strongest objection</h3>
+        <p>A patient critic might accept all the examples so far while keeping the complete account in the background. Perhaps the only difference is that Aethic reasoning has chosen to speak more expansively about incomplete information.</p>
+        <p>One place to press this objection is a Bell experiment. Two distant laboratories can choose between different measurements. On each run we get outcomes for the measurements actually performed. A particular version of the complete-account idea supplies answers for every measurement in advance, keeps each answer the same across the other laboratory’s choice, and samples those answers from the same underlying distribution regardless of the chosen settings.</p>
+        <p>That is a demanding proposal. It would put the answers to the different possible measurements together on one probability space. Suitable Bell-violating statistics rule out that package of assumptions.</p>
+        <p>The scope of the argument is as important as its force. One can reject a common assignment by allowing contextual dependence, by changing assumptions about settings or by adopting another interpretation that also declines the package. The experiment doesn’t single out an Aethus. Nor does an ordinary envelope require a Bell experiment to explain its contents.</p>
+        <p>The result puts a limit on one tempting way of treating <em>all</em> openness as ignorance of preassigned values. To defend the richer interpretation, we still have to show what it does with the alternatives that remain.</p>
+        <h3 id="e2-10">A question to take into the next room</h3>
+        <p>There are now three quite different ways in which somebody might object to your description.</p>
+        <ul>
+        <li>You may have left out a fact that already follows from the records.</li>
+        <li>You may have inserted a fact that the index genuinely leaves open.</li>
+        <li>You may have named all the right alternatives while getting their relation wrong.</li>
+        </ul>
+        <p>The first is a question of inference. The second is the philosophical wager about actuality. The third is where the theory gets a new mathematical object to study.</p>
+        <p>On Sunday evening the daughter places the two pictures in a drawer. She can say that the canal is settled for her now. She can say why the question used to be open. She can even identify the additional record that carried her from one description to the other.</p>
+        <p>Imagine somebody asking her to do one more thing. Before opening the envelope, could she have specified exactly how its possible answers stood in relation to one another?</p>
+        <p>The answer requires more than a calendar and more than a list. It requires a theory of what makes alternatives alternatives.</p>
+      </div>
+      <div class="short"><span class="h">The same essay in 25 words</span><p data-id="A2">Aethic reasoning asks what makes a fact definite. Its answer depends on the particular information state you now occupy, even when the event happened yesterday.</p><div class="more">At other lengths:<a href="/aethic-pitches.html#B2">50 words</a> <a href="/aethic-pitches.html#C2">100 words</a> <a href="/aethic-pitches.html#D2">175 words</a> <a href="/aethic-pitches.html#E2">300 words</a> <a href="/aethic-pitches.html#F2">500 words</a> <a href="/aethic-pitches.html#G2">825 words</a> <a href="/aethic-pitches.html#H2">1,350 words</a></div></div>
+      <div class="pnote"><span class="h">Where the papers work this out</span><span class="pnote-body">Determinacy as a relation between an attribute and an information state is the first postulate, and an Aethus is such a state closed under deduction. That the unlearned past is as open as the unformed future is tense-free blankness, and learning a result is a change of index. See <a href="/aethic-reasoning-guide.html#sec-1">the root</a> in the Guide, and the dated records under <a href="/supporting/priority-index.html#indexed-determinacy">indexed determinacy</a> and <a href="/supporting/priority-index.html#tense-free-blankness">tense-free blankness</a>. Constructive blank and extrusion are the long paper&rsquo;s terms.</span></div>
+      <p class="nextstep noprint">Next: <a href="#essay-3">3. What makes alternatives mutually exclusive?</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="essay-3">
+  <div class="wide">
+    <div class="idx">3 / 5</div>
+    <div class="body">
+      <p class="start">Structure</p>
+      <h2>What makes alternatives mutually exclusive?</h2>
+      <ol class="inside noprint"><li><a href="#e3-1">What the word “or” leaves out</a></li><li><a href="#e3-2">The smallest useful vocabulary</a></li><li><a href="#e3-3">A small experiment with a pencil</a></li><li><a href="#e3-4">From two paths to four</a></li><li><a href="#e3-5">How much can a diagram remember?</a></li><li><a href="#e3-6">Keep addition and joint assertion separate</a></li><li><a href="#e3-7">Why the algebra has two layers</a></li><li><a href="#e3-8">A trap about numbers</a></li><li><a href="#e3-9">A way to measure the size of the problem</a></li><li><a href="#e3-10">Which row belongs to the museum?</a></li></ol>
+      <div class="piece" data-id="I3">
+        <h3 id="e3-1">What the word “or” leaves out</h3>
+        <p>Mira’s visitor walked through the arch or over the bridge. In the next room the light took the upper route or the lower route. In the gift shop you can have tea or coffee.</p>
+        <p>A remarkably elastic little word is doing the work in those sentences. Does the ticket let you order both drinks? Can you cross the bridge after walking through the arch? Can the two optical routes contribute to the same dark output?</p>
+        <p>You could decide that “or” has several meanings and give each meaning its own symbol. Aethic reasoning tries a different experiment. Hold the operation of putting alternatives together fixed. Let the alternatives themselves say which other possibilities they exclude. Then ask how much structure one operation can express.</p>
+        <p>That’s the <strong>union principle</strong>. Its most interesting consequence comes when we try to remove an alternative. Before we can cross something out, we have to decide what exactly we mean by its absence.</p>
+        <h3 id="e3-2">The smallest useful vocabulary</h3>
+        <p>Take an attribute X with two elementary values, left and right. Write them as L and R. In the framework an elementary value is called a <em>pin</em>. A set of values left open is a <em>filling</em>. There are three nonempty subsets of our two pins.</p>
+        <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo stretchy="false" form="prefix">{</mo><mi>L</mi><mo stretchy="false" form="postfix">}</mo><mo>,</mo><mspace width="2.0em"></mspace><mo stretchy="false" form="prefix">{</mo><mi>R</mi><mo stretchy="false" form="postfix">}</mo><mo>,</mo><mspace width="2.0em"></mspace><mo stretchy="false" form="prefix">{</mo><mi>L</mi><mo>,</mo><mi>R</mi><mo stretchy="false" form="postfix">}</mo><mi>.</mi></mrow></math></p>
+        <p>Each can be asserted as an exact filling. Use <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>I</mi><mi>L</mi></msub></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>I</mi><mi>R</mi></msub></math> for the two singletons and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>I</mi><mrow><mi>L</mi><mi>R</mi></mrow></msub></math> for the exact pair. The attribute X is understood throughout. The word <em>exact</em> matters. In the pair it says that both values belong to this term and no narrower filling is allowed within it.</p>
+        <p>A plain statement allowing L and R makes a much weaker commitment. It permits any of the three exact fillings until other constraints decide which can survive. The pair of braces alone would be an ambiguous drawing if we didn’t specify whether we meant an upper limit on allowed values or an exact assertion of unity.</p>
+        <p>Here’s a translation key.</p>
+        <div class="tw"><table>
+        <thead>
+        <tr>
+        <th>Expression</th>
+        <th>What the term commits you to</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>I</mi><mi>L</mi></msub></math></td>
+        <td>L alone</td>
+        </tr>
+        <tr>
+        <td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>I</mi><mi>R</mi></msub></math></td>
+        <td>R alone</td>
+        </tr>
+        <tr>
+        <td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>I</mi><mrow><mi>L</mi><mi>R</mi></mrow></msub></math></td>
+        <td>L and R held together irreducibly</td>
+        </tr>
+        <tr>
+        <td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>I</mi><mi>L</mi></msub><mo>+</mo><msub><mi>I</mi><mi>R</mi></msub></mrow></math></td>
+        <td>The two exclusive terms kept as alternatives</td>
+        </tr>
+        <tr>
+        <td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>I</mi><mi>L</mi></msub><mo>+</mo><msub><mi>I</mi><mi>R</mi></msub><mo>+</mo><msub><mi>I</mi><mrow><mi>L</mi><mi>R</mi></mrow></msub></mrow></math></td>
+        <td>All three exact fillings available in the plain expansion</td>
+        </tr>
+        </tbody>
+        </table></div>
+        <p>For this exercise the plus sign keeps a formal collection of terms. We are looking at the finite one-attribute representation before invalid terms are discarded. We haven’t assigned optical amplitudes or chosen a distribution over the terms.</p>
+        <h3 id="e3-3">A small experiment with a pencil</h3>
+        <p>Write the last line of the table twice. On the first copy cross out the exact outcome “left alone.” On the second copy cross out every term in which left occurs.</p>
+        <p>What remains?</p>
+        <ul>
+        <li>On the first page you have <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>I</mi><mi>R</mi></msub><mo>+</mo><msub><mi>I</mi><mrow><mi>L</mi><mi>R</mi></mrow></msub></mrow></math>.</li>
+        <li>On the second page you have <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>I</mi><mi>R</mi></msub></math>.</li>
+        </ul>
+        <p>The first page still admits a term containing left. That term was safe because it was never the singleton you were asked to remove.</p>
+        <p>In an ordinary list of exclusive outcomes, the two instructions would do the same thing. An outcome containing left could only be left alone. As soon as you admit irreducible pairs, the distinction becomes unavoidable.</p>
+        <p>This is why an exclusion in the interior of an alternative has to specify what it targets. If R is meant to rule out the presence of L, excluding the single exact outcome <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>I</mi><mi>L</mi></msub></math> falls short. You must rule out every filling containing L. On a larger attribute there can be many of them.</p>
+        <h3 id="e3-4">From two paths to four</h3>
+        <p>Return to the arch, bridge, canal and dock. Abbreviate them A, B, C and D. For a moment let them stand for four possible optical paths in a model. We’ll put the actual pedestrians back later.</p>
+        <p>Compare four descriptions.</p>
+        <div class="tw"><table>
+        <thead>
+        <tr>
+        <th>Description</th>
+        <th>Exact terms</th>
+        <th>Coverage</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td>Fully exclusive</td>
+        <td>A, B, C, D</td>
+        <td>ABCD</td>
+        </tr>
+        <tr>
+        <td>Two disjoint groups</td>
+        <td>AB, CD</td>
+        <td>ABCD</td>
+        </tr>
+        <tr>
+        <td>One agreeing group</td>
+        <td>ABCD</td>
+        <td>ABCD</td>
+        </tr>
+        <tr>
+        <td>Overlapping groups</td>
+        <td>AB, BC, CD</td>
+        <td>ABCD</td>
+        </tr>
+        </tbody>
+        </table></div>
+        <p>Each string in the middle column denotes a single exact term. Commas separate terms. The last column is the same in all four rows.</p>
+        <p>Try three questions on each row.</p>
+        <ol type="1">
+        <li>Can A occur without B in a term?</li>
+        <li>Can B occur with C?</li>
+        <li>If a term contains C, must it contain D?</li>
+        </ol>
+        <p>In the first row A certainly can occur alone, B never occurs with C, and C has no need of D. In the second, A needs B, B never meets C, and C needs D. In the third, every value occurs with every other value. In the last row A needs B, B sometimes meets C, and C sometimes occurs without D.</p>
+        <p>Even the direction of a relation can matter. In the last row every occurrence of A brings B with it. An occurrence of B can instead bring C. Asking whether A and B are “together” misses the asymmetry.</p>
+        <p>The framework calls the list of available values <strong>coverage</strong> and the form of their arrangement <strong>class</strong>. Disjoint groups give a disagreeing superposition. When every group is a singleton, disagreement is complete and we recover the classical exclusive form. One exact group gives agreeing unity. Overlap supplies hybrid cases.</p>
+        <h3 id="e3-5">How much can a diagram remember?</h3>
+        <p>Try to compress the table into a graph. Put a dot for every value and connect two dots if those values ever occur together. The picture is attractive. Is it enough?</p>
+        <p>Compare one exact term ABC against the collection AB, AC, BC. Each pair gets an edge in both drawings. Yet the answer to “Can all three occur together?” changes.</p>
+        <p>A graph that keeps only pairwise co-occurrence cannot answer that question. The full family of terms can. You might draw a loop around each entire term, so that three small loops remain visibly different from one large loop.</p>
+        <p>This small observation is a useful caution about the union principle. A profile of interior exclusions can classify the regime it was designed to classify. That alone does not recover every fact about irreducibility, every higher-order grouping or the physical weight attached to each term. A positive assertion of agreeing unity does extra work.</p>
+        <h3 id="e3-6">Keep addition and joint assertion separate</h3>
+        <p>There are two operations a working representation needs. You may want to keep two alternatives available. You may instead want to require a description to satisfy two pieces of information at once.</p>
+        <p>Take the statement “arch or bridge” in the plain sense. Take another plain statement, “bridge or canal.” Requiring both narrows the allowed set to the bridge. This is joint assertion, written as a product in the algebra.</p>
+        <p>Now take an exact agreeing term AB and ask for the plain restriction to B. The same intersection of value lists might tempt you to keep B. But the exact term says its filling cannot be narrowed. Requiring both produces an invalid combination.</p>
+        <div class="tw"><table>
+        <thead>
+        <tr>
+        <th>Starting description</th>
+        <th>Additional requirement</th>
+        <th>Result</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td>Plainly allow A and B</td>
+        <td>Only B</td>
+        <td>B</td>
+        </tr>
+        <tr>
+        <td>Require the exact unity AB</td>
+        <td>Only B</td>
+        <td>Invalid</td>
+        </tr>
+        <tr>
+        <td>Keep separate terms A and B</td>
+        <td>Only B</td>
+        <td>The B term survives</td>
+        </tr>
+        </tbody>
+        </table></div>
+        <p>The place where the disagreement appeared was an update. You can inspect all the lists before the update and find the same two letters on each. The result of adding one fact distinguishes them immediately.</p>
+        <p>Here’s an easy way to remember the distinction. A plain filling answers a question about limits. “How far may I narrow this later?” An exact filling answers “Which values must remain together if this term is kept?” They can mention exactly the same letters while licensing very different next steps. Confusing the two would make the second postulate look like a rule that merely repeats what the initial list of open values already said.</p>
+        <h3 id="e3-7">Why the algebra has two layers</h3>
+        <p>At the level of individual closed descriptions one can ask for the most informative content shared by two states, their last common ancestor in the refinement order. One can also ask for their joint assertion. Under a distributivity hypothesis these operations give the intrinsic semiring developed in the algebra paper.</p>
+        <p>A weighted collection has a different job. If a visitor might have taken the arch with weight three or the bridge with weight five, reducing those two descriptions to their common content would lose the weights and the separate routes. The weighted layer keeps formal sums. Multiplication distributes joint assertion across the terms.</p>
+        <p>Suppose two descriptions share a common part C. Write the first as C together with P and the second as C together with Q. Then</p>
+        <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mn>3</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>C</mi><mo>⋅</mo><mi>P</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mn>5</mn><mrow><mo stretchy="true" form="prefix">(</mo><mi>C</mi><mo>⋅</mo><mi>Q</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>C</mi><mo>⋅</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>3</mn><mi>P</mi><mo>+</mo><mn>5</mn><mi>Q</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow></math></p>
+        <p>A museum clerk could write “Saturday visit” once and retain both alternatives underneath it. Expanding the right side recovers the original entries. The general factorization uses exactly that distributive multiplication once the common factor and residual descriptions have been supplied.</p>
+        <p>Why keep an invalid term at all? Because there are questions you can ask about how a calculation failed. When you combine two reports, you may want to count which pairs collided. If you immediately replace every contradiction by the same zero, that history may be lost.</p>
+        <p>In the appropriate finite setting, joint assertion carries invalid terms to invalid terms. Algebraists call this the ideal property. It lets you pass to a quotient in which contributions supported entirely on those terms disappear from the realizable answer. You can do the accounting before that step or work with the reduced answer afterward. Different questions need different levels of detail.</p>
+        <h3 id="e3-8">A trap about numbers</h3>
+        <p>The coefficients three and five in the example could count reports. Treating them as amplitudes would introduce a different mathematical rule. Positive report weights do not cancel one another through a relative phase.</p>
+        <p>In the optical application, the grouping of paths tells us which route contributions we can add coherently. A separate complex kernel assigns those contributions. Their phases determine whether the result brightens or darkens an exit. The algebra of exclusions by itself has given us no numerical prediction about a lamp.</p>
+        <p>This is one reason to keep the two dials separate even after adding weights. You can rotate a phase and change the brightness at an output without changing the record groups. You can also keep all four paths available while changing which pairs share a record. Those are different changes to the experiment.</p>
+        <h3 id="e3-9">A way to measure the size of the problem</h3>
+        <p>Suppose an attribute has four pins. How many different irreducible fillings are available to write down before we apply the validity rules?</p>
+        <p>For each pin, decide whether to include it. That gives sixteen choices of subset. Drop the empty one. We have four singletons, six pairs, four triples and the whole set, for a total of fifteen.</p>
+        <p>In the plain expansion every one of those fifteen exact terms is represented. Now add a statement excluding D. How many survive?</p>
+        <p>It’s tempting to say fourteen. You’ve only removed one letter. But D occurs by itself, in three pairs, in three triples and in the whole set. Eight terms disappear. Seven remain, the nonempty subsets of ABC.</p>
+        <div class="tw"><table>
+        <thead>
+        <tr>
+        <th>Additional information</th>
+        <th style="text-align: right;">Exact terms still compatible</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td>None</td>
+        <td style="text-align: right;">15</td>
+        </tr>
+        <tr>
+        <td>D excluded</td>
+        <td style="text-align: right;">7</td>
+        </tr>
+        <tr>
+        <td>C and D excluded</td>
+        <td style="text-align: right;">3</td>
+        </tr>
+        <tr>
+        <td>A and B together as an exact filling</td>
+        <td style="text-align: right;">1</td>
+        </tr>
+        </tbody>
+        </table></div>
+        <p>The final step is especially informative. After excluding C and D, the three terms are A alone, B alone and the exact pair AB. Asserting that the filling is exactly AB eliminates both singleton terms. The visible coverage stays at two letters, while the number of compatible terms falls from three to one.</p>
+        <p>You have made the description more informative by ruling out the two most individually specific answers. In this example, establishing the unity of a pair is itself a gain of information. That makes it easier to see why the framework resists arranging every change along a single scale from vague to precise.</p>
+        <p>On an attribute with many values, the number of candidate fillings grows exponentially. This count concerns what the representation can express. A physical arrangement may select very few of them. If you can determine those survivors directly from the records, you also gain a way to avoid testing an enormous list one entry at a time.</p>
+        <p>Keep the number fifteen in mind. We’ll return to the same four letters with an apparatus that leaves precisely two of those fifteen coherent claims standing.</p>
+        <h3 id="e3-10">Which row belongs to the museum?</h3>
+        <p>The cameras in the walking exhibit identify a pair. A visitor might conclude that we should use the second row, AB and CD, as the exact structure of human movement. Remember the green paint. The camera key identifies one distinction. It says nothing about all the other clues the walkers left behind.</p>
+        <p>Now specify an ideal optical arrangement in which the only distinguishing record really does divide the paths into AB and CD. Even there we owe an argument. Why couldn’t A alone stand as the coherent alternative? Why couldn’t all four paths stand together? Why are the overlapping terms in the last row missing?</p>
+        <p>The grammar can write every one of these proposals. A theory of validity has to choose among them.</p>
+        <p>That’s the turn from the union principle to the two remaining postulates. One asks what could warrant a finer distinction. The other asks whether a proposed unity can survive all the contradictions still within reach. Each asks about descriptions whose own status is up for judgment.</p>
+        <p>The pencil exercise has grown into a fixed point problem.</p>
+      </div>
+      <div class="short"><span class="h">The same essay in 25 words</span><p data-id="A3">Aethic reasoning separates which possibilities remain open from how they coexist. The very same two possibilities can exclude each other or form an indivisible whole.</p><div class="more">At other lengths:<a href="/aethic-pitches.html#B3">50 words</a> <a href="/aethic-pitches.html#C3">100 words</a> <a href="/aethic-pitches.html#D3">175 words</a> <a href="/aethic-pitches.html#E3">300 words</a> <a href="/aethic-pitches.html#F3">500 words</a> <a href="/aethic-pitches.html#G3">825 words</a> <a href="/aethic-pitches.html#H3">1,350 words</a></div></div>
+      <div class="pnote"><span class="h">Where the papers work this out</span><span class="pnote-body">This is the union principle: mutual exclusion is content that the alternatives themselves state, so the same open values can stand in disagreeing superposition, in agreeing superposition, or in a hybrid of the two. See <a href="/aethic-reasoning-guide.html#sec-4">the union principle</a> in the Guide, and the dated records under <a href="/supporting/priority-index.html#union-principle">exclusion inside each alternative</a> and <a href="/supporting/priority-index.html#agreeing-disagreeing">agreeing and disagreeing superposition</a>. Pin, filling, plain and exact are the papers&rsquo; terms, and the two layers are those of the paper on the weight algebra (<a href="/aethic-reasoning-guide.html#sec-6">the algebra</a> in the Guide).</span></div>
+      <p class="nextstep noprint">Next: <a href="#essay-4">4. Which distinctions can consistently survive?</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="essay-4">
+  <div class="wide">
+    <div class="idx">4 / 5</div>
+    <div class="body">
+      <p class="start">Logic</p>
+      <h2>Which distinctions can consistently survive?</h2>
+      <ol class="inside noprint"><li><a href="#e4-1">Who certifies the witnesses?</a></li><li><a href="#e4-2">What has to be fixed before we start?</a></li><li><a href="#e4-3">The second postulate pushes against unsupported splitting</a></li><li><a href="#e4-4">The third postulate pushes against unavoidable invalidity</a></li><li><a href="#e4-5">The operator you can run</a></li><li><a href="#e4-6">Why nothing comes back</a></li><li><a href="#e4-7">Why this particular fixed point?</a></li><li><a href="#e4-8">A circular verdict worth refusing</a></li><li><a href="#e4-9">Run a small change through the whole calculation</a></li><li><a href="#e4-10">What changes when the base stops moving?</a></li><li><a href="#e4-11">What any later resolution owes the starting state</a></li><li><a href="#e4-12">What the logic leaves to physics</a></li></ol>
+      <div class="piece" data-id="I4">
+        <h3 id="e4-1">Who certifies the witnesses?</h3>
+        <p>Aethic reasoning has put itself in a difficult position. A reading can justify a distinction only if that reading belongs to a valid description. Yet a description can be invalid precisely because it draws an unjustified distinction.</p>
+        <p>This is the point where a skeptic should demand a construction. Hand me the candidates and the rules. Show me how to get the answers without first knowing which readings to trust.</p>
+        <p>The <strong>joint fixed point</strong> is that construction. It settles the mutual dependence between the second and third postulates once the model has supplied its inputs. It also reveals a surprisingly sharp condition on what any future refinement can do.</p>
+        <h3 id="e4-2">What has to be fixed before we start?</h3>
+        <p>Use a single experimental preparation. Let <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mi>𝔄</mi></math> be the collection of candidate Aethae. These are closed information states, including candidates that may fail the validity test. We use <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mi>A</mi></math>, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mi>B</mi></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mi>C</mi></math> for whole states here. Path labels will return in the next piece.</p>
+        <p>Write <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>B</mi><mo>≤</mo><mi>A</mi></mrow></math> when B is a declared refinement of A. Smaller means more specific. Assume the relation is reflexive and transitive. You can stay put, and a refinement of a refinement is still a refinement of the original.</p>
+        <p>We also need the following data.</p>
+        <div class="tw"><table>
+        <thead>
+        <tr>
+        <th>Input</th>
+        <th>Job</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td>Direct contradictions</td>
+        <td>Supply exclusions that require no recursive test</td>
+        </tr>
+        <tr>
+        <td>Targets</td>
+        <td>Identify the attributes to which the unity test applies</td>
+        </tr>
+        <tr>
+        <td>Independent readings</td>
+        <td>Specify the observations eligible to test each target</td>
+        </tr>
+        <tr>
+        <td>Content relation</td>
+        <td>Tell us which candidates preserve a given body of information</td>
+        </tr>
+        </tbody>
+        </table></div>
+        <p>Keep these fixed as the calculation runs. A joint observation can count as one reading. A derived question needn’t itself become a target. The distinction is consequential because each new target adds a new way to reject a candidate.</p>
+        <p>Think back to the badge cameras. No individual photograph settled the route pair. A comparison of the two did. If the comparison is an allowed observation, the model must give it a place among the eligible readings. Otherwise the theory might declare a distinction impossible while the visitor is standing there holding both photographs.</p>
+        <h3 id="e4-3">The second postulate pushes against unsupported splitting</h3>
+        <p>Take a proposed set of survivors <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mi>W</mi></math>. At a candidate A look at a declared target X. Is every value of X open? If so, add each eligible independent reading in turn and look at the resulting children that belong to W.</p>
+        <p>Suppose every one of those children still leaves every value of X open. The second postulate requires agreeing unity for X at A. Put every candidate that retains A’s content while narrowing X on the rejection list. In the terminology of the previous piece, this rules out replacing an exact unity by any nonempty proper part.</p>
+        <p>Call the collection generated across all parents and targets <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mi mathvariant="normal">S</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">t</mi></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>W</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math>. The argument W tells us which readings get a vote. The set returned contains the offending specifications.</p>
+        <p>Two details matter. First, the test runs over all candidate parents. It does not wait for a separate certification of each parent. Second, if there are no eligible surviving readings, every such reading trivially leaves the target fully open. That is why forgetting to declare a real observation can have such severe consequences.</p>
+        <h3 id="e4-4">The third postulate pushes against unavoidable invalidity</h3>
+        <p>A candidate can contain no immediate contradiction and still have no safe way to stand. The third postulate says that for A to be valid, there must be some B refining A whose every refinement C is valid.</p>
+        <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>A</mi><mo>∈</mo><mi>V</mi><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mo>∃</mo><mi>B</mi><mo>≤</mo><mi>A</mi><mspace width="0.278em"></mspace><mo>∀</mo><mi>C</mi><mo>≤</mo><mi>B</mi><mo>,</mo><mspace width="1.0em"></mspace><mi>C</mi><mo>∈</mo><mi>V</mi><mi>.</mi></mrow></math></p>
+        <p>Think of a challenge. You choose a refuge B. A critic may choose any refinement of B. If the critic can always produce a rejected description, whatever refuge you offer, the requirement fails.</p>
+        <p>Write <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mi>Z</mi></math> for the descriptions already rejected. The negative test is</p>
+        <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>U</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mi>A</mi><mo>:</mo><mo>∀</mo><mi>B</mi><mo>≤</mo><mi>A</mi><mspace width="0.278em"></mspace><mo>∃</mo><mi>C</mi><mo>≤</mo><mi>B</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>C</mi><mo>∈</mo><mi>Z</mi><mo stretchy="false" form="postfix">}</mo><mi>.</mi></mrow></math></p>
+        <p>That change of quantifiers is the logical heart of the rule. One dangerous continuation does not defeat a candidate with a safe alternative. And one favorable continuation does not save a candidate if danger remains reachable below it.</p>
+        <p>Applied to a proposed coherence, a persistent distinguishing record can defeat every attempted refuge. In that setting the rule presses against holding too much together. In general it applies to any source of unavoidable invalidity, including an illicit split.</p>
+        <h3 id="e4-5">The operator you can run</h3>
+        <p>Use <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>D</mi><mn>0</mn></msub></math> for the empty initial set of rejections and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mrow><mi mathvariant="normal">B</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">e</mi></mrow><mn>0</mn></msub></math> for direct contradictions. Keep the two separate. Even the direct contradictions enter through the rule at the first round.</p>
+        <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>H</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msub><mrow><mi mathvariant="normal">B</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">e</mi></mrow><mn>0</mn></msub><mo>∪</mo><mrow><mi mathvariant="normal">S</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">t</mi></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>𝔄</mi><mo>\</mo><mi>Z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>∪</mo><mi>U</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow></math></p>
+        <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>D</mi><mn>0</mn></msub><mo>=</mo><mi>⌀</mi><mo>,</mo><mspace width="2.0em"></mspace><msub><mi>D</mi><mrow><mi>n</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><mi>H</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>D</mi><mi>n</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow></math></p>
+        <p>Read the backslash as “remove from.” The set supplied to the split test is everyone still in play. The set supplied to the safety test is everyone already out. Each round uses the same previous verdicts for both tests.</p>
+        <p>An implementation can track a reason for each rejection. A direct contradiction points to a declared constraint. A split points to the parent, target and list of readings that failed to narrow it. An unsafe state needs a rejected descendant under every proposed refuge. These give different kinds of explanation for the same final mark.</p>
+        <h3 id="e4-6">Why nothing comes back</h3>
+        <p>Suppose <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mi>Z</mi></math> is contained in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Z</mi><mi>′</mi></mrow></math>. More candidates have been rejected in the second calculation.</p>
+        <p><strong>For unity</strong>, fewer readings remain. If every surviving reading previously left X fully open, removing some of those readings cannot introduce one that narrows X. Every compulsory unity stays compulsory. New ones can appear.</p>
+        <p><strong>For safety</strong>, every rejected witness previously available to the critic is still available. A refuge already defeated stays defeated. Others may now fail.</p>
+        <p>Thus</p>
+        <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Z</mi><mo>⊆</mo><mi>Z</mi><mi>′</mi><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><mi>H</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>⊆</mo><mi>H</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Z</mi><mi>′</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow></math></p>
+        <p>This property is monotonicity. It does not say that every arbitrary starting guess is contained in its own image. The sequence grows because we began with the empty set, which is contained in its first image, and monotonicity carries that inclusion through every later round.</p>
+        <p>In a finite model, each strict round consumes at least one previously surviving candidate. There can be at most as many strict enlargements as there are candidates. The first unchanged round gives a fixed point. For an infinite set of candidates the construction can continue through ordinal stages, taking the union of earlier rejections at a limit. One should not assume that an ordinary countable sequence always suffices.</p>
+        <h3 id="e4-7">Why this particular fixed point?</h3>
+        <p>Suppose someone hands you another proposed rejection set Z that contains everything its own application of the rule would reject. In symbols, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>H</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>⊆</mo><mi>Z</mi></mrow></math>.</p>
+        <p>The empty set lies inside Z. If the rejections at some stage lie inside Z, monotonicity puts their image inside <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>H</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>Z</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math> and hence inside Z again. Unions preserve containment too. Every rejection we generate is therefore forced on anyone satisfying that condition.</p>
+        <p>This proves that the stabilized set <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>D</mi><mo>*</mo></msup></math> is the least such rejection set. Its complement <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><msup><mi>V</mi><mo>*</mo></msup></math> is the greatest admissible set of survivors.</p>
+        <p>The positive calculation can be written directly. Given a proposed collection W, retain candidates outside the direct contradictions and outside <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mrow><mi mathvariant="normal">S</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">t</mi></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>W</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math> that possess a refuge entirely inside W. Call this operation F.</p>
+        <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>W</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>𝔄</mi><mo>\</mo><mi>H</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>𝔄</mi><mo>\</mo><mi>W</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow></math></p>
+        <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>D</mi><mo>*</mo></msup><mo>=</mo><mi>μ</mi><mi>H</mi><mo>,</mo><mspace width="2.0em"></mspace><msup><mi>V</mi><mo>*</mo></msup><mo>=</mo><mi>ν</mi><mi>F</mi><mo>=</mo><mi>𝔄</mi><mo>\</mo><msup><mi>D</mi><mo>*</mo></msup><mi>.</mi></mrow></math></p>
+        <p>The symbols <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mi>μ</mi></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mi>ν</mi></math> mean least and greatest fixed point respectively. We have two complementary descriptions of one solution. Both postulates participate in each description.</p>
+        <p>The maximality claim concerns inclusion of states. It does not say that all surviving alternatives are jointly true in one state. Two incompatible readings can both survive as different candidates.</p>
+        <h3 id="e4-8">A circular verdict worth refusing</h3>
+        <p>Suppose two binary registers agree perfectly and each is an eligible reading of the other. The candidates are one open parent and the two matching readings. There are no direct contradictions.</p>
+        <p>Start empty. Each reading supports a distinction in the other register. Nothing demands unity, and both terminal readings are safe. The calculation stops immediately.</p>
+        <p>Start instead by rejecting everything. No surviving reading distinguishes either register. The split test rejects the matching specifications, and the safety test can sustain rejection of the parent. The verdict reproduces itself.</p>
+        <p>The least solution refuses to bootstrap rejection from a prior decision to reject. That choice lets mutually supporting distinctions stand. It is an important part of the proposal, since merely asking for consistency with a fixed point would leave us with both answers.</p>
+        <h3 id="e4-9">Run a small change through the whole calculation</h3>
+        <p>Call the registers X and Y. Name their two agreeing readouts t and u, and call their open parent A. Keep the two values of each register distinct from the two exact descriptions of the pair. Let J be the joint question whose possible values are “both zero” and “both one.”</p>
+        <p>First let J be a convenient way of asking about the pair, without adding it to the list of targets. The previous calculation stands. Now promote J to a target but stipulate that neither individual reading is eligible to narrow J. Suppose there is no other qualifying reading for J.</p>
+        <p>Work one round at a time.</p>
+        <div class="tw"><table>
+        <thead>
+        <tr>
+        <th>Round</th>
+        <th>Rejected set</th>
+        <th>New reason</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td>Initial</td>
+        <td>Empty</td>
+        <td>No verdict assumed</td>
+        </tr>
+        <tr>
+        <td>First</td>
+        <td>t and u</td>
+        <td>Each splits the compulsory unity of J at A</td>
+        </tr>
+        <tr>
+        <td>Second</td>
+        <td>A, t and u</td>
+        <td>Every refuge for A still reaches t or u</td>
+        </tr>
+        <tr>
+        <td>Third</td>
+        <td>A, t and u</td>
+        <td>No further change</td>
+        </tr>
+        </tbody>
+        </table></div>
+        <p>The first round has already done something dramatic. Both readings still appear on the drawing. Neither counts as a surviving witness in the next test. In the second round the individual targets have also lost their narrowing witnesses. The safety test defeats the last remaining parent. Every candidate has been accounted for.</p>
+        <p>Now change just the eligibility rule. Let a reading of X count as a way to narrow J. The first round has nothing to reject. The joint target can be narrowed, the individual targets still have their original witnesses, and the three descriptions survive.</p>
+        <p>What looked like a choice of notation has changed the entire answer. A declaration that the same physical copy counts as an independent reading for one purpose but cannot count for another needs a defense.</p>
+        <p>There’s a useful general test here. Hold everything fixed and add only new target tests. Evaluate them against the old survivors. Do they split any previously valid content extension? If so, the old collection can no longer be a solution. If none does, the old solution still satisfies every new requirement. Since adding tests can only reduce the greatest admissible collection, it then stays exactly the same.</p>
+        <p>This gives an author a concrete way to check whether a proposed enrichment of the vocabulary preserves the model. Merely calling an attribute “derived” gives no guarantee once it acquires a test of its own.</p>
+        <h3 id="e4-10">What changes when the base stops moving?</h3>
+        <p>Once the survivors are known, freeze the exclusions they generate.</p>
+        <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>D</mi><mrow><mi mathvariant="normal">b</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">e</mi></mrow></msub><mo>=</mo><msub><mrow><mi mathvariant="normal">B</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">e</mi></mrow><mn>0</mn></msub><mo>∪</mo><mrow><mi mathvariant="normal">S</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">t</mi></mrow><mrow><mo stretchy="true" form="prefix">(</mo><msup><mi>V</mi><mo>*</mo></msup><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow></math></p>
+        <p>For that fixed base the entire rejection set is</p>
+        <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msup><mi>D</mi><mo>*</mo></msup><mo>=</mo><msub><mi>D</mi><mrow><mi mathvariant="normal">b</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">e</mi></mrow></msub><mo>∪</mo><mi>U</mi><mrow><mo stretchy="true" form="prefix">(</mo><msub><mi>D</mi><mrow><mi mathvariant="normal">b</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">s</mi><mi mathvariant="normal">e</mi></mrow></msub><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow></math></p>
+        <p>Why doesn’t the safety test need another round? Suppose every refuge can reach either a base contradiction or a state already defeated by the base. In the second case that defeated state can itself reach a base contradiction. Transitivity takes you straight there. The extra step adds no new states.</p>
+        <p>The full calculation can still take several rounds because losing a reading can create a new compulsory unity and therefore change the base itself. That is the extra work done by placing the second postulate inside the calculation.</p>
+        <h3 id="e4-11">What any later resolution owes the starting state</h3>
+        <p>Take a valid A with a completely open declared target X. Assume declared descendants preserve their ancestors’ content and the split test catches every narrowing content extension of a compulsory unity.</p>
+        <p>Then the following claims are equivalent.</p>
+        <ol type="1">
+        <li>An eligible valid independent reading at A narrows X.</li>
+        <li>Some valid declared descendant of A narrows X.</li>
+        <li>Some valid content extension of A in the model narrows X.</li>
+        </ol>
+        <p>The first implies the second because the reading gives a child. The second implies the third by content preservation. For the return trip, suppose the first fails. The second postulate then requires unity at A. Every narrowing extension is rejected. That rules out the third.</p>
+        <p>The conclusion is existential. If a path is eventually resolved, the qualifying reading at A needn’t be the very record read later. It can be a joint observation including the setting of a switch. It needn’t be in anybody’s hands now.</p>
+        <p>Here is the practical test. Tell me that some permitted continuation will settle an open target. Then show me where the model already admits an independent reading capable of narrowing it. If you can’t, something in the description of the target, the reading or the continuation has to give.</p>
+        <p>There’s a limit to that conclusion. A single reading that excludes one value can be enough to block compulsory unity over the full set. It needn’t distinguish all the remaining values from each other. To ask whether a surviving pair can be divided further, declare the corresponding residual target for those remaining values and test the readings in that narrower context. This is where the record cells enter.</p>
+        <h3 id="e4-12">What the logic leaves to physics</h3>
+        <p>The mathematics has told us how to get a verdict for a fixed experimental model. It hasn’t told us whether the laboratory walls leak information, whether a memory can be coherently reversed or whether a composite record will survive until anyone can inspect it.</p>
+        <p>Those are exactly the questions we must take to the apparatus. The last step is to see what happens when its physical records supply the structure on which both tests operate.</p>
+      </div>
+      <div class="short"><span class="h">The same essay in 25 words</span><p data-id="A4">Aethic reasoning lets valid readings justify distinctions and tests those readings for consistency. A joint fixed point preserves the largest collection of mutually admissible states.</p><div class="more">At other lengths:<a href="/aethic-pitches.html#B4">50 words</a> <a href="/aethic-pitches.html#C4">100 words</a> <a href="/aethic-pitches.html#D4">175 words</a> <a href="/aethic-pitches.html#E4">300 words</a> <a href="/aethic-pitches.html#F4">500 words</a> <a href="/aethic-pitches.html#G4">825 words</a> <a href="/aethic-pitches.html#H4">1,350 words</a></div></div>
+      <div class="pnote"><span class="h">Where the papers work this out</span><span class="pnote-body">This is the joint fixed point of the second and third postulates, a theorem of December 2026. <a href="/supporting/joint-fixed-point.html">The joint fixed point, unpacked</a> takes it apart symbol by symbol, with two models to step through. Since December 14, 2026 the third postulate itself names the invalid states as the least set that its rules leave closed, so the choice of solution described here is part of the postulate. The essay writes <i>F</i> for the dual of <i>H</i>. The papers write <i>F</i> for the third postulate&rsquo;s own safety operator with a fixed base, and the page linked here writes <i>S</i> for the dual.</span></div>
+      <p class="nextstep noprint">Next: <a href="#essay-5">5. How does a record structure become a boundary for interference?</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="chapter" id="essay-5">
+  <div class="wide">
+    <div class="idx">5 / 5</div>
+    <div class="body">
+      <p class="start">Quantum foundations</p>
+      <h2>How does a record structure become a boundary for interference?</h2>
+      <ol class="inside noprint"><li><a href="#e5-1">Four paths, fifteen claims, two survivors</a></li><li><a href="#e5-2">What a signature contains</a></li><li><a href="#e5-3">The price of the classification</a></li><li><a href="#e5-4">Count the rejected claims</a></li><li><a href="#e5-5">Where the numbers enter</a></li><li><a href="#e5-6">A zero can still carry structure</a></li><li><a href="#e5-7">How far does the Hilbert picture go?</a></li><li><a href="#e5-8">The experiment between the two extremes</a></li><li><a href="#e5-9">What collapsed?</a></li></ol>
+      <div class="piece" data-id="I5">
+        <h3 id="e5-1">Four paths, fifteen claims, two survivors</h3>
+        <p>We can now turn the museum exhibit into a precise question about a quantum experiment. Let an electron reach an output through four paths. Call them A, B, C and D. The apparatus can record which pair the route belongs to. A and B leave the same record signature. C and D leave another. No other accessible record distinguishes paths within either pair.</p>
+        <p>There are fifteen nonempty subsets of four paths. Each is a possible answer on paper to the question “Exactly which paths form one irreducible coherent alternative?”</p>
+        <p>Aethic reasoning says that in this model, under the conditions we’ll spell out, <strong>two answers survive</strong>. They are AB and CD. The proof can be completed before any route receives a complex amplitude.</p>
+        <p>Why should that be surprising? Because ruling out interference between two distinguishable paths only does half the work. You also have to explain why A alone, a perfectly respectable subset of AB, fails as a specification of the whole coherent alternative at this preparation.</p>
+        <h3 id="e5-2">What a signature contains</h3>
+        <p>Take one experimental configuration. List the outcomes of all compatible records capable of distinguishing the routes within the declared refinements. The list attached to a path is its signature. Include joint readings, like the comparison of Mira’s two photographs, when the apparatus can supply them.</p>
+        <p>We must be careful about what counts as one list. If reaching for one control rules out using another, we can’t quietly collect the answers to both incompatible experiments and pass them off as one record. We need a configuration whose relevant signatures can actually be read together.</p>
+        <p>Define two paths to be equivalent when their signatures agree.</p>
+        <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>p</mi><mo>∼</mo><mi>q</mi><mspace width="1.0em"></mspace><mo>⇔</mo><mspace width="1.0em"></mspace><mi>σ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>p</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>σ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>q</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow></math></p>
+        <p>Equality of signatures partitions the paths. In our example, the cells are <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>E</mi><mn>1</mn></msub><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mi>A</mi><mo>,</mo><mi>B</mi><mo stretchy="false" form="postfix">}</mo></mrow></math> and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>E</mi><mn>2</mn></msub><mo>=</mo><mo stretchy="false" form="prefix">{</mo><mi>C</mi><mo>,</mo><mi>D</mi><mo stretchy="false" form="postfix">}</mo></mrow></math>. The mathematics of forming that partition is elementary. The substantive claim is that it coincides with the admissible coherent alternatives.</p>
+        <h3 id="e5-3">The price of the classification</h3>
+        <p>Here are the assumptions doing the work.</p>
+        <ul>
+        <li><strong>Completeness.</strong> The signature includes every accessible distinguishing record in the declared configuration. Leaving out a surviving route tag can make a cell too large.</li>
+        <li><strong>Persistence.</strong> Every declared refinement retains a further refinement stating each relevant record. A record needn’t be on display at every stage.</li>
+        <li><strong>Availability.</strong> Every realized signature has a declared reading and every cell is structurally available. We haven’t filtered the cells by positive kernel weight.</li>
+        <li><strong>Residual targets.</strong> At a class reading, the remaining path attribute is a declared target. Every eligible test there leaves the whole cell open even before validity filtering. The test domain excludes incompatible readings with empty path projection.</li>
+        <li><strong>Exhaustion.</strong> The base excludes precisely the illicit splits and the contradictions between asserted coherence and a separating record relevant to this classification. Additional independent constraints could remove an otherwise surviving cell.</li>
+        </ul>
+        <p>This list is a way of challenging the model. Someone proposing a new experiment can ask which assumption its apparatus satisfies, violates or leaves undecided. In particular, a reversible tag demands attention to what the allowed continuations can undo.</p>
+        <h3 id="e5-4">Count the rejected claims</h3>
+        <p><strong>First take a set crossing the cells.</strong> It contains at least one path with each signature. The claim of a single agreeing unity over that set is incompatible with a record distinguishing its members. Persistence means that whatever refuge you choose, a further refinement can expose the contradiction. The third postulate rules the claim out.</p>
+        <p>There are three ways to pick a nonempty part of AB and three ways to pick a nonempty part of CD. Combining one of each gives nine crossing claims. They include all four triples and the whole four-path set.</p>
+        <p><strong>Next take a proper nonempty part of a cell.</strong> Suppose the record identifies AB. A and B both remain open. Every eligible independent reading leaves that residual target fully open. The second postulate requires the exact unity AB. A claim that A alone constitutes the coherent alternative narrows the required unity and is invalid. The same argument eliminates B, C and D as singleton claims.</p>
+        <p><strong>Finally take a whole cell.</strong> Its signature is readable. A refinement stating it separates that cell from the others while leaving its internal alternatives undivided. Under the assumptions above, no record can defeat that internal coherence and no compulsory unity has been split. This supplies a safe refinement.</p>
+        <div class="tw"><table>
+        <thead>
+        <tr>
+        <th>Form of claim</th>
+        <th style="text-align: right;">Count</th>
+        <th>Verdict</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td>Crosses the record cells</td>
+        <td style="text-align: right;">9</td>
+        <td>Inconsistent under persistent record refinement</td>
+        </tr>
+        <tr>
+        <td>Proper nonempty part of a cell</td>
+        <td style="text-align: right;">4</td>
+        <td>Overspecified under agreeing unity</td>
+        </tr>
+        <tr>
+        <td>Whole cell</td>
+        <td style="text-align: right;">2</td>
+        <td>Admissible</td>
+        </tr>
+        </tbody>
+        </table></div>
+        <p>The empty index would mean that no claim was made. It isn’t a sixteenth proposed physical route.</p>
+        <p>Nothing in that count says an experimenter cannot block B and send a particle through A. Blocking a route changes the preparation. The classification concerns claims made while preserving the setup we specified.</p>
+        <h3 id="e5-5">Where the numbers enter</h3>
+        <p>The logic has told us how to group paths. Now supply the quantitative axiom. On a finite domain each path <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mi>p</mi></math> has a complex kernel value <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>𝒦</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>p</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math> and ends at a readout <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>x</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>p</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math>. The kernel multiplies under concatenation. For a coherent cluster T the weight at x and its total weight are</p>
+        <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>W</mi><mi>x</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>T</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><msup><mrow><mo stretchy="true" form="prefix">|</mo><munder><mo>∑</mo><mrow><mi>p</mi><mo>∈</mo><mi>T</mi><mo>,</mo><mspace width="0.222em"></mspace><mi>x</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>p</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>x</mi></mrow></munder><mi>𝒦</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>p</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="true" form="postfix">|</mo></mrow><mn>2</mn></msup><mo>,</mo><mspace width="2.0em"></mspace><mi>W</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>T</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><munder><mo>∑</mo><mi>x</mi></munder><msub><mi>W</mi><mi>x</mi></msub><mrow><mo stretchy="true" form="prefix">(</mo><mi>T</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow></math></p>
+        <p>The quantitative assumptions also include a unitary propagator and a frequency interpretation of the normalized weights for positive-weight preparations. Those ingredients matter. The three qualitative postulates alone supply neither the phases nor a frequency law.</p>
+        <p>Consider a screen coordinate where the two record labels give orthogonal channels. Suppose the contributions there, in common relative units, are as follows.</p>
+        <div class="tw"><table>
+        <thead>
+        <tr>
+        <th>Path</th>
+        <th>Record</th>
+        <th style="text-align: right;">Amplitude</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td>A</td>
+        <td>First</td>
+        <td style="text-align: right;">1</td>
+        </tr>
+        <tr>
+        <td>B</td>
+        <td>First</td>
+        <td style="text-align: right;">−1</td>
+        </tr>
+        <tr>
+        <td>C</td>
+        <td>Second</td>
+        <td style="text-align: right;">1</td>
+        </tr>
+        <tr>
+        <td>D</td>
+        <td>Second</td>
+        <td style="text-align: right;">1</td>
+        </tr>
+        </tbody>
+        </table></div>
+        <p>Within the first channel, the sum vanishes. Within the second, it is two. Ignoring the label at the screen gives relative weight four. Adding four separate squared magnitudes would also give four here. By accident, so would adding all four amplitudes and squaring.</p>
+        <p>That coincidence makes this a poor single setting for testing the grouping. Change just the phase of B so its contribution is now positive one. The three proposed calculations separate.</p>
+        <div class="tw"><table>
+        <thead>
+        <tr>
+        <th>Proposed rule</th>
+        <th style="text-align: right;">Original setting</th>
+        <th style="text-align: right;">Changed phase</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td>Square separately for every path</td>
+        <td style="text-align: right;">4</td>
+        <td style="text-align: right;">4</td>
+        </tr>
+        <tr>
+        <td>Add within each pair, then add weights</td>
+        <td style="text-align: right;">4</td>
+        <td style="text-align: right;">8</td>
+        </tr>
+        <tr>
+        <td>Add all four amplitudes, then square</td>
+        <td style="text-align: right;">4</td>
+        <td style="text-align: right;">16</td>
+        </tr>
+        </tbody>
+        </table></div>
+        <p>The apparatus in our model calls for the middle row. We compare relative contributions at one screen position, with a common scale. In a complete unitary experiment the other outputs must also be included. More light here can mean less elsewhere.</p>
+        <p>This is a useful experimental principle. One output number can agree with several very different accounts of which paths combine. Vary the phase while keeping the record structure fixed and the difference becomes visible.</p>
+        <h3 id="e5-6">A zero can still carry structure</h3>
+        <p>At the first setting the first pair contributes nothing at the selected coordinate. That doesn’t mean we can drop the pair from the earlier classification. The cancellation itself needs both contributions.</p>
+        <p>There is a stronger logical point. In a finite hierarchy of record cells with a fixed contradiction base, a parent outside that base can have a structurally safe terminal cell of zero weight and no other safe terminal cell. If you retain only positive-weight refinements, the parent loses its sole witness to safety.</p>
+        <p>This is a formal separation between two choices of refinement relation. It offers no recipe for observing a zero-probability outcome. In particular, there is no normalized conditional state obtained by dividing by a vanishing weight.</p>
+        <h3 id="e5-7">How far does the Hilbert picture go?</h3>
+        <p>Form a vector by accumulating the path contributions in an orthonormal basis of finite readouts.</p>
+        <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>T</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><munder><mo>∑</mo><mrow><mi>p</mi><mo>∈</mo><mi>T</mi></mrow></munder><mi>𝒦</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>p</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">|</mo><mi>x</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>p</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo stretchy="false" form="postfix">⟩</mo><mi>.</mi></mrow></math></p>
+        <p>Its squared norm is exactly <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>W</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>T</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math>. For positive weight, divide the vector by its norm to normalize it. The squared magnitudes of the resulting components reproduce the stipulated frequencies. This gives a Hilbert representation on the prepared domain. It does not assert that every vector in the ambient space is reachable.</p>
+        <p>Now suppose the observer learns record j. At the path level the proposed update restricts T to its part in <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi>E</mi><mi>j</mi></msub></math>. When can one family of orthogonal projectors implement that restriction for every preparation under consideration?</p>
+        <p>For each j, collect the vectors obtained after that restriction and take their span.</p>
+        <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>H</mi><mi>j</mi></msub><mo>=</mo><mo>span</mo><mo stretchy="false" form="prefix">{</mo><mi>Φ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>T</mi><mo>∩</mo><msub><mi>E</mi><mi>j</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><mo>:</mo><mi>T</mi><mo>∈</mo><mi>𝒜</mi><mo stretchy="false" form="postfix">}</mo><mi>.</mi></mrow></math></p>
+        <p>Here <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mi>𝒜</mi></math> is the family of specified preparations. The criterion is pairwise orthogonality of these spans. If projectors exist, their mutually orthogonal ranges contain the respective restricted vectors. Conversely, if the spans are orthogonal, projection onto each picks out exactly its part of the sum. Any unused orthogonal complement can be assigned to complete the resolution of the identity on the ambient space.</p>
+        <p>This is why it matters which readouts the vector retains. If you erase the label and represent two distinct records by the same nonzero coordinate direction, orthogonality can fail. An experimental distinction does not automatically survive every mathematical compression.</p>
+        <p>Where the criterion holds and the selected component is nonzero, restrict and renormalize. This gives the usual projective update in the representation. The choice to update by record restriction is a separate commitment. The fixed point selected admissible structures. It never picked the observer’s actual outcome.</p>
+        <h3 id="e5-8">The experiment between the two extremes</h3>
+        <p>There’s a question a careful experimentalist will ask about this picture of sharp record classes. What if two routes leave tags that are different but cannot be perfectly distinguished?</p>
+        <p>Consider two equally weighted paths with normalized marker states whose overlap has magnitude c. In the ideal balanced setup with full visibility before marking, the unsorted fringe visibility is <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>V</mi><mo>=</mo><mi>c</mi></mrow></math>. An optimal binary measurement for telling the paths apart gives distinguishability <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>D</mi><mo>=</mo><msqrt><mrow><mn>1</mn><mo>−</mo><msup><mi>c</mi><mn>2</mn></msup></mrow></msqrt></mrow></math>, defined as the total variation distance between the two distributions of readouts.</p>
+        <p>Take <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>c</mi><mo>=</mo><mn>1</mn><mi>/</mi><mn>2</mn></mrow></math>. Then the visibility is one half, while the optimal distinguishability is about 0.866. A single preparation has some of each.</p>
+        <p>Could the apparatus secretly be switching between leaving no tag and leaving a perfectly distinguishing tag? Assume the choice is independent of the path, the baseline intensity and fringe phase are shared across runs, and a fraction q of runs are perfectly tagged. The untagged fraction gives <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>V</mi><mo>=</mo><mn>1</mn><mo>−</mo><mi>q</mi></mrow></math>. Even if every perfect tag can be read, <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><mi>D</mi></math> cannot exceed q. Losing access to some tags can only lower that score.</p>
+        <p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>V</mi><mo>+</mo><mi>D</mi><mo>≤</mo><mn>1</mn><mi>.</mi></mrow></math></p>
+        <p>Our overlapping tags exceed that bound with the optimal reader. They cannot be reproduced by that particular mixture. Change the reader and the very same tags can give a smaller distinguishability score, even zero, while the unconditional visibility remains fixed.</p>
+        <p>This is a useful boundary on how the classification should be applied. A fraction of a fringe does not automatically measure the fraction of runs in one exact structural class. The quantitative model has to say how the tag states overlap and what the chosen analyzer reads. The sharp theorem concerns the compatible record structure supplied to it. The calculation with imperfect tags tests a more specific hypothesis about how observed frequencies arise.</p>
+        <p>An experimental claim of partial information therefore calls for details. Did the path leave a perfect tag and someone discard the readout? Did the available measurement sometimes decline to answer? Did a joint operation reverse the marking interaction? These procedures can leave a person equally unable to name a path while leading to different predictions for the remaining apparatus.</p>
+        <p>Return briefly to the observer outside a laboratory. A memory inside the system under coherent control and a copy beyond that control have different roles. The outside copy defeats the coherence if a distinguishing reading remains accessible to that index from every refinement. Whether a laboratory containing a human friend always supplies such an external record is a further physical premise. Shrinking the friend to a bit gives us an instructive model of the distinction. It cannot settle that empirical question for a human laboratory with all its environmental interactions.</p>
+        <h3 id="e5-9">What collapsed?</h3>
+        <p>The observer who learns the record occupies a new information state. At that index the record label is definite. The earlier index still contains its open alternatives. There is no need in this account for an additional physical event that overwrites the earlier description.</p>
+        <p>Marking the paths, learning the label and predicting how frequently a label will occur are three different tasks. The record theorem addresses the first kind of structure. The index and restriction rule address the second. The path kernel addresses the third.</p>
+        <p>That division makes it possible to say precisely what would count against the proposal. Show that an omitted record remains available and the proposed partition needs revision. Show that a presumed permanent distinction can be coherently undone within the declared operations and the persistence argument fails. Show that the restricted vectors overlap and the proposed projector implementation fails on that representation.</p>
+        <p>The larger ambition is to replace a boundary guessed from the size of an object or the presence of a conscious observer with a boundary stated in terms of what the experimental arrangement can distinguish. Its reach depends on defending those physical premises in each new setting.</p>
+        <p>Remember the sign at the museum. Which differences does the exhibit preserve?</p>
+        <p>We can now give the question a mathematical answer, state what that answer assumes, and use it to decide where the amplitudes go. The original surprise remains. Under those assumptions the demand for a finer answer can be just as inconsistent as refusing to recognize a distinction that the experiment has already made.</p>
+      </div>
+      <div class="short"><span class="h">The same essay in 25 words</span><p data-id="A5">Given complete, persistent records and suitable refinements, Aethic reasoning identifies admissible coherent clusters with whole record classes. A separate path kernel supplies their quantum weights.</p><div class="more">At other lengths:<a href="/aethic-pitches.html#B5">50 words</a> <a href="/aethic-pitches.html#C5">100 words</a> <a href="/aethic-pitches.html#D5">175 words</a> <a href="/aethic-pitches.html#E5">300 words</a> <a href="/aethic-pitches.html#F5">500 words</a> <a href="/aethic-pitches.html#G5">825 words</a> <a href="/aethic-pitches.html#H5">1,350 words</a></div></div>
+      <div class="pnote"><span class="h">Where the papers work this out</span><span class="pnote-body">This is the Powerset Invalidation Theorem: under its record assumptions, the valid coherent clusters are exactly the classes of the record partition. The path kernel is added afterwards, as the framework&rsquo;s one quantitative posit. See <a href="/aethic-reasoning-guide.html#sec-14">the realizations</a> in the Guide and the dated record under <a href="/supporting/priority-index.html#powerset">powerset invalidation</a>. The four paths with two signatures follow the author&rsquo;s four-slit example. The statement about projectors is from the short paper on quantum measurement (<a href="/short-papers/">short papers</a>): restriction to a record is represented by orthogonal projectors exactly when the restricted vectors of distinct records span orthogonal subspaces, and the restriction is stipulated, not selected by the validity rules. The section on tags that overlap is that paper&rsquo;s triangle, <i>V</i> + <i>D</i> &le; 1 for runs that alternate between a perfect tag and no tag. That a zero-weight cell stays a structurally visible refinement is a modeling choice which the paper holds conditionally.</span></div>
+      
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wide">
+    <div class="note" style="max-width:46rem;margin-top:0;">
+      <b>How this was made.</b> The five essays are row I of <a href="/aethic-pitches.html" style="color:var(--garnet);">the 45 pieces</a>, which were drafted by another AI system from the author&rsquo;s papers in December 2026 and are shown as drafted. Claude (Fable 5.2) read them against the papers, recomputed the worked numbers, wrote the notes on where each essay is worked out, and built this page. The papers are not yet peer reviewed, and the claims should be judged there.
+    </div>
+    <div class="sec-head noprint" style="margin-top:2.6rem;"><span class="eyebrow">Go deeper</span><h2>Where to go from here.</h2></div>
+    <div class="navgrid noprint">
+      <a href="/aethic-pitches.html">
+        <div class="nt">All 45 pieces <span class="arr">&rarr;</span></div>
+        <div class="nd">The same five steps at nine lengths, down to a 25-word pitch.</div>
+      </a>
+      <a href="/aethic-in-1500-words.html">
+        <div class="nt">In 1,500 words <span class="arr">&rarr;</span></div>
+        <div class="nd">The short version of this argument: five steps of 300 words, each with a figure.</div>
+      </a>
+      <a href="/aethic-reasoning-guide.html">
+        <div class="nt">The Aethic Guide <span class="arr">&rarr;</span></div>
+        <div class="nd">The whole framework on one page, from first contact to research grade.</div>
+      </a>
+      <a href="https://philpapers.org/rec/BENARI-3">
+        <div class="nt">&ldquo;In Brief&rdquo; &mdash; the paper &#8599;</div>
+        <div class="nd">The source: definitions, posits and theorems, with the closing ledger of assumptions.</div>
+      </a>
+    </div>
+  </div>
+</section>
