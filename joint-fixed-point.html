@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Joint Fixed Point, Unpacked — Aethic Reasoning</title>
+<meta name="description" content="How the second and third postulates of Aethic reasoning settle each other's verdicts: the joint rejection operator, its least fixed point, two worked models to step through, and the theorem's place in validity feedback and in basic Aethic reasoning.">
+<style>
+  :root {
+    --bg: #14120f;
+    --panel: #1d1a15;
+    --panel2: #24201a;
+    --ink: #e8e2d5;
+    --dim: #a89f8c;
+    --gold: #c9a545;
+    --line: #3a352b;
+    --good: #7fae6a;
+    --base: #d9786a;
+    --p2: #78aee0;
+    --p3: #e39a4f;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0;
+    background: var(--bg); color: var(--ink);
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.65; font-size: 17px;
+  }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 48px 24px 80px; }
+  h1 { font-size: 2rem; color: var(--gold); margin: 0 0 4px; font-weight: normal; letter-spacing: 0.5px; }
+  .subtitle { color: var(--dim); font-style: italic; margin-bottom: 30px; }
+  h2 { font-size: 1.25rem; color: var(--gold); margin: 48px 0 12px; font-weight: normal; border-bottom: 1px solid var(--line); padding-bottom: 6px; scroll-margin-top: 16px; }
+  h3 { font-size: 1.05rem; color: var(--gold); margin: 28px 0 8px; font-weight: normal; font-variant: small-caps; letter-spacing: 0.4px; }
+  p { margin: 12px 0; }
+  a { color: var(--gold); text-decoration: none; border-bottom: 1px dotted var(--gold); }
+  a:hover { border-bottom-style: solid; }
+  q { font-style: italic; quotes: "\201C" "\201D" "\2018" "\2019"; }
+  .m { font-family: 'Cambria Math', 'STIX Two Math', 'Latin Modern Math', 'STIXGeneral', Georgia, serif; white-space: nowrap; }
+  .m i, i.v { font-style: italic; }
+  .eq { font-family: 'Cambria Math', 'STIX Two Math', 'Latin Modern Math', 'STIXGeneral', Georgia, serif; background: var(--panel); border-left: 3px solid var(--line); padding: 12px 16px; margin: 14px 0; overflow-x: auto; white-space: nowrap; font-size: 1.05em; }
+  .stmt { background: var(--panel); border-left: 3px solid var(--gold); padding: 14px 18px; margin: 16px 0; }
+  .stmt .src { display: block; color: var(--dim); font-size: 0.88em; margin-top: 8px; font-style: normal; }
+  .note { color: var(--dim); font-size: 0.92em; font-style: italic; }
+  .interp { border: 1px dashed var(--line); padding: 4px 18px; margin: 16px 0; }
+  .tablewrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.94em; }
+  th { text-align: left; color: var(--gold); font-weight: normal; font-variant: small-caps; border-bottom: 1px solid var(--line); padding: 8px 10px 6px; vertical-align: bottom; }
+  td { border-bottom: 1px solid var(--line); padding: 9px 10px; vertical-align: top; }
+  td.dim { color: var(--dim); }
+  dl.sym { margin: 12px 0; }
+  dl.sym dt { color: var(--gold); margin-top: 12px; }
+  dl.sym dd { margin: 2px 0 0 22px; }
+  .tag { font-variant: small-caps; font-style: normal; font-size: 0.82em; border: 1px solid var(--line); border-radius: 3px; padding: 0 5px; white-space: nowrap; }
+  .t-base { color: var(--base); border-color: var(--base); }
+  .t-p2 { color: var(--p2); border-color: var(--p2); }
+  .t-p3 { color: var(--p3); border-color: var(--p3); }
+  .t-ok { color: var(--good); border-color: var(--good); }
+  .model { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px 16px; margin: 20px 0; }
+  .model h3 { margin-top: 4px; }
+  .model svg { width: 100%; height: auto; display: block; margin: 6px 0 4px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+  button { font: inherit; font-size: 0.92em; color: var(--ink); background: var(--panel2); border: 1px solid var(--gold); border-radius: 4px; padding: 6px 12px; cursor: pointer; }
+  button:hover { background: #2e2920; }
+  button:disabled { opacity: 0.45; cursor: default; }
+  .stage { font-family: 'Cambria Math', 'STIX Two Math', Georgia, serif; color: var(--gold); margin: 6px 0; }
+  ol.log { margin: 8px 0 0; padding-left: 22px; font-size: 0.94em; }
+  ol.log li { margin: 4px 0; }
+  .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.88em; color: var(--dim); margin: 4px 0 8px; }
+  .legend span::before { content: ""; display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; border: 2px solid currentColor; }
+  .lg-base { color: var(--base); } .lg-p2 { color: var(--p2); } .lg-p3 { color: var(--p3); } .lg-ok { color: var(--good); } .lg-open { color: var(--dim); }
+  dl.nodes { font-size: 0.93em; margin: 8px 0 0; }
+  dl.nodes dt { color: var(--gold); display: inline; }
+  dl.nodes dd { display: inline; margin: 0; }
+  dl.nodes div { margin: 4px 0; }
+  svg text { font-family: Georgia, serif; }
+  footer { margin-top: 60px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--dim); font-size: 0.9em; }
+  h1 { line-height: 1.25; }
+  .eq .seg { white-space: nowrap; }
+  .svgwrap { overflow-x: auto; }
+  #m1svg { max-width: 540px; margin: 6px auto 4px; }
+  #m2svg { max-width: 440px; margin: 6px auto 4px; }
+  dl.terms { margin: 14px 0; }
+  dl.terms > div { border-bottom: 1px solid var(--line); padding: 10px 0; }
+  dl.terms dt { margin-bottom: 4px; }
+  dl.terms dd { margin: 0; }
+  @media (max-width: 640px) {
+    .wrap { padding: 32px 16px 60px; }
+    .eq { font-size: 0.95em; white-space: normal; }
+    .eq .seg { display: block; }
+    .eq .seg + .seg { margin-top: 4px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<!-- R1346 (Opus 5.5, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, with a ChatGPT reply attached: "Also if you would, here’s a very nice pedagogical unpacking of the fixed point by ChatGPT, if you would maybe develop a page for the website which does just that. Thanks!"; and his messages sent while the round ran, on validity feedback, on the least fixed point within the third postulate, on basic Aethic reasoning and its sub-theories, and, at 10:11 AM ET, on the second postulate as the core's one chosen means of invalidity and the third as the structure of invalidity): new page. It follows the order and the examples of the ChatGPT reply (r1346/input/chatgpt_fixed_point_unpacking.txt), checked against the theorem in the long paper and the Brief and rewritten: the four-value example replaced by the long paper's four-slit example; the schematic feedback table replaced by a model computed by the theorem's rules; the dual operator renamed S, the paper's F being the safety operator of the Fixed-Point Lemma; the copied record given the copying in its least informative Aethus, as the theorem requires. The two worked models were built for this page and checked against a separate implementation (r1346/work/models.py). Written by Claude (Opus 5.5). -->
+
+<h1>The Joint Fixed Point, Unpacked</h1>
+<div class="subtitle">How the second and third postulates of Aethic reasoning settle each other's verdicts: one operator, its least fixed point, two small models to step through, and the theorem's place in validity feedback and in basic Aethic reasoning.</div>
+
+<p>The second postulate says when an attribute must stand in agreeing superposition. The third postulate says which Aethae are invalid. Each needs the other's answers. The second postulate asks which readings of an Aethus are valid, and validity depends in turn on which splits the second postulate forbids. The long paper's theorem <i>The second postulate inside the fixed point</i> settles both at once, as the least fixed point of a single operator. This page takes that theorem apart symbol by symbol, and computes it on two small models.</p>
+
+<p>Since December 14, 2026 the third postulate's canonical statement is itself that least fixed point. Its two-generation form, known since May 2023, is now its consequence for each valid Aethus:</p>
+<div class="stmt"><q>The invalid Aethae are the least set that contains every Aethus invalid by a direct contradiction, contains every Aethus that splits an attribute whose agreeing state its parent implies by the second postulate, read through the Aethae outside the set, and contains every Aethus each of whose proper children has a proper child in the set. Every other Aethus is valid. In particular, if some Aethus is valid, then there exists a proper child Aethus to it for which every one of its own proper child Aethae is valid.</q><span class="src">The third postulate of the Aethus, as the long paper states it from December 14, 2026.</span></div>
+
+<h2 id="pressures">1. Two pressures on one structure</h2>
+<div class="tablewrap">
+<table>
+  <tr><th></th><th>Second postulate</th><th>Third postulate</th></tr>
+  <tr><td class="dim">Its name</td><td>The law of agreeing unity; in May 2023, the postulate of superposition</td><td>The law of validity; in May 2023, the postulate of Aethic certainty</td></tr>
+  <tr><td class="dim">What it asks</td><td>Can any valid reading of the Aethus tell the alternatives apart?</td><td>Has the Aethus a refinement from which every further refinement avoids invalidity?</td></tr>
+  <tr><td class="dim">What it removes</td><td>A split that no valid reading supports: an over-specification</td><td>An Aethus from which invalidity cannot be avoided</td></tr>
+  <tr><td class="dim">What it protects</td><td>Alternatives that nothing can tell apart stay together</td><td>What remains is consistent under every refinement</td></tr>
+</table>
+</div>
+<p>The two postulates work from opposite sides. The second keeps an agreeing superposition from being split too finely. The third keeps it from being held together across a distinction that a record makes. The long paper's footnote to the Powerset Invalidation Theorem puts the division in one line: <q>second postulate invalidations correspond to over-specificity within indistinguishable groups and third postulate invalidations correspond to cross-group contradictions</q>.</p>
+
+<h3>The four-slit example</h3>
+<p>The author's own example in the long paper has four slits and one detector that fires when the particle passes the first or the second slit, without recording which. This page writes the slits <i>a</i>, <i>b</i>, <i>c</i> and <i>d</i>, keeping capital letters for Aethae. The detector's record separates the pair <i>a</i>, <i>b</i> from the pair <i>c</i>, <i>d</i>, and nothing separates the slits within a pair. A candidate is a set of slits held in agreeing superposition.</p>
+<div class="tablewrap">
+<table>
+  <tr><th>Candidate</th><th>How it stands to the detector's classes</th><th>Verdict</th></tr>
+  <tr><td class="m">{<i>a</i>, <i>b</i>}</td><td>It is one whole class</td><td><span class="tag t-ok">valid</span></td></tr>
+  <tr><td class="m">{<i>c</i>, <i>d</i>}</td><td>It is one whole class</td><td><span class="tag t-ok">valid</span></td></tr>
+  <tr><td class="m">{<i>a</i>}</td><td>A part of a class: no record separates <i>a</i> from <i>b</i></td><td><span class="tag t-p2">invalid by P2</span></td></tr>
+  <tr><td class="m">{<i>c</i>}</td><td>A part of a class: no record separates <i>c</i> from <i>d</i></td><td><span class="tag t-p2">invalid by P2</span></td></tr>
+  <tr><td class="m">{<i>a</i>, <i>c</i>}</td><td>Meets both classes: the detector's record separates them</td><td><span class="tag t-p3">invalid by P3</span></td></tr>
+  <tr><td class="m">{<i>a</i>, <i>b</i>, <i>c</i>, <i>d</i>}</td><td>Meets both classes</td><td><span class="tag t-p3">invalid by P3</span></td></tr>
+</table>
+</div>
+<p>What survives is exactly the two classes, <span class="m">{<i>a</i>, <i>b</i>}</span> and <span class="m">{<i>c</i>, <i>d</i>}</span>. The second postulate stops the candidates from becoming too small, and the third stops them from becoming too large; the record's partition is what lies between.</p>
+
+<h2 id="circle">2. Why each postulate needs the other</h2>
+<p>The second postulate, roughly: if an attribute is completely open in an Aethus, and every valid reading of the Aethus leaves it completely open, then the Aethus implies the agreeing state of that attribute, and any term that splits it is invalid. That requires knowing which readings are valid. The third postulate, roughly: an Aethus must have a refinement all of whose further refinements are valid. That requires knowing which refinements are invalid, and among them are the splits that the second postulate forbids.</p>
+<svg viewBox="0 0 640 250" role="img" aria-labelledby="loopTitle loopDesc">
+  <title id="loopTitle">The circle between the two postulates</title>
+  <desc id="loopDesc">Four boxes in a loop: which readings are valid; the second postulate decides which splits are forbidden; those splits are invalid; the third postulate decides what can no longer avoid invalidity; and back to which readings are valid.</desc>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c9a545"/></marker></defs>
+  <g font-size="15" fill="#e8e2d5" text-anchor="middle">
+    <rect x="200" y="12" width="240" height="46" rx="8" fill="#1d1a15" stroke="#c9a545"/>
+    <text x="320" y="41">Which readings are valid?</text>
+    <rect x="410" y="100" width="220" height="56" rx="8" fill="#1d1a15" stroke="#78aee0"/>
+    <text x="520" y="124">P2: which splits</text><text x="520" y="144">are forbidden</text>
+    <rect x="200" y="190" width="240" height="46" rx="8" fill="#1d1a15" stroke="#3a352b"/>
+    <text x="320" y="219">Those splits are invalid</text>
+    <rect x="10" y="100" width="220" height="56" rx="8" fill="#1d1a15" stroke="#e39a4f"/>
+    <text x="120" y="124">P3: what can no longer</text><text x="120" y="144">avoid invalidity</text>
+  </g>
+  <g stroke="#c9a545" stroke-width="2" fill="none" marker-end="url(#arr)">
+    <path d="M440,40 C500,45 520,70 520,98"/>
+    <path d="M520,158 C520,185 490,205 442,210"/>
+    <path d="M198,212 C150,208 122,185 120,158"/>
+    <path d="M120,98 C122,70 150,45 198,38"/>
+  </g>
+</svg>
+<p>The dependence is real, and it runs in a circle. It can still be solved, because both postulates only ever add to what is invalid. Section 5 shows why.</p>
+
+<h2 id="notation">3. The notation, one symbol at a time</h2>
+<dl class="sym">
+  <dt class="m">𝔄</dt><dd>The Aethae of a model of one preparation, ordered by proper childhood. Valid and invalid candidates alike are in it; nothing is decided yet.</dd>
+  <dt class="m"><i>Z</i></dt><dd>A set of Aethae taken, at a given stage, to be invalid. The paper calls them doomed.</dd>
+  <dt class="m">𝔄 ∖ <i>Z</i></dt><dd>Everything not yet rejected: the survivors so far. The backslash is set difference.</dd>
+  <dt class="m"><i>B</i> ≤ <i>A</i></dt><dd><i>B</i> is a proper child of <i>A</i>: <i>A</i> with something added, a refinement. The relation is reflexive, so <span class="m"><i>A</i> ≤ <i>A</i></span>, and transitive, so a refinement of a refinement is a refinement. Going down the order means gaining information.</dd>
+  <dt class="m">Base<sub>0</sub></dt><dd>The Aethae invalid by a direct contradiction, whatever else is decided.</dd>
+  <dt class="m"><i>A</i> · <i>I</i><sub><i>Y</i>:{<i>y</i>}</sub></dt><dd><i>A</i> with one pin <i>y</i> of an attribute <i>Y</i> added. The dot is joint assertion. When <i>Y</i> is independent of the target <i>X</i>, meaning that no pin of <i>Y</i> forms a declared invalid set with a pin of <i>X</i>, this child is a <em>reading</em> of <i>A</i>, and these are the children the second postulate tests. The targets are the attributes that the model declares before validity is computed.</dd>
+  <dt>Fullblank</dt><dd>An attribute is fullblank in an Aethus when no pin of it is excluded there.</dd>
+  <dt>A record of <i class="v">X</i></dt><dd>A pin <i>y</i> of an independent attribute whose stating excludes a pin of <i>X</i>: some refinement of the Aethus, with <i>y</i> added, excludes a pin of <i>X</i> that the refinement left open. A reading that narrows <i>X</i> states a record of it.</dd>
+  <dt class="m"><i>A</i> · <i>I</i><sub><i>X</i>:<i>Q</i></sub>, ∅ ≠ <i>Q</i> ⊊ <i>X</i></dt><dd><i>A</i> with <i>X</i> narrowed to the pins in <i>Q</i>, a nonempty proper part of them: a term that splits <i>X</i>. If <i>X</i> has pins <i>a</i>, <i>b</i>, <i>c</i> and <i>Q</i> = {<i>a</i>, <i>b</i>}, the term has excluded <i>c</i>.</dd>
+  <dt class="m">∪</dt><dd>On this page, the ordinary union of sets: the operator collects the Aethae that any of its three parts rejects. It is not the Aethic union of the framework's algebra.</dd>
+  <dt class="m">∀, ∃</dt><dd>For every; there exists.</dd>
+</dl>
+
+<h2 id="operator">4. The operator</h2>
+<div class="eq"><span class="seg"><i>H</i>(<i>Z</i>) = Base<sub>0</sub></span> <span class="seg">∪ Split(𝔄 ∖ <i>Z</i>)</span> <span class="seg">∪ { <i>A</i> : ∀<i>B</i> ≤ <i>A</i> ∃<i>C</i> ≤ <i>B</i>, <i>C</i> ∈ <i>Z</i> }</span></div>
+<p><i>H</i> takes a set of rejected Aethae and returns the set that its three parts reject given that one.</p>
+<dl class="terms">
+  <div><dt><span class="m">Base<sub>0</sub></span> &nbsp;<span class="tag t-base">direct contradiction</span></dt><dd>Rejects every Aethus with a direct Aethic contradiction, at every stage. These come from the attributes' own structure of compatibility.</dd></div>
+  <div><dt><span class="m">Split(𝔄 ∖ <i>Z</i>)</span> &nbsp;<span class="tag t-p2">second postulate</span></dt><dd>Let <i>X</i> be a declared target that is fullblank in <i>A</i>. If every reading of <i>A</i> among the survivors leaves <i>X</i> fullblank, then <i>A</i> implies the agreeing state of <i>X</i>, and every term that splits <i>X</i> beneath <i>A</i> is rejected. This is the one means of invalidity that basic Aethic reasoning chooses.</dd></div>
+  <div><dt><span class="m">{ <i>A</i> : ∀<i>B</i> ≤ <i>A</i> ∃<i>C</i> ≤ <i>B</i>, <i>C</i> ∈ <i>Z</i> }</span> &nbsp;<span class="tag t-p3">third postulate</span></dt><dd>Rejects every Aethus with no safe refinement: however it is refined, a rejected Aethus can still be reached below. This term is the structure of invalidity itself: it closes the set under the two-generation rule.</dd></div>
+</dl>
+<p>The third part reads, symbol by symbol: the Aethae <i>A</i> such that for every refinement <i>B</i> of <i>A</i> there is a further refinement <i>C</i> of <i>B</i> that is already rejected. Its complement is the positive form, <span class="m">∃<i>B</i> ≤ <i>A</i> ∀<i>C</i> ≤ <i>B</i>, <i>C</i> ∉ <i>Z</i></span>: some refinement of <i>A</i> has only survivors beneath it. That refinement is what the May 2023 manuscript called a savior: <q>one of these savior Aethae must in fact take the form of your own</q>.</p>
+
+<h2 id="monotone">5. Why the circle can be solved</h2>
+<p>Take two candidate rejected sets with <span class="m"><i>Z</i> ⊆ <i>Z</i>′</span>, the second holding everything the first holds and possibly more. Then fewer Aethae survive under <i>Z</i>′.</p>
+<ul>
+  <li><strong>The second postulate's part can only grow.</strong> With fewer surviving readings, every attribute that had no surviving reading to narrow it still has none, and more attributes may join them. So <span class="m">Split(𝔄 ∖ <i>Z</i>) ⊆ Split(𝔄 ∖ <i>Z</i>′)</span>.</li>
+  <li><strong>The third postulate's part can only grow.</strong> An Aethus whose every refinement reaches a rejected Aethus under <i>Z</i> still does under the larger <i>Z</i>′.</li>
+</ul>
+<div class="eq"><i>Z</i> ⊆ <i>Z</i>′ &nbsp;⟹&nbsp; <i>H</i>(<i>Z</i>) ⊆ <i>H</i>(<i>Z</i>′)</div>
+<p>This is monotonicity, part (i) of the theorem. Neither postulate ever gives back what the other has rejected; both only add. By the Knaster–Tarski theorem a monotone operator on the subsets of 𝔄 has a least fixed point, for any branching and any number of attributes.</p>
+
+<h2 id="least">6. Computing the least fixed point</h2>
+<p>Start with nothing rejected, <span class="m"><i>D</i><sub>0</sub> = ∅</span>, and apply <i>H</i> again and again: <span class="m"><i>D</i><sub><i>n</i>+1</sub> = <i>H</i>(<i>D</i><sub><i>n</i></sub>)</span>. The stages only grow, <span class="m"><i>D</i><sub>0</sub> ⊆ <i>D</i><sub>1</sub> ⊆ <i>D</i><sub>2</sub> ⊆ …</span>, and in a finite model they stop at a set with <span class="m"><i>H</i>(<i>D</i>*) = <i>D</i>*</span>. That set is the least fixed point, <span class="m"><i>D</i>* = μ<i>H</i></span>, the Greek μ marking the least. In an infinite model the stages may run on past every finite count, with unions taken at the limits, and they still reach it.</p>
+<p>The model below was built for this page. Its letters are illustrative, and its verdicts are computed by the rules above.</p>
+
+<div class="model" id="model1">
+  <h3>Worked model: a reading that cannot survive</h3>
+  <div class="legend"><span class="lg-open">not rejected</span><span class="lg-base">direct contradiction</span><span class="lg-p2">rejected by P2</span><span class="lg-p3">rejected by P3</span><span class="lg-ok">valid at the fixed point</span></div>
+  <div class="svgwrap"><svg id="m1svg" viewBox="0 0 480 300" role="img" aria-label="The model's Aethae as a tree: A at the top; below it R, N and E; below R the two contradictions R1 and R2; below E the two split terms S0 and S1, which are refinements of A as well."></svg></div>
+  <p class="note">A line joins an Aethus to a refinement of it, and a refinement of a refinement is a refinement too, so S0 and S1 also refine A. The number beside a verdict is the stage at which the Aethus was rejected.</p>
+  <div class="controls"><button id="m1step" type="button">Apply H once</button><button id="m1run" type="button">Run to the fixed point</button><button id="m1reset" type="button">Start over</button></div>
+  <div class="stage" id="m1stage" aria-live="polite"></div>
+  <ol class="log" id="m1log"></ol>
+  <dl class="nodes">
+    <div><dt>A</dt> <dd>— the preparation. The target <i>X</i>, with pins 0 and 1, is fullblank.</dd></div>
+    <div><dt>R</dt> <dd>— a reading of <i>A</i>: one pin of an independent attribute, whose stating narrows <i>X</i> to one pin, given a correlation that A holds. If R stands, its pin is a record of <i>X</i>.</dd></div>
+    <div><dt>R1, R2</dt> <dd>— the declared refinements of R, both direct contradictions.</dd></div>
+    <div><dt>N</dt> <dd>— another reading of <i>A</i>: one pin of an unrelated attribute, a coin toss. It leaves <i>X</i> fullblank.</dd></div>
+    <div><dt>E</dt> <dd>— A with <i>X</i> in disagreeing superposition: each alternative holds one pin of <i>X</i> and excludes the other. Its refinements are S0 and S1.</dd></div>
+    <div><dt>S0, S1</dt> <dd>— A with <i>X</i> narrowed to 0, and to 1: the terms that split <i>X</i>.</dd></div>
+  </dl>
+</div>
+
+<p>The run takes four steps. At stage 1 the two contradictions are rejected. At stage 2 the third postulate rejects R, since every refinement of R reaches a contradiction. With R gone, no surviving reading of A narrows <i>X</i>, so at stage 3 A implies the agreeing state of <i>X</i> by the second postulate, and S0 and S1, which split <i>X</i>, are rejected. At stage 4 the third postulate rejects E, the disagreeing superposition, whose only refinements are the rejected splits. Applying <i>H</i> again changes nothing. A and N are valid, and relative to A the target <i>X</i> stands in agreeing superposition. The verdict on R, a third-postulate verdict, became a second-postulate verdict on S0 and S1, which became a third-postulate verdict on E. That chain is the feedback the joint operator exists to compute.</p>
+
+<h2 id="dual">7. The same answer, counted from the survivors</h2>
+<p>The computation can be run on the valid side instead. Write <i>V</i> for a set of survivors, so that <span class="m"><i>V</i> = 𝔄 ∖ <i>Z</i></span>, and define the dual operator</p>
+<div class="eq"><span class="seg"><i>S</i>(<i>V</i>) = 𝔄 ∖ <i>H</i>(𝔄 ∖ <i>V</i>)</span> <span class="seg">= { <i>A</i> : <i>A</i> ∉ Base<sub>0</sub>, &nbsp;<i>A</i> ∉ Split(<i>V</i>),</span> <span class="seg">&nbsp;∃<i>B</i> ≤ <i>A</i> ∀<i>C</i> ≤ <i>B</i>, <i>C</i> ∈ <i>V</i> }</span></div>
+<p>An Aethus survives a round when three things hold: it is no direct contradiction, it is none of the splits that the second postulate forbids when its tests read only the survivors, and it has a refinement all of whose refinements survive. Start from everything and remove: <span class="m"><i>V</i><sub>0</sub> = 𝔄 ⊇ <i>V</i><sub>1</sub> ⊇ <i>V</i><sub>2</sub> ⊇ …</span>, down to the greatest fixed point <span class="m">ν<i>S</i></span>, the Greek ν marking the greatest.</p>
+<div class="tablewrap">
+<table>
+  <tr><th></th><th>Counting the rejected</th><th>Counting the survivors</th></tr>
+  <tr><td class="dim">Start</td><td>Nothing rejected</td><td>Everything surviving</td></tr>
+  <tr><td class="dim">Operator</td><td class="m"><i>H</i></td><td class="m"><i>S</i></td></tr>
+  <tr><td class="dim">Direction</td><td>Grows</td><td>Shrinks</td></tr>
+  <tr><td class="dim">Second postulate</td><td>Adds the forbidden splits</td><td>Keeps the splits a surviving reading supports</td></tr>
+  <tr><td class="dim">Third postulate</td><td>Adds what cannot avoid rejection</td><td>Keeps what has a safe refinement</td></tr>
+  <tr><td class="dim">Result</td><td>The least fixed point, μ<i>H</i></td><td>The greatest fixed point, ν<i>S</i></td></tr>
+</table>
+</div>
+<div class="eq">ν<i>S</i> = 𝔄 ∖ μ<i>H</i></div>
+<p>The two results are complements. The theorem states the survivors' side as part (iii): the valid Aethae form the largest set that avoids the direct contradictions and the splits it forbids itself, and that satisfies the third postulate's two-generation implication. The long paper writes <i>F</i> for the third postulate's own safety operator with a fixed base, in its Fixed-Point Lemma; this page writes <i>S</i> for the dual of <i>H</i> to keep the two apart.</p>
+
+<h2 id="why-least">8. Why the least fixed point: the copied record</h2>
+<p>A monotone operator can have more than one fixed point, and the theorem takes the least on purpose. The long paper shows why with a three-Aethus model. A holds <i>X</i> fullblank over two pins, and it also holds the copying of <i>X</i> into an independent attribute <i>Y</i>. The children t and u are A with <i>Y</i> = 0 added and A with <i>Y</i> = 1 added. Under the copying, each narrows <i>X</i> to one pin, so <i>Y</i> is a record of <i>X</i>.</p>
+
+<div class="model" id="model2">
+  <h3>Worked model: the copied record</h3>
+  <div class="legend"><span class="lg-open">not rejected</span><span class="lg-p2">rejected by P2</span><span class="lg-p3">rejected by P3</span><span class="lg-ok">valid at the fixed point</span></div>
+  <div class="svgwrap"><svg id="m2svg" viewBox="0 0 420 210" role="img" aria-label="A at the top, holding X fullblank and the copying of X into Y; below it t, with Y equal to 0, and u, with Y equal to 1."></svg></div>
+  <div class="controls"><button id="m2least" type="button">Start from nothing rejected</button><button id="m2all" type="button">Test: everything rejected</button><button id="m2reset" type="button">Start over</button></div>
+  <div class="stage" id="m2stage" aria-live="polite"></div>
+  <ol class="log" id="m2log"></ol>
+</div>
+
+<p>Both sets are fixed points. Starting from nothing rejected, <i>H</i> rejects nothing: t and u are valid readings that narrow <i>X</i>, so A does not imply the agreeing state of <i>X</i>, and <i>X</i> stands as the recorded attribute it is. The other fixed point rejects all three. If t and u are taken to be invalid, no valid reading narrows <i>X</i>, so A implies its agreeing state by the second postulate; t and u then split it and are rejected, and A falls by the third postulate with them. The long paper's verdict on that second solution: <q>In that reading the records invalidate themselves.</q> The least fixed point excludes it, and it invalidates only what the direct contradictions force.</p>
+<p>The model has two conditions. A must hold the copying, since it is the copying that makes <i>Y</i> a record of <i>X</i>. And the calculation is run within one preparation. The Brief shows that adding the Aethus that asserts nothing, beneath which the copying is not content, changes the least fixed point to all three, and it concludes: <q>That is persistence under joint assertion at work, and it is why the calculation is run within one preparation.</q></p>
+<p>The choice of the least fixed point used to be a reading the paper adopted. Since December 14, 2026 it is part of the third postulate, whose canonical statement names the invalid Aethae as the least set its rules leave closed. In the first model above, the greatest fixed point of <i>H</i> is the whole model: everything rejected, each rejection supported by the others. That is the kind of solution the postulate excludes.</p>
+
+<h2 id="one-step">9. Once the splits are known, the third postulate closes in one step</h2>
+<p>Part (iv) of the theorem separates the two kinds of work. Let the final base be the direct contradictions together with the splits that the final survivors forbid:</p>
+<div class="eq"><span class="seg">Base* = Base<sub>0</sub> ∪ Split(<i>V</i>*),&nbsp;&nbsp;</span> <span class="seg"><i>D</i>* = Base* ∪</span> <span class="seg">{ <i>A</i> : ∀<i>B</i> ≤ <i>A</i> ∃<i>C</i> ≤ <i>B</i>, <i>C</i> ∈ Base* }</span></div>
+<p>With the base fixed, the third postulate's part is reached in a single application, because the order is transitive. In the first model, Base* is R1, R2, S0 and S1; one application adds R and E, and A stays, since its refinement N has nothing rejected beneath it. The long recursion is in the base: which splits are forbidden depends on which readings survive. Putting the second postulate inside the fixed point is what lets one operator compute that recursion.</p>
+
+<h2 id="feedback">10. The theorem as validity feedback</h2>
+<p>The validity feedback principle is the author's statement that collapse is a fixed point reached jointly by many channels of records, each verdict being itself a record that opens or closes further channels. In the long paper's one sentence: <q>the invalidity of the powerset invalidation theorem's elements can come from any heterogeneous source, including deduction, to a fixed point, from information provided or providable to the Aethus by the quantum system itself</q>.</p>
+<p>The joint fixed point is that principle stated on the Aethae for one channel: the records that the second postulate's tests consult. A pin stated by a reading counts against <i>X</i> only while the reading is valid, so a verdict on the reading opens or closes the record. On the rejected Aethae this dependence is monotone, so for this channel a least fixed point always exists. The proposition that follows the principle in the long paper, <i>The feedback's fixed point</i>, shows what can happen where a verdict can withdraw a record. Take two alternatives <i>L</i> and <i>R</i>, and one channel holding a record that separates them.</p>
+<ul>
+  <li><strong>Two fixed points,</strong> if the record is available exactly when the pair {<i>L</i>, <i>R</i>} is invalid. In one the pair is valid; in the other <i>L</i> and <i>R</i> stand apart; neither contains the other. The paper's reading selects the first, since in the second the record is available only because the pair was already taken to be invalid. The copied record's excluded solution is of that kind.</li>
+  <li><strong>No fixed point,</strong> if the record is available exactly when the pair is valid. The paper calls such a configuration formally inconsistent, one that no laboratory realizes. The joint operator has no counterpart of this case, since no verdict of validity adds a record to <i>H</i>.</li>
+</ul>
+<p>Since December 14, 2026 the long paper and the Brief state this relation at the theorem, and the long paper states it again at the principle.</p>
+
+<h2 id="branches">11. Basic Aethic reasoning and its sub-theories</h2>
+<p>Stated as one fixed point, basic Aethic reasoning has an operator of invalidity with three terms and no others, the three terms of <i>H</i>. They do not play the same role. The third postulate is the structure of invalidity itself, <q>invalidity structure incarnate</q> in the author's phrase: whatever supplies invalid Aethae, it closes them under its two-generation rule and takes the least set so closed. The direct contradictions come with the attributes. Beyond them, basic Aethic reasoning chooses one means of invalidity, the second postulate, and no other.</p>
+<p>A sub-theory, or branch, assumes the same postulates and further axioms, and its further axioms index it.</p>
+<ul>
+  <li><strong>One choice of a further axiom is a further means of invalidity,</strong> asserted as a further term of the operator or as further members of the base. If each added term is a fixed set, or grows as the rejected set grows, the operator stays monotone and the least fixed point still exists. A term that withdraws a rejection as the rejected set grows can leave no fixed point at all, the case of the second bullet above.</li>
+  <li><strong>A further axiom can also be a posit that is no means of invalidity.</strong> The kernel is the main one: the Quantum Nexus, with its pairs composed by the Dual Path Principle. It assigns weights to what an Aethus leaves open, and the operator keeps its three terms. The core with the kernel added is the sub-theory basic quantum Aethic reasoning. Every theorem of the core holds in it. The results that use the kernel, the recovery of the Dirac–von Neumann formalism on the path-kernel domain among them, are the sub-theory's own: they hold where the kernel is assumed, and the core does not assert them.</li>
+  <li><strong>Active reasoning</strong> is the further program in which the kernel is to be explained ontologically rather than posited.</li>
+</ul>
+<p>Keeping the kernel out of the core keeps the core portable: the core can be used without the kernel being assumed each time. That is why the author placed the kernel in the section that the long paper first titled A Prelude to Active Reasoning, apart from the statement of the postulates. Since December 14, 2026 the paper states at that place which sub-theory the kernel indexes. In the paper's own grading, <q>the postulates are logical where the kernel is kinematic</q>.</p>
+
+<h2 id="meaning">12. What the construction suggests</h2>
+<div class="interp">
+<p class="note">This section is interpretation, not a theorem.</p>
+<p>The stages of the computation are a calculation, not a sequence of events. Nothing in the mathematics requires the rejections to happen one after another in time; the verdicts are one simultaneous solution of the constraints.</p>
+<p>The computation starts from nothing rejected and removes only what the rules force. That is the long paper's Presumption of Validity Principle, now written into the third postulate: validity is what the derivation of invalidity leaves open, and no ontology of validity is declared beyond it.</p>
+<p>How finely an Aethus is differentiated is then fixed by the whole structure at once. The second postulate forbids differentiation that nothing supports, the third forbids unity that a record contradicts, and whether a distinction is admissible can depend on whether other distinctions are. The valid Aethae at the fixed point are the largest set that all of these constraints together allow.</p>
+</div>
+
+<h2 id="sources">13. Where this comes from</h2>
+<ul>
+  <li><strong>The postulates.</strong> The second postulate is the author's, worded on February 8, 2023 and in his manuscript of May 2023. The third postulate's two-generation form is his, of May 2023. Its restatement as the least set of invalid Aethae is his direction of December 14, 2026, and its wording in the papers is Claude's (Opus 5.5).</li>
+  <li><strong>The theorem.</strong> Claude (Opus 5.5) proposed it in conversation on December 11, 2026, answering the author's question whether recursive constructions could be built on the second and third postulates. Claude (Fable 5.2) wrote it into the long paper and the Brief the same day at his direction, and Claude (Opus 5.5) amended it on December 12 after a review written by another AI system. The ledger records the round's constructions as the collaboration's, added at his word. See the <a href="https://aethus.org/supporting/priority-index.html#joint-fixed-point">priority and provenance index</a>.</li>
+  <li><strong>The example and the principles.</strong> The four-slit example is the author's own, public in PhilArchive version 135 of February 7, 2026. The Presumption of Validity Principle (October 23, 2026) and the validity feedback principle (his note of October 31, 2026, named on November 5) are his. So is the division of the core from its sub-theories as he stated it on December 14, 2026: the third postulate as the structure of invalidity, the second as the core's one chosen means of invalidity, a sub-theory as the same postulates with further axioms that index it, and the kernel as the index of basic quantum Aethic reasoning.</li>
+  <li><strong>This page.</strong> It follows the order and the examples of an exposition written by another AI system, which the author supplied on December 14, 2026. Claude (Opus 5.5) checked that exposition against the theorem and wrote the page: it replaced the exposition's four-value example with the author's four-slit example and its schematic feedback table with a computed model, renamed its dual operator, and gave the copied record the copying it needs. The two models were built for this page.</li>
+</ul>
+<p>The theorem is in the long paper, <a href="https://philpapers.org/rec/BENARA-5"><i>Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem</i></a>, as <i>The second postulate inside the fixed point</i>, after the Fixed-Point Lemma for the Third Postulate; the Brief states it in its core section. The <a href="https://aethus.org/supporting/provenance.html">provenance record</a> sets out the division of labor with AI systems in full.</p>
+
+<footer>
+Maintained by the author. Statements quoted from the papers are as of December 14, 2026.<br>
+<span class="note">Corrections and verification inquiries are welcome.</span>
+</footer>
+
+</div>
+
+<script>
+(function () {
+  var NS = 'http://www.w3.org/2000/svg';
+  var COLORS = { open: '#a89f8c', Base: '#d9786a', P2: '#78aee0', P3: '#e39a4f', ok: '#7fae6a' };
+  var NAMES = { Base: 'a direct contradiction', P2: 'the second postulate', P3: 'the third postulate' };
+
+  function descendants(children, nodes) {
+    var memo = {};
+    function d(a) {
+      if (memo[a]) return memo[a];
+      var out = {}; out[a] = true;
+      (children[a] || []).forEach(function (c) { var dc = d(c); for (var k in dc) out[k] = true; });
+      memo[a] = out; return out;
+    }
+    nodes.forEach(d);
+    return memo;
+  }
+
+  // H(Z): the direct contradictions, the second postulate's splits read through the survivors, the third postulate's rule.
+  function H(m, Z) {
+    var out = {}, why = {};
+    m.base0.forEach(function (a) { out[a] = true; why[a] = 'Base'; });
+    m.tests.forEach(function (t) {
+      var narrowedBySurvivor = t.narrowing.some(function (r) { return !Z[r]; });
+      if (!narrowedBySurvivor) t.splits.forEach(function (s) { if (!out[s]) { out[s] = true; why[s] = 'P2'; } });
+    });
+    m.nodes.forEach(function (a) {
+      var doomed = Object.keys(m.desc[a]).every(function (b) {
+        return Object.keys(m.desc[b]).some(function (c) { return Z[c]; });
+      });
+      if (doomed && !out[a]) { out[a] = true; why[a] = 'P3'; }
+    });
+    return { set: out, why: why };
+  }
+  function keys(set) { return Object.keys(set).filter(function (k) { return set[k]; }); }
+  function same(a, b) { var ka = keys(a).sort(), kb = keys(b).sort(); return ka.join() === kb.join(); }
+  function fmt(set, order) { var k = order.filter(function (n) { return set[n]; }); return k.length ? '{ ' + k.join(', ') + ' }' : '∅'; }
+
+  function draw(svg, m, state) {
+    while (svg.firstChild) svg.removeChild(svg.firstChild);
+    m.edges.forEach(function (e) {
+      var a = m.pos[e[0]], b = m.pos[e[1]];
+      var l = document.createElementNS(NS, 'line');
+      l.setAttribute('x1', a[0]); l.setAttribute('y1', a[1] + 17); l.setAttribute('x2', b[0]); l.setAttribute('y2', b[1] - 17);
+      l.setAttribute('stroke', '#3a352b'); l.setAttribute('stroke-width', '2');
+      svg.appendChild(l);
+    });
+    m.nodes.forEach(function (n) {
+      var p = m.pos[n], st = state.status[n] || 'open';
+      var g = document.createElementNS(NS, 'g');
+      var r = document.createElementNS(NS, 'rect');
+      r.setAttribute('x', p[0] - 36); r.setAttribute('y', p[1] - 17); r.setAttribute('width', 72); r.setAttribute('height', 34); r.setAttribute('rx', 6);
+      r.setAttribute('fill', st === 'open' ? '#1d1a15' : (st === 'ok' ? '#1c2418' : '#261b16'));
+      r.setAttribute('stroke', COLORS[st]); r.setAttribute('stroke-width', st === 'open' ? 1.5 : 2.5);
+      g.appendChild(r);
+      var t = document.createElementNS(NS, 'text');
+      t.setAttribute('x', p[0]); t.setAttribute('y', p[1] + 6); t.setAttribute('text-anchor', 'middle');
+      t.setAttribute('font-size', '20'); t.setAttribute('fill', '#e8e2d5'); t.textContent = n;
+      g.appendChild(t);
+      var lab = null;
+      if (st === 'ok') lab = 'valid';
+      else if (st !== 'open') lab = (st === 'Base' ? 'Base₀' : st) + (state.stageOf[n] !== undefined ? ' · ' + state.stageOf[n] : '');
+      if (lab) {
+        var s = document.createElementNS(NS, 'text');
+        s.setAttribute('x', p[0]); s.setAttribute('y', p[1] + 33); s.setAttribute('text-anchor', 'middle');
+        s.setAttribute('font-size', '15'); s.setAttribute('fill', COLORS[st]);
+        s.textContent = lab;
+        g.appendChild(s);
+      }
+      var tt = document.createElementNS(NS, 'title'); tt.textContent = n + ': ' + (m.desc_text[n] || ''); g.appendChild(tt);
+      svg.appendChild(g);
+    });
+  }
+
+  function makeModel(def) {
+    def.desc = descendants(def.children, def.nodes);
+    return def;
+  }
+
+  var m1 = makeModel({
+    nodes: ['A', 'R', 'N', 'E', 'R1', 'R2', 'S0', 'S1'],
+    children: { A: ['R', 'N', 'E', 'S0', 'S1'], R: ['R1', 'R2'], E: ['S0', 'S1'] },
+    base0: ['R1', 'R2'],
+    tests: [{ parent: 'A', target: 'X', readings: ['R', 'N'], narrowing: ['R'], splits: ['S0', 'S1'] }],
+    pos: { A: [240, 34], R: [82, 140], N: [240, 140], E: [398, 140], R1: [42, 252], R2: [124, 252], S0: [356, 252], S1: [438, 252] },
+    edges: [['A', 'R'], ['A', 'N'], ['A', 'E'], ['R', 'R1'], ['R', 'R2'], ['E', 'S0'], ['E', 'S1']],
+    desc_text: { A: 'the preparation; X fullblank', R: 'a reading that narrows X', N: 'a reading that leaves X fullblank', E: 'X in disagreeing superposition', R1: 'a direct contradiction', R2: 'a direct contradiction', S0: 'X narrowed to 0', S1: 'X narrowed to 1' }
+  });
+  var m2 = makeModel({
+    nodes: ['A', 't', 'u'],
+    children: { A: ['t', 'u'] },
+    base0: [],
+    tests: [{ parent: 'A', target: 'X', readings: ['t', 'u'], narrowing: ['t', 'u'], splits: ['t', 'u'] }],
+    pos: { A: [210, 40], t: [110, 160], u: [310, 160] },
+    edges: [['A', 't'], ['A', 'u']],
+    desc_text: { A: 'X fullblank, and the copying of X into Y', t: 'Y = 0, so X = 0', u: 'Y = 1, so X = 1' }
+  });
+
+  // ---- model 1: the stepper
+  var s1 = { Z: {}, stage: 0, status: {}, stageOf: {}, done: false };
+  var svg1 = document.getElementById('m1svg'), log1 = document.getElementById('m1log'), st1 = document.getElementById('m1stage');
+  function show1() {
+    draw(svg1, m1, s1);
+    st1.textContent = 'Stage ' + s1.stage + ': D' + s1.stage + ' = ' + fmt(s1.Z, m1.nodes) + (s1.done ? '  — a fixed point: H(D) = D.' : '');
+    document.getElementById('m1step').disabled = s1.done;
+    document.getElementById('m1run').disabled = s1.done;
+  }
+  function step1() {
+    if (s1.done) return;
+    var r = H(m1, s1.Z);
+    if (same(r.set, s1.Z)) {
+      s1.done = true;
+      m1.nodes.forEach(function (n) { if (!s1.Z[n]) s1.status[n] = 'ok'; });
+      var li = document.createElement('li');
+      li.textContent = 'Applying H to D' + s1.stage + ' returns the same set. The least fixed point is ' + fmt(s1.Z, m1.nodes) + '; the valid Aethae are ' + fmt(complement(s1.Z, m1.nodes), m1.nodes) + '.';
+      log1.appendChild(li);
+    } else {
+      s1.stage += 1;
+      var added = keys(r.set).filter(function (n) { return !s1.Z[n]; });
+      var groups = {};
+      added.forEach(function (n) { var w = r.why[n]; (groups[w] = groups[w] || []).push(n); s1.status[n] = w; s1.stageOf[n] = s1.stage; });
+      var li2 = document.createElement('li');
+      li2.textContent = 'Stage ' + s1.stage + ': ' + Object.keys(groups).map(function (w) { return groups[w].join(' and ') + ' rejected by ' + NAMES[w]; }).join('; ') + '.';
+      log1.appendChild(li2);
+      s1.Z = r.set;
+    }
+    show1();
+  }
+  function complement(Z, nodes) { var o = {}; nodes.forEach(function (n) { if (!Z[n]) o[n] = true; }); return o; }
+  function reset1() { s1 = { Z: {}, stage: 0, status: {}, stageOf: {}, done: false }; log1.innerHTML = ''; show1(); }
+  document.getElementById('m1step').addEventListener('click', step1);
+  document.getElementById('m1run').addEventListener('click', function () { var guard = 0; while (!s1.done && guard++ < 50) step1(); });
+  document.getElementById('m1reset').addEventListener('click', reset1);
+  reset1();
+
+  // ---- model 2: two fixed points
+  var s2 = { status: {}, stageOf: {} };
+  var svg2 = document.getElementById('m2svg'), log2 = document.getElementById('m2log'), st2 = document.getElementById('m2stage');
+  function show2(text) { draw(svg2, m2, s2); st2.textContent = text || ''; }
+  document.getElementById('m2least').addEventListener('click', function () {
+    s2 = { status: {}, stageOf: {} }; log2.innerHTML = '';
+    var r = H(m2, {});
+    var li = document.createElement('li');
+    li.textContent = 'H(∅) = ' + fmt(r.set, m2.nodes) + '. The readings t and u survive and narrow X, so A does not imply the agreeing state of X, and nothing is rejected.';
+    log2.appendChild(li);
+    m2.nodes.forEach(function (n) { if (!r.set[n]) s2.status[n] = 'ok'; });
+    show2('The least fixed point: D* = ' + fmt(r.set, m2.nodes) + '. All three Aethae are valid.');
+    window.__m2least = keys(r.set);
+  });
+  document.getElementById('m2all').addEventListener('click', function () {
+    s2 = { status: {}, stageOf: {} }; log2.innerHTML = '';
+    var Z = { A: true, t: true, u: true };
+    var r = H(m2, Z);
+    m2.nodes.forEach(function (n) { if (r.set[n]) s2.status[n] = r.why[n]; });
+    var li = document.createElement('li');
+    li.textContent = 'Take Z = { A, t, u }. No reading survives, so A implies the agreeing state of X, and t and u, which split X, are rejected by the second postulate.';
+    var li2 = document.createElement('li');
+    li2.textContent = 'Every refinement of A reaches t or u, so A is rejected by the third postulate. H(Z) = ' + fmt(r.set, m2.nodes) + ' = Z: a second fixed point, in which the records invalidate themselves.';
+    log2.appendChild(li); log2.appendChild(li2);
+    show2('Also a fixed point: ' + fmt(r.set, m2.nodes) + '. The least fixed point is taken, so this one is excluded.');
+    window.__m2all = { equal: same(r.set, Z), why: r.why };
+  });
+  document.getElementById('m2reset').addEventListener('click', function () { s2 = { status: {}, stageOf: {} }; log2.innerHTML = ''; show2('Choose a starting point.'); });
+  show2('Choose a starting point.');
+  window.addEventListener('resize', function () { draw(svg1, m1, s1); draw(svg2, m2, s2); });
+
+  window.__m1 = function () { reset1(); var stages = [keys(s1.Z).sort()]; var g = 0; while (!s1.done && g++ < 50) { step1(); stages.push(keys(s1.Z).sort()); } return stages; };
+})();
+</script>
+</body>
+</html>
