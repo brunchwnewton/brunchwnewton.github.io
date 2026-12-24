@@ -53,7 +53,8 @@ a:focus-visible{outline:2px solid var(--garnet);outline-offset:3px;border-radius
 /* HERO */
 .hero{background:var(--block);color:var(--on-block);position:relative;overflow:hidden;padding:clamp(3.4rem,9vw,6.5rem) 0 clamp(3rem,7vw,5rem);}
 .hero::after{content:"";position:absolute;left:calc(50% - 33rem);top:0;bottom:0;width:1px;background:var(--garnet);opacity:.9;}
-@media(max-width:1090px){.hero::after{left:1.6rem;}}
+/* R1489 (Opus 5.6, Dec 24 2026), found, not asked for: on narrow screens this rule stood on the first letters of the text; it was left:1.6rem. */
+@media(max-width:1090px){.hero::after{left:.75rem;}}
 .hero .wide{position:relative;z-index:2;}
 .hero .site-id{font-family:var(--mono);font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--on-block-2);}
 .hero .site-id b{color:var(--on-block);font-weight:500;}
@@ -70,6 +71,32 @@ a:focus-visible{outline:2px solid var(--garnet);outline-offset:3px;border-radius
 .btn:hover{border-color:var(--on-block);background:rgba(255,255,255,.04);}
 .btn.pri{background:var(--garnet);border-color:var(--garnet);color:#fff;}
 .btn.pri:hover{background:var(--garnet-2);border-color:var(--garnet-2);}
+
+/* THE WRITTEN DEEP DIVE (R1489) */
+.deep{background:var(--paper-2);}
+.deep-top{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(2.2rem,5vw,4.4rem);align-items:center;}
+.deep h2{font-size:clamp(2.1rem,5vw,3.3rem);letter-spacing:-.02em;line-height:1.02;font-weight:340;margin:.9rem 0 0;text-wrap:balance;}
+.deep .what{margin:1.3rem 0 0;max-width:32rem;color:var(--ink-2);font-size:1.12rem;line-height:1.55;}
+.deep .what strong{color:var(--ink);font-weight:500;}
+.deep .short{margin:1.3rem 0 0;font-size:1rem;line-height:1.5;color:var(--ink-3);}
+.deep .hero-cta{margin-top:1.8rem;}
+.deep-sign{display:block;background:var(--ink);color:var(--paper);padding:clamp(1.9rem,4.4vw,3rem) clamp(1.6rem,4vw,2.7rem);transition:background .2s;}
+.deep-sign:hover{background:#fff;}
+.deep-sign span{display:block;font-family:var(--display);font-weight:420;font-size:clamp(1.55rem,3.1vw,2.15rem);line-height:1.16;letter-spacing:-.015em;}
+.deep-sign span+span{margin-top:.62em;}
+.deep-cap{margin:.85rem 0 0;font-size:.95rem;line-height:1.45;color:var(--ink-3);text-wrap:balance;}
+.deep-essays{list-style:none;margin:clamp(2.6rem,5vw,3.6rem) 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 1.5rem;}
+.deep-essays a{display:block;height:100%;border-top:1px solid var(--ink-3);padding:.8rem 0 .2rem;transition:border-color .15s;}
+.deep-essays a:hover{border-color:var(--garnet);}
+.deep-essays .lv{display:block;font-size:.95rem;line-height:1.4;color:var(--ink-3);}
+.deep-essays .qu{display:block;font-family:var(--display);font-size:1.13rem;line-height:1.24;letter-spacing:-.008em;color:var(--ink);margin-top:.45rem;}
+.deep-essays a:hover .qu{color:var(--garnet);}
+@media(max-width:900px){
+  .deep-top{grid-template-columns:1fr;}
+  .deep-essays{grid-template-columns:1fr;}
+  .deep-essays a{height:auto;padding:.8rem 0 1rem;}
+  .deep-essays .qu{margin-top:.2rem;}
+}
 
 /* SECTIONS */
 section{padding:clamp(3rem,7vw,5rem) 0;border-bottom:1px solid var(--rule);}
@@ -157,14 +184,43 @@ footer.site .foot-note{color:var(--on-block-3);margin-top:2.6rem;padding-top:1.6
     <div class="hero-cta">
       <a class="btn pri" href="#trio">Start here — the short papers ↓</a>
       <a class="btn" href="/start-here.html">What this work is, in five minutes</a>
+      <!-- R1489 (Opus 5.6, Dec 24 2026), at the author's direction (his message of Dec 24, 2026, 5:29 PM ET, that the main index page should feature the page of the full argument more prominently, and say that it is a written deep dive rather than a short summary): new: this third button, beside the one of five minutes. Its wording is by Claude (Opus 5.6). -->
+      <a class="btn" href="/aethic-full-argument.html">The full argument, in fifty minutes</a>
     </div>
   </div>
 </header>
 
+<!-- R1489 (Opus 5.6, Dec 24 2026), at the author's direction (his message of Dec 24, 2026, 5:29 PM ET, that the main index page should feature the page of the full argument more prominently, and say that it is a written deep dive rather than a short summary): new section. The words on the sign, the five questions and the names of the levels are those of the page it leads to; the other wording, the layout and the styles are by Claude (Opus 5.6). -->
+<section class="deep" id="full-argument">
+  <div class="wide">
+    <div class="deep-top">
+      <div>
+        <span class="eyebrow">The written deep dive</span>
+        <h2>The full argument, in five essays</h2>
+        <p class="what"><strong>A written deep dive rather than a short summary:</strong> 11,000 words, about fifty minutes. It starts with two visitors in a science museum and ends with the four paths of a quantum experiment, and each essay builds on the one before.</p>
+        <div class="hero-cta"><a class="btn pri" href="/aethic-full-argument.html">Read the full argument</a></div>
+        <p class="short">For a short summary, take it <a class="link" href="/aethic-in-1500-words.html">in 1,500 words</a> or <a class="link" href="/start-here.html">in five minutes</a>.</p>
+      </div>
+      <div>
+        <a class="deep-sign" href="/aethic-full-argument.html#essay-1" aria-label="We have recorded which way you went. Neither of our two cameras can tell us. Read the first essay."><span>We have recorded which way you went.</span><span>Neither of our two cameras can tell us.</span></a>
+        <p class="deep-cap">The sign on the way out of the museum, where the first essay begins.</p>
+      </div>
+    </div>
+    <ol class="deep-essays">
+      <li><a href="/aethic-full-argument.html#essay-1"><span class="lv">1. Intuition</span><span class="qu">What could a record change before anyone reads it?</span></a></li>
+      <li><a href="/aethic-full-argument.html#essay-2"><span class="lv">2. Philosophy</span><span class="qu">Can something in the past still be open?</span></a></li>
+      <li><a href="/aethic-full-argument.html#essay-3"><span class="lv">3. Structure</span><span class="qu">What makes alternatives mutually exclusive?</span></a></li>
+      <li><a href="/aethic-full-argument.html#essay-4"><span class="lv">4. Logic</span><span class="qu">Which distinctions can consistently survive?</span></a></li>
+      <li><a href="/aethic-full-argument.html#essay-5"><span class="lv">5. Quantum foundations</span><span class="qu">How does a record structure become a boundary for interference?</span></a></li>
+    </ol>
+  </div>
+</section>
+
 <section style="padding:1.6rem 0;border-bottom:1px solid var(--rule);">
   <div class="wide">
     <p style="margin:0;font-family:var(--mono);font-size:.78rem;letter-spacing:.03em;color:var(--ink-3);">
-      All of them on one shareable page: <a href="/short-papers/" style="color:var(--garnet);font-weight:600;">aethus.org/short-papers</a>
+      <!-- R1489 (Opus 5.6, Dec 24 2026), at the author's direction (his message of Dec 24, 2026, 5:29 PM ET, that the main index page should feature the page of the full argument more prominently, and say that it is a written deep dive rather than a short summary): this line said All of them, which would now point at the five essays above it. -->
+      The short papers, all on one shareable page: <a href="/short-papers/" style="color:var(--garnet);font-weight:600;">aethus.org/short-papers</a>
     </p>
     <!-- R1348 (Fable 5.2, Dec 14 2026), at the author's direction (his two messages of Dec 14, 2026, times not recorded, asking for displays of the pitches for the website and whether they should be their own thing or woven into the existing files): new: a second line in the strip under the hero that points to the new page aethic-pitches.html. The line and its wording are by Claude (Fable 5.2). -->
     <p style="margin:.5rem 0 0;font-family:var(--mono);font-size:.78rem;letter-spacing:.03em;color:var(--ink-3);">
