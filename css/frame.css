@@ -2,7 +2,7 @@
    R1503 (Opus 5.6, Dec 25 2026), at the author's direction (his message of Dec 25, 2026: "holistically/broadly how do we
    professional-ize the website substantially???"). The colors are set on the two themselves, so that a page with another
    look can have them without a change. */
-.topnav,footer.site,.skip{--ink:#E9EDF5;--ink-2:#BFC8D9;--ink-3:#8F9CB6;--paper:#0B1220;--paper-2:#111A2C;--paper-3:#18233A;--rule:#26345A;--rule-2:#1D2943;--blue:#80C3FF;--bronze:#BC7731;--block:#070C16;
+.topnav,footer.site,.skip{--ink:#E9EDF5;--ink-2:#BFC8D9;--ink-3:#8F9CB6;--paper:#0B1220;--paper-2:#111A2C;--paper-3:#18233A;--rule:#26345A;--rule-2:#1D2943;--blue:#80C3FF;--bronze:#F6B73C;--block:#070C16;
   --display:"Fraunces",Georgia,serif;--ui:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;}
 .topnav *,footer.site *{box-sizing:border-box;}
 .topnav a,footer.site a{text-decoration:none;background-image:none;}

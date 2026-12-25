@@ -7,7 +7,7 @@ toc: h2
 <!-- R1503 (Opus 5.6, Dec 25 2026), at the author's direction (his messages of Dec 25, 2026: "edit whatever else on the site you feel needs it right now" and "how do we professional-ize the website substantially"): the page has the look and the menu of the site. Its text and its two models are as they were. The wording is the model's. -->
 <style>
 /* this page's own parts; everything else is in css/site.css */
-.record{--base:#E39A84;--p2:#80C3FF;--p3:#EDBE8F;--good:#7FC7B0;}
+.record{--base:#E39A84;--p2:#80C3FF;--p3:#F4D08F;--good:#7FC7B0;}
 .m,.eq,.stage{font-family:"STIX Two Math","Cambria Math","Latin Modern Math",STIXGeneral,var(--body);} .m{white-space:nowrap;} .m i,i.v{font-style:italic;}
 .eq{background:var(--paper-2);border-radius:4px;padding:1rem 1.2rem;margin:1.2rem 0;overflow-x:auto;white-space:nowrap;font-size:1.05em;color:var(--ink);}
 .stmt .src{display:block;font-family:var(--ui);font-size:.88rem;color:var(--ink-3);margin-top:.6rem;} .interp{border:1px solid var(--rule);border-radius:4px;padding:1.05rem 1.25rem .2rem;margin:1.2rem 0;}
@@ -68,18 +68,18 @@ dl.nodes{font-size:1rem;margin:.6rem 0 0;} dl.nodes dt{color:var(--ink);display:
 <svg viewBox="0 0 640 250" role="img" aria-labelledby="loopTitle loopDesc">
   <title id="loopTitle">The circle between the two postulates</title>
   <desc id="loopDesc">Four boxes in a loop: which readings are valid; the second postulate decides which splits are forbidden; those splits are invalid; the third postulate decides what can no longer avoid invalidity; and back to which readings are valid.</desc>
-  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DFA367"/></marker></defs>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#EBB65E"/></marker></defs>
   <g font-size="15" fill="#E9EDF5" text-anchor="middle">
-    <rect x="200" y="12" width="240" height="46" rx="8" fill="#18233A" stroke="#DFA367"/>
+    <rect x="200" y="12" width="240" height="46" rx="8" fill="#18233A" stroke="#EBB65E"/>
     <text x="320" y="41">Which readings are valid?</text>
     <rect x="410" y="100" width="220" height="56" rx="8" fill="#18233A" stroke="#80C3FF"/>
     <text x="520" y="124">P2: which splits</text><text x="520" y="144">are forbidden</text>
     <rect x="200" y="190" width="240" height="46" rx="8" fill="#18233A" stroke="#3A4B73"/>
     <text x="320" y="219">Those splits are invalid</text>
-    <rect x="10" y="100" width="220" height="56" rx="8" fill="#18233A" stroke="#EDBE8F"/>
+    <rect x="10" y="100" width="220" height="56" rx="8" fill="#18233A" stroke="#F4D08F"/>
     <text x="120" y="124">P3: what can no longer</text><text x="120" y="144">avoid invalidity</text>
   </g>
-  <g stroke="#DFA367" stroke-width="2" fill="none" marker-end="url(#arr)">
+  <g stroke="#EBB65E" stroke-width="2" fill="none" marker-end="url(#arr)">
     <path d="M440,40 C500,45 520,70 520,98"/>
     <path d="M520,158 C520,185 490,205 442,210"/>
     <path d="M198,212 C150,208 122,185 120,158"/>
@@ -225,7 +225,7 @@ dl.nodes{font-size:1rem;margin:.6rem 0 0;} dl.nodes dt{color:var(--ink);display:
 <script>
 (function () {
   var NS = 'http://www.w3.org/2000/svg';
-  var COLORS = { open: '#8F9CB6', Base: '#E39A84', P2: '#80C3FF', P3: '#EDBE8F', ok: '#7FC7B0' };
+  var COLORS = { open: '#8F9CB6', Base: '#E39A84', P2: '#80C3FF', P3: '#F4D08F', ok: '#7FC7B0' };
   var NAMES = { Base: 'a direct contradiction', P2: 'the second postulate', P3: 'the third postulate' };
 
   function descendants(children, nodes) {

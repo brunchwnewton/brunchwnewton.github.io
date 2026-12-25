@@ -3,14 +3,16 @@
    you feel needs it right now" and "holistically/broadly how do we professional-ize the website substantially???").
    Ten pages each held their own copy of these rules, and five looks had grown out of them. A page now keeps only what is
    its own. The bar at the top and the foot have a file of their own, css/frame.css, for the pages of the archive that
-   keep another look. The colors are those of the symbol that Ajax used as the icon of his 2021 timeline: sky blue, bronze, black. */
+   keep another look. The symbol is the one that Ajax used as the icon of his 2021 timeline.
+   R1504 (Opus 5.6, Dec 25 2026), at his direction: the symbol is
+   cobalt, amber and navy, which he picked from the model's schemes, and the golds here follow it. Was: --bronze #BC7731, --gold #DFA367, --gold-2 #EDBE8F. */
 
 :root{
   --ink:#E9EDF5; --read:#D0D8E6; --ink-2:#BFC8D9; --ink-3:#8F9CB6;
   --paper:#0B1220; --paper-2:#111A2C; --paper-3:#18233A;
   --rule:#26345A; --rule-2:#1D2943;
   --blue:#80C3FF; --blue-2:#A9D7FF; --blue-wash:rgba(128,195,255,.09);
-  --bronze:#BC7731; --gold:#DFA367; --gold-2:#EDBE8F; --gold-wash:rgba(223,163,103,.09);
+  --bronze:#F6B73C; --gold:#EBB65E; --gold-2:#F4D08F; --gold-wash:rgba(235,182,94,.09);
   --block:#070C16; --block-2:#0D1626; --on-block:#E9EDF5; --on-block-2:#A3AFC7; --on-block-3:#7F8CA8;
   --sel:#2A3B61; --measure:39rem;
   --display:"Fraunces",Georgia,serif;
@@ -234,7 +236,7 @@ details.disc .ans>.prose>p:first-child{margin-top:0;}
 .band h2,.band h3,.band .prose strong,.band .callout strong{color:var(--on-block);}
 .band .sec-head p,.band .prose p{color:var(--ink-2);}
 .band .stat{font-family:var(--ui);color:var(--gold);}
-.band a.link{color:var(--gold);text-decoration-color:rgba(223,163,103,.5);}
+.band a.link{color:var(--gold);text-decoration-color:rgba(235,182,94,.5);}
 .band .callout{background:var(--paper-2);} .band .callout .h{color:var(--gold);}
 
 /* ---- buttons ---- */
