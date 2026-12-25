@@ -50,27 +50,24 @@ a:focus-visible{outline:2px solid var(--garnet);outline-offset:3px;border-radius
 </style>
 
 <style>
-/* HERO */
-.hero{background:var(--block);color:var(--on-block);position:relative;overflow:hidden;padding:clamp(3.4rem,9vw,6.5rem) 0 clamp(3rem,7vw,5rem);}
-.hero::after{content:"";position:absolute;left:calc(50% - 33rem);top:0;bottom:0;width:1px;background:var(--garnet);opacity:.9;}
-/* R1489 (Opus 5.6, Dec 24 2026), found, not asked for: on narrow screens this rule stood on the first letters of the text; it was left:1.6rem. */
-@media(max-width:1090px){.hero::after{left:.75rem;}}
-.hero .wide{position:relative;z-index:2;}
-.hero .site-id{font-family:var(--mono);font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--on-block-2);}
-.hero .site-id b{color:var(--on-block);font-weight:500;}
-.hero-formula{font-family:var(--mono);font-size:clamp(1.1rem,3.4vw,1.65rem);color:var(--on-block-2);margin:2.4rem 0 1.3rem;letter-spacing:.02em;}
-.hero-formula .lit{color:var(--on-block);}
-.hero-formula .bar{color:var(--garnet-2);font-weight:600;}
-.hero h1{font-size:clamp(2.7rem,8vw,5.3rem);color:var(--on-block);letter-spacing:-.02em;line-height:.98;font-weight:340;}
-.hero h1 em{font-style:italic;color:var(--on-block);}
-.hero-sub{max-width:33rem;margin:1.7rem 0 0;font-size:clamp(1.05rem,2.4vw,1.28rem);color:var(--on-block);line-height:1.5;}
-.hero-sub .dim{color:var(--on-block-2);}
-.hero-by{margin-top:1.7rem;font-family:var(--mono);font-size:.78rem;letter-spacing:.06em;color:var(--on-block-3);}
-.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2.4rem;}
-.btn{font-family:var(--mono);font-size:.8rem;letter-spacing:.04em;padding:.75rem 1.2rem;border:1px solid var(--on-block-3);color:var(--on-block);transition:.2s;display:inline-flex;align-items:center;gap:.6ch;}
+.btn{font-family:var(--body);font-weight:500;font-size:1.06rem;letter-spacing:0;padding:.72rem 1.25rem;border-radius:3px;border:1px solid var(--on-block-3);color:var(--on-block);transition:.2s;display:inline-flex;align-items:center;gap:.6ch;}
 .btn:hover{border-color:var(--on-block);background:rgba(255,255,255,.04);}
-.btn.pri{background:var(--garnet);border-color:var(--garnet);color:#fff;}
+.btn.pri{background:var(--garnet);border-color:var(--garnet);color:#060A12;}
 .btn.pri:hover{background:var(--garnet-2);border-color:var(--garnet-2);}
+
+/* THE DOOR (R1492) */
+.hero{background:var(--block);color:var(--on-block);padding:clamp(3.2rem,8vw,6.2rem) 0 clamp(2.6rem,6vw,4.4rem);}
+.hero h1{font-size:clamp(2.35rem,6.3vw,4.7rem);line-height:1.04;letter-spacing:-.022em;font-weight:340;text-wrap:balance;}
+.hero .say{max-width:38rem;margin:1.35rem 0 0;font-size:clamp(1.12rem,1.8vw,1.3rem);line-height:1.52;color:var(--ink-2);}
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.9rem;margin-top:clamp(2.2rem,4.6vw,3.4rem);}
+.ways a{display:block;background:var(--paper-2);padding:1.5rem 1.5rem 1.6rem;border-radius:3px;transition:background .18s;}
+.ways a:hover{background:var(--paper-3);}
+.ways b{display:block;font-family:var(--display);font-weight:420;font-size:clamp(1.55rem,2.6vw,2.05rem);line-height:1.1;letter-spacing:-.015em;color:var(--ink);}
+.ways span{display:block;margin-top:.45rem;font-size:1.05rem;line-height:1.4;color:var(--ink-2);}
+.ways a.first{background:var(--garnet);}
+.ways a.first:hover{background:var(--garnet-2);}
+.ways a.first b,.ways a.first span{color:#060A12;}
+@media(max-width:760px){.ways{grid-template-columns:1fr;gap:.6rem;}.ways a{padding:1.05rem 1.2rem 1.15rem;}.ways span{margin-top:.2rem;}}
 
 /* THE WRITTEN DEEP DIVE (R1489) */
 .deep{background:var(--paper-2);}
@@ -79,6 +76,7 @@ a:focus-visible{outline:2px solid var(--garnet);outline-offset:3px;border-radius
 .deep .what{margin:1.3rem 0 0;max-width:32rem;color:var(--ink-2);font-size:1.12rem;line-height:1.55;}
 .deep .what strong{color:var(--ink);font-weight:500;}
 .deep .short{margin:1.3rem 0 0;font-size:1rem;line-height:1.5;color:var(--ink-3);}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;}
 .deep .hero-cta{margin-top:1.8rem;}
 .deep-sign{display:block;background:var(--ink);color:var(--paper);padding:clamp(1.9rem,4.4vw,3rem) clamp(1.6rem,4vw,2.7rem);transition:background .2s;}
 .deep-sign:hover{background:#fff;}
@@ -97,6 +95,7 @@ a:focus-visible{outline:2px solid var(--garnet);outline-offset:3px;border-radius
   .deep-essays a{height:auto;padding:.8rem 0 1rem;}
   .deep-essays .qu{margin-top:.2rem;}
 }
+.deep h2{margin-top:0;}
 
 /* SECTIONS */
 section{padding:clamp(3rem,7vw,5rem) 0;border-bottom:1px solid var(--rule);}
@@ -108,13 +107,42 @@ section{padding:clamp(3rem,7vw,5rem) 0;border-bottom:1px solid var(--rule);}
 .prose p.lead{font-size:1.28rem;line-height:1.5;color:var(--ink);}
 .prose strong{color:var(--ink);}
 .prose a{color:var(--garnet);background-image:linear-gradient(var(--garnet),var(--garnet));background-size:100% 1px;background-repeat:no-repeat;background-position:0 100%;}
+section{border-bottom:none;}
+.sec-head{margin-bottom:1.8rem;}
 
-/* STATUS split */
-.split{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);}
-.split>div{background:var(--paper-2);padding:1.7rem 1.5rem;}
-.split h3{font-size:1.14rem;margin:.6rem 0 .7rem;letter-spacing:0;}
-.split p{margin:0 0 .8em;font-size:.97rem;color:var(--ink-2);line-height:1.55;}
-.split p:last-child{margin-bottom:0;}
+/* THREE GUIDES (R1492) */
+.guides{background:var(--paper);}
+.guides .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.6rem,3.6vw,3rem);}
+.guides a.g{display:block;}
+.guides h3{font-size:clamp(1.5rem,2.5vw,1.9rem);line-height:1.1;letter-spacing:-.015em;}
+.guides a.g p{margin:.7rem 0 0;color:var(--ink-2);font-size:1.05rem;line-height:1.5;}
+.guides a.g h3{background-image:linear-gradient(currentColor,currentColor);background-size:0 1px;background-repeat:no-repeat;background-position:0 100%;display:inline;transition:background-size .25s ease;}
+.guides a.g:hover h3{background-size:100% 1px;}
+.g.ae h3{color:#8FBCFF;}.g.nx h3{color:#E7C77E;}.g.mi h3{color:#F2A1B3;}
+.behind{margin:2.4rem 0 0;max-width:46rem;color:var(--ink-3);font-size:1.02rem;line-height:1.6;}
+.behind a{color:var(--ink);background-image:linear-gradient(var(--ink-3),var(--ink-3));background-size:100% 1px;background-repeat:no-repeat;background-position:0 100%;}
+@media(max-width:820px){.guides .row{grid-template-columns:1fr;gap:1.9rem;}}
+
+/* WHERE IT STANDS (R1492) */
+.stands{background:var(--paper-2);}
+.stands .lead{max-width:44rem;margin:0;font-size:1.16rem;line-height:1.55;color:var(--ink-2);}
+.folds{margin-top:2rem;border-top:1px solid var(--rule);}
+.folds details{border-bottom:1px solid var(--rule);}
+.folds summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.05rem 0;font-family:var(--display);font-size:1.24rem;letter-spacing:-.01em;line-height:1.25;color:var(--ink);}
+.folds summary::-webkit-details-marker{display:none;}
+.folds summary::after{content:"";flex:none;width:.62rem;height:.62rem;border-right:2px solid var(--ink-3);border-bottom:2px solid var(--ink-3);transform:translateY(-.15rem) rotate(45deg);transition:transform .2s;}
+.folds details[open] summary::after{transform:translateY(.12rem) rotate(-135deg);}
+.folds summary:hover{color:var(--garnet-2);}
+.folds summary:focus-visible{outline:2px solid var(--garnet);outline-offset:3px;}
+.folds .in{padding:.2rem 0 1.7rem;max-width:46rem;}
+.folds .in.full{max-width:none;}
+.folds h3{font-size:1.14rem;margin:.6rem 0 .7rem;letter-spacing:0;}
+.folds p{margin:0 0 .9em;color:var(--ink-2);font-size:1.02rem;line-height:1.6;}
+.folds .tbl-cap{font-family:var(--body);font-size:1.02rem;margin-top:1.2rem;max-width:46rem;}
+.also{padding:0 0 clamp(3rem,6vw,4.4rem);}
+.also p{margin:0 0 .7em;max-width:46rem;color:var(--ink-3);font-size:1.02rem;line-height:1.6;}
+.also a{color:var(--ink);background-image:linear-gradient(var(--ink-3),var(--ink-3));background-size:100% 1px;background-repeat:no-repeat;background-position:0 100%;}
+@media(prefers-reduced-motion:reduce){.folds summary::after,.ways a,.guides a.g h3{transition:none;}}
 
 /* comparison table */
 .tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;}
@@ -126,39 +154,6 @@ section{padding:clamp(3rem,7vw,5rem) 0;border-bottom:1px solid var(--rule);}
 .tbl .me td:first-child{color:var(--garnet);font-weight:600;}
 .tbl-cap{font-family:var(--mono);font-size:.74rem;color:var(--ink-3);margin-top:.9rem;line-height:1.5;}
 
-/* papers */
-.papers{border-top:1.5px solid var(--ink);}
-.paper{display:block;border-bottom:1px solid var(--rule);padding:1.25rem 0;transition:.15s;}
-.paper:hover{background:var(--paper-2);padding-left:.6rem;padding-right:.6rem;}
-.paper .pt{font-family:var(--display);font-size:1.14rem;color:var(--ink);line-height:1.25;letter-spacing:-.01em;}
-.paper .pm{font-family:var(--mono);font-size:.74rem;letter-spacing:.03em;color:var(--ink-3);margin-top:.45rem;}
-.paper.newest .pt{color:var(--garnet);}
-.paper .pt a:hover{color:var(--garnet);}
-.plink{color:var(--garnet);}
-.paper .flag{display:inline-block;font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--garnet);padding:.12em .55ch;margin-left:.6ch;vertical-align:middle;}
-
-/* nav grid (site pages) */
-.navgrid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);}
-.navgrid a{background:var(--paper-2);padding:1.4rem 1.4rem;transition:.15s;}
-.navgrid a:hover{background:var(--paper-3);}
-.navgrid .nt{font-family:var(--display);font-size:1.12rem;color:var(--ink);letter-spacing:-.01em;}
-.navgrid .nd{font-size:.92rem;color:var(--ink-3);margin-top:.35rem;line-height:1.5;}
-.navgrid .arr{color:var(--garnet);}
-
-/* nexic band */
-.nexic{background:var(--block);color:var(--on-block);border-bottom:none;}
-.nexic .eyebrow{color:var(--gold-2);}
-.nexic h2{color:var(--on-block);}
-.nexic .sec-head p{color:var(--on-block-2);}
-.nexic .prose p{color:var(--on-block-2);}
-.nexic .prose strong{color:var(--on-block);}
-.nexic .stat{font-family:var(--mono);color:var(--gold-2);}
-.nexic a.link{color:var(--gold-2);}
-.nexic .btn{border-color:var(--on-block-3);color:var(--on-block);}
-.nexic .btn:hover{border-color:var(--gold-2);}
-
-.notebar{font-family:var(--mono);font-size:.82rem;color:var(--ink-3);line-height:1.6;border-left:2px solid var(--rule);padding-left:1.1rem;margin-top:1.4rem;}
-
 /* footer */
 footer.site{background:var(--block);color:var(--on-block-2);padding:3.2rem 0 2.4rem;font-size:.9rem;border-top:1px solid #1C2740;}
 footer.site a{color:var(--on-block);}footer.site a:hover{color:#fff;}
@@ -166,40 +161,31 @@ footer.site .foot-grid{display:flex;flex-wrap:wrap;gap:2.4rem 3.5rem;justify-con
 footer.site h4{font-family:var(--mono);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--on-block-3);margin:0 0 .9rem;font-weight:500;}
 footer.site ul{list-style:none;margin:0;padding:0;line-height:2;}
 footer.site .foot-note{color:var(--on-block-3);margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid #1C2740;font-size:.82rem;line-height:1.6;}
-
-@media(max-width:820px){
-  .split,.navgrid{grid-template-columns:1fr;}
-}
 @media(max-width:720px){body{font-size:17.5px;}}
 </style>
 
 
+<!-- R1492 (Opus 5.6, Dec 24 2026), at the author's direction (his message of Dec 24, 2026, between 9:32 and 9:39 PM ET, verbatim in the ledger: that a lot on this page might be clutter, like the Public preprints list, that the three buttons on top were hard to parse, and that the formatting of the title was an eye sore): the page rebuilt. One headline in one style; three plain doors of equal size in place of the three buttons; the full argument in five essays kept from R1489; three guides in place of six companions and the Nexic band; the claims, the test and the comparison table folded away with their words unchanged; the paper directory at the foot in place of the list, as he asked on Dec 11, 2026; the provenance note cut to one sentence that points to the record. New wording and layout by Claude (Opus 5.6). -->
 <header class="hero">
   <div class="wide">
-    <div class="site-id"><b>aethus.org</b> · the research of Ajax Benander</div>
-    <div class="hero-formula"><span class="lit">determinacy</span>( q <span class="bar">∣</span> A )&nbsp;&nbsp;—&nbsp;&nbsp;a two-place relation, never a property of q alone</div>
-    <h1>Modal logic,<br><em>taken to physics.</em></h1>
-    <p class="lede">A research program on <strong>observer-indexed information states</strong>: three consistency constraints on what an observer has records of, taken as primitive. From them, a counterfactual semantics with no possible worlds and no similarity ordering; a decision rule; a relocation of anthropic typicality; and, with one quantitative kernel added, a finite-domain representation of quantum measurement in which the quantum&ndash;classical boundary is a classification theorem, record observables are derived, and projection is the representation of a stipulated record-compatible restriction. Public preprints, step-by-step derivations, every assumption stated.</p>
-    <div class="hero-by">Aethic reasoning · developed by Ajax Benander, 2022–2026 · public preprints, explicit derivations</div>
-    <div class="hero-cta">
-      <a class="btn pri" href="#trio">Start here — the short papers ↓</a>
-      <a class="btn" href="/start-here.html">What this work is, in five minutes</a>
-      <!-- R1489 (Opus 5.6, Dec 24 2026), at the author's direction (his message of Dec 24, 2026, 5:29 PM ET, that the main index page should feature the page of the full argument more prominently, and say that it is a written deep dive rather than a short summary): new: this third button, beside the one of five minutes. Its wording is by Claude (Opus 5.6). -->
-      <a class="btn" href="/aethic-full-argument.html">The full argument, in fifty minutes</a>
-    </div>
+    <h1>Modal logic, taken to physics.</h1>
+    <p class="say">Some things are settled and some are still open. Ajax Benander&rsquo;s idea is that this always depends on whose records you ask. Follow it all the way through and you get a new account of what-ifs, of quantum measurement, and of how a world ever comes to have people in it.</p>
+    <nav class="ways" aria-label="Ways in">
+      <a class="first" href="/start-here.html"><b>Five minutes</b><span>What this work is</span></a>
+      <a href="/aethic-full-argument.html"><b>Fifty minutes</b><span>The full argument, in five essays</span></a>
+      <a href="#trio"><b>The papers</b><span>One result at a time</span></a>
+    </nav>
   </div>
 </header>
 
-<!-- R1489 (Opus 5.6, Dec 24 2026), at the author's direction (his message of Dec 24, 2026, 5:29 PM ET, that the main index page should feature the page of the full argument more prominently, and say that it is a written deep dive rather than a short summary): new section. The words on the sign, the five questions and the names of the levels are those of the page it leads to; the other wording, the layout and the styles are by Claude (Opus 5.6). -->
 <section class="deep" id="full-argument">
   <div class="wide">
     <div class="deep-top">
       <div>
-        <span class="eyebrow">The written deep dive</span>
         <h2>The full argument, in five essays</h2>
         <p class="what"><strong>A written deep dive rather than a short summary:</strong> 11,000 words, about fifty minutes. It starts with two visitors in a science museum and ends with the four paths of a quantum experiment, and each essay builds on the one before.</p>
         <div class="hero-cta"><a class="btn pri" href="/aethic-full-argument.html">Read the full argument</a></div>
-        <p class="short">For a short summary, take it <a class="link" href="/aethic-in-1500-words.html">in 1,500 words</a> or <a class="link" href="/start-here.html">in five minutes</a>.</p>
+        <p class="short">Shorter: <a class="link" href="/aethic-in-1500-words.html">1,500 words</a>, or <a class="link" href="/aethic-pitches.html">any of 45 lengths</a> from 25 words to 2,200.</p>
       </div>
       <div>
         <a class="deep-sign" href="/aethic-full-argument.html#essay-1" aria-label="We have recorded which way you went. Neither of our two cameras can tell us. Read the first essay."><span>We have recorded which way you went.</span><span>Neither of our two cameras can tell us.</span></a>
@@ -216,66 +202,37 @@ footer.site .foot-note{color:var(--on-block-3);margin-top:2.6rem;padding-top:1.6
   </div>
 </section>
 
-<section style="padding:1.6rem 0;border-bottom:1px solid var(--rule);">
+<section class="guides" id="guides">
   <div class="wide">
-    <p style="margin:0;font-family:var(--mono);font-size:.78rem;letter-spacing:.03em;color:var(--ink-3);">
-      <!-- R1489 (Opus 5.6, Dec 24 2026), at the author's direction (his message of Dec 24, 2026, 5:29 PM ET, that the main index page should feature the page of the full argument more prominently, and say that it is a written deep dive rather than a short summary): this line said All of them, which would now point at the five essays above it. -->
-      The short papers, all on one shareable page: <a href="/short-papers/" style="color:var(--garnet);font-weight:600;">aethus.org/short-papers</a>
-    </p>
-    <!-- R1348 (Fable 5.2, Dec 14 2026), at the author's direction (his two messages of Dec 14, 2026, times not recorded, asking for displays of the pitches for the website and whether they should be their own thing or woven into the existing files): new: a second line in the strip under the hero that points to the new page aethic-pitches.html. The line and its wording are by Claude (Fable 5.2). -->
-    <p style="margin:.5rem 0 0;font-family:var(--mono);font-size:.78rem;letter-spacing:.03em;color:var(--ink-3);">
-      Pick a length: <a href="/aethic-pitches.html" style="color:var(--garnet);font-weight:600;">the framework pitched 45 ways</a>, from 25 words to 2,200.
-    </p>
+    <div class="sec-head"><h2>Three guides you can play with</h2></div>
+    <div class="row">
+      <a class="g ae" href="/aethic-reasoning-guide.html"><h3>Aethic reasoning</h3><p>What is settled, for whom, and what that does to quantum measurement. Six depths on one page, from first contact to research grade.</p></a>
+      <a class="g nx" href="/nexic-reasoning-guide.html"><h3>Nexic reasoning</h3><p>What our being here says about the past. The same logic aimed at deep time, from the dinosaurs to the odds of anyone being around to ask.</p></a>
+      <a class="g mi" href="/miracleism-guide.html"><h3>Miracleism</h3><p>What that past means to the ones who came out of it. Watch Joe win a tournament he can&rsquo;t win, and find yourself one second before midnight.</p></a>
+    </div>
+    <p class="behind">Behind the guides: <a href="/constraints_map.html">how the framework was derived</a>, <a href="/principles_compendium.html">every principle in one place</a>, and <a href="/aethic_genealogy.html">how it came to exist, with dates</a>.</p>
   </div>
 </section>
 
-{% include paper-directory.html
-   id="trio"
-   eyebrow="Start here · the short papers"
-   heading="One inversion, three moves, and what follows from them." %}
-
-<section>
+<section class="stands" id="status">
   <div class="wide">
-    <div class="sec-head">
-      <span class="eyebrow">What kind of claim this is</span>
-      <h2>What is claimed, and at what grade.</h2>
-    </div>
-    <div class="split">
-      <div>
-        <span class="eyebrow-dim">The claim</span>
+    <div class="sec-head"><h2>Where it stands</h2></div>
+    <p class="lead">This is independent research, and it hasn&rsquo;t been peer-reviewed yet. Every assumption is stated, every derivation is written out, and the <a class="link" href="/faq.html">questions page</a> takes the hardest objections head-on.</p>
+    <div class="folds">
+      <details><summary>What is claimed, and at what grade</summary><div class="in">
         <h3>A re-axiomatization, not a rival to the numbers</h3>
         <p>Three consistency postulates on information states &mdash; indexing, blanks as open rather than unknown, and a two-quantifier pruning rule over proper children &mdash; classify, under a complete and persistent record structure, every subset of a space of paths as valid, over-specified, or consistency-pruned: the quantum&ndash;classical boundary is the record partition, fixed before any weight is assigned, and no cut is drawn by scale or observer. One quantitative axiom, the path kernel, then yields on a fixed finite domain a Hilbert-space representation with the Born statistics, record observables as self-adjoint operators, and the projection postulate as the representation of a stipulated record-compatible restriction, realized as L&uuml;ders conditioning and not selected by the validity rule alone. The representation does not reach every Hilbert state on any one finite domain; what is posited and what is derived is inventoried on the paper&rsquo;s face.</p>
         <p>Two structural results carry the modal wing: the similarity ordering of counterfactual semantics is deleted and its absence proved &mdash; under the stated reading of conjunctive antecedents the consequence relation fails Cautious Monotony by an explicit countermodel, so no smooth preferential model represents it at the consequence-relation level &mdash; and the framework buys counterfactual substance without counterfactual definiteness, which the Bell-type theorems leave standing, since they exclude noncontextual, measurement-independent valuations and not modal structure over the unperformed experiment.</p>
-      </div>
-      <div>
         <h3>Independent, unreviewed, open</h3>
         <p>This is independent research with public preprints and step-by-step derivations. It has <strong>not yet been peer-reviewed</strong>; no physicist or philosopher has published a response. The papers are open — the honest thing is provisional interest paired with the caution that the absence of review calls for.</p>
         <p>What the framework offers in place of authority is a <strong>posted price list</strong>: every load-bearing assumption is stated, and the places where its commitments outrun its proofs are named rather than hidden. The <a class="link" href="/faq.html">Questions &amp; Context</a> page takes the hardest objections head-on.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wide">
-    <div class="sec-head">
-      <span class="eyebrow">How it is tested</span>
-      <h2>Where the framework meets a lab.</h2>
-    </div>
-    <div class="prose" style="max-width:44rem;">
-      <p>Aethic reasoning reproduces every standard prediction it treats, so it is not tested by a single decisive tabletop experiment. Its one structural divergence from universal unitarity is a claim about the physics of records: that an observer-grade laboratory cannot be kept from exporting its records, so that the same admissibility criterion governs an unread friend&rsquo;s laboratory and an unread detector. That premise is stated as a physical hypothesis still to be established for a whole laboratory, not as a result. The framework draws no cut of its own &mdash; no rate, no scale, no threshold &mdash; and shares with the dynamical-collapse programs only the <em>position</em> that coherence ends somewhere for observer-grade systems, none of their mechanism.</p>
+      </div></details>
+      <details><summary>Where it would meet a lab</summary><div class="in">
+        <p>Aethic reasoning reproduces every standard prediction it treats, so it is not tested by a single decisive tabletop experiment. Its one structural divergence from universal unitarity is a claim about the physics of records: that an observer-grade laboratory cannot be kept from exporting its records, so that the same admissibility criterion governs an unread friend&rsquo;s laboratory and an unread detector. That premise is stated as a physical hypothesis still to be established for a whole laboratory, not as a result. The framework draws no cut of its own &mdash; no rate, no scale, no threshold &mdash; and shares with the dynamical-collapse programs only the <em>position</em> that coherence ends somewhere for observer-grade systems, none of their mechanism.</p>
       <p>That claim meets data where matter-wave interferometry holds ever richer record-bearing systems coherent under controlled erasure. Such a program can only fail to find the point at which the escape of records closes; each confirmed extension is consistent with the informational boundary, and a reproducible breakdown not attributable to residual environmental records would falsify the framework outright. The exact conditions under which a configuration is jointly invalid with any eventual access to its records &mdash; the trigger &mdash; are the program&rsquo;s named open construction, stated as a question about records rather than a parameter. Nearer to hand, a two-tag interferometry configuration displays both of the framework&rsquo;s composition laws in one experiment and closes on the standard complementarity relations for reasons that are theorems rather than a fit.</p>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wide">
-    <div class="sec-head">
-      <span class="eyebrow">How it compares</span>
-      <h2>Positioned against the field, not above it.</h2>
-    </div>
-    <div class="tbl-scroll">
+      </div></details>
+      <details><summary>How it compares with other interpretations</summary><div class="in full">
+        <div class="tbl-scroll">
       <table class="tbl">
         <thead>
           <tr><th>Framework</th><th>Collapse is…</th><th>Observer</th><th>Determinacy indexed?</th><th>Central open problem</th></tr>
@@ -291,104 +248,20 @@ footer.site .foot-note{color:var(--on-block-3);margin-top:2.6rem;padding-top:1.6
         </tbody>
       </table>
     </div>
-    <p class="tbl-cap">The base-rate against a new interpretation is brutal, and the framework grants it. Its answer is concrete rather than statistical: the central problems of the best existing attempts fall, one and all, to the same two moves — the informational boundary and the observer indexing — which is at least evidence about where the difficulty always lived.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wide">
-    <div class="sec-head">
-      <span class="eyebrow">Read the framework</span>
-      <h2>Five companions, one architecture.</h2>
-      <p>The site's guided companions to the papers — the same architecture in the browser, from plain English to the full technical apparatus.</p>
-    </div>
-    <div class="navgrid">
-      <a href="/start-here.html">
-        <div class="nt">Start Here — Reality, Indexed <span class="arr">→</span></div>
-        <div class="nd">The complete case in plain English, from an everyday counterfactual to the measurement problem. The gentlest on-ramp; ~3 minutes.</div>
-      </a>
-      <a href="/aethic-reasoning-guide.html">
-        <div class="nt">The Aethic Guide <span class="arr">→</span></div>
-        <div class="nd">The framework at six depths on one page — first contact, one sitting, philosophy, physics, research grade, and the papers as level six. Each level self-contained; the Powerset demo stays live at Level 4.</div>
-      </a>
-      <a href="/constraints_map.html">
-        <div class="nt">Threading the Needle <span class="arr">→</span></div>
-        <div class="nd">A close reading of how the framework was actually derived — the constraint-fields each move had to satisfy, and the cognitive pattern behind them.</div>
-      </a>
-      <a href="/principles_compendium.html">
-        <div class="nt">The Compendium <span class="arr">→</span></div>
-        <div class="nd">A filterable encyclopedia of every principle, postulate, theorem, definition, and thought experiment, tiered by how much of the framework rests on it.</div>
-      </a>
-      <a href="/aethic_genealogy.html">
-        <div class="nt">The Genealogy <span class="arr">→</span></div>
-        <div class="nd">How the framework came to exist, dated and checkable — eleven hubs around the August 2022 epiphany, the 2021 dependency graph rendered live, every certificate recomputable.</div>
-      </a>
-      <a href="/short-papers/">
-        <div class="nt">The Short Papers <span class="arr">→</span></div>
-        <div class="nd">All eight extractions on one shareable page — one self-contained paper per load-bearing move, with the longer works behind them.</div>
-      </a>
+        <p class="tbl-cap">The base-rate against a new interpretation is brutal, and the framework grants it. Its answer is concrete rather than statistical: the central problems of the best existing attempts fall, one and all, to the same two moves — the informational boundary and the observer indexing — which is at least evidence about where the difficulty always lived.</p>
+      </div></details>
     </div>
   </div>
 </section>
 
-<section class="nexic">
-  <div class="wide">
-    <div class="sec-head">
-      <span class="eyebrow">The companion framework</span>
-      <h2>Nexic reasoning: the same logic, aimed at deep time.</h2>
-      <p>If reality is indexed to what an observer can know, there is no principled line between the physical constants anthropic reasoning already studies and the contingent historical events that produced us. Both are requisites for your existence; both are anthropic parameters.</p>
-    </div>
-    <div class="prose" style="max-width:41rem;">
-      <p>The <strong>Accordance Principle</strong> is the engine: applied one attribute at a time, it says that a realized feature of your natural history is unlikely to carry very little observer-conditioned weight relative to its alternative — a probabilistic bound, not a verdict on each feature, and a statistical generalization of survivorship bias run over the fossil record rather than a wait for the next dig. The <strong>Theorem of Aimless Optimation</strong> supplies a built-in control: for any history statistically independent of observers, the baseline and the survivorship-weighted expectation must agree. Sister clades are the natural test — Old World monkeys diverged from our lineage ~25 million years ago and, across 100-plus species since, not one reached ape-level intelligence.</p>
-      <p>Run on a predeclared record of rare features — the K–Pg extinction, the Chicxulub impactor's scale, a single gene loss in our primate ancestors — the calculus bounds how common observer-bearing biospheres can be, and at illustrative inputs the bound falls to figures as small as <span class="stat">10⁻²⁷ per planet</span>. That number is a conditional benchmark of the rule's reach at inputs of that size, not a measurement: the inputs now available do not yet certify it, the features were selected after the record was read, and the calculation does not multiply independent factors. What the framework supplies is a calibrated statistical test of observer abundance; the Rare Earth hypothesis is what it rejects abundance in favor of, under stated assumptions, rather than a fact it has established.</p>
-    </div>
-    <div class="hero-cta">
-      <a class="btn" href="/nexic-reasoning-guide.html">The Nexic Guide →</a>
-      <!-- R1490 (Opus 5.6, Dec 24 2026), at the author's direction (his message of Dec 24, 2026, 6:13 PM ET, that the interactive material should have a page of its own on the site, like the Nexic guide but for Miracleism): a button to that page. -->
-      <a class="btn" href="/miracleism-guide.html">The Miracleism Guide →</a>
-      <a class="btn" href="/our-place.html">Our place in the universe</a>
-    </div>
-  </div>
-</section>
+{% include paper-directory.html
+   id="trio"
+   eyebrow="One result at a time"
+   heading="The papers" %}
 
-<section>
+<section class="also">
   <div class="wide">
-    <div class="sec-head">
-      <span class="eyebrow">The papers</span>
-      <h2>Public preprints.</h2>
-      <p>All manuscripts are archived and openly downloadable, newest first. New readers should start with <em>In Brief</em> for the framework's shape, then the trio in order, one extraction per load-bearing move, then the application papers and the algebra; the comprehensive treatment is the source of record and the full development.</p>
-    </div>
-    <div class="papers">
-      {%- assign D = site.data.papers -%}
-      {% for row in D.rows %}{% for p in row.papers %}
-      <div class="paper{% if p.newest %} newest{% endif %}">
-        <div class="pt">{% if p.code %}<a href="{{ D.pp_pdf }}{{ p.code }}.pdf">{{ p.list_title }}</a>{% else %}{{ p.list_title }}{% endif %}{% if p.flag %} <span class="flag">{{ p.flag }}</span>{% endif %}</div>
-        <div class="pm">{{ p.list_meta }}{% if p.code %} · <a class="plink" href="{{ D.pp_rec }}{{ p.code }}">record</a>{% endif %}</div>
-      </div>
-      {% endfor %}{% endfor %}
-      <a class="paper" href="{{ site.data.papers.pp_rec }}{{ site.data.papers.companions.inbrief }}">
-        <div class="pt">Aethic Reasoning in Brief: From a Counterfactual Semantics to the Quantum Measurement Problem</div>
-        <div class="pm">July 2026 · compressed companion · the framework's main line in one read</div>
-      </a>
-      <a class="paper" href="{{ site.data.papers.pp_rec }}{{ site.data.papers.companions.comprehensive }}">
-        <div class="pt">Aethic Reasoning: A Comprehensive Solution to the Quantum Measurement Problem</div>
-        <div class="pm">Nov 2024, revised through 2026 · the full development · every claim at native resolution</div>
-      </a>
-      <a class="paper" href="https://philpeople.org/profiles/ajax-benander">
-        <div class="pt">Extrusion Without Duplication: Aethic Time, Collapse, and Observer-Relative Reality</div>
-        <div class="pm">June 2025 · the extrusion principle, standalone</div>
-      </a>
-      <a class="paper" href="{{ site.data.papers.pp_rec }}{{ site.data.papers.companions.nexic }}">
-        <div class="pt">Nexic Reasoning: Defining a Generalized Calculus Over Anthropic Parameters</div>
-        <div class="pm">Nov 2024 · anthropic reasoning · the Fermi paradox · paleontology</div>
-      </a>
-      <a class="paper" href="https://philpeople.org/profiles/ajax-benander">
-        <div class="pt">Aethic Reasoning: Addressing the Quantum Observer Effect With Abstract Relational Logic</div>
-        <div class="pm">Aug 2025 · an earlier condensed companion (predates the current framing)</div>
-      </a>
-    </div>
-    <div class="notebar" style="margin-top:2rem;">
-      Provenance, stated plainly because it can be checked. The framework's fundamentals and its extrusion principle date to August 2022; the three postulates, the invalidation argument, and the re-indexing semantics were published in May 2023 — three years before any AI involvement — and the complete formalism was deposited at PhilArchive in November 2024. Successive deposits (July 2025, January 2026, April 2026) date the later-coined terms — the reduced form, the Quantum Nexus, the Powerset Invalidation Theorem — to the author ahead of any exchange. The 2026 AI assistance was confined to formalization, algorithmic streamlining of the author's own deductions, prose drafting under direction, and literature interface — credited in the papers at the point of use and itemized in the <a class="link" href="/supporting/provenance.html">provenance record</a>, with the full dated reconstruction on the <a class="link" href="/aethic_genealogy.html">genealogy page</a>. The Comprehensive paper has quietly passed 3,600 downloads on PhilArchive in its first eighteen months, currently running above 500 a month, without author promotion.
-    </div>
+    <p>The short papers have <a href="/short-papers/">a page of their own to share</a>, and <a href="/aethic-code/development/papers/">every paper, sorted by length and field, is here</a>. Older works: <a href="{{ site.data.papers.pp_rec }}{{ site.data.papers.companions.nexic }}">Nexic Reasoning</a> (2024), <a href="https://philpeople.org/profiles/ajax-benander">Extrusion Without Duplication</a> (June 2025) and <a href="https://philpeople.org/profiles/ajax-benander">an earlier condensed companion</a> (August 2025).</p>
+    <p>When each idea arose, and what AI was used for, is on record in the <a href="/supporting/provenance.html">provenance pages</a>.</p>
   </div>
 </section>

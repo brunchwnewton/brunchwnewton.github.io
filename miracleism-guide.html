@@ -3,7 +3,7 @@ layout: default
 title: "The Miracleism Guide — How Miracleism Works | aethus.org"
 description: "A walkthrough of Miracleism with live figures: meaning that can be found, a hundred thousand simulated planets, the weakest player who won, a meeting of every civilization, a knot and not a list, the day the dinosaurs ended, awe and care, the cycle of despair and what stops it, and a map of the sixteen ideas and how they hold together."
 ---
-<!-- R1490 (Opus 5.6, Dec 24 2026), at the author's direction (his messages of Dec 24, 2026, 6:13 and about 6:16 PM ET: that the interactive figures and diagrams of the day should find a place on the website, as an HTML page like the Nexic guide but for Miracleism itself, and that having all the paradigmatic substance in one place is the focus of the next passes): new page. The ideas are his, from the Miracleism paper, the long Golden paper (Sections 9 and 10 and Appendix G) and his primer on explaining Miracleism. The choice of the sixteen ideas, the reading of their 120 pairs against the papers, the figures, the wording, the layout and the scripts are by Claude (Opus 5.6), for his verdict. Nineteen of the ties on the map were found missing from the papers in making it, and were written into the long Golden paper the same evening (Remark 9.15 and Sections 9.11, 9.12, 10.4 and 10.5). R1491: the pointers now name the sections of the Miracleism paper as it prints them, with the three ideas it received that evening. -->
+<!-- R1490 (Opus 5.6, Dec 24 2026), at the author's direction (his messages of Dec 24, 2026, 6:13 and about 6:16 PM ET: that the interactive figures and diagrams of the day should find a place on the website, as an HTML page like the Nexic guide but for Miracleism itself, and that having all the paradigmatic substance in one place is the focus of the next passes): new page. The ideas are his, from the Miracleism paper, the long Golden paper (Sections 9 and 10 and Appendix G) and his primer on explaining Miracleism. The choice of the sixteen ideas, the reading of their 120 pairs against the papers, the figures, the wording, the layout and the scripts are by Claude (Opus 5.6), for his verdict. Nineteen of the ties on the map were found missing from the papers in making it, and were written into the long Golden paper the same evening (Remark 9.15 and Sections 9.11, 9.12, 10.4 and 10.5). R1491: the pointers now name the sections of the Miracleism paper as it prints them, with the three ideas it received that evening. R1492 (Dec 24 2026), at the author's direction (his two messages of about 9:39 and 9:41 PM ET: that the page quoted him in the voice of an AI edition of the paper, and that his own words are in his essays of 2021 and his video of 2023): every quotation with his name on it is now his own, checked letter for letter against A Call for Lower Science (finished Dec 14, 2021), The Dark Era (finished Feb 17, 2021), his notes on his grade-school ideas and the machine transcript of the video of Oct 20, 2023; the weakest player of the tournament has the name Joe that he gave him in 2021. Also at his direction, the same evening (his messages of about 10:03 and 10:05 PM ET): the year of part nine ends at the Golden Point, about 150 years from now by his estimate, with the present one second before midnight, as he drew it in 2022; the Miracle of part five is scattered at random over its three minutes and fades in; and (his messages of about 10:11 to 10:17 PM ET) the tournament has thirty-two players in place of eight and shows the story he described, in which the most powerful players beat everybody until they meet each other, somebody in the middle beats the one who is left, and Joe beats him. Its numbers in the text, one win in about 3.2 million, 4 percent against 36, are from two runs of 40 million weighted tournaments each. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340;9..144,420;9..144,560&family=Spectral:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -74,6 +74,22 @@ section[id],article[id]{scroll-margin-top:6.4rem;}
 @media(max-width:760px){.chapter .wide{grid-template-columns:minmax(0,1fr);}.chapter .idx{margin-bottom:.4rem;padding:0;}}
 @media(max-width:720px){body{font-size:17.5px;}}
 
+.his{margin:1.9rem 0;max-width:42rem;}
+.his p{margin:0;font-family:var(--display);font-size:clamp(1.2rem,2.3vw,1.46rem);line-height:1.38;letter-spacing:-.008em;color:var(--ink);text-indent:-.44em;}
+.his cite{display:block;font-style:normal;font-size:.92rem;color:var(--ink-3);margin-top:.55rem;}
+.his cite a,.dawn cite a{background-image:linear-gradient(currentColor,currentColor);background-size:100% 1px;background-repeat:no-repeat;background-position:0 100%;}
+.tale{margin:.5rem 0 .9rem;color:var(--ink-2);min-height:3.1em;max-width:36rem;}
+@media(max-width:480px){.tale{min-height:6.2em;}}
+.rd{opacity:0;animation:ev-in .9s ease-out forwards;}
+.k{font-weight:500;}.k::before{content:"";display:inline-block;border-radius:50%;margin-right:.32em;vertical-align:.08em;background:currentColor;}
+.k.god{color:var(--gold);}.k.god::before{width:.72em;height:.72em;vertical-align:-.02em;}.k.tough{color:var(--ink-2);}.k.tough::before{width:.5em;height:.5em;}.k.ord{color:var(--ink-3);}.k.ord::before{width:.34em;height:.34em;}.k.joe{color:var(--garnet);}.k.joe::before{width:.6em;height:.6em;}
+.ev .glow{opacity:.62;}
+.ev.go{opacity:0;animation:ev-in 1.7s cubic-bezier(.22,.61,.36,1) forwards;}
+.ev.go .glow{transform-box:fill-box;transform-origin:center;opacity:0;animation:ev-bloom 3s cubic-bezier(.22,.61,.36,1) forwards;animation-delay:inherit;}
+@keyframes ev-in{to{opacity:1;}}
+@keyframes ev-bloom{0%{opacity:0;transform:scale(.25);}45%{opacity:1;transform:scale(1.3);}100%{opacity:.62;transform:scale(1);}}
+.sweep{opacity:0;animation:sweep linear forwards;}
+@keyframes sweep{0%{opacity:0;transform:translateX(0);}6%{opacity:.75;}92%{opacity:.75;}100%{opacity:0;transform:translateX(var(--w));}}
 .claim{border-left:2px solid var(--garnet);background:var(--garnet-wash);padding:1.15rem 1.35rem;margin:0;color:var(--ink-2);font-size:1.02rem;line-height:1.56;max-width:44rem;}
 .claim b{color:var(--ink);}
 .tech{border-top:1px solid var(--line);margin:2.2rem 0 0;padding:1rem 0 0;max-width:42rem;font-size:.93rem;line-height:1.55;color:var(--ink-3);}
@@ -243,6 +259,7 @@ section[id],article[id]{scroll-margin-top:6.4rem;}
   <div class="prose">
     <p>A fossil is found like that. It was true before anyone looked. And the finding gets done by the same science that did the taking apart, under the same rules. &ldquo;The more the universe seems comprehensible, the more it also seems pointless,&rdquo; the physicist Steven Weinberg wrote in 1977, and on what was known then that was a fair conclusion. Miracleism is about what turns up next.</p>
   </div>
+  <blockquote class="his"><p>&ldquo;The original idea in humanity was that we were the children of god, and then that changed to us being insignificant specks in a bath of emptiness, and if I&rsquo;m right, that perspective is due for a 180 to make us realize we&rsquo;re wildly important again.&rdquo;</p><cite>Ajax, December 2021, in <a href="https://aethus.org/aethic-code/history/nexic_early_documents/2021/A%20Call%20for%20Lower%20Science.pdf">A Call for Lower Science</a></cite></blockquote>
   <div class="tech">
     <p><b>Kind of claim.</b> An interpretation. That there is a third place meaning could come from holds whatever the evidence turns out to be. That science fills it depends on the two bets. Being discovered doesn&rsquo;t make a thing valuable, since an ice sheet is discovered too, so the value is argued for separately in part 7.</p>
     <p><b>In the papers.</b> The long Golden paper, Section 9.8 and Appendix G.4. The Miracleism paper, Sections 1 and 4.</p>
@@ -251,6 +268,7 @@ section[id],article[id]{scroll-margin-top:6.4rem;}
 
 <article class="lit n2 chapter" id="rare"><div class="wide"><div class="idx">2</div><div class="body">
   <h2>Almost no world makes it</h2>
+  <blockquote class="his"><p>&ldquo;What you see around you – just doesn&rsquo;t happen.&rdquo;</p><cite>Ajax, December 2021, in <a href="https://aethus.org/aethic-code/history/nexic_early_documents/2021/A%20Call%20for%20Lower%20Science.pdf">A Call for Lower Science</a></cite></blockquote>
   <div class="prose">
     <p>Start with something as plain as the temperature. In 2020 the Earth scientist Toby Tyrrell simulated 100,000 planets and gave each one a hundred tries at three billion years of climate shocks. A try counted only if the planet never froze and never cooked.</p>
   </div>
@@ -275,6 +293,7 @@ section[id],article[id]{scroll-margin-top:6.4rem;}
       <tr><td>Why were most societies without industry?</td><td>Why did any have it?</td></tr>
     </tbody>
   </table>
+  <blockquote class="his"><p>&ldquo;Sure, we&rsquo;re surrounded by a cosmic graveyard, but guess what? You made it! And I made it!&rdquo;</p><cite>Ajax, October 2023, in <a href="https://www.youtube.com/watch?v=pX_1WrcWi04&amp;t=6826s">a video on the Fermi paradox</a></cite></blockquote>
   <div class="tech">
     <p><b>Kind of claim.</b> A scientific bet, reached by a conditional inference (the Rare Earth inference). Tyrrell chose the spread of climate responses himself, so his counts are no estimate for our galaxy. His own conclusion was that Earth&rsquo;s long habitability was most likely contingent and not inevitable. The hill is Ajax&rsquo;s conclusion. The figure his papers work with for the whole chain, about 10<sup>&minus;27</sup> per planet, is a benchmark at stated inputs and not a measurement.</p>
     <p><b>What would undermine it.</b> A universe full of civilizations. The scarcity would go, and with it some of the urgency. The inheritance of part 7 would stay.</p>
@@ -285,19 +304,21 @@ section[id],article[id]{scroll-margin-top:6.4rem;}
 <article class="lit n3 chapter" id="far-side"><div class="wide"><div class="idx">3</div><div class="body">
   <h2>Read it from the far side</h2>
   <div class="prose">
-    <p>A Great Filter is a passage that nearly every world fails. A <strong>Miracle</strong> is the same passage seen from the far side, by the ones whose existence depended on getting through. That&rsquo;s all the word means here. Every part of a Miracle can have an ordinary cause.</p>
-    <p>From the far side the record reads differently. Suppose all you know is that the weakest player won a knockout tournament.</p>
+    <p>A Great Filter is a passage that nearly every world fails. A <strong>Miracle</strong> is the same passage seen from the far side, by the ones whose existence depended on getting through. That&rsquo;s all the word means here, and every part of a Miracle can have an ordinary cause. Ajax wanted another word because Great Filter is &ldquo;kind of a cold word.&rdquo;</p>
+    <p>In 2021 he wrote a program that runs a tournament. It has players like Superman and Zeus in it, and it has Joe. &ldquo;Joe is a senior in high school, barely passing English, but he has something going for him – he&rsquo;s pretty good at checkers.&rdquo; Run it enough times and Joe wins one. What can you tell about a tournament, if all you know is that Joe won it?</p>
   </div>
   <div class="fig" id="f-cup">
-    <h3>The weakest player won. What was the draw like?</h3>
-    <p class="say">Eight players, each twice as strong as the next. Every match is chance, weighted by strength. Play until the weakest has won 600 times, and compare those tournaments with all the rest.</p>
-    <svg id="cup" viewBox="0 0 640 268" role="img" aria-label="The bracket of one tournament that the weakest player won"></svg>
+    <h3>Joe won. What was the draw like?</h3>
+    <p class="say">Thirty-two players: four <b class="k god">godlike</b> ones, ten <b class="k tough">tough</b> ones, seventeen <b class="k ord">ordinary</b> ones and <b class="k joe">Joe</b>. Everybody has good days and bad days, and whoever plays better that day goes through. Press Play, and this page plays tournaments until Joe has won 100 of them.</p>
+    <svg id="cup" viewBox="0 0 640 308" role="img" aria-label="The bracket of one tournament of thirty-two players that Joe won"></svg>
+    <p class="tale" id="cup-s" aria-live="polite"></p>
     <div class="ctl"><button type="button" class="go" id="cup-go">Play</button><button type="button" id="cup-next" hidden>Show another win</button></div>
-    <p class="read" id="cup-r" aria-live="polite">On average the weakest player wins about one tournament in 12,700.</p>
+    <p class="read" id="cup-r" aria-live="polite">On average Joe wins about one tournament in three million.</p>
     <div class="bars" id="cup-b"></div>
   </div>
   <div class="prose">
-    <p>Nobody fixed the draw, and the name on the cup still tells you a great deal about it. Earth&rsquo;s record is a result of that kind. The unlikely things in it are the ones our being here depended on, and nothing had to be aiming at us for that to be so.</p>
+    <p>One story comes back again and again. The godlike players beat everybody until they run into each other. One of them comes out of that, somebody tough has the day of his life and beats him, and Joe beats the tough one. That&rsquo;s about one tournament in thirty, and more than one in three of the ones Joe wins. Two flukes in a row are easier to come by than one gigantic one.</p>
+    <p>Nobody fixed the draw. &ldquo;That single binary piece of information: does Joe win, will paint a picture of what happened over the course of that tournament.&rdquo; Earth&rsquo;s record is a result of that kind. The unlikely things in it are the ones our being here depended on, and nothing had to be aiming at us for that to be so.</p>
   </div>
   <div class="tech">
     <p><b>Kind of claim.</b> Proved, under its assumptions. How common a feature is among worlds with observers equals how common it is among all worlds, multiplied by how much it raises the odds of observers. That is Bayes&rsquo; theorem. A feature that makes no difference stays exactly as common as before, which is the control that keeps the method from finding design everywhere (the Theorem of Aimless Optimation).</p>
@@ -308,7 +329,10 @@ section[id],article[id]{scroll-margin-top:6.4rem;}
 <article class="lit n4 chapter" id="meeting"><div class="wide"><div class="idx">4</div><div class="body">
   <h2>They would have had their own dinosaurs</h2>
   <div class="prose">
-    <p>In July 2018, the summer before ninth grade, Ajax pictured a grand meeting of every civilization in the universe, humanity included, all of them comparing their pasts. The first thing they would notice, he thought, is that everyone&rsquo;s home planet has an inconceivably large moon.</p>
+    <p>This part is from the summer before ninth grade.</p>
+  </div>
+  <blockquote class="his"><p>&ldquo;I pictured a grand meeting of all the aliens in the universe, (humanity included). The first thing we would notice in conversation is how every single one of these alien civilizations has certain attributes in their past that they all have in common, the first being an inconceivably large moon around the host planet.&rdquo;</p><cite>Ajax, on July 2018, in <a href="https://aethus.org/aethic-code/history/ajax-grade-school-ideas.html">his notes on his grade-school ideas</a></cite></blockquote>
+  <div class="prose">
     <p>If there are very few ways to get to a table like that, everyone at it got there in much the same way. The details would differ. The parts would be the same.</p>
   </div>
   <div class="fig" id="f-meet">
@@ -332,14 +356,15 @@ section[id],article[id]{scroll-margin-top:6.4rem;}
   <h2>What a Miracle looks like up close</h2>
   <div class="prose">
     <p>Drive around town for ten minutes and you&rsquo;ll take about four left turns. Some days two, some days six. What happens roughly matches what you&rsquo;d expect, and nearly everything that has ever happened anywhere is like that.</p>
-    <p>Now take something you&rsquo;d expect about once in a trillion trillion trillion trillion years. In a Miracle you get one, and then another, and another, close enough together to set a metronome to.</p>
+    <p>Now take something you&rsquo;d expect about once in a trillion trillion trillion trillion years. In a Miracle you get six, seven, eight of them anyway, in a three-minute stretch.</p>
   </div>
   <div class="fig" id="f-met">
     <h3>Ten minutes</h3>
-    <svg id="met" viewBox="0 0 640 92" role="img" aria-label="A ten-minute line on which events drop"></svg>
+    <svg id="met" viewBox="0 0 640 176" role="img" aria-label="A ten-minute line on which events drop"></svg>
     <div class="ctl"><button type="button" id="met-a">Drive around town</button><button type="button" class="go" id="met-b">Stand on Earth during a Miracle</button><button type="button" id="met-s" aria-pressed="false">Sound</button></div>
     <p class="read" id="met-r" aria-live="polite">Two ways to spend ten minutes.</p>
   </div>
+  <blockquote class="his"><p>&ldquo;Kind of similar to winning the lottery ten times in a row, but if literally the fate of life in the universe depended on it. Kinda staggering.&rdquo;</p><cite>Ajax, October 2023, in <a href="https://www.youtube.com/watch?v=pX_1WrcWi04&amp;t=4261s">a video on the Fermi paradox</a></cite></blockquote>
   <h3>A knot and not a list</h3>
   <div class="prose">
     <p>They come together because they need each other. Take a small animal in the winter after the impact. A burrow helps if there&rsquo;s something to eat when she comes out. Needing little food helps if she lived through the first night. A winter that ends in time helps if she&rsquo;s still there to see it.</p>
@@ -375,8 +400,11 @@ section[id],article[id]{scroll-margin-top:6.4rem;}
     <div class="twoq" aria-live="polite" style="margin-bottom:0"><div><p class="q">Ask what it is</p><p class="an" id="day-w"></p></div><div><p class="q">Ask where it stands</p><p class="an" id="day-s"></p></div></div>
   </div>
   <div class="prose">
-    <p>Our line had lived for more than a hundred million years as prey. Ajax calls that age the <strong>Dark Era</strong>, and he calls the day that ended it a liberation. He&rsquo;s glad the asteroid hit, and he hesitates over saying so when he pictures a hadrosaur with her young.</p>
-    <p>None of that approves of the cost. On his reading the dark years made our ancestors alert, quick to learn and devoted to their young, and made them so by hunting them. He calls the start of that age the <strong>Dark Miracle</strong>: the route may have needed it, and nobody should ever be put through it again. You can be grateful to be here and still say the price was wrong. They paid it.</p>
+    <p>Our line had lived for more than a hundred million years as prey. Ajax calls that age the <strong>Dark Era</strong>, and he calls the day that ended it a liberation.</p>
+  </div>
+  <blockquote class="his"><p>&ldquo;You would have woken up in the morning to the hell world at the literal peak of the Dark Era, and went to sleep that night in a world liberated.&rdquo;</p><cite>Ajax, February 2021, in <a href="https://aethus.org/aethic-code/history/nexic_early_documents/2021/The%20Dark%20Era%20Chapter.pdf">The Dark Era</a></cite></blockquote>
+  <div class="prose">
+    <p>None of that approves of the cost. &ldquo;Down with the most brutal Theropod went a mother hadrosaur and her babies, which objectively is very depressing,&rdquo; he wrote in the same chapter. On his reading the dark years made our ancestors alert, quick to learn and devoted to their young, and did it by hunting them. &ldquo;If you love your family, you took that out of the Dark Era.&rdquo; He calls the start of that age the <strong>Dark Miracle</strong>: the route may have needed it, and nobody should ever be put through it again. You can be grateful to be here and still say the price was wrong. They paid it.</p>
   </div>
   <div class="tech">
     <p><b>Kind of claim.</b> A judgment, on a standard that is chosen and stated (the Golden axiology): said of an event, good and bad mean that it raised or lowered the odds of the living world lasting, from where things stood. The odds alone make nothing good.</p>
@@ -389,7 +417,11 @@ section[id],article[id]{scroll-margin-top:6.4rem;}
   <h2>You&rsquo;re made of what you found</h2>
   <div class="prose">
     <p>Lay your forearm on the table. There are two bones between the elbow and the wrist. A little digging mammal called <i>Fruitafossor</i>, which lived among the dinosaurs, had the same two, and so did the ancestor you share with it. If you were drawing the bones, the arm holding the pencil would be one of the specimens.</p>
-    <p>So when Miracleism says <em>us</em>, it means the whole line: the first cells, the animal in the burrow, you. The thing you&rsquo;re trying to take in is the thing doing the taking in. Ajax&rsquo;s phrase for it is &ldquo;too vast to be conveyed and too personal to be named.&rdquo;</p>
+    <p>So when Miracleism says <em>us</em>, it means the whole line: the first cells, the animal in the burrow, you.</p>
+  </div>
+  <blockquote class="his"><p>&ldquo;And that is why I often use the word &lsquo;we&rsquo; when describing our ancestors. &lsquo;We&rsquo; includes &lsquo;I&rsquo;, which one might argue was not present millions of years ago. But in a way that &lsquo;I&rsquo; and that &lsquo;we&rsquo; was very present at that time&nbsp;&hellip;&rdquo;</p><cite>Ajax, February 2021, in <a href="https://aethus.org/aethic-code/history/nexic_early_documents/2021/The%20Dark%20Era%20Chapter.pdf">The Dark Era</a></cite></blockquote>
+  <div class="prose">
+    <p>The thing you&rsquo;re trying to take in is the thing doing the taking in. In the long <a href="/aethic-code/development/papers/3_Nexic_Reasoning.pdf">Nexic paper</a> Ajax calls it &ldquo;a level of luck in the face of improbability that is simply too vast to be conveyed and yet too personal to be named.&rdquo;</p>
     <p>Awe can be right or wrong about its object, the way fear can. Here is what it takes for awe to be right, and then for care to follow. Take any piece away and see what&rsquo;s left.</p>
   </div>
   <div class="fig" id="f-whole">
@@ -429,6 +461,9 @@ section[id],article[id]{scroll-margin-top:6.4rem;}
   <div class="prose">
     <p>Ajax calls the first version <strong>regressionism</strong>. At its mild end it&rsquo;s a man lying on his couch, sure that the world is finished and that people like him finished it. He has wronged nobody. Two things are true of him. He&rsquo;s needed, because there&rsquo;s work that only his kind can do. And on the days he can&rsquo;t get up, he&rsquo;s still part of what came through, and that never depended on what he does next.</p>
     <p>At its far end the same condition gets hold of a state. The long Golden paper follows it there, to fascism.</p>
+  </div>
+  <blockquote class="his"><p>&ldquo;We live in a funny time where the prevailing response is pessimistic dread that builds some form or another of nihilism. But you see, this could not be more ironic because the correct response, I would argue, is the utter opposite.&rdquo;</p><cite>Ajax, October 2023, in <a href="https://www.youtube.com/watch?v=pX_1WrcWi04&amp;t=6826s">a video on the Fermi paradox</a></cite></blockquote>
+  <div class="prose">
     <p>People have always wanted something worth being brave for. Anthems and last stands supply it, and nearly always the enemy is other people. The Departure Point is an enemy that is no person. You can beat it without beating anybody.</p>
   </div>
   <div class="tech">
@@ -441,18 +476,20 @@ section[id],article[id]{scroll-margin-top:6.4rem;}
 <article class="lit n9 chapter" id="edge"><div class="wide"><div class="idx">9</div><div class="body">
   <h2>The unfinished edge</h2>
   <div class="prose">
-    <p>Squeeze four billion years of life into one, and look for yourself in it.</p>
+    <p>Ajax calls the moment a living world becomes able to keep itself safe for good the <strong>Golden Point</strong>. In 2022 he <a href="https://aethus.org/aethic-code/history/GoldenScience_Nov2022.pdf">compressed the whole trek to it into a single year</a>, &ldquo;the beginning occupying the birth of life, and the end taking the form of the Golden Point.&rdquo; Look for yourself in it.</p>
   </div>
   <div class="fig" id="f-year">
-    <h3>The year so far</h3>
-    <svg id="yr" viewBox="0 0 640 170" role="img" aria-label="The history of life drawn as one calendar year"></svg>
+    <h3>The year, just before midnight</h3>
+    <svg id="yr" viewBox="0 0 640 196" role="img" aria-label="The history of life drawn as one calendar year that ends at the Golden Point. The present is about one second before midnight."></svg>
     <label for="yr-z" style="display:block;font-size:.95rem;color:var(--ink-2);margin-top:.6rem">Zoom in on the end</label>
     <input class="rng" id="yr-z" type="range" min="0" max="100" value="0" step="1">
     <p class="read" id="yr-r" aria-live="polite"></p>
+    <p class="cap">One second of this year is about 127 years. Midnight is Ajax&rsquo;s estimate, about 150 years from now. Forecasts put a civilization that commands its whole planet somewhere around the 23rd century, and people underestimate what technology does in the long run (Amara&rsquo;s law), so he expects the Golden Point sooner than that.</p>
   </div>
   <div class="prose">
+    <p>&ldquo;So, where are we?&rdquo; he <a href="https://aethus.org/aethic-code/history/nexic_early_documents/2022_fall/Summary%20of%20Auruspective%20Reasoning%20-%20November%2022%2C%202022%2C%205_44%E2%80%AFPM.docx">wrote that November</a>. &ldquo;We are exactly at 11:59:59 pm, directly one second before the ball drops on the symbolic year.&rdquo;</p>
     <p>In September 2022 a spacecraft called DART hit the moon of a small asteroid on purpose and shortened its orbit by about half an hour. It was practice. For the first time in four billion years, something alive could move the rock.</p>
-    <p>That&rsquo;s where we come in. Ajax calls the moment a living world becomes able to keep itself safe for good the <strong>Golden Point</strong>. No world in the observable universe has ever reached it, on his reading, and this one is in the last stretch. A species comes of age when it can picture both endings, and most people alive have never heard of either.</p>
+    <p>That&rsquo;s where we come in. No world in the observable universe has ever reached the Golden Point, on his reading, and this one is in the last stretch. A species comes of age when it can picture both endings, and most people alive have never heard of either.</p>
     <p>If it goes wrong, nothing that happened is undone. A mammal that raised her young in the dark still raised them. What would never come is what all of it was on the way to. That&rsquo;s what it would mean for the Miracles to have been <em>in vain</em>, and despair is how the heirs could manage by themselves what four billion years of danger never did.</p>
     <p>One night an object turns up on a bad orbit. There&rsquo;s an astronomer who can check the numbers, a director who can give her the telescope, and a child asleep in the house next door.</p>
   </div>
@@ -462,15 +499,15 @@ section[id],article[id]{scroll-margin-top:6.4rem;}
     <p>None of this is a religion. Nobody is behind it. Nobody can certify that you&rsquo;re on the winning side, so nobody can sell you a place there. You can take one part and leave another. And every part of it says what would sink it.</p>
   </div>
   <div class="tech">
-    <p><b>Kind of claim.</b> Whether any living world can reach the Golden Point is an open question, and a theorem in the long Golden paper says no finite record could certify that one has. The Golden Axiom, that the record was drawn under the condition that life lasts, is a conjecture, and nothing else on this page needs it. That a shared account of this kind would spread suddenly and not gradually is a prediction about people, stated so that it can fail.</p>
+    <p><b>Kind of claim.</b> The year is dated by the record up to the present. Its midnight is an expectation Ajax has held since 2022, and nothing in the papers proves a date. Whether any living world can reach the Golden Point is an open question, and a theorem in the long Golden paper says no finite record could certify that one has. The Golden Axiom, that the record was drawn under the condition that life lasts, is a conjecture, and nothing else on this page needs it. That a shared account of this kind would spread suddenly and not gradually is a prediction about people, stated so that it can fail.</p>
     <p><b>In the papers.</b> The Miracleism paper, Sections 5 and 6. The long Golden paper, Appendices G.7 and G.8, Sections 9.10 and 9.11, and Remarks 9.15, 9.16 and 10.1.</p>
   </div>
 </div></div></article>
 
 <section class="dawn">
   <div class="wide">
-    <blockquote>&ldquo;There was a dumpster across the street from my house. Sometimes, taking the garbage out at night, I would have the very odd thought that I could show my face in the open. Here I was, a mammal of quite respectable size, making no effort whatever to get across the clearing unseen.&rdquo;
-    <cite>Ajax Benander, in the Miracleism paper</cite></blockquote>
+    <blockquote>&ldquo;Every once in a while, as I take the trash out to the dumpster across the street from my house, I consider how lucky I am that I can show my face out in the open without fear of a Ghast. We take it for granted, but it is a beautiful phenomenon that we have the ability to relax by the calm waters of the New Era.&rdquo;
+    <cite>Ajax, December 2021, in <a href="https://aethus.org/aethic-code/history/nexic_early_documents/2021/A%20Call%20for%20Lower%20Science.pdf">A Call for Lower Science</a>. Ghasts are what he called the theropods.</cite></blockquote>
   </div>
   <svg class="scene" viewBox="0 0 1200 250" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
     <circle cx="760" cy="168" r="46" fill="#FFF3E2"/>
@@ -550,10 +587,12 @@ section[id],article[id]{scroll-margin-top:6.4rem;}
     <div class="navgrid">
       <a href="/aethic-code/development/papers/miracleism.pdf"><div class="nt">The Miracleism paper</div><div class="nd">Nineteen pages, in the first person. The best place to go next.</div></a>
       <a href="/aethic-code/development/papers/golden_reasoning.pdf"><div class="nt">The long Golden paper</div><div class="nd">Section 9.12 has all of this in four pages. Sections 9 and 10 and Appendix G hold the full argument, with its costs.</div></a>
+      <a href="https://aethus.org/aethic-code/history/nexic_early_documents/2021/A%20Call%20for%20Lower%20Science.pdf"><div class="nt">A Call for Lower Science</div><div class="nd">Ajax&rsquo;s essay of December 2021, in his own voice. Joe, the Ghasts and the dumpster are all in it.</div></a>
+      <a href="https://www.youtube.com/watch?v=pX_1WrcWi04"><div class="nt">Does the Aethus Solve the Fermi Paradox?</div><div class="nd">His video of October 2023, just under two hours, from the asteroid to the odds.</div></a>
       <a href="/nexic-reasoning-guide.html"><div class="nt">The Nexic guide</div><div class="nd">The calculus underneath: how a history can be read as evidence about itself.</div></a>
       <a href="/aethic-reasoning-guide.html"><div class="nt">The Aethic guide</div><div class="nd">The framework all of it stands on, where reality is indexed to what is on record.</div></a>
     </div>
-    <p class="made">The ideas are Ajax&rsquo;s, from the papers named above and his notes on how to tell them. Claude, an AI system made by Anthropic, built the figures, read the 120 pairs against the papers and wrote this page at his direction in December 2026. Nineteen of the ties on the map were found missing in making it, and are in the long Golden paper now.</p>
+    <p class="made">The ideas are Ajax&rsquo;s, and so is every word in a quotation with his name on it, taken as he wrote or said it. Claude, an AI system made by Anthropic, wrote the rest of this page at his direction in December 2026, built the figures and read the 120 pairs against the papers. Nineteen of the ties on the map were found missing in making it, and are in the long Golden paper now.</p>
   </div>
 </section>
 
@@ -598,39 +637,56 @@ function fmt(n){return n.toLocaleString("en-US")}
   onsize(lay);
 })();
 
-/* ---- 3. the tournament ---- */
+/* ---- 3. the tournament: Joe, 17 ordinary players, 10 tough ones and 4 godlike ones. Everybody plays at his own level, give or take a good or a bad day (normal). A tournament is only drawn as far as Joe gets, which leaves every chance as it is and makes millions a second possible. ---- */
 (function(){
-  var P=[1,2,4,8,16,32,64,128],s=(Date.now()^0x9E3779B9)|0||1,run=false,wins=[],show=0,tot=0,win=0,a=[0,0,0],b=[0,0,0],d=new Uint8Array(8);
-  var NM=["weakest","7th","6th","5th","4th","3rd","2nd","strongest"];
-  var L=["The two strongest were both in the other half of the draw","The weakest opened against one of the next two weakest","The two strongest were both out before the final"];
-  function U(){s^=s<<13;s^=s>>>17;s^=s<<5;return(s>>>0)*2.3283064365386963e-10}
-  function bout(x,y){return U()*(P[x]+P[y])<P[x]?x:y}
-  function game(){
-    var i,j,t;for(i=0;i<8;i++)d[i]=i;for(i=7;i>0;i--){j=(U()*(i+1))|0;t=d[i];d[i]=d[j];d[j]=t}
-    var q0=bout(d[0],d[1]),q1=bout(d[2],d[3]),q2=bout(d[4],d[5]),q3=bout(d[6],d[7]),h0=bout(q0,q1),h1=bout(q2,q3),w=bout(h0,h1),p0=0,p6=0,p7=0;
-    for(i=0;i<8;i++){if(d[i]===0)p0=i;else if(d[i]===6)p6=i;else if(d[i]===7)p7=i}
-    var hf=p0>>2,op=d[p0^1],f0=(p7>>2)!==hf&&(p6>>2)!==hf,f1=op===1||op===2,f2=h0<6&&h1<6;
-    tot++;if(f0)a[0]++;if(f1)a[1]++;if(f2)a[2]++;
-    if(w===0){win++;if(f0)b[0]++;if(f1)b[1]++;if(f2)b[2]++;if(wins.length<60)wins.push({d:Array.prototype.slice.call(d),q:[q0,q1,q2,q3],h:[h0,h1]})}}
-  function bars(){var B=$("cup-b");B.textContent="";L.forEach(function(l,k){var x=E(B,"div","bar"),u=100*a[k]/tot,v=win?100*b[k]/win:0;E(x,"div","l",l);
-    [["r",u,"in all of them"],["r w",v,"in the wins"]].forEach(function(z){var r=E(x,"div",z[0]),t=E(r,"div","t");E(t,"i").style.width=z[1]+"%";E(r,"span","",Math.round(z[1])+"% "+z[2])})})}
-  function draw(){
-    var g=$("cup"),W=g.parentNode.clientWidth-42,sm=W<480,H=268;g.setAttribute("viewBox","0 0 "+W+" "+H);g.textContent="";
-    var m=wins[show]||{d:[7,3,5,6,2,0,1,4],q:null},x0=sm?64:86,xs=[x0,x0+(W-x0-30)*.3,x0+(W-x0-30)*.6,W-38],ys=[[],[],[],[]],i;
-    for(i=0;i<8;i++)ys[0][i]=20+i*32;for(i=0;i<4;i++)ys[1][i]=(ys[0][2*i]+ys[0][2*i+1])/2;for(i=0;i<2;i++)ys[2][i]=(ys[1][2*i]+ys[1][2*i+1])/2;ys[3][0]=(ys[2][0]+ys[2][1])/2;
-    var c=[m.d,m.q||[],m.q?m.h:[],m.q?[0]:[]];
-    for(var pass=0;pass<2;pass++)for(var r=0;r<3;r++)for(i=0;i<ys[r].length;i++){var pl=c[r][i],nx=c[r+1][i>>1],hot=pl===0&&nx===0;if((pass===1)!==hot)continue;
-      var mx=(xs[r]+xs[r+1])/2;S(g,"path",{d:"M"+xs[r]+" "+ys[r][i]+"H"+mx+"V"+ys[r+1][i>>1]+"H"+xs[r+1],fill:"none",stroke:hot?"var(--garnet)":"var(--faint)","stroke-width":hot?3:1.5})}
-    for(r=0;r<4;r++)for(i=0;i<ys[r].length;i++){pl=c[r][i];if(pl===undefined)continue;S(g,"circle",{cx:xs[r],cy:ys[r][i],r:4+pl*1.35,fill:pl===0?"var(--garnet)":"var(--ink-2)"});
-      if(r===0)S(g,"text",{x:xs[0]-18,y:ys[0][i]+4.5,"text-anchor":"end","font-size":sm?12:14},NM[pl])}
-    if(m.q)S(g,"text",{x:xs[3],y:ys[3][0]-14,"text-anchor":"middle","font-size":14},"cup")}
-  function say(done){$("cup-r").textContent=done?"The weakest won 600 times in "+fmt(tot)+" tournaments. Here is what those draws had been like.":"Tournaments played: "+fmt(tot)+". Won by the weakest: "+fmt(win)+"."}
-  function step(){if(!run)return;var t=performance.now();do{for(var i=0;i<2000&&win<600;i++)game()}while(win<600&&performance.now()-t<14);
-    if(wins.length&&show<wins.length-1){show=wins.length-1;draw()}bars();say(false);
-    if(win>=600){run=false;$("cup-go").textContent="Play again";$("cup-next").hidden=false;say(true);return}requestAnimationFrame(step)}
-  $("cup-go").onclick=function(){if(run){run=false;this.textContent="Keep playing";$("cup-next").hidden=!wins.length;return}if(win>=600){tot=win=0;a=[0,0,0];b=[0,0,0];wins=[];show=0}run=true;this.textContent="Stop";$("cup-next").hidden=true;$("cup-r").setAttribute("aria-live","off");requestAnimationFrame(step);setTimeout(function(){$("cup-r").setAttribute("aria-live","polite")},400)};
-  $("cup-next").onclick=function(){show=(show+1)%wins.length;draw()};
-  onsize(draw);
+  var Z=[],T=new Float64Array(1024),T0=new Float64Array(32),pool=new Uint8Array(31),lg=new Uint8Array(32),lp=0,left=0,la=0,lb=0,i,j,a=(Math.random()*4294967296)|0,b=(Date.now())|0,c=0x9E3779B9|0,d=1,SP=2.3283064365386963e-10;
+  function Phi(x){var y=Math.abs(x)/Math.SQRT2,t=1/(1+.3275911*y),e=t*(.254829592+t*(-.284496736+t*(1.421413741+t*(-1.453152027+t*1.061405429))))*Math.exp(-y*y);return x>0?1-e/2:e/2}
+  for(i=0;i<32;i++)Z.push(i===0?0:i<18?.2:i<28?1.45:2.9);
+  for(i=0;i<32;i++)for(j=0;j<32;j++)T[i*32+j]=Phi(Z[i]-Z[j]);for(j=0;j<32;j++)T0[j]=T[j];for(i=0;i<31;i++)pool[i]=i+1;
+  function U(){var t=(a+b|0)+d|0;d=d+1|0;a=b^b>>>9;b=c+(c<<3)|0;c=c<<21|c>>>11;c=c+t|0;return(t>>>0)*SP}
+  for(i=0;i<20;i++)U();
+  function pick(){var j=(U()*left)|0,v=pool[j];left--;pool[j]=pool[left];pool[left]=v;return v}
+  function sub(n){if(n===1)return pick();var x=sub(n>>1),y=sub(n>>1),w=U()<T[x*32+y]?x:y;la=x;lb=y;lg[lp++]=w;return w}
+  var GOD=28,TOUGH=18,GOAL=100,run=false,tot=0,win=0,seen=0,A=[0,0,0,0],B=[0,0,0,0],wins=[],show=0,shown=-1e9,cur=null;
+  var L=["All four godlike players were on the other side of the draw","Over there, somebody tough beat the last of the godlike ones","Joe opened against an ordinary player","Joe was drawn on the left, which has nothing to do with winning"];
+  /* n tournaments; most end with Joe\u2019s first match */
+  function batch(n){var e=a,f=b,g=c,h=d,t,j,o,k,P=pool,Q=T0;tot+=n;for(;n>0;n--){
+    t=(e+f|0)+h|0;h=h+1|0;e=f^f>>>9;f=g+(g<<3)|0;g=g<<21|g>>>11;g=g+t|0;j=((t>>>0)*SP*31)|0;o=P[j];
+    t=(e+f|0)+h|0;h=h+1|0;e=f^f>>>9;f=g+(g<<3)|0;g=g<<21|g>>>11;g=g+t|0;if((t>>>0)*SP>=Q[o])continue;
+    a=e;b=f;c=g;d=h;P[j]=P[30];P[30]=o;left=30;lp=0;for(k=1;k<5;k++){o=sub(1<<k);if(U()>=Q[o])break}if(k===5)record(o);e=a;f=b;g=c;h=d}
+    a=e;b=f;c=g;d=h}
+  function tally(S,f,x,y,first,side){var q=0,i,lo=f===x?y:x;for(i=0;i<16;i++)if(pool[i]>=GOD)q++;if(q===4)S[0]++;if(f>=TOUGH&&f<GOD&&lo>=GOD)S[1]++;if(first<TOUGH)S[2]++;if(side<16)S[3]++;return q}
+  function sample(n){for(;n>0;n--){left=31;lp=0;var o=pick(),i;for(i=0;i<14;i++)pick();var f=sub(16);seen++;tally(A,f,la,lb,o,(U()*32)|0)}}
+  function record(f){var s=(U()*32)|0,W=[[],[],[],[],[],[]],op=30,lq=0,x=la,y=lb,k,mine=false;
+    function fill(l,i){if(l===0)return W[0][i]=pool[op--];fill(l-1,2*i);fill(l-1,2*i+1);return W[l][i]=lg[lq++]}
+    for(k=0;k<5;k++){var o=fill(k,(s>>k)^1);if(k<4&&o>=GOD)mine=true}for(k=0;k<6;k++)W[k][s>>k]=0;
+    win++;var q=tally(B,f,x,y,pool[30],s);if(wins.length>=80)wins.shift();wins.push({W:W,q:q,f:f,lo:f===x?y:x,mine:mine})}
+  function tale(m){var n=["None","One","Two","Three","All four"][m.q],t=m.q===4?"All four godlike players were on the other side. ":m.q===3?"Three of the four godlike players were on the other side, and "+(m.mine?"Joe beat the fourth one himself. ":"somebody else knocked out the fourth. "):n+" of the four godlike players "+(m.q===1?"was":"were")+" on the other side. ";
+    return t+(m.f>=GOD?"One of them reached the final, and Joe beat him.":m.f>=TOUGH&&m.lo>=GOD?"Somebody tough beat the last of them, and Joe beat him.":m.f>=TOUGH?"Somebody tough reached the final, and Joe beat him.":"Somebody ordinary reached the final, and Joe beat him.")}
+  function bars(){var X=$("cup-b");X.textContent="";L.forEach(function(l,k){var x=E(X,"div","bar"),u=seen?100*A[k]/seen:0,v=win?100*B[k]/win:0;E(x,"div","l",l);
+    [["r",u,"in general"],["r w",v,"when Joe won"]].forEach(function(z){var r=E(x,"div",z[0]),t=E(r,"div","t");E(t,"i").style.width=z[1]+"%";E(r,"span","",Math.round(z[1])+"% "+z[2])})})}
+  function ink(p){return p===0?"var(--garnet)":p>=GOD?"var(--gold)":p>=TOUGH?"var(--ink-2)":"var(--ink-3)"}
+  function draw(live){
+    var g=$("cup"),W=g.parentNode.clientWidth-42,sm=W<480,h=sm?16:18,H=16*h+20,m=cur,D=m?m.W:null,M=sm?34:44,dx=(W/2-(sm?20:46)-M)/4,s,r,i;g.setAttribute("viewBox","0 0 "+W+" "+H);g.textContent="";
+    if(!D){D=[[0]];left=31;for(i=1;i<32;i++)D[0][i]=pick();i=(U()*32)|0;D[0][0]=D[0][i];D[0][i]=0}
+    function X(s,r){var x=M+r*dx;return s?W-x:x}
+    function Y(r,i){return 10+h*((i%(16>>r))+.5)*(1<<r)}
+    for(var pass=0;pass<4;pass++)for(r=0;r<5;r++){var q=S(g,"g",live&&m?{"class":"rd",style:"animation-delay:"+(r*.34).toFixed(2)+"s"}:{});
+      for(i=0;i<32>>r;i++){s=i>=16>>r?1:0;var p=D[r]?D[r][i]:undefined,w=m&&D[r+1]&&D[r+1][i>>1]===p,lay=!m||!w?0:p===0?3:p>=GOD?2:1;if(lay!==pass)continue;
+        var x0=X(s,r),y0=Y(r,i),x1=r===4?W/2+(s?1:-1)*7:X(s,r+1),y1=r===4?H/2:Y(r+1,i>>1);
+        S(q,"path",{d:r===4?"M"+x0+" "+y0+"H"+x1:"M"+x0+" "+y0+"H"+((x0+x1)/2)+"V"+y1+"H"+x1,fill:"none",stroke:w?ink(p):"var(--faint)","stroke-width":w?(p===0?3:p>=GOD?2.2:1.4):1,"stroke-linejoin":"round"})}}
+    for(i=0;i<32;i++){p=D[0][i];s=i>>4;S(g,"circle",{cx:X(s,0),cy:Y(0,i),r:p===0?5.5:p>=GOD?6.5:p>=TOUGH?4.2:2.6,fill:ink(p)});if(p===0)S(g,"text",{x:X(s,0)+(s?11:-11),y:Y(0,i)+4.5,"text-anchor":s?"start":"end","font-size":14,style:"fill:var(--garnet)"},"Joe")}
+    if(m){var e=S(g,"g",live?{"class":"rd",style:"animation-delay:1.7s"}:{});S(e,"circle",{cx:W/2,cy:H/2,r:7,fill:"var(--garnet)"});S(e,"text",{x:W/2,y:H/2-16,"text-anchor":"middle","font-size":14,style:"fill:var(--garnet)"},"Joe")}}
+  function put(k,live){show=k;cur=wins[k];draw(live&&!calm);$("cup-s").textContent=tale(cur)}
+  function say(done){$("cup-r").textContent=done?"Joe won "+fmt(win)+" times in "+fmt(tot)+" tournaments. Here is what those draws had been like.":"Tournaments played: "+fmt(tot)+". Won by Joe: "+fmt(win)+"."}
+  function halt(done){run=false;$("cup-go").textContent=done?"Play again":"Keep playing";$("cup-next").hidden=!wins.length;say(done)}
+  function step(){if(!run)return;var t=performance.now();do batch(8000);while(win<GOAL&&performance.now()-t<11);sample(250);
+    if(wins.length&&t-shown>3400&&wins[wins.length-1]!==cur){shown=t;put(wins.length-1,true)}bars();say(false);
+    if(win>=GOAL){halt(true);return}requestAnimationFrame(step)}
+  $("cup-go").onclick=function(){if(run){halt(false);return}if(win>=GOAL){tot=win=seen=0;A=[0,0,0,0];B=[0,0,0,0];wins=[];cur=null;shown=-1e9}
+    run=true;this.textContent="Stop";$("cup-next").hidden=true;$("cup-r").setAttribute("aria-live","off");requestAnimationFrame(step)};
+  $("cup-next").onclick=function(){put((show+wins.length-1)%wins.length,true)};
+  onsize(function(){draw(false)});
 })();
 
 /* ---- 4. the meeting ---- */
@@ -651,19 +707,34 @@ function fmt(n){return n.toLocaleString("en-US")}
 
 /* ---- 5a. ten minutes ---- */
 (function(){
-  var g=$("met"),ev=[],tm=[],snd=false,ac=null,n=0,sum=0,W;
+  var g=$("met"),ev=[],tm=[],snd=false,ac=null,n=0,sum=0,W,ax=138,NOTE=[523.25,587.33,659.25,783.99,880,1046.5];
   function X(t){return 14+(W-28)*t/10}
-  function base(){W=g.parentNode.clientWidth-42;g.setAttribute("viewBox","0 0 "+W+" 92");g.textContent="";S(g,"path",{d:"M"+X(0)+" 58H"+X(10),stroke:"var(--ink-3)","stroke-width":1.5});
-    for(var i=0;i<=10;i+=2){S(g,"path",{d:"M"+X(i)+" 54V62",stroke:"var(--ink-3)"});S(g,"text",{x:X(i),y:82,"text-anchor":i===0?"start":i===10?"end":"middle","font-size":13},i===10?"10 min":String(i))}ev.forEach(mark)}
-  function mark(t){S(g,"path",{d:"M"+X(t)+" 58V24",stroke:"var(--garnet)","stroke-width":2});S(g,"circle",{cx:X(t),cy:20,r:5.5,fill:"var(--garnet)"})}
-  function tick(){if(!snd)return;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();var o=ac.createOscillator(),v=ac.createGain();o.frequency.value=1150;v.gain.setValueAtTime(.18,ac.currentTime);v.gain.exponentialRampToValueAtTime(.0008,ac.currentTime+.06);o.connect(v);v.connect(ac.destination);o.start();o.stop(ac.currentTime+.07)}catch(e){}}
-  function go(list,ms,txt,wait){tm.forEach(clearTimeout);tm=[];ev=[];base();$("met-r").textContent=wait;
-    if(calm){list.forEach(function(t){ev.push(t);mark(t)});$("met-r").textContent=txt;return}
-    list.forEach(function(t,i){tm.push(setTimeout(function(){ev.push(t);mark(t);tick()},ms(t,i)))});tm.push(setTimeout(function(){$("met-r").textContent=txt},ms(list.length?list[list.length-1]:0,list.length-1)+500))}
-  $("met-a").onclick=function(){var k=0,p=1,L=Math.exp(-4),l=[],i;do{k++;p*=Math.random()}while(p>L);k--;for(i=0;i<k;i++)l.push(.2+Math.random()*9.6);l.sort(function(a,b){return a-b});n++;sum+=k;
-    go(l,function(t){return Math.max(0,t)*260},(k===0?"No left turns":k===1?"One left turn":k+" left turns")+". You\u2019d expect about four."+(n>1?" Over "+n+" drives you\u2019ve averaged "+(sum/n).toFixed(1)+".":""),"Driving.")};
-  $("met-b").onclick=function(){var l=[],i;for(i=0;i<8;i++)l.push(3.2+i*3/7);go(l,function(t,i){return 350+Math.max(0,i)*430},"Eight of them in three minutes. For any one of them you\u2019d expect to wait a trillion trillion trillion trillion years.","Standing there.")};
-  $("met-s").onclick=function(){snd=!snd;this.setAttribute("aria-pressed",snd?"true":"false");tick()};
+  function base(){W=g.parentNode.clientWidth-42;g.setAttribute("viewBox","0 0 "+W+" 176");g.textContent="";
+    var d=S(g,"defs",{}),r=S(d,"radialGradient",{id:"met-h"}),l=S(d,"linearGradient",{id:"met-l",x1:0,y1:0,x2:0,y2:1});
+    [[0,.6],[.35,.24],[1,0]].forEach(function(q){S(r,"stop",{offset:q[0],style:"stop-color:var(--garnet);stop-opacity:"+q[1]})});
+    [[0,.55],[1,.06]].forEach(function(q){S(l,"stop",{offset:q[0],style:"stop-color:var(--garnet);stop-opacity:"+q[1]})});
+    S(g,"path",{d:"M"+X(0)+" "+ax+"H"+X(10),stroke:"var(--ink-3)","stroke-width":1.5});
+    for(var i=0;i<=10;i+=2){S(g,"path",{d:"M"+X(i)+" "+(ax-4)+"V"+(ax+4),stroke:"var(--ink-3)"});S(g,"text",{x:X(i),y:ax+25,"text-anchor":i===0?"start":i===10?"end":"middle","font-size":13},i===10?"10 min":String(i))}
+    ev.forEach(function(e){mark(e,0)})}
+  /* one moment: it fades in when the sweep gets to it */
+  function mark(e,dur){var x=X(e.t),y=ax-e.h,q=S(g,"g",{"class":"ev"+(dur?" go":"")});if(dur)q.style.animationDelay=(e.t/10*dur).toFixed(3)+"s";
+    if(e.m){S(q,"rect",{x:x-.75,y:y,width:1.5,height:e.h-2,fill:"url(#met-l)"});S(q,"circle",{"class":"glow",cx:x,cy:y,r:27,fill:"url(#met-h)"});S(q,"circle",{cx:x,cy:y,r:4.6,fill:"var(--garnet)"})}
+    else{S(q,"path",{d:"M"+x+" "+(ax-2)+"V"+y,stroke:"var(--faint)"});S(q,"circle",{cx:x,cy:y,r:4.2,fill:"var(--ink-2)"})}}
+  function chime(e){if(!snd)return;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();var o=ac.createOscillator(),v=ac.createGain(),t=ac.currentTime,L=e&&e.m?1.6:.09;
+    o.frequency.value=e&&e.m?NOTE[Math.min(5,Math.floor((e.h-24)/14))]:900;v.gain.setValueAtTime(.0008,t);v.gain.exponentialRampToValueAtTime(e&&e.m?.11:.14,t+(e&&e.m?.05:.005));v.gain.exponentialRampToValueAtTime(.0008,t+L);o.connect(v);v.connect(ac.destination);o.start();o.stop(t+L+.02)}catch(x){}}
+  /* k moments anywhere in a stretch of the ten minutes, at any height */
+  function scatter(k,from,len,m){var l=[],i,ok,last=-99;do{l=[];for(i=0;i<k;i++)l.push({t:from+Math.random()*len,m:m});l.sort(function(a,b){return a.t-b.t});
+      ok=!m||l[k-1].t-l[0].t>2.1;for(i=1;i<k;i++)if(l[i].t-l[i-1].t<.07)ok=false}while(!ok);
+    l.forEach(function(e){var h;do{h=24+Math.random()*(m?84:60)}while(Math.abs(h-last)<15);e.h=last=h});return l}
+  function go(list,dur,txt,wait){tm.forEach(clearTimeout);tm=[];ev=[];base();ev=list;$("met-r").textContent=wait;
+    if(calm){list.forEach(function(e){mark(e,0)});$("met-r").textContent=txt;return}
+    var s=S(g,"path",{"class":"sweep",d:"M"+X(0)+" 16V"+(ax-1),stroke:"var(--ink-3)","stroke-width":1});s.style.setProperty("--w",(W-28)+"px");s.style.animationDuration=dur+"s";
+    list.forEach(function(e){mark(e,dur);tm.push(setTimeout(function(){chime(e)},e.t*100*dur))});
+    var end=list.length&&list[0].m?list[list.length-1].t/10*dur+1.3:dur;tm.push(setTimeout(function(){$("met-r").textContent=txt},end*1000))}
+  $("met-a").onclick=function(){var k=0,p=1,L=Math.exp(-4);do{k++;p*=Math.random()}while(p>L);k--;n++;sum+=k;
+    go(k?scatter(Math.min(k,12),.2,9.6,false):[],5,(k===0?"No left turns":k===1?"One left turn":k+" left turns")+". You\u2019d expect about four."+(n>1?" Over "+n+" drives you\u2019ve averaged "+(sum/n).toFixed(1)+".":""),"Driving.")};
+  $("met-b").onclick=function(){var k=6+Math.floor(Math.random()*3);go(scatter(k,1.8+Math.random()*2.6,3,true),10,["Six","Seven","Eight"][k-6]+" of them in three minutes. For any one of them you\u2019d expect to wait a trillion trillion trillion trillion years.","Standing there.")};
+  $("met-s").onclick=function(){snd=!snd;this.setAttribute("aria-pressed",snd?"true":"false");chime(null)};
   onsize(base);
 })();
 
@@ -727,18 +798,24 @@ function fmt(n){return n.toLocaleString("en-US")}
   boxes();bar();
 })();
 
-/* ---- 9. the year ---- */
+/* ---- 9. the year: the birth of life at one end, the Golden Point (about 150 years from now) at the other ---- */
 (function(){
-  var Y=4e9,EV=[[4e9,"January 1","the first cells"],[1.8e9,"July 20","cells with a nucleus"],[6e8,"November 7","animals"],[2.31e8,"December 10","the great hunters"],[6.6e7,"December 25","the asteroid"],[4e6,"3 pm, December 31","walking upright"],[3e5,"11:20 pm","our species"],[5e3,"39 seconds to midnight","writing"]],g=$("yr"),z=$("yr-z");
+  var G=150,Y=4e9+G,EV=[[4e9,"January 1","the first cells"],[1.8e9,"July 20","cells with a nucleus"],[6e8,"November 7","animals"],[2.31e8,"December 10","the great hunters"],[6.6e7,"December 25","the asteroid"],[4e6,"3 pm, December 31","walking upright"],[3e5,"11:20 pm","our species"],[5e3,"40 seconds to midnight","writing"],[417,"4\u00BD seconds","the telescope"],[167,"2\u00BD seconds","Darwin"]],g=$("yr"),z=$("yr-z");
   function draw(){
-    var W=g.parentNode.clientWidth-42,H=170,sm=W<480,w=Y*Math.pow(Y/525600/Y,z.value/100),ax=138,rows=[[],[],[]],f=sm?12:14;g.setAttribute("viewBox","0 0 "+W+" "+H);g.textContent="";
-    S(g,"path",{d:"M0 "+ax+"H"+(W-2),stroke:"var(--ink-3)","stroke-width":1.5});
-    S(g,"circle",{cx:W-6,cy:ax,r:5.5,fill:"var(--garnet)"});S(g,"text",{x:W-2,y:ax+24,"text-anchor":"end","font-size":f,style:"fill:var(--ink)"},"midnight: you");
-    var row=0,end=-1e9;EV.forEach(function(e){if(e[0]>w*1.0001)return;var x=(W-6)*(1-e[0]/w);if(W-6-x<4)return;
+    var W=g.parentNode.clientWidth-42,H=196,sm=W<480,w=Y*Math.pow(4.7/31557600,z.value/100),ax=142,R=W-7,f=sm?12:14,row=0,end=-1e9,at=function(a){return R*(1-(a+G)/w)};
+    g.setAttribute("viewBox","0 0 "+W+" "+H);g.textContent="";
+    var you=at(0),gap=R-you;
+    S(g,"path",{d:"M0 "+ax+"H"+Math.max(0,you),stroke:"var(--ink-3)","stroke-width":1.5});
+    if(gap>14)S(g,"path",{d:"M"+(you+8)+" "+ax+"H"+(R-7),stroke:"var(--gold)","stroke-width":1.5,"stroke-dasharray":"2 5"});
+    EV.forEach(function(e){if(e[0]+G>w*1.0001)return;var x=at(e[0]);if(you-x<4)return;
       var tw=Math.max(e[1].length,e[2].length)*f*.5,st=x<tw,l=st?x:x-tw,r=l>end+10?0:row+1;row=r;end=Math.max(end,st?x+tw:x);var y=ax-24-r*38,tx=st?x:x+1,an=st?"start":"end";
       S(g,"path",{d:"M"+x+" "+(ax-6)+"V"+(ax+6),stroke:"var(--ink-2)","stroke-width":2});if(r)S(g,"path",{d:"M"+x+" "+(y+7)+"V"+(ax-8),stroke:"var(--faint)"});
       S(g,"text",{x:tx,y:y-f-1,"text-anchor":an,"font-size":f},e[1]);S(g,"text",{x:tx,y:y+1,"text-anchor":an,"font-size":f,style:"fill:var(--ink)"},e[2])});
-    var d=w/Y*365,t=d>360?"The whole year. People are in it, too close to midnight to draw.":d>=2?"The last "+Math.round(d)+" days.":d*24>=2?"The last "+Math.round(d*24)+" hours.":d*1440>=1.5?"The last "+Math.round(d*1440)+" minutes.":"The last minute. Everything anyone ever wrote down is in about its last forty seconds.";
+    S(g,"circle",{cx:R,cy:ax,r:6,fill:"none",stroke:"var(--gold)","stroke-width":2});S(g,"circle",{cx:Math.min(you,R),cy:ax,r:gap<14?3:5.5,fill:"var(--garnet)"});
+    if(gap<30)S(g,"text",{x:W-1,y:ax+27,"text-anchor":"end","font-size":f,style:"fill:var(--ink)"},"you: 11:59:59 pm");
+    else{S(g,"text",{x:you,y:ax+27,"text-anchor":"middle","font-size":f,style:"fill:var(--ink)"},"you");}
+    S(g,"text",{x:W-1,y:ax+46,"text-anchor":"end","font-size":f,style:"fill:var(--gold)"},"midnight: the Golden Point");
+    var s=w/Y*31557600,d=s/86400,t=d>360?"The whole year. People are in it, too close to midnight to draw.":d>=2?"The last "+Math.round(d)+" days.":d*24>=2?"The last "+Math.round(d*24)+" hours.":s>=90?"The last "+Math.round(s/60)+" minutes.":s>=30?"The last "+(s>=55&&s<=65?"minute":Math.round(s)+" seconds")+". Everything anyone ever wrote down is in here.":s>5?"The last "+Math.round(s)+" seconds.":"The last five seconds. It\u2019s 11:59:59, and midnight hasn\u2019t happened yet.";
     $("yr-r").textContent=t}
   z.oninput=draw;onsize(draw);
 })();
