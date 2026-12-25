@@ -2,6 +2,8 @@
 /* ─── shared top nav ─── */
 .topnav{position:sticky;top:0;z-index:100;background:rgba(21,22,16,.93);backdrop-filter:saturate(140%) blur(8px);-webkit-backdrop-filter:saturate(140%) blur(8px);border-bottom:1px solid #2a2b22;transition:box-shadow .3s;}
 .topnav.scrolled{box-shadow:0 2px 22px rgba(0,0,0,.4);}
+/* R1492, found, not asked for: the reading-mode bar of the guides and the FAQ stays just below this one (it was sliding under it) */
+.modebar,.tonebar{top:var(--below-nav,2.5rem) !important;}
 .topnav-in{max-width:72rem;margin:0 auto;padding:.62rem 1.6rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:1.5rem;}
 .topnav-brand{font-family:var(--mono,"IBM Plex Mono",ui-monospace,Menlo,monospace);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--on-block,#EAE9E1);text-decoration:none;white-space:nowrap;}
 .topnav-brand b{color:#fff;font-weight:600;}
@@ -20,8 +22,10 @@
 .topnav-dropdown a:hover{color:#fff;background:rgba(156,42,60,.14);}
 .topnav-dropdown a::after{display:none;}
 .topnav-dropdown .sep{height:1px;background:#2a2b22;margin:.35rem 0;}
-.topnav-dropdown .dd-sm,.topnav-dropdown .dd-md{display:none;}
+.topnav-dropdown .dd-sm,.topnav-dropdown .dd-ms,.topnav-dropdown .dd-md{display:none;}
 @media(max-width:900px){ .topnav-links{gap:.95rem;} .tn-md{display:none;} .topnav-dropdown .dd-md{display:block;} }
+/* R1492: the Miracleism guide folds into More a little before the Nexic one, so that every other item stays where it was at every width */
+@media(max-width:700px){ .tn-ms{display:none;} .topnav-dropdown .dd-ms{display:block;} }
 @media(max-width:640px){ .topnav-in{padding:.62rem 1rem;} .topnav-links{gap:.85rem;} .tn-sm{display:none;} .topnav-dropdown .dd-sm{display:block;} }
 @media(max-width:400px){ .topnav-links{gap:.7rem;} .topnav-links a,.topnav-more-btn{font-size:.68rem;letter-spacing:.03em;} .topnav-brand{font-size:.68rem;letter-spacing:.12em;} }
 </style>
@@ -32,6 +36,8 @@
       <a href="/start-here.html">Start Here</a>
       <a href="/aethic-reasoning-guide.html">Aethic Guide</a>
       <a href="/nexic-reasoning-guide.html" class="tn-sm">Nexic Guide</a>
+      <!-- R1492 (Opus 5.6, Dec 24 2026), at the author's direction (his message of Dec 24, 2026, about 9:32 PM ET): the Miracleism guide, here and in the More menu. -->
+      <a href="/miracleism-guide.html" class="tn-ms">Miracleism Guide</a>
       <a href="/faq.html" class="tn-sm">FAQ</a>
       <a href="/aethic-code/" class="tn-md">Aethic Code</a>
       <a href="/ajax/" class="tn-md">About Ajax</a>
@@ -39,6 +45,7 @@
         <button class="topnav-more-btn" onclick="this.parentElement.classList.toggle('open')" aria-haspopup="true" aria-expanded="false">More &#9662;</button>
         <div class="topnav-dropdown">
           <a class="dd-sm" href="/nexic-reasoning-guide.html">Nexic Guide</a>
+          <a class="dd-ms" href="/miracleism-guide.html">Miracleism Guide</a>
           <a class="dd-sm" href="/faq.html">FAQ</a>
           <a class="dd-md" href="/aethic-code/">Aethic Code</a>
           <a class="dd-md" href="/ajax/">About Ajax</a>
@@ -58,6 +65,10 @@
 (function(){
   var tn=document.getElementById('topnav');
   if(tn){window.addEventListener('scroll',function(){tn.classList.toggle('scrolled',window.scrollY>30);});}
+  // R1492, found, not asked for: how far down this bar reaches, for a page's own bar below it
+  var was=-1;
+  function below(){var b=Math.max(0,tn.getBoundingClientRect().bottom);if(b!==was){was=b;document.documentElement.style.setProperty('--below-nav',b+'px');}}
+  if(tn){below();['scroll','resize','load'].forEach(function(e){window.addEventListener(e,below,{passive:true});});}
   document.addEventListener('click',function(e){
     var m=document.querySelector('.topnav-more');
     if(m&&!m.contains(e.target)){m.classList.remove('open');var b=m.querySelector('.topnav-more-btn');if(b)b.setAttribute('aria-expanded','false');}
