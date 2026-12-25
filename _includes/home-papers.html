@@ -1,0 +1,40 @@
+{%- comment -%}
+The home page's short list of papers. Content: `home` in _data/papers.yml.
+R1505 (Opus 5.6, Dec 25 2026), at the author's direction: see the note there.
+{%- endcomment -%}
+<style>
+.pdir .pg{display:grid;grid-template-columns:minmax(0,14.5rem) minmax(0,1fr);gap:0 2.6rem;border-top:1px solid var(--ink-3);padding:1.3rem 0 1.6rem;}
+.pdir .pg h3{font-size:1.24rem;line-height:1.2;margin:0;} .pdir .pg-n{margin:.35rem 0 0;font-family:var(--ui);font-size:.88rem;line-height:1.45;color:var(--ink-3);}
+.pdir .pl{list-style:none;margin:0;padding:0;} .pdir .pl>li{padding:1.15rem 0 1.1rem;border-top:1px solid var(--rule);} .pdir .pl>li:first-child{border-top:0;padding-top:0;}
+.pdir .pt{font-family:var(--display);font-size:1.24rem;line-height:1.24;letter-spacing:-.01em;color:var(--ink);transition:color .15s;} .pdir .pt:hover{color:var(--blue);}
+.pdir .ps{margin:.25rem 0 0;font-size:1.02rem;line-height:1.45;color:var(--ink-2);max-width:40rem;}
+.pdir .pm{margin:.5rem 0 0;font-family:var(--ui);font-size:.86rem;line-height:1.5;color:var(--ink-3);}
+.pdir .pf{display:flex;flex-wrap:wrap;gap:.1rem 1.3rem;margin:.35rem 0 0;font-family:var(--ui);font-size:.9rem;line-height:1.5;} .pdir .pf>a{color:var(--blue);} .pdir .pf>a:hover{text-decoration:underline;text-underline-offset:.18em;}
+.pdir details{display:contents;} .pdir summary{cursor:pointer;list-style:none;color:var(--ink-2);} .pdir summary::-webkit-details-marker{display:none;} .pdir summary:hover{color:#fff;}
+.pdir summary::after{content:"";display:inline-block;width:.36em;height:.36em;margin-left:.45em;border-right:1.5px solid;border-bottom:1.5px solid;transform:translateY(-.2em) rotate(45deg);} .pdir details[open] summary::after{transform:translateY(.02em) rotate(-135deg);}
+.pdir details p{flex-basis:100%;margin:.5rem 0 .3rem;font-family:var(--body);font-size:1.02rem;line-height:1.58;color:var(--read);max-width:42rem;}
+@media(max-width:820px){.pdir .pg{grid-template-columns:minmax(0,1fr);gap:1.2rem;}}
+</style>
+<section class="pdir" id="{{ include.id }}">
+  <div class="wide">
+    <div class="sec-head">
+      <h2>The papers to start with</h2>
+      <p>Short ones, and the best way into the idea. Each stands alone.</p>
+    </div>
+    {% for row in site.data.papers.home %}
+    <div class="pg">
+      <div><h3>{{ row.label }}</h3></div>
+      <ul class="pl">
+        {% for p in row.papers %}{% assign u = "/aethic-code/development/papers/" | append: p.file | append: ".pdf" %}
+        <li>
+          <a class="pt" href="{{ u }}">{% include curl.html s=p.title %}</a>
+          <p class="ps">{% include curl.html s=p.line %}</p>
+          <div class="pf"><a href="{{ u }}" aria-label="PDF of {{ p.title | escape }}">PDF</a><span style="color:var(--ink-3)">{{ p.pages }} pages</span></div>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+    {{ include.after }}
+  </div>
+</section>

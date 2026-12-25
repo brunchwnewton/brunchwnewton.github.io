@@ -13,7 +13,7 @@ GitHub Pages builds the site with Jekyll. There is nothing to install.
 - `_includes/topnav.html` and `_includes/footer.html` are that bar and that foot.
 - `_includes/on-this-page.html` is the list of contents beside a long page. A page asks for it in its front matter with `toc: h2`.
 - `_includes/reading-mode.html` is the Explorer and Technical switch of the three guides.
-- `_data/papers.yml` is the list of papers on the home page and on `/short-papers/`. Add a paper there, and nowhere else.
+- `_data/papers.yml` is the list of papers. The part `home` is the short list on the home page, and `rows` is what `/short-papers/` shows.
 - `_data/compendium.yml` holds the entries of the compendium.
 - `img/symbol.svg` is the symbol of the site, and the icons in `img/` are made from it.
 

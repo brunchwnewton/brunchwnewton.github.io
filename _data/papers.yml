@@ -413,3 +413,22 @@ unlisted:
     wing: misc
     title: "The Unconveyable Situation"
     subtitle: "Obstructed conveyance, second-order silence, and a single-root hypothesis for autistic masking"
+
+# --- The home page's own short list -------------------------------------------
+# R1505 (Opus 5.6, Dec 25 2026), at the author's direction (his message of Dec 25, 2026: the home page to show "only the
+# very shortest like ontological intro best ones", with "the short realist like Wigner's friend one, and same for the
+# quant short one"). The home page drew all of `rows` until then; /short-papers/ still does. His: the two papers named and
+# the rule. The model's: the other three, the grouping and the wording; the lines are those of the papers page.
+# `file` is the paper's name in aethic-code's development/papers/, and the PDF opens from there.
+home:
+  - label: "Start here"
+    papers:
+      - {file: "short_core", pages: 14, title: "Aethic Reasoning: A Pocket Guide", line: "The whole framework at its shortest: the definitions, the posits and the main results."}
+      - {file: "realist_short", pages: 16, title: "Indexed Determinacy and the Role of Records in Wigner's Friend", line: "The friend has seen the result and Wigner has not. Both can be right, until a record gets out."}
+  - label: "What is open"
+    papers:
+      - {file: "union_principle", pages: 24, title: "Exclusivity as Achievement", line: "Why can't a coin land both heads and tails? The paper finds the answer inside the alternatives, which leaves room for a second kind of superposition."}
+      - {file: "table_erasure", pages: 9, title: "What a Probability Table Leaves Out", line: "Excluded and probability zero look the same in a table. Which operations can tell them apart."}
+  - label: "What records do"
+    papers:
+      - {file: "quant_short", pages: 13, title: "What Record Projectors Preserve on Finite Path Spaces", line: "Leave out every route to a dark port: the output stays the same, and the records that the routes meet do not."}
