@@ -1,0 +1,61 @@
+{%- comment -%}
+  R1503 (Opus 5.6, Dec 25 2026), at the author's direction (to make the site substantially more professional): one list of
+  what is on a long page, beside the text on a wide window and folded under the title on a narrow one. A page asks for it in
+  its front matter: "toc: h2" for one level, or "toc: h2" with "toc_sub: h3" for two, where the second level opens under the
+  part you are reading. "toc_end" names the part before which the list beside the text stops. "toc_style: fold" keeps the list
+  under the title on every window, for a page with wide tables. It replaces the four aids that the guide had for the same purpose (a box, a strip, a gauge, dots).
+{%- endcomment -%}
+<script>
+(function(){
+  var main=document.getElementById('main'),mast=main.querySelector('.mast'),A={{ page.toc | jsonify }},B={{ page.toc_sub | default: "" | jsonify }},E={{ page.toc_end | default: "" | jsonify }};
+  var rail=document.createElement('div'),nav=document.createElement('nav'),fold=document.createElement('details'),items=[],taken={};
+  rail.className='rail';nav.className='toc';nav.setAttribute('aria-label','On this page');rail.appendChild(nav);main.appendChild(rail);
+  fold.className='toc-fold{% if page.toc_style == 'fold' %} always{% endif %}';if(mast)mast.after(fold);
+  function words(h){var c=h.cloneNode(true);c.querySelectorAll('sup,svg,button,.qn,.no,.hd').forEach(function(n){n.remove();});return c.textContent.replace(/\s+/g,' ').trim().replace(/\.$/,'');}
+  function idOf(h){
+    if(h.id)return h.id;
+    var up=h.closest('section[id],div[id],article[id]');
+    if(up&&up!==main&&!taken[up.id]&&up.querySelector(A+(B?','+B:''))===h){taken[up.id]=1;return up.id;}
+    var s=words(h).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,60)||'part',n=s,k=2;
+    while(document.getElementById(n))n=s+'-'+k++;
+    h.id=n;return n;
+  }
+  function list(){
+    var ol=document.createElement('ol'),sub=null;
+    items.forEach(function(x){
+      var li=document.createElement('li'),a=document.createElement('a');a.href='#'+x.id;a.textContent=x.t;li.appendChild(a);(x.a=x.a||[]).push(a);
+      if(x.top){ol.appendChild(li);sub=null;x.li=li;}
+      else{if(!sub){sub=document.createElement('ol');(ol.lastElementChild||ol).appendChild(sub);}sub.appendChild(li);}
+    });
+    return ol;
+  }
+  function build(){
+    items=[];nav.innerHTML='';fold.innerHTML='';
+    main.querySelectorAll(A+(B?','+B:'')).forEach(function(h){
+      if(!h.getClientRects().length||h.closest('.mast,.rail,.toc-fold,details,[data-no-toc]'))return;
+      items.push({h:h,id:idOf(h),t:words(h),top:h.matches(A)});
+    });
+    if(items.length<3){rail.hidden=fold.hidden=true;return;}
+    rail.hidden=fold.hidden=false;
+    var p=document.createElement('p');p.textContent='On this page';nav.appendChild(p);nav.appendChild(list());
+    var s=document.createElement('summary');s.textContent='On this page';fold.appendChild(s);fold.appendChild(list());
+    var first=items[0].h.closest('section')||items[0].h;rail.style.top=Math.max(0,first.getBoundingClientRect().top+scrollY-main.offsetTop+parseFloat(getComputedStyle(first).paddingTop||0))+'px';
+    var end=E&&document.querySelector(E);if(end)rail.style.bottom=Math.max(48,main.offsetHeight-(end.getBoundingClientRect().top+scrollY-main.offsetTop)+48)+'px';
+    mark();
+  }
+  var now=null,wait=false;
+  function mark(){
+    wait=false;var on=null;
+    for(var i=0;i<items.length;i++){if(items[i].h.getBoundingClientRect().top<=260)on=items[i];else break;}
+    if(on===now)return;now=on;
+    var part=null;items.forEach(function(x){if(on&&x.top&&x.h.compareDocumentPosition(on.h)&(x.h===on.h?0:4)||x===on&&x.top)part=x;});
+    items.forEach(function(x){(x.a||[]).forEach(function(a){if(x===on)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});});
+    nav.querySelectorAll('ol>li').forEach(function(li){li.classList.toggle('open',!!part&&li===part.a[0].parentNode);});
+    if(on){var a=on.a[0],r=a.getBoundingClientRect(),n=nav.getBoundingClientRect();if(r.top<n.top+40||r.bottom>n.bottom-20)nav.scrollTop+=r.top-n.top-n.height/2;}
+  }
+  addEventListener('scroll',function(){if(!wait){wait=true;requestAnimationFrame(mark);}},{passive:true});
+  fold.addEventListener('click',function(e){if(e.target.closest('a'))fold.open=false;});
+  document.addEventListener('mode',function(){now=null;taken={};build();});
+  build();addEventListener('load',function(){now=null;taken={};build();});
+})();
+</script>

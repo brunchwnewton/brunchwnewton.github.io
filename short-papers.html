@@ -1,44 +1,17 @@
 ---
 layout: default
-title: "The Short Papers — Ajax Benander"
-description: "Self-contained papers extracting one framework: a counterfactual semantics, a composition primitive, an informational derivation of the quantum–classical boundary, its applications, and the weight algebra beneath them."
+title: "The short papers"
+description: "Papers that each stand alone and argue one result of Aethic reasoning in the terms of one field: counterfactuals, logic, quantum measurement, decisions, causation, evidence, and natural history."
 permalink: /short-papers/
 ---
+<!-- R1503 (Opus 5.6, Dec 25 2026), at the author's direction (his messages of Dec 25, 2026: "edit whatever else on the site you feel needs it right now" and "how do we professional-ize the website substantially"): the page was the last one in the old cream and red; it has the look of the site now, and the address is the one his papers use. The wording is the model's. -->
 <!-- R1287 (Opus 5.5, Dec 11 2026), at the author's direction (his messages of Dec 11, 2026, times not recorded: the site's main directory cleaned up): the page's counts removed, since the set it shows is read from _data/papers.yml and has grown past eight. -->
-
-{% include site-base.html %}
-
-<style>
-  /* Dark lede band, matching the site's hero treatment */
-  .sp-lede{background:var(--block);color:var(--on-block);position:relative;overflow:hidden;padding:clamp(3rem,8vw,5rem) 0 clamp(2.6rem,6vw,4rem);}
-  .sp-lede::after{content:"";position:absolute;left:calc(50% - 33rem);top:0;bottom:0;width:1px;background:var(--garnet);opacity:.9;}
-  @media(max-width:1090px){.sp-lede::after{left:1.6rem;}}
-  .sp-in{max-width:66rem;margin:0 auto;padding:0 1.6rem;position:relative;z-index:2;}
-  .sp-lede .k{font-family:var(--mono);font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--on-block-2);display:block;margin-bottom:1.6rem;}
-  .sp-lede .k b{color:var(--on-block);font-weight:500;}
-  .sp-lede h1{font-size:clamp(2.1rem,5.4vw,3.3rem);line-height:1.06;letter-spacing:-.022em;margin:0 0 1rem;color:var(--on-block);}
-  .sp-lede .sub{max-width:40rem;color:var(--on-block-2);font-size:1.1rem;line-height:1.56;margin:0;}
-  .sp-foot{padding:clamp(2.4rem,5vw,3.4rem) 0;}
-  .sp-foot p{max-width:40rem;color:var(--ink-2);font-size:1rem;line-height:1.6;margin:0 0 1rem;}
-  .sp-foot .m{font-family:var(--mono);font-size:.74rem;letter-spacing:.03em;color:var(--ink-3);}
-</style>
-
-<div class="sp-lede">
-  <div class="sp-in">
-    <span class="k"><b>aethus.org</b> · Ajax Benander</span>
+<header class="mast">
+  <div class="wide">
     <h1>The short papers</h1>
-    <p class="sub">One framework, extracted into self-contained papers — each argued on its home field's terms, each standing alone. This page is the whole set, and the fastest way in.</p>
+    <p class="standfirst">Each of these papers stands alone and argues one result of Aethic or Nexic reasoning in the terms of one field. This is the whole set, on one page you can share.</p>
+    <div class="meta"><span>By Ajax Benander</span><span>Not yet peer-reviewed</span></div>
   </div>
-</div>
-
-{% include paper-directory.html
-   id="papers"
-   eyebrow="The set"
-   heading="Three moves, then what follows from them." %}
-
-<div class="sp-foot">
-  <div class="sp-in">
-  <p>The longer works behind these extractions — <a class="link" href="{{ site.data.papers.pp_rec }}{{ site.data.papers.companions.inbrief }}">Aethic Reasoning in Brief</a>, the full <a class="link" href="{{ site.data.papers.pp_rec }}{{ site.data.papers.companions.comprehensive }}">Comprehensive</a> development, and <a class="link" href="{{ site.data.papers.pp_rec }}{{ site.data.papers.companions.nexic }}">Nexic Reasoning</a> for the anthropic wing — are listed with everything else on the <a class="link" href="/">main page</a>.</p>
-  <p class="m">Correspondence: akb9408@rit.edu</p>
-  </div>
-</div>
+</header>
+{% capture after %}<p class="pm" style="margin-top:2.4rem;font-size:.94rem">The longer works behind these are <a class="link" href="{{ site.data.papers.pp_rec }}{{ site.data.papers.companions.comprehensive }}">Aethic Reasoning</a>, the full treatment, and <a class="link" href="{{ site.data.papers.pp_rec }}{{ site.data.papers.companions.nexic }}">Nexic Reasoning</a> on natural history. <a class="link" href="/aethic-code/development/papers/">Every paper</a>, those in progress included, has a page where you can sort them by length and field. Write to <a class="link" href="mailto:ajax_benander@brown.edu">ajax_benander@brown.edu</a>.</p>{% endcapture %}
+{% include paper-directory.html id="papers" after=after %}

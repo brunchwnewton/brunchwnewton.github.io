@@ -1,339 +1,68 @@
 ---
 layout: default
-title: "Threading the Needle — How Aethic Reasoning Was Derived | aethus.org"
-description: "How Aethic and Nexic reasoning were derived, move by move and dated: thirty-seven moves from 2018 to December 2026, the constraints each had to meet at once, why the alternatives failed, where each stands in the record, and what became of it — with a note and phenomenological report from Ajax Benander."
+title: "Threading the needle: how Aethic reasoning was derived"
+description: "How Aethic and Nexic reasoning were derived, move by move and dated: thirty-seven moves from 2018 to December 2026, what each had to satisfy, and why the alternatives failed."
+toc: "#story h2, #the-map h2, .chband h2"
+toc_sub: ".ep h2"
 ---
+<!-- R1503 (Opus 5.6, Dec 25 2026), at the author's direction (his messages of Dec 25, 2026: "edit whatever else on the site you feel needs it right now" and "how do we professional-ize the website substantially"): the look now comes from css/site.css, and the opening has one plain title and one paragraph. The wording is the model's. -->
 <!-- R1287 (Opus 5.5, Dec 11 2026), at the author's direction (his message of Dec 11, 2026, time not recorded: the page heavily redone, bottom up): rebuilt from the current papers and the dated record. Every move dated and given its place in the record and what became of it; the moves ordered as a story in six chapters; five moves of October to December 2026 added; the first version's reading corrected where the record contradicts it (the two-quantifier form dated May 8, 2023, not August 22, 2022; the dual-edged constraint, the ladder ontology, the blur radius, hyperrealizable probability and the Emily and Sam reunion read as the papers use them; the Quantum Nexus's mark a tag, not zero; the axiomatization at its October grade); his note and report kept verbatim; the first version kept unchanged at /supporting/constraints_map_first_version.html. -->
 <!-- R1291 (Opus 5.5, Dec 11 2026), at the author's direction (his message of Dec 11, 2026, time not recorded, on the sealed-laboratory error in the treatment of Wigner's friend): move 22's first constraint said coherent scenario, meaning logically consistent, beside a move about quantum coherence; it now says consistent. Was: "Wigner&rsquo;s friend must remain a coherent scenario;" -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340;9..144,420;9..144,560&family=Spectral:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-
 <style>
-/* ============ KIT — "Reality, Indexed" ============ */
-:root{
-  --ink:#E7ECF5;--ink-2:#B9C3D6;--ink-3:#8593AD;
-  --paper:#0B1220;--paper-2:#111A2C;--paper-3:#182338;
-  --rule:#243250;--rule-2:#1C2740;
-  --garnet:#6FA8FF;--garnet-2:#8FBCFF;--garnet-wash:rgba(111,168,255,.10);
-  --block:#060A12;--block-2:#0D1522;--on-block:#E7ECF5;--on-block-2:#9AA8C4;--on-block-3:#6E7C99;
-  --gold:#D7B56D;--gold-2:#E7C77E;--sel:#243250;--measure:39rem;
-  --display:"Fraunces",Georgia,serif;--body:"Spectral",Georgia,serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
-}
-*{box-sizing:border-box;}
-html{-webkit-text-size-adjust:100%;}
-@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth;}}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:19px;line-height:1.66;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;font-optical-sizing:auto;}
-::selection{background:var(--sel);}
-a{color:inherit;text-decoration:none;}
-h1,h2,h3,h4{font-family:var(--display);font-weight:400;letter-spacing:-.012em;line-height:1.08;margin:0;}
-em,i{font-style:italic;}strong,b{font-weight:600;}sup{font-size:.66em;line-height:0;}
-.wrap{max-width:var(--measure);margin:0 auto;padding:0 1.6rem;}
-.wide{max-width:66rem;margin:0 auto;padding:0 1.6rem;}
-.mid{max-width:52rem;margin:0 auto;padding:0 1.6rem;}
-.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--garnet);font-weight:500;}
-.eyebrow-dim{font-family:var(--mono);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);font-weight:500;}
-a.link{color:var(--garnet);background-image:linear-gradient(var(--garnet),var(--garnet));background-size:0 1px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .25s ease;}
-a.link:hover{background-size:100% 1px;}
-a:focus-visible{outline:2px solid var(--garnet);outline-offset:3px;border-radius:1px;}
-.rel{font-family:var(--mono);white-space:nowrap;}
-.rel .bar{color:var(--garnet);padding:0 .12em;font-weight:600;}
-.mono{font-family:var(--mono);}
-
-/* ---- top nav bar ---- */
-.topbar{position:sticky;top:0;z-index:40;background:rgba(6,10,18,.94);backdrop-filter:saturate(140%) blur(6px);border-bottom:1px solid #1C2740;}
-.topbar .in{max-width:72rem;margin:0 auto;padding:.62rem 1.6rem;display:flex;align-items:center;gap:1.4rem;}
-.topbar a{color:var(--on-block-2);font-family:var(--mono);font-size:.74rem;letter-spacing:.05em;transition:color .15s;}
-.topbar a:hover{color:var(--on-block);}
-.topbar .brand{color:var(--on-block);letter-spacing:.14em;text-transform:uppercase;font-size:.72rem;}
-.topbar .brand b{color:#fff;font-weight:600;}
-.topbar .brand .bar{color:var(--garnet-2);}
-.topbar nav{margin-left:auto;display:flex;gap:1.3rem;flex-wrap:wrap;}
-@media(max-width:680px){.topbar nav{display:none;}}
-
-/* ---- hero / masthead ---- */
-.hero{background:var(--block);color:var(--on-block);position:relative;overflow:hidden;padding:clamp(3.4rem,9vw,6.5rem) 0 clamp(3rem,7vw,5rem);}
-.hero::after{content:"";position:absolute;left:calc(50% - 33rem);top:0;bottom:0;width:1px;background:var(--garnet);opacity:.9;}
-@media(max-width:1090px){.hero::after{left:1.6rem;}}
-.hero .wide{position:relative;z-index:2;}
-.hero .site-id{font-family:var(--mono);font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--on-block-2);}
-.hero .site-id b{color:var(--on-block);font-weight:500;}
-.hero-formula{font-family:var(--mono);font-size:clamp(1.05rem,3.2vw,1.6rem);color:var(--on-block-2);margin:2.2rem 0 1.2rem;letter-spacing:.02em;}
-.hero-formula .lit{color:var(--on-block);}
-.hero-formula .bar{color:var(--garnet-2);font-weight:600;}
-.hero h1{font-size:clamp(2.6rem,8vw,5.1rem);color:var(--on-block);letter-spacing:-.02em;line-height:.98;font-weight:340;}
-.hero h1 em{font-style:italic;color:var(--on-block);}
-.hero-sub{max-width:34rem;margin:1.6rem 0 0;font-size:clamp(1.02rem,2.3vw,1.24rem);color:var(--on-block);line-height:1.5;}
-.hero-sub .dim{color:var(--on-block-2);}
-.hero-by{margin-top:1.6rem;font-family:var(--mono);font-size:.76rem;letter-spacing:.05em;color:var(--on-block-3);line-height:1.7;}
-.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2.3rem;}
-.btn{font-family:var(--mono);font-size:.8rem;letter-spacing:.04em;padding:.72rem 1.15rem;border:1px solid var(--on-block-3);color:var(--on-block);transition:.2s;display:inline-flex;align-items:center;gap:.6ch;cursor:pointer;background:none;}
-.btn:hover{border-color:var(--on-block);background:rgba(255,255,255,.04);}
-.btn.pri{background:var(--garnet);border-color:var(--garnet);color:#fff;}
-.btn.pri:hover{background:var(--garnet-2);border-color:var(--garnet-2);}
-.btn.dark{border-color:var(--rule);color:var(--ink);}
-.btn.dark:hover{border-color:var(--ink);background:var(--paper-2);}
-
-/* ---- paper masthead variant (reading pages) ---- */
-.mast{position:relative;padding:clamp(2.8rem,7vw,5rem) 0 clamp(2rem,4vw,3rem);border-bottom:1px solid var(--rule);}
-.mast .wide{position:relative;}
-.mast .kicker{font-family:var(--mono);font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--garnet);}
-.mast h1{font-size:clamp(2.4rem,6.4vw,4.4rem);margin:1.1rem 0 0;letter-spacing:-.02em;line-height:1.0;max-width:20ch;}
-.mast h1 em{font-style:italic;}
-.mast .standfirst{max-width:42rem;margin:1.5rem 0 0;font-size:clamp(1.1rem,2.2vw,1.32rem);line-height:1.5;color:var(--ink-2);}
-.mast .meta{margin-top:1.6rem;font-family:var(--mono);font-size:.75rem;letter-spacing:.04em;color:var(--ink-3);display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;}
-.mast .meta .rel{color:var(--ink-2);}
-.mast.indexed{padding-left:0;}
-.mast.indexed::before{content:"";position:absolute;left:calc(50% - 33rem);top:clamp(2.8rem,7vw,5rem);bottom:1.5rem;width:2px;background:var(--garnet);}
-@media(max-width:1120px){.mast.indexed::before{left:1.6rem;}}
-
-/* ---- sections ---- */
-section{padding:clamp(3rem,7vw,5rem) 0;border-bottom:1px solid var(--rule);}
-section.tight{padding:clamp(2.2rem,5vw,3.4rem) 0;}
-.sec-head{margin-bottom:2.2rem;}
-.sec-head .eyebrow,.sec-head .eyebrow-dim{display:block;margin-bottom:.9rem;}
-.sec-head h2{font-size:clamp(1.7rem,4vw,2.4rem);letter-spacing:-.015em;}
-.sec-head p{max-width:40rem;margin:1rem 0 0;color:var(--ink-2);font-size:1.06rem;line-height:1.55;}
-
-/* ---- prose ---- */
-.prose p{margin:0 0 1.15em;color:var(--ink-2);}
-.prose p.lead{font-size:1.24rem;line-height:1.52;color:var(--ink);}
-.prose h3{font-size:1.34rem;margin:2.2em 0 .5em;color:var(--ink);letter-spacing:-.01em;}
-.prose h4{font-size:1.06rem;margin:1.8em 0 .4em;color:var(--ink);font-family:var(--body);font-weight:600;letter-spacing:0;}
-.prose strong{color:var(--ink);}
-.prose em{color:inherit;}
-.prose a{color:var(--garnet);background-image:linear-gradient(var(--garnet),var(--garnet));background-size:100% 1px;background-repeat:no-repeat;background-position:0 100%;}
-.prose ul,.prose ol{margin:0 0 1.15em;padding-left:1.3em;color:var(--ink-2);}
-.prose li{margin:.3em 0;}
-.prose ul li::marker{color:var(--garnet);}
-.prose>*:first-child{margin-top:0;}
-
-/* ---- numbered reading sections with index rail ---- */
-.chapter{padding:clamp(2.6rem,6vw,4.2rem) 0;border-bottom:1px solid var(--rule);}
-.chapter .wide{display:grid;grid-template-columns:4.5rem 1fr;gap:0;align-items:start;}
-.chapter .idx{font-family:var(--mono);font-size:.82rem;color:var(--garnet);font-weight:600;letter-spacing:.06em;position:relative;padding-top:.35rem;}
-.chapter .idx::after{content:"";position:absolute;left:.05rem;top:2.2rem;bottom:-4.2rem;width:1px;background:var(--rule);}
-.chapter:last-of-type .idx::after{display:none;}
-.chapter .body{max-width:39rem;}
-.chapter h2{font-size:clamp(1.55rem,3.6vw,2.15rem);letter-spacing:-.015em;margin-bottom:1.1rem;}
-.chapter .body>.prose>p:first-child{margin-top:0;}
-@media(max-width:720px){
-  .chapter .wide{grid-template-columns:1fr;gap:0;}
-  .chapter .idx{padding-top:0;margin-bottom:.7rem;}
-  .chapter .idx::after{display:none;}
-}
-
-/* ---- callouts / figures / ledger ---- */
-.callout{border-left:2px solid var(--garnet);background:var(--garnet-wash);padding:1.15rem 1.3rem;margin:1.7rem 0;font-size:.99rem;line-height:1.58;color:var(--ink-2);}
-.callout .h{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--garnet);display:block;margin-bottom:.5rem;font-weight:600;}
-.callout p{margin:0 0 .7em;}.callout p:last-child{margin-bottom:0;}
-.callout strong{color:var(--ink);}
-
-.note{border-left:2px solid var(--rule);padding:1.05rem 1.25rem;margin:1.7rem 0;font-family:var(--mono);font-size:.82rem;line-height:1.62;color:var(--ink-3);}
-.note b{color:var(--ink-2);font-weight:600;}
-.notebar{font-family:var(--mono);font-size:.82rem;color:var(--ink-3);line-height:1.6;border-left:2px solid var(--rule);padding-left:1.1rem;margin-top:1.4rem;}
-
-.formula{font-family:var(--mono);background:var(--paper-2);border:1px solid var(--rule);padding:1.1rem 1.3rem;margin:1.6rem 0;font-size:.92rem;line-height:1.7;color:var(--ink);overflow-x:auto;}
-.formula .c{color:var(--ink-3);}
-.formula .g{color:var(--garnet);font-weight:600;}
-.formula .lbl{display:block;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin-bottom:.55rem;}
-
-.figure{margin:1.8rem 0;border:1px solid var(--rule);background:var(--paper-2);}
-.figure .cap{font-family:var(--mono);font-size:.74rem;color:var(--ink-3);line-height:1.55;padding:.85rem 1.1rem;border-top:1px solid var(--rule);}
-.figure .cap b{color:var(--ink-2);}
-.figure svg{display:block;width:100%;height:auto;}
-
-/* ---- attribute tokens (blank vs stated) ---- */
-.tok{font-family:var(--mono);font-size:.82em;padding:.08em .5ch;border:1px solid var(--garnet);white-space:nowrap;}
-.tok.blank{color:var(--garnet);border-style:dashed;background:none;}
-.tok.stated{color:#fff;background:var(--garnet);border-color:var(--garnet);}
-
-/* ---- three-up / two-up grids ---- */
-.moves,.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:1rem;}
-.move,.grid3>div{background:var(--paper-2);padding:1.7rem 1.5rem;}
-.move .n,.grid3 .n{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;color:var(--garnet);}
-.move h3,.grid3 h3{font-size:1.16rem;margin:.7rem 0 .5rem;letter-spacing:0;}
-.move p,.grid3 p{margin:0;font-size:.97rem;color:var(--ink-2);line-height:1.55;}
-.split,.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);}
-.split>div,.grid2>div{background:var(--paper-2);padding:1.7rem 1.5rem;}
-.split h3,.grid2 h3{font-size:1.14rem;margin:.6rem 0 .7rem;letter-spacing:0;}
-.split p,.grid2 p{margin:0 0 .8em;font-size:.97rem;color:var(--ink-2);line-height:1.55;}
-.split p:last-child,.grid2 p:last-child{margin-bottom:0;}
-
-/* ---- tables ---- */
-.tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;}
-.tbl{width:100%;border-collapse:collapse;font-family:var(--mono);font-size:.78rem;min-width:44rem;}
-.tbl th,.tbl td{text-align:left;padding:.62rem .75rem;border-bottom:1px solid var(--rule-2);vertical-align:top;}
-.tbl thead th{border-bottom:1.5px solid var(--ink);font-weight:600;}
-.tbl tbody tr:last-child td{border-bottom:none;}
-.tbl .me{background:var(--garnet-wash);}
-.tbl .me td:first-child{color:var(--garnet);font-weight:600;}
-.tbl-cap{font-family:var(--mono);font-size:.74rem;color:var(--ink-3);margin-top:.9rem;line-height:1.5;max-width:44rem;}
-
-/* ---- ledger (posted price list) ---- */
-.ledger{border-top:1.5px solid var(--ink);margin:1.4rem 0;}
-.ledger .row{display:grid;grid-template-columns:2.4rem 1fr auto;gap:1rem;align-items:baseline;padding:.72rem 0;border-bottom:1px solid var(--rule);}
-.ledger .q{font-family:var(--mono);font-size:.8rem;color:var(--garnet);font-weight:600;}
-.ledger .d{color:var(--ink-2);font-size:.98rem;line-height:1.45;}
-.ledger .d b{color:var(--ink);}
-.ledger .t{font-family:var(--mono);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);white-space:nowrap;text-align:right;}
-@media(max-width:600px){.ledger .row{grid-template-columns:2rem 1fr;}.ledger .t{grid-column:2;text-align:left;margin-top:.15rem;}}
-
-/* ---- papers ---- */
-.papers{border-top:1.5px solid var(--ink);}
-.paper{display:block;border-bottom:1px solid var(--rule);padding:1.25rem 0;transition:.15s;}
-.paper:hover{background:var(--paper-2);padding-left:.6rem;padding-right:.6rem;}
-.paper .pt{font-family:var(--display);font-size:1.14rem;color:var(--ink);line-height:1.25;letter-spacing:-.01em;}
-.paper .pm{font-family:var(--mono);font-size:.74rem;letter-spacing:.03em;color:var(--ink-3);margin-top:.45rem;}
-.paper.newest .pt{color:var(--garnet);}
-.paper .flag{display:inline-block;font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--garnet);padding:.12em .55ch;margin-left:.6ch;vertical-align:middle;}
-
-/* ---- nav grid ---- */
-.navgrid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);}
-.navgrid a{background:var(--paper-2);padding:1.4rem 1.4rem;transition:.15s;}
-.navgrid a:hover{background:var(--paper-3);}
-.navgrid .nt{font-family:var(--display);font-size:1.12rem;color:var(--ink);letter-spacing:-.01em;}
-.navgrid .nd{font-size:.92rem;color:var(--ink-3);margin-top:.35rem;line-height:1.5;}
-.navgrid .arr{color:var(--garnet);}
-
-/* ---- dark band (nexic / deep-time) ---- */
-.band{background:var(--block);color:var(--on-block);border-bottom:none;}
-.band .eyebrow{color:var(--gold-2);}
-.band h2,.band h3{color:var(--on-block);}
-.band .sec-head p,.band .prose p{color:var(--on-block-2);}
-.band .prose strong{color:var(--on-block);}
-.band .stat{font-family:var(--mono);color:var(--gold-2);}
-.band a.link{color:var(--gold-2);}
-.band .btn{border-color:var(--on-block-3);color:var(--on-block);}
-.band .btn:hover{border-color:var(--gold-2);}
-.band .callout{border-left-color:var(--gold);background:rgba(154,123,51,.09);color:var(--on-block-2);}
-.band .callout .h{color:var(--gold-2);}
-.band .callout strong{color:var(--on-block);}
-
-/* ---- disclosure ---- */
-details.disc{border-top:1px solid var(--rule);}
-details.disc>summary{cursor:pointer;list-style:none;padding:1rem 0;display:flex;gap:.9rem;align-items:baseline;font-family:var(--display);font-size:1.1rem;color:var(--ink);transition:color .15s;}
-details.disc>summary:hover{color:var(--garnet);}
-details.disc>summary::-webkit-details-marker{display:none;}
-details.disc>summary .qn{font-family:var(--mono);font-size:.78rem;color:var(--garnet);font-weight:600;flex:none;width:2.4rem;}
-details.disc>summary .mk{margin-left:auto;font-family:var(--mono);color:var(--ink-3);flex:none;transition:transform .2s;}
-details.disc[open]>summary .mk{transform:rotate(45deg);}
-details.disc .ans{padding:0 0 1.5rem 3.3rem;max-width:42rem;}
-details.disc .ans>.prose>p:first-child{margin-top:0;}
-@media(max-width:600px){details.disc .ans{padding-left:0;}}
-
-/* ---- pull quote ---- */
-.pull{font-family:var(--display);font-size:clamp(1.5rem,3.6vw,2.1rem);line-height:1.24;letter-spacing:-.015em;color:var(--ink);max-width:30ch;margin:2.2rem 0;padding-left:1.3rem;border-left:2px solid var(--garnet);}
-.pull em{font-style:italic;}
-
-/* ---- footer ---- */
-footer.site{background:var(--block);color:var(--on-block-2);padding:3.2rem 0 2.4rem;font-size:.9rem;border-top:1px solid #1C2740;}
-footer.site a{color:var(--on-block);}footer.site a:hover{color:#fff;}
-footer.site .foot-grid{display:flex;flex-wrap:wrap;gap:2.4rem 3.5rem;justify-content:space-between;}
-footer.site h4{font-family:var(--mono);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--on-block-3);margin:0 0 .9rem;font-weight:500;}
-footer.site ul{list-style:none;margin:0;padding:0;line-height:2;}
-footer.site .foot-note{color:var(--on-block-3);margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid #1C2740;font-size:.82rem;line-height:1.6;max-width:52rem;}
-
-/* ---- utility ---- */
-.stack>*+*{margin-top:1.1rem;}
-hr.div{border:none;border-top:1px solid var(--rule);margin:2.4rem 0;}
-@media(max-width:820px){.moves,.grid3,.split,.grid2,.navgrid{grid-template-columns:1fr;}}
-@media(max-width:720px){body{font-size:17.5px;}}
-
-.wingfilter{display:flex;gap:.5rem;margin:0 0 1.1rem;}
-.wf{font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;padding:.5rem .9rem;border:1px solid var(--rule);background:var(--paper-2);cursor:pointer;color:var(--ink-2);}
-.wf:hover{border-color:var(--ink-3);} .wf.on{background:var(--garnet);border-color:var(--garnet);color:#fff;}
-.maprows{border-top:1.5px solid var(--ink);}
-.mrow{display:grid;grid-template-columns:2.4rem 1fr auto auto;gap:1rem;align-items:baseline;padding:.62rem .2rem;border-bottom:1px solid var(--rule-2);transition:.12s;}
-.mrow:hover{background:var(--paper-2);}
-.mrow .mn{font-family:var(--mono);font-size:.78rem;color:var(--garnet);font-weight:600;}
-.mrow .mt{font-family:var(--display);font-size:1.02rem;color:var(--ink);letter-spacing:-.008em;line-height:1.3;}
-.mrow .mm{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);white-space:nowrap;}
-.mrow .ms{font-family:var(--mono);font-size:.7rem;color:var(--ink-3);white-space:nowrap;}
-.mrow[data-wing="nexic"] .mn{color:var(--gold);}
-article.ep[data-wing="nexic"] .tier{color:var(--gold);}
-@media(max-width:760px){.mrow{grid-template-columns:2.2rem 1fr;}.mrow .mm,.mrow .ms{display:none;}}
-.hidden-wing{display:none!important;}
-.ep .idx a{color:inherit;background:none;}
+/* this page's own parts; everything else is in css/site.css */
+.wingfilter{display:inline-flex;border:1px solid var(--rule);border-radius:4px;overflow:hidden;margin:0 0 1.4rem;}
+.wf{font-family:var(--ui);font-size:.9rem;padding:.5rem .95rem;border:0;background:none;cursor:pointer;color:var(--ink-2);} .wf+.wf{border-left:1px solid var(--rule);} .wf:hover{color:#fff;} .wf.on{background:var(--blue);color:#0B1220;font-weight:500;}
+.maprows{position:relative;z-index:2;background:var(--paper);}
+.mapch{font-family:var(--ui);font-size:.92rem;font-weight:600;color:var(--ink);margin:2rem 0 .3rem;padding-bottom:.5rem;border-bottom:1px solid var(--ink-3);}
+.mrow{display:grid;grid-template-columns:2rem minmax(0,1fr) 9.5rem 15rem;gap:1rem;align-items:baseline;padding:.6rem 0;border-bottom:1px solid var(--rule-2);transition:color .12s;}
+.mrow .mn{font-family:var(--ui);font-size:.88rem;color:var(--ink-3);} .mrow .mt{font-family:var(--display);font-size:1.06rem;color:var(--ink);letter-spacing:-.008em;line-height:1.3;} .mrow:hover .mt{color:var(--blue);} .mrow[data-wing="nexic"]:hover .mt{color:var(--gold-2);}
+.mrow .mm,.mrow .ms{font-family:var(--ui);font-size:.86rem;line-height:1.45;color:var(--ink-3);} .mrow .ms{color:var(--ink-2);}
+@media(max-width:900px){.mrow{grid-template-columns:2rem minmax(0,1fr);} .mrow .mm{display:none;} .mrow .ms{grid-column:2;margin-top:-.6rem;color:var(--ink-3);}}
+.hidden-wing{display:none !important;}
+.chband{background:var(--block);padding:clamp(2.6rem,5.5vw,3.8rem) 0;} .chband h2{font-size:clamp(1.8rem,4vw,2.5rem);margin:0 0 .4rem;} .chband .eyebrow{display:block;margin:0 0 1.1rem;} .chband p{color:var(--ink-2);margin:0;}
+.ep .idx a{color:inherit;} .ep h2{font-size:clamp(1.45rem,3vw,1.9rem);margin:0 0 .4rem;}
+.ep .ep-head{font-family:var(--ui);font-size:.9rem;line-height:1.5;color:var(--ink-3);margin-bottom:1.5rem;} .ep .tier::first-letter{text-transform:capitalize;} .ep .tier{display:inline-block;} .ep .tier::after{content:"."} .ep .stamp{margin-left:.5ch;}
+.ep-block{margin:1.5rem 0;} .ep-lbl{display:block;font-family:var(--ui);font-size:.9rem;font-weight:600;color:var(--ink);margin-bottom:.4rem;}
+.ledger.constraints{border-top:1px solid var(--rule-2);margin:0;} .ledger.constraints .row{grid-template-columns:1.6rem 1fr;padding:.55rem 0;}
+.callout.ep-move p{font-size:1.04rem;color:var(--ink);}
+.ep-block.rec .recl{margin:0;font-size:1rem;line-height:1.55;color:var(--ink-2);}
+.intro-note{margin:2.4rem 0;} .intro-note .who{display:block;font-family:var(--display);font-size:1.36rem;color:var(--ink);margin-bottom:.7rem;} .intro-note p{margin:0 0 .9em;color:var(--read);} .sig{font-family:var(--ui);font-size:.92rem;color:var(--ink-3);}
+.was{font-family:var(--ui);font-size:.9rem !important;line-height:1.55;color:var(--ink-3) !important;margin:.8rem 0 0 !important;}
+details.phen{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:1.8rem 0 0;} details.phen>summary{cursor:pointer;list-style:none;padding:1.05rem 0;font-family:var(--display);font-size:1.2rem;color:var(--ink);display:flex;align-items:center;gap:.8rem;} details.phen>summary::-webkit-details-marker{display:none;} details.phen>summary:hover{color:var(--blue);}
+details.phen>summary .mk{margin-left:auto;font-family:var(--ui);color:var(--ink-3);transition:transform .2s;} details.phen[open]>summary .mk{transform:rotate(45deg);} details.phen .inner{padding:0 0 1.6rem;} details.phen .inner p{color:var(--read);margin:0 0 1em;}
+.count-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.4rem;margin:2rem 0;} .count-strip>div{border-top:1px solid var(--rule);padding-top:.7rem;} .count-strip .num{font-family:var(--display);font-size:1.7rem;color:var(--ink);line-height:1.1;} .count-strip .cap{font-family:var(--ui);font-size:.84rem;color:var(--ink-3);margin-top:.3rem;line-height:1.45;padding:0;border:0;}
+@media(max-width:620px){.count-strip{grid-template-columns:repeat(2,minmax(0,1fr));}}
+.story p{margin:0 0 1em;color:var(--read);} .story p b{color:var(--ink);}
 </style>
-<style>
-/* constraints_map page-specific */
-.ep .ep-head{display:flex;flex-wrap:wrap;gap:.5rem 1.1rem;align-items:baseline;margin-bottom:.7rem;}
-.ep .tier{font-family:var(--mono);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--ink-3);padding:.14em .6ch;}
-.ep .stamp{font-family:var(--mono);font-size:.72rem;letter-spacing:.03em;color:var(--ink-3);}
-.ep h2{font-size:clamp(1.4rem,3vw,1.85rem);margin-bottom:1.3rem;}
-.ep-block{margin:1.3rem 0;}
-.ep-lbl{display:block;font-family:var(--mono);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--garnet);margin-bottom:.55rem;font-weight:600;}
-.ledger.constraints{border-top:1px solid var(--rule);margin:0;}
-.ledger.constraints .row{grid-template-columns:2rem 1fr;padding:.6rem 0;}
-.ledger.constraints .q{color:var(--ink-3);}
-.callout.ep-move{margin:1.4rem 0;}
-.callout.ep-move p{font-size:1.02rem;color:var(--ink);}
-.ep.reframe{background:linear-gradient(180deg,var(--garnet-wash),transparent 60%);}
-.ep.reframe .tier{background:var(--garnet);}
-.intro-note{border:1px solid var(--rule);background:var(--paper-2);padding:1.5rem 1.6rem;margin:1.8rem 0;}
-.intro-note .who{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--garnet);margin-bottom:.7rem;display:block;font-weight:600;}
-.intro-note p{margin:0 0 .9em;color:var(--ink-2);font-size:1.04rem;line-height:1.6;}
-.intro-note .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink-3);margin-top:.4rem;}
-details.phen{border:1px solid var(--rule);background:var(--paper-2);margin:1.4rem 0;}
-details.phen>summary{cursor:pointer;list-style:none;padding:1.1rem 1.6rem;font-family:var(--display);font-size:1.12rem;color:var(--ink);display:flex;align-items:center;gap:.8rem;}
-details.phen>summary::-webkit-details-marker{display:none;}
-details.phen>summary .mk{margin-left:auto;font-family:var(--mono);color:var(--garnet);transition:transform .2s;}
-details.phen[open]>summary .mk{transform:rotate(45deg);}
-details.phen .inner{padding:0 1.6rem 1.5rem;}
-details.phen .inner p{color:var(--ink-2);font-size:1.04rem;line-height:1.62;margin:0 0 1em;}
-details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink-3);}
-.count-strip{display:flex;flex-wrap:wrap;gap:1px;background:var(--rule);border:1px solid var(--rule);margin:1.4rem 0;}
-.count-strip>div{background:var(--paper-2);padding:1rem 1.2rem;flex:1;min-width:8rem;}
-.count-strip .num{font-family:var(--mono);font-size:1.5rem;color:var(--garnet);line-height:1;}
-.count-strip .cap{font-size:.82rem;color:var(--ink-3);margin-top:.35rem;line-height:1.4;}
-</style>
-<style>
-/* R1287 additions */
-.was{font-family:var(--mono);font-size:.78rem;color:var(--ink-3);margin:.8rem 0 0 !important;}
-.chband{background:var(--block);color:var(--on-block);padding:clamp(2.2rem,5vw,3.2rem) 0;border-bottom:1px solid var(--rule);}
-.chband .eyebrow{color:var(--gold-2);}
-.chband h2{font-size:clamp(1.6rem,3.8vw,2.3rem);color:var(--on-block);margin:.6rem 0 .6rem;}
-.chband p{max-width:44rem;color:var(--on-block-2);font-size:1.04rem;line-height:1.6;margin:0;}
-.ep-block.rec .recl{margin:0;font-size:.95rem;line-height:1.55;color:var(--ink-2);}
-.ep-block.rec{border-left:2px solid var(--rule);padding-left:1rem;}
-.mapch{font-family:var(--mono);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-2);margin:1.6rem 0 .4rem;}
-.story p{margin:0 0 1em;color:var(--ink-2);}
-.story p b{color:var(--ink);}
-</style>
-<header class="mast indexed">
+
+
+<header class="mast">
   <div class="wide">
-    <div class="kicker">How the framework was derived &middot; move by move, dated</div>
-    <h1>Threading the<br><em>needle.</em></h1>
-    <p class="standfirst">Thirty-seven moves in Aethic and Nexic reasoning, from 2018 to December 2026. In each, one move had to meet several constraints of different kinds at once &mdash; logical, empirical, methodological &mdash; and the alternatives each failed at least one. Every entry gives the move&rsquo;s date and its place in the record, so each can be checked.</p>
-    <div class="meta">
-      <span>37 moves</span>
-      <span>six chapters</span>
-      <span>dated against the record</span>
-      <span>with a note &amp; report from Ajax</span>
-    </div>
+    <h1>Threading the needle</h1>
+    <p class="standfirst">How Aethic and Nexic reasoning were derived: thirty-seven moves, from 2018 to December 2026. Each one had to meet several constraints of different kinds at once, and the alternatives each failed at least one. Every entry has its date and its place in the record, so it can be checked.</p>
+    <div class="meta"><span>Six chapters</span><span>With a note and a report from Ajax</span></div>
   </div>
 </header>
 
 
 <section class="tight">
-  <div class="wide" style="max-width:44rem;">
+  <div class="wide text">
     <div class="callout">
       <span class="h">About this version</span>
       <p>This page was rebuilt on December 11, 2026 from the current papers and the dated record, at the author&rsquo;s direction. Each move is dated, placed in the record, and followed to its current form. Where the first version&rsquo;s reading disagreed with the record, the record wins, and the entry says so: the two-quantifier form of the validity rule dates to May 8, 2023, not to August 22, 2022, and five moves are now read as the papers use them. The moves made after the framework was set against the literature, from late August 2026, have chapters of their own, so the line between what was found before that exposure and what came after stays visible. The first version is kept unchanged in the <a class="link" href="/supporting/constraints_map_first_version.html">archive</a>.</p>
     </div>
     <div class="intro-note">
       <span class="who">A note from Ajax</span>
-      <p>This is one of the most remarkable AI outputs I've ever seen regarding the analysis of my work. I asked Claude Opus 4.6 to extract the implicit constraints in many of my derivations throughout the papers, and to my amazement it actually found all of them! For me I experience them more as a soupy unison which I sort of just tilt in my mind and react to synesthetically rather than linguistically — and this itself actually makes it implausibly difficult for me to list them in words because the nuance is sort of irreducible — but Claude can do it just fine, and this is the result!</p>
-      <div class="sig">&mdash; Ajax</div>
+      <p>This is one of the most remarkable AI outputs I’ve ever seen regarding the analysis of my work. I asked Claude Opus 4.6 to extract the implicit constraints in many of my derivations throughout the papers, and to my amazement it actually found all of them! For me I experience them more as a soupy unison which I sort of just tilt in my mind and react to synesthetically rather than linguistically — and this itself actually makes it implausibly difficult for me to list them in words because the nuance is sort of irreducible — but Claude can do it just fine, and this is the result!</p>
+      <div class="sig">Ajax</div>
       <p class="was">Written about the first version of this page, Claude Opus 4.6&rsquo;s extraction, which is kept unchanged in the <a class="link" href="/supporting/constraints_map_first_version.html">archive</a>.</p>
     </div>
     <details class="phen">
       <summary>Ajax&rsquo;s direct phenomenological report <span class="mk">+</span></summary>
       <div class="inner">
-        <p>Here's my direct explanation of how I work while reframing things: first of all, my fundamental recognition is that every fertile idea, in context of everything else you know about it and no less, has a genuine unknown sitting on its boundary. My superpower, if I have one, is that I instinctively locate this point at one glance. The reason doing so is nontrivial is because it is a direct function of processing all of that contextual information as would a savant — because at times it reaches thousands of entries — and then converting all of that into the vivid realization that you genuinely cannot predict what the answer is to that unknown on the boundary. So, having identified this in the morning, what a day's work looks like for me (on days when I have the time) is attempting to answer this question by searching for new contextual information which may do so. Because of the unknown's character, no matter what the answer is it will be surprising, and from there the work of that day ends. Usually this takes between a half hour and some days six hours to complete, but I tend to feel satisfied once the question is answered, and I have asked myself three to six new questions which now have become accessible.</p>
-        <p>But yeah, in a word, the differentiator of the process from luck lives in the breadth of the context: the simple answer to how the work gets done is that your net has to be cast wide enough to rely on seeing things coming. It's not magic, it's panorama-vision.</p>
-        <div class="sig">&mdash; Ajax</div>
+        <p>Here’s my direct explanation of how I work while reframing things: first of all, my fundamental recognition is that every fertile idea, in context of everything else you know about it and no less, has a genuine unknown sitting on its boundary. My superpower, if I have one, is that I instinctively locate this point at one glance. The reason doing so is nontrivial is because it is a direct function of processing all of that contextual information as would a savant — because at times it reaches thousands of entries — and then converting all of that into the vivid realization that you genuinely cannot predict what the answer is to that unknown on the boundary. So, having identified this in the morning, what a day’s work looks like for me (on days when I have the time) is attempting to answer this question by searching for new contextual information which may do so. Because of the unknown’s character, no matter what the answer is it will be surprising, and from there the work of that day ends. Usually this takes between a half hour and some days six hours to complete, but I tend to feel satisfied once the question is answered, and I have asked myself three to six new questions which now have become accessible.</p>
+        <p>But yeah, in a word, the differentiator of the process from luck lives in the breadth of the context: the simple answer to how the work gets done is that your net has to be cast wide enough to rely on seeing things coming. It’s not magic, it’s panorama-vision.</p>
+        <div class="sig">Ajax</div>
       </div>
     </details>
   </div>
@@ -341,8 +70,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
 
 
 <section class="tight" id="story">
-  <div class="wide" style="max-width:44rem;">
-    <div class="sec-head" style="margin-bottom:1.2rem;"><span class="eyebrow">The story in brief</span><h2>Six chapters, one pattern.</h2></div>
+  <div class="wide text">
+    <div class="sec-head" style="margin-bottom:1.2rem;"><h2>Six chapters, one pattern.</h2></div>
     <div class="story">
       <p><b>I. The first framework, 2018 to 2021.</b> Nexic reasoning begins with a question about dinosaurs and grows a calculus of anthropic inference. Its moves are the first record of the pattern this page follows.</p>
       <p><b>II. The week and its debts, August 2022 to May 2023.</b> The extrusion week delivers the substrate, and nine months of work pay the debts it issues: a boundary relocated, exclusion moved inside the alternatives, and a validity rule found by elimination.</p>
@@ -360,7 +89,7 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
       <div><div class="num">4&ndash;6</div><div class="cap">constraints a move had to meet at once</div></div>
       <div><div class="num">13</div><div class="cap">moves after the literature was read</div></div>
     </div>
-    <div class="callout" style="margin-top:1.6rem;">
+    <div class="callout">
       <span class="h">How to read an entry</span>
       <p><strong>The situation</strong> states the problem as it stood. <strong>The constraints</strong> are what any answer had to meet. <strong>The move</strong> is the answer. <strong>Why it threads</strong> says why the alternatives fail. <strong>In the record</strong> dates the move and gives its source, and <strong>Since</strong> says what became of it. The constraints are reconstructed from the papers and the record; they are not a checklist the author held in words at the time.</p>
     </div>
@@ -371,7 +100,6 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
 <section id="the-map" style="padding-top:2.6rem;">
   <div class="wide">
     <div class="sec-head">
-      <span class="eyebrow">The map</span>
       <h2>Thirty-seven moves, at a glance.</h2>
       <p>Every move below, one line each, in the order of the record. Filter by wing for the quantum side or the deep-time side.</p>
     </div>
@@ -381,44 +109,44 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
       <button class="wf" data-w="nexic">Nexic</button>
     </div>
     <div class="maprows">
-<div class="mapch">I · The first framework · 2018 to 2021</div>
-<a class="mrow" data-wing="nexic" href="#ep-accordance"><span class="mn">01</span><span class="mt">The Accordance Principle</span><span class="mm">principle · Nexic</span><span class="ms">Seed Jul 24, 2018 · documented Jun 9, 2020</span></a>
-<a class="mrow" data-wing="nexic" href="#ep-aimless"><span class="mn">02</span><span class="mt">The Theorem of Aimless Optimation</span><span class="mm">theorem · Nexic</span><span class="ms">Kernel Sep 18, 2021</span></a>
-<a class="mrow" data-wing="nexic" href="#ep-imd"><span class="mn">03</span><span class="mt">The Imperfection Magnitude Drop</span><span class="mm">definition · Nexic</span><span class="ms">Dec 12, 2021</span></a>
-<a class="mrow" data-wing="nexic" href="#ep-nexae"><span class="mn">04</span><span class="mt">The Three Nexae</span><span class="mm">classification · Nexic</span><span class="ms">2021 to 2023</span></a>
-<a class="mrow" data-wing="aethic" href="#ep-reversal"><span class="mn">05</span><span class="mt">The Aethic Reversal Principle</span><span class="mm">principle</span><span class="ms">2021 · named Nov 14, 2024</span></a>
-<div class="mapch">II · The week and its debts · August 2022 to May 2023</div>
+<div class="mapch">I. The first framework, 2018 to 2021</div>
+<a class="mrow" data-wing="nexic" href="#ep-accordance"><span class="mn">01</span><span class="mt">The Accordance Principle</span><span class="mm">Nexic principle</span><span class="ms">Seed Jul 24, 2018, documented Jun 9, 2020</span></a>
+<a class="mrow" data-wing="nexic" href="#ep-aimless"><span class="mn">02</span><span class="mt">The Theorem of Aimless Optimation</span><span class="mm">Nexic theorem</span><span class="ms">Kernel Sep 18, 2021</span></a>
+<a class="mrow" data-wing="nexic" href="#ep-imd"><span class="mn">03</span><span class="mt">The Imperfection Magnitude Drop</span><span class="mm">Nexic definition</span><span class="ms">Dec 12, 2021</span></a>
+<a class="mrow" data-wing="nexic" href="#ep-nexae"><span class="mn">04</span><span class="mt">The Three Nexae</span><span class="mm">Nexic classification</span><span class="ms">2021 to 2023</span></a>
+<a class="mrow" data-wing="aethic" href="#ep-reversal"><span class="mn">05</span><span class="mt">The Aethic Reversal Principle</span><span class="mm">principle</span><span class="ms">2021, named Nov 14, 2024</span></a>
+<div class="mapch">II. The week and its debts, August 2022 to May 2023</div>
 <a class="mrow" data-wing="aethic" href="#ep-extrusion"><span class="mn">06</span><span class="mt">The extrusion principle</span><span class="mm">principle</span><span class="ms">Week of Aug 19, 2022</span></a>
-<a class="mrow" data-wing="aethic" href="#ep-soccer"><span class="mn">07</span><span class="mt">The boundary relocated, on a soccer field</span><span class="mm">relocation</span><span class="ms">Aug 22, 2022 · 1:23 and 1:42 PM</span></a>
+<a class="mrow" data-wing="aethic" href="#ep-soccer"><span class="mn">07</span><span class="mt">The boundary relocated, on a soccer field</span><span class="mm">relocation</span><span class="ms">Aug 22, 2022, 1:23 and 1:42 PM</span></a>
 <a class="mrow" data-wing="aethic" href="#ep-union"><span class="mn">08</span><span class="mt">The union principle</span><span class="mm">principle</span><span class="ms">Late 2022 to early 2023</span></a>
 <a class="mrow" data-wing="aethic" href="#ep-validity"><span class="mn">09</span><span class="mt">The validity rule, by elimination</span><span class="mm">postulate</span><span class="ms">Jan 28 to May 8, 2023</span></a>
 <a class="mrow" data-wing="aethic" href="#ep-aethus"><span class="mn">10</span><span class="mt">The Aethus in place of sets</span><span class="mm">foundation</span><span class="ms">2022 to 2023</span></a>
-<div class="mapch">III · Saying it and naming it · October 2023 to February 2025</div>
-<a class="mrow" data-wing="nexic" href="#ep-vulcan"><span class="mn">11</span><span class="mt">Vulcan and Proxima Centauri as alternate histories of Earth</span><span class="mm">theorem · Nexic</span><span class="ms">Oct 2023</span></a>
+<div class="mapch">III. Saying it and naming it, October 2023 to February 2025</div>
+<a class="mrow" data-wing="nexic" href="#ep-vulcan"><span class="mn">11</span><span class="mt">Vulcan and Proxima Centauri as alternate histories of Earth</span><span class="mm">Nexic theorem</span><span class="ms">Oct 2023</span></a>
 <a class="mrow" data-wing="aethic" href="#ep-requisite"><span class="mn">12</span><span class="mt">The Requisite Interpretation</span><span class="mm">method</span><span class="ms">Nov 14, 2024</span></a>
 <a class="mrow" data-wing="aethic" href="#ep-emily"><span class="mn">13</span><span class="mt">The Emily and Sam Prague reunion</span><span class="mm">thought experiment</span><span class="ms">Nov 14, 2024</span></a>
-<a class="mrow" data-wing="nexic" href="#ep-independence"><span class="mn">14</span><span class="mt">The Aetherian Independence Principle</span><span class="mm">principle · Nexic</span><span class="ms">Dec 2024</span></a>
+<a class="mrow" data-wing="nexic" href="#ep-independence"><span class="mn">14</span><span class="mt">The Aetherian Independence Principle</span><span class="mm">Nexic principle</span><span class="ms">Dec 2024</span></a>
 <a class="mrow" data-wing="aethic" href="#ep-grandfather"><span class="mn">15</span><span class="mt">The grandfather paradox, pruned upstream</span><span class="mm">application</span><span class="ms">2025 to 2026</span></a>
 <a class="mrow" data-wing="aethic" href="#ep-jenny"><span class="mn">16</span><span class="mt">Jenny&rsquo;s Japanese and the Aethic butterfly effect</span><span class="mm">thought experiment</span><span class="ms">2025 to 2026</span></a>
-<div class="mapch">IV · Formalization · 2025 to August 2026</div>
+<div class="mapch">IV. Formalization, 2025 to August 2026</div>
 <a class="mrow" data-wing="aethic" href="#ep-ladder"><span class="mn">17</span><span class="mt">The ladder ontology</span><span class="mm">structure</span><span class="ms">Named Dec 24, 2025</span></a>
 <a class="mrow" data-wing="aethic" href="#ep-dualedged"><span class="mn">18</span><span class="mt">The dual-edged constraint</span><span class="mm">method</span><span class="ms">Named Mar 3, 2026</span></a>
 <a class="mrow" data-wing="aethic" href="#ep-powerset"><span class="mn">19</span><span class="mt">The powerset invalidation theorem</span><span class="mm">theorem</span><span class="ms">Named Mar 2, 2026</span></a>
 <a class="mrow" data-wing="aethic" href="#ep-nexus"><span class="mn">20</span><span class="mt">The Quantum Nexus</span><span class="mm">construction</span><span class="ms">Feb to Mar 2026</span></a>
-<a class="mrow" data-wing="aethic" href="#ep-hyperreal"><span class="mn">21</span><span class="mt">Hyperrealizable probability, and Bayes as emergent</span><span class="mm">principle</span><span class="ms">Intuited c. 2022 · in print Nov 14, 2024</span></a>
+<a class="mrow" data-wing="aethic" href="#ep-hyperreal"><span class="mn">21</span><span class="mt">Hyperrealizable probability, and Bayes as emergent</span><span class="mm">principle</span><span class="ms">Intuited c. 2022, in print Nov 14, 2024</span></a>
 <a class="mrow" data-wing="aethic" href="#ep-fr"><span class="mn">22</span><span class="mt">The detector and the friend, under one criterion</span><span class="mm">application</span><span class="ms">2025 to 2026</span></a>
 <a class="mrow" data-wing="aethic" href="#ep-billiard"><span class="mn">23</span><span class="mt">The billiard-ball scenario, reframed</span><span class="mm">reframing</span><span class="ms">2025 to 2026</span></a>
 <a class="mrow" data-wing="aethic" href="#ep-blur"><span class="mn">24</span><span class="mt">The blur radius</span><span class="mm">device</span><span class="ms">Named Mar 28, 2026</span></a>
-<div class="mapch">V · After the literature · August to September 2026</div>
+<div class="mapch">V. After the literature, August to September 2026</div>
 <a class="mrow" data-wing="aethic" href="#ep-neutrality"><span class="mn">25</span><span class="mt">Decomposition neutrality</span><span class="mm">principle</span><span class="ms">Aug 29, 2026</span></a>
-<a class="mrow" data-wing="aethic" href="#ep-vacuum"><span class="mn">26</span><span class="mt">The vacuum reading</span><span class="mm">input revision</span><span class="ms">Feb 2026 · installed Sep 2, 2026</span></a>
+<a class="mrow" data-wing="aethic" href="#ep-vacuum"><span class="mn">26</span><span class="mt">The vacuum reading</span><span class="mm">input revision</span><span class="ms">Feb 2026, installed Sep 2, 2026</span></a>
 <a class="mrow" data-wing="aethic" href="#ep-deflation"><span class="mn">27</span><span class="mt">The deflation reductio</span><span class="mm">theorem</span><span class="ms">Sep 1, 2026</span></a>
 <a class="mrow" data-wing="aethic" href="#ep-individuation"><span class="mn">28</span><span class="mt">The record-individuation lemma</span><span class="mm">lemma</span><span class="ms">Sep 1, 2026</span></a>
 <a class="mrow" data-wing="aethic" href="#ep-axiomatization"><span class="mn">29</span><span class="mt">The Aethic axiomatization</span><span class="mm">theorem</span><span class="ms">Sep 1, 2026</span></a>
 <a class="mrow" data-wing="aethic" href="#ep-polarization"><span class="mn">30</span><span class="mt">Amplitudes by polarization</span><span class="mm">lemma</span><span class="ms">Sep 1, 2026</span></a>
 <a class="mrow" data-wing="aethic" href="#ep-coupling"><span class="mn">31</span><span class="mt">Correlation by joint coupling</span><span class="mm">principle</span><span class="ms">Sep 2, 2026</span></a>
 <a class="mrow" data-wing="aethic" href="#ep-sectors"><span class="mn">32</span><span class="mt">The two sectors</span><span class="mm">ruling</span><span class="ms">Sep 1, 2026</span></a>
-<div class="mapch">VI · An explicit frame · October to December 2026</div>
+<div class="mapch">VI. An explicit frame, October to December 2026</div>
 <a class="mrow" data-wing="aethic" href="#ep-dials"><span class="mn">33</span><span class="mt">The two dials of what a state leaves open</span><span class="mm">grammar</span><span class="ms">Oct 30 to Dec 9, 2026</span></a>
 <a class="mrow" data-wing="aethic" href="#ep-onerule"><span class="mn">34</span><span class="mt">The second postulate as one implication</span><span class="mm">postulate</span><span class="ms">Dec 9 to 10, 2026</span></a>
 <a class="mrow" data-wing="aethic" href="#ep-plain"><span class="mn">35</span><span class="mt">The plain state, by exclusion</span><span class="mm">definition</span><span class="ms">Dec 10, 2026, evening</span></a>
@@ -429,14 +157,14 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
 </section>
 
 
-<section class="chband" id="ch-1"><div class="wide" style="max-width:44rem;"><span class="eyebrow">Chapter I · 2018 to 2021</span><h2>The first framework</h2><p>Nexic reasoning begins with a question about dinosaurs and grows a calculus of anthropic inference. Its moves are the first record of the pattern this page follows.</p></div></section>
+<section class="chband" id="ch-1"><div class="wide text"><h2>The first framework</h2><span class="eyebrow">Chapter I, 2018 to 2021</span><p>Nexic reasoning begins with a question about dinosaurs and grows a calculus of anthropic inference. Its moves are the first record of the pattern this page follows.</p></div></section>
 <div class="episodes-wrap">
 <article class="chapter ep" data-wing="nexic">
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">01</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">principle</span><span class="stamp">Seed Jul 24, 2018 · documented Jun 9, 2020</span></div>
       <h2 id="ep-accordance">The Accordance Principle</h2>
+      <div class="ep-head"><span class="tier">principle</span><span class="stamp">Seed Jul 24, 2018, documented Jun 9, 2020</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>Anthropic reasoning tells you to assume you are typical, but never says typical of what. Different reference classes give wildly different predictions. The question that started the wing was whether the dinosaurs had to exist, and then had to die, for an observer to be here.</p></div>
@@ -473,8 +201,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">02</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">theorem</span><span class="stamp">Kernel Sep 18, 2021</span></div>
       <h2 id="ep-aimless">The Theorem of Aimless Optimation</h2>
+      <div class="ep-head"><span class="tier">theorem</span><span class="stamp">Kernel Sep 18, 2021</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>An inference that always finds design cannot be tested. The Accordance Principle needed a control that says where the observer signal should be absent, and the control had to come from the principle itself.</p></div>
@@ -511,8 +239,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">03</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">definition</span><span class="stamp">Dec 12, 2021</span></div>
       <h2 id="ep-imd">The Imperfection Magnitude Drop</h2>
+      <div class="ep-head"><span class="tier">definition</span><span class="stamp">Dec 12, 2021</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>Some events destroy a lineage outright; others merely lower the chance that observers ever arise. Treating them as different kinds forces two accountings that do not meet.</p></div>
@@ -549,8 +277,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">04</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">classification</span><span class="stamp">2021 to 2023</span></div>
       <h2 id="ep-nexae">The Three Nexae</h2>
+      <div class="ep-head"><span class="tier">classification</span><span class="stamp">2021 to 2023</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>Anthropic conditioning happens against more than one object: the cosmos at large, the observer, and the history of a biosphere that produced observers. Lumping them together lets arguments slide from one to another unnoticed.</p></div>
@@ -587,8 +315,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">05</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">principle</span><span class="stamp">2021 · named Nov 14, 2024</span></div>
       <h2 id="ep-reversal">The Aethic Reversal Principle</h2>
+      <div class="ep-head"><span class="tier">principle</span><span class="stamp">2021, named Nov 14, 2024</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>A 2021 intuition pictured learning about the past as a kind of rewind, with reality backing up and resolving again. That raises its own paradox: what does the rewinding, and against what clock?</p></div>
@@ -623,14 +351,14 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
 </article>
 </div>
 
-<section class="chband" id="ch-2"><div class="wide" style="max-width:44rem;"><span class="eyebrow">Chapter II · August 2022 to May 2023</span><h2>The week and its debts</h2><p>The extrusion week delivers the substrate, and nine months of work pay the debts it issues: a boundary relocated, exclusion moved inside the alternatives, and a validity rule found by elimination.</p></div></section>
+<section class="chband" id="ch-2"><div class="wide text"><h2>The week and its debts</h2><span class="eyebrow">Chapter II, August 2022 to May 2023</span><p>The extrusion week delivers the substrate, and nine months of work pay the debts it issues: a boundary relocated, exclusion moved inside the alternatives, and a validity rule found by elimination.</p></div></section>
 <div class="episodes-wrap">
 <article class="chapter ep" data-wing="aethic">
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">06</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">principle</span><span class="stamp">Week of Aug 19, 2022</span></div>
       <h2 id="ep-extrusion">The extrusion principle</h2>
+      <div class="ep-head"><span class="tier">principle</span><span class="stamp">Week of Aug 19, 2022</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>The philosophy of time offered two options. The fixed block has no open future. The growing block has one, but needs a moving present, which relativity forbids. A question raised by a double-slit lecture on August 10 pressed for an account of openness that is not ignorance.</p></div>
@@ -667,8 +395,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">07</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">relocation</span><span class="stamp">Aug 22, 2022 · 1:23 and 1:42 PM</span></div>
       <h2 id="ep-soccer">The boundary relocated, on a soccer field</h2>
+      <div class="ep-head"><span class="tier">relocation</span><span class="stamp">Aug 22, 2022, 1:23 and 1:42 PM</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>At 1:23 PM a journal entry ran the double slit with people walking through two doors on a soccer field, and asked whether they would paint an interference pattern on the back wall. Nineteen minutes later came the objection: ask any subject which door they took, and the pattern is contradicted.</p></div>
@@ -705,8 +433,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">08</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">principle</span><span class="stamp">Late 2022 to early 2023</span></div>
       <h2 id="ep-union">The union principle</h2>
+      <div class="ep-head"><span class="tier">principle</span><span class="stamp">Late 2022 to early 2023</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>Extrusion alone creates a paradox. If every outcome is present in the room, why does anyone see only one? Earlier multiverse pictures house the alternatives somewhere else, and extrusion forbids that exit.</p></div>
@@ -743,8 +471,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">09</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">postulate</span><span class="stamp">Jan 28 to May 8, 2023</span></div>
       <h2 id="ep-validity">The validity rule, by elimination</h2>
+      <div class="ep-head"><span class="tier">postulate</span><span class="stamp">Jan 28 to May 8, 2023</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>The soccer field left a debt: a rule saying which descriptions a future record excludes now. The January 28, 2023 manuscript tried a rule directed at parents, and its footnote 6 named a paradox it could not close: invalidity propagating so freely that it would force one objective reality across all observers.</p></div>
@@ -782,8 +510,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">10</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">foundation</span><span class="stamp">2022 to 2023</span></div>
       <h2 id="ep-aethus">The Aethus in place of sets</h2>
+      <div class="ep-head"><span class="tier">foundation</span><span class="stamp">2022 to 2023</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>Set theory indexes by membership on one flat space. The framework&rsquo;s facts are indexed and its blanks are content, and membership on one space is the single-sample-space picture the later no-go forbids.</p></div>
@@ -818,14 +546,14 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
 </article>
 </div>
 
-<section class="chband" id="ch-3"><div class="wide" style="max-width:44rem;"><span class="eyebrow">Chapter III · October 2023 to February 2025</span><h2>Saying it and naming it</h2><p>Talks, the first deposit of the comprehensive paper and the Nexic paper give the held ideas their names, their worked examples and their first statements of method.</p></div></section>
+<section class="chband" id="ch-3"><div class="wide text"><h2>Saying it and naming it</h2><span class="eyebrow">Chapter III, October 2023 to February 2025</span><p>Talks, the first deposit of the comprehensive paper and the Nexic paper give the held ideas their names, their worked examples and their first statements of method.</p></div></section>
 <div class="episodes-wrap">
 <article class="chapter ep" data-wing="nexic">
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">11</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">theorem</span><span class="stamp">Oct 2023</span></div>
       <h2 id="ep-vulcan">Vulcan and Proxima Centauri as alternate histories of Earth</h2>
+      <div class="ep-head"><span class="tier">theorem</span><span class="stamp">Oct 2023</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>Once Aethae are primary, what counts as another planet? A planet around Proxima Centauri and a fictional one like Vulcan look like separate objects in space. Nexic reasoning needed to know whether they could be reasoned about as alternatives to Earth&rsquo;s own history.</p></div>
@@ -862,8 +590,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">12</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">method</span><span class="stamp">Nov 14, 2024</span></div>
       <h2 id="ep-requisite">The Requisite Interpretation</h2>
+      <div class="ep-head"><span class="tier">method</span><span class="stamp">Nov 14, 2024</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>For a long time the framework could claim only sufficiency: its postulates are enough to meet the requirements a solution to the measurement problem must meet. Sufficiency is weak, since many pictures might suffice.</p></div>
@@ -900,8 +628,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">13</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">thought experiment</span><span class="stamp">Nov 14, 2024</span></div>
       <h2 id="ep-emily">The Emily and Sam Prague reunion</h2>
+      <div class="ep-head"><span class="tier">thought experiment</span><span class="stamp">Nov 14, 2024</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>If determinacy is relative to an information state, a reader may conclude that the framework is solipsism or idealism with equations: that each observer carries a private world. The paper needed a human case showing why indexed reality is not that.</p></div>
@@ -938,8 +666,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">14</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">principle</span><span class="stamp">Dec 2024</span></div>
       <h2 id="ep-independence">The Aetherian Independence Principle</h2>
+      <div class="ep-head"><span class="tier">principle</span><span class="stamp">Dec 2024</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>The Nexic machinery is only informative if observer-existence is not built into cosmic frequency. If it were, the Accordance Principle would collapse into the Copernican principle and predict cosmic typicality.</p></div>
@@ -976,8 +704,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">15</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">application</span><span class="stamp">2025 to 2026</span></div>
       <h2 id="ep-grandfather">The grandfather paradox, pruned upstream</h2>
+      <div class="ep-head"><span class="tier">application</span><span class="stamp">2025 to 2026</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>Time-travel paradoxes seem to demand forbidden loops or branching copies. The framework needed to say what stops the traveller, using machinery it already had.</p></div>
@@ -1014,8 +742,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">16</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">thought experiment</span><span class="stamp">2025 to 2026</span></div>
       <h2 id="ep-jenny">Jenny&rsquo;s Japanese and the Aethic butterfly effect</h2>
+      <div class="ep-head"><span class="tier">thought experiment</span><span class="stamp">2025 to 2026</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>If learning moves an observer between indices, then undoing a record should reopen what it settled. The paper needed a case that makes the consequence for personal identity vivid without leaving the posits.</p></div>
@@ -1050,14 +778,14 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
 </article>
 </div>
 
-<section class="chband" id="ch-4"><div class="wide" style="max-width:44rem;"><span class="eyebrow">Chapter IV · 2025 to August 2026</span><h2>Formalization</h2><p>The formal apparatus is built on the unchanged base: the boundary theorem, the Quantum Nexus, the algebra, and a series of readings corrected or derived rather than booked.</p></div></section>
+<section class="chband" id="ch-4"><div class="wide text"><h2>Formalization</h2><span class="eyebrow">Chapter IV, 2025 to August 2026</span><p>The formal apparatus is built on the unchanged base: the boundary theorem, the Quantum Nexus, the algebra, and a series of readings corrected or derived rather than booked.</p></div></section>
 <div class="episodes-wrap">
 <article class="chapter ep" data-wing="aethic">
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">17</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">structure</span><span class="stamp">Named Dec 24, 2025</span></div>
       <h2 id="ep-ladder">The ladder ontology</h2>
+      <div class="ep-head"><span class="tier">structure</span><span class="stamp">Named Dec 24, 2025</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>Disagreeing superposition puts every alternative in the same room, each carrying the exclusion of the others. That raises a question about capacity: how can one physical space hold more than one complete alternative without the alternatives meeting?</p></div>
@@ -1094,8 +822,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">18</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">method</span><span class="stamp">Named Mar 3, 2026</span></div>
       <h2 id="ep-dualedged">The dual-edged constraint</h2>
+      <div class="ep-head"><span class="tier">method</span><span class="stamp">Named Mar 3, 2026</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>The extrusion principle alone is paradoxical: all outcomes present, yet one seen. The union principle alone looks ad hoc: why nest exclusions inside alternatives? The author needed to say why the pair is not a patch.</p></div>
@@ -1132,8 +860,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">19</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">theorem</span><span class="stamp">Named Mar 2, 2026</span></div>
       <h2 id="ep-powerset">The powerset invalidation theorem</h2>
+      <div class="ep-head"><span class="tier">theorem</span><span class="stamp">Named Mar 2, 2026</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>Given several paths, which combinations can stand together as one coherent superposition? Paths one at a time cannot express interference, and all combinations at once let in impossible ones.</p></div>
@@ -1170,8 +898,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">20</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">construction</span><span class="stamp">Feb to Mar 2026</span></div>
       <h2 id="ep-nexus">The Quantum Nexus</h2>
+      <div class="ep-head"><span class="tier">construction</span><span class="stamp">Feb to Mar 2026</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>The path integral supplies weights over paths but knows nothing of which clusters of paths are valid. The framework needed its pruning carried inside the quantitative machinery rather than applied by hand.</p></div>
@@ -1208,8 +936,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">21</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">principle</span><span class="stamp">Intuited c. 2022 · in print Nov 14, 2024</span></div>
       <h2 id="ep-hyperreal">Hyperrealizable probability, and Bayes as emergent</h2>
+      <div class="ep-head"><span class="tier">principle</span><span class="stamp">Intuited c. 2022, in print Nov 14, 2024</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>Bayesian updating is usually a rule added to probability. If invalid Aethae drop out under pruning, updating ought to be a consequence of the framework rather than an extra rule.</p></div>
@@ -1246,8 +974,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">22</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">application</span><span class="stamp">2025 to 2026</span></div>
       <h2 id="ep-fr">The detector and the friend, under one criterion</h2>
+      <div class="ep-head"><span class="tier">application</span><span class="stamp">2025 to 2026</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>Wigner&rsquo;s friend and the Frauchiger&ndash;Renner argument have agents reasoning about agents held in superposition, and the literature treats the result as a deep puzzle. The framework needed to locate the exact step at which its own rules part from the argument.</p></div>
@@ -1284,8 +1012,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">23</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">reframing</span><span class="stamp">2025 to 2026</span></div>
       <h2 id="ep-billiard">The billiard-ball scenario, reframed</h2>
+      <div class="ep-head"><span class="tier">reframing</span><span class="stamp">2025 to 2026</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>It is tempting to cast a billiard ball whose path is permanently unknowable as the framework&rsquo;s one decisive tabletop test. The papers came to see that this misreads what the scenario is.</p></div>
@@ -1322,8 +1050,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">24</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">device</span><span class="stamp">Named Mar 28, 2026</span></div>
       <h2 id="ep-blur">The blur radius</h2>
+      <div class="ep-head"><span class="tier">device</span><span class="stamp">Named Mar 28, 2026</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>Readers picture the alternatives of a multiverse as distant: other branches, other worlds, other places. On this framework they are relative to the observer and right here, and the picture needed correcting.</p></div>
@@ -1358,14 +1086,14 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
 </article>
 </div>
 
-<section class="chband" id="ch-5"><div class="wide" style="max-width:44rem;"><span class="eyebrow">Chapter V · August to September 2026</span><h2>After the literature</h2><p>Set against the counterfactual-semantics, reconstruction and foundations literatures, the framework states its hinges at theorem grade and retires its bookings by derivation. Some of these constraints could only be felt once that literature was on the table.</p></div></section>
+<section class="chband" id="ch-5"><div class="wide text"><h2>After the literature</h2><span class="eyebrow">Chapter V, August to September 2026</span><p>Set against the counterfactual-semantics, reconstruction and foundations literatures, the framework states its hinges at theorem grade and retires its bookings by derivation. Some of these constraints could only be felt once that literature was on the table.</p></div></section>
 <div class="episodes-wrap">
 <article class="chapter ep" data-wing="aethic">
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">25</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">principle</span><span class="stamp">Aug 29, 2026</span></div>
       <h2 id="ep-neutrality">Decomposition neutrality</h2>
+      <div class="ep-head"><span class="tier">principle</span><span class="stamp">Aug 29, 2026</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>The counterfactual semantics&rsquo; strongest result, that its consequence relation is not representable by any similarity ordering, ran through a countermodel that depended on how a conjunctive antecedent reopens, and that reading had been booked as a convention.</p></div>
@@ -1402,8 +1130,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">26</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">input revision</span><span class="stamp">Feb 2026 · installed Sep 2, 2026</span></div>
       <h2 id="ep-vacuum">The vacuum reading</h2>
+      <div class="ep-head"><span class="tier">input revision</span><span class="stamp">Feb 2026, installed Sep 2, 2026</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>From the August 2022 entry through 2025 the framework pictured quantum uncertainty as a force concealing the which-way record of an agreeing superposition. That picture shaped the open question of what keeps records in as a question about a mechanism.</p></div>
@@ -1441,8 +1169,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">27</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">theorem</span><span class="stamp">Sep 1, 2026</span></div>
       <h2 id="ep-deflation">The deflation reductio</h2>
+      <div class="ep-head"><span class="tier">theorem</span><span class="stamp">Sep 1, 2026</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>The claim that reading a blank as a merely unknown value is refuted by Bell&rsquo;s theorem had been held at sketch grade for a year. It had never been stated with its premises on its face.</p></div>
@@ -1480,8 +1208,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">28</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">lemma</span><span class="stamp">Sep 1, 2026</span></div>
       <h2 id="ep-individuation">The record-individuation lemma</h2>
+      <div class="ep-head"><span class="tier">lemma</span><span class="stamp">Sep 1, 2026</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>The boundary theorem&rsquo;s second bin rested on a booked premise: alternatives no possible record can tell apart are not two alternatives of any attribute. The task was to derive it from what was already on the books.</p></div>
@@ -1519,8 +1247,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">29</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">theorem</span><span class="stamp">Sep 1, 2026</span></div>
       <h2 id="ep-axiomatization">The Aethic axiomatization</h2>
+      <div class="ep-head"><span class="tier">theorem</span><span class="stamp">Sep 1, 2026</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>Worked cases had shown the framework landing on Hilbert-space numbers. What did not yet exist was the statement of what those results added up to: whether the postulates, the union principle and the kernel form an axiom set for quantum mechanics, and what they recover and leave out.</p></div>
@@ -1558,8 +1286,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">30</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">lemma</span><span class="stamp">Sep 1, 2026</span></div>
       <h2 id="ep-polarization">Amplitudes by polarization</h2>
+      <div class="ep-head"><span class="tier">lemma</span><span class="stamp">Sep 1, 2026</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>The author&rsquo;s point: the Born rule and the kernel are not two detachable axioms here, because an Aethus never holds a bare wavefunction. The point needed a lemma beneath it, since without one it reads as a slogan.</p></div>
@@ -1597,8 +1325,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">31</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">principle</span><span class="stamp">Sep 2, 2026</span></div>
       <h2 id="ep-coupling">Correlation by joint coupling</h2>
+      <div class="ep-head"><span class="tier">principle</span><span class="stamp">Sep 2, 2026</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>One move kept recurring under different names, for EPR, for Newcomb&rsquo;s predictor, for Reichenbach&rsquo;s principle and for observer consistency, and each time the paper defended it negatively: not a signal, not news, not backward causation. The task was to state the positive principle once.</p></div>
@@ -1636,8 +1364,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">32</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">ruling</span><span class="stamp">Sep 1, 2026</span></div>
       <h2 id="ep-sectors">The two sectors</h2>
+      <div class="ep-head"><span class="tier">ruling</span><span class="stamp">Sep 1, 2026</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>With the kernel the one quantitative posit, a natural next sentence was that &ldquo;derive the kernel&rdquo; had an exact formulation from what the framework already owned. The author ruled that sentence a category mistake.</p></div>
@@ -1673,14 +1401,14 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
 </article>
 </div>
 
-<section class="chband" id="ch-6"><div class="wide" style="max-width:44rem;"><span class="eyebrow">Chapter VI · October to December 2026</span><h2>An explicit frame</h2><p>A grammar for what a state leaves open, a primitive that lets the second postulate be stated as one implication, and a division of the posits along the line the week drew.</p></div></section>
+<section class="chband" id="ch-6"><div class="wide text"><h2>An explicit frame</h2><span class="eyebrow">Chapter VI, October to December 2026</span><p>A grammar for what a state leaves open, a primitive that lets the second postulate be stated as one implication, and a division of the posits along the line the week drew.</p></div></section>
 <div class="episodes-wrap">
 <article class="chapter ep" data-wing="aethic">
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">33</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">grammar</span><span class="stamp">Oct 30 to Dec 9, 2026</span></div>
       <h2 id="ep-dials">The two dials of what a state leaves open</h2>
+      <div class="ep-head"><span class="tier">grammar</span><span class="stamp">Oct 30 to Dec 9, 2026</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>The vocabulary for open states had grown by accretion: blank, semiblank, agreeing, disagreeing, hybrid, plain. The words overlapped, and some states had two names while others had none.</p></div>
@@ -1717,8 +1445,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">34</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">postulate</span><span class="stamp">Dec 9 to 10, 2026</span></div>
       <h2 id="ep-onerule">The second postulate as one implication</h2>
+      <div class="ep-head"><span class="tier">postulate</span><span class="stamp">Dec 9 to 10, 2026</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>The second postulate had carried two jobs since its blank-first reading: making a blank&rsquo;s alternatives co-present, and saying when they agree. Its statement needed to be judged by refinements without letting a refinement narrow the attribute by fiat.</p></div>
@@ -1756,8 +1484,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">35</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">definition</span><span class="stamp">Dec 10, 2026, evening</span></div>
       <h2 id="ep-plain">The plain state, by exclusion</h2>
+      <div class="ep-head"><span class="tier">definition</span><span class="stamp">Dec 10, 2026, evening</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>A state of an attribute that says only which values remain had been read two ways: as a list of possibilities, or as a superposition with a class. The grammar needed a state that commits to neither.</p></div>
@@ -1794,8 +1522,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">36</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">posit</span><span class="stamp">Dec 11, 2026</span></div>
       <h2 id="ep-constructive">The constructive blank, a posit of its own</h2>
+      <div class="ep-head"><span class="tier">posit</span><span class="stamp">Dec 11, 2026</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>With the second postulate narrowed to the agreeing regime, the claim that a blank is content and not ignorance no longer sat in any posit. Something in the list had to carry it.</p></div>
@@ -1832,8 +1560,8 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
   <div class="wide">
     <div class="idx"><a href="#the-map" title="Back to the map">37</a></div>
     <div class="body">
-      <div class="ep-head"><span class="tier">position</span><span class="stamp">Dec 11, 2026</span></div>
       <h2 id="ep-causation">Causation, changed at the root</h2>
+      <div class="ep-head"><span class="tier">position</span><span class="stamp">Dec 11, 2026</span></div>
       <div class="ep-block">
         <span class="ep-lbl">The situation</span>
         <div class="prose"><p>For Spekkens the essence of realism is the causal explanation of correlations, and he expects a quantum theory of causation to remain recognizable as one. The framework had pieces of an answer, joint coupling and a counterfactual semantics, but no statement of what they amount to together.</p></div>
@@ -1870,7 +1598,7 @@ details.phen .inner .sig{font-family:var(--mono);font-size:.8rem;color:var(--ink
 </div>
 
 <section>
-  <div class="wide" style="max-width:44rem;">
+  <div class="wide text">
     <div class="sec-head">
       <span class="eyebrow">What is not here</span>
       <h2>Not a complete catalogue.</h2>

@@ -1,337 +1,73 @@
 ---
 layout: default
-title: "Start Here — What This Work Is, in Five Minutes | aethus.org"
-description: "Modal logic taken to physics: what the research program is, the three constraints it runs on, the technical result it delivers, and its price — in a five-minute read, with every deeper door one click away."
+title: "What this work is, in five minutes"
+description: "Aethic reasoning in five minutes: the idea, its three rules, what they do to the double slit, what follows, what is assumed, and what is still open."
+toc: h2
 ---
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340;9..144,420;9..144,560&family=Spectral:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-
-<style>
-/* ============ KIT — "Reality, Indexed" ============ */
-:root{
-  --ink:#E7ECF5;--ink-2:#B9C3D6;--ink-3:#8593AD;
-  --paper:#0B1220;--paper-2:#111A2C;--paper-3:#182338;
-  --rule:#243250;--rule-2:#1C2740;
-  --garnet:#6FA8FF;--garnet-2:#8FBCFF;--garnet-wash:rgba(111,168,255,.10);
-  --block:#060A12;--block-2:#0D1522;--on-block:#E7ECF5;--on-block-2:#9AA8C4;--on-block-3:#6E7C99;
-  --gold:#D7B56D;--gold-2:#E7C77E;--sel:#243250;--measure:39rem;
-  --display:"Fraunces",Georgia,serif;--body:"Spectral",Georgia,serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
-}
-*{box-sizing:border-box;}
-html{-webkit-text-size-adjust:100%;}
-@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth;}}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:19px;line-height:1.66;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;font-optical-sizing:auto;}
-::selection{background:var(--sel);}
-a{color:inherit;text-decoration:none;}
-h1,h2,h3,h4{font-family:var(--display);font-weight:400;letter-spacing:-.012em;line-height:1.08;margin:0;}
-em,i{font-style:italic;}strong,b{font-weight:600;}sup{font-size:.66em;line-height:0;}
-.wrap{max-width:var(--measure);margin:0 auto;padding:0 1.6rem;}
-.wide{max-width:66rem;margin:0 auto;padding:0 1.6rem;}
-.mid{max-width:52rem;margin:0 auto;padding:0 1.6rem;}
-.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--garnet);font-weight:500;}
-.eyebrow-dim{font-family:var(--mono);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);font-weight:500;}
-a.link{color:var(--garnet);background-image:linear-gradient(var(--garnet),var(--garnet));background-size:0 1px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .25s ease;}
-a.link:hover{background-size:100% 1px;}
-a:focus-visible{outline:2px solid var(--garnet);outline-offset:3px;border-radius:1px;}
-.rel{font-family:var(--mono);white-space:nowrap;}
-.rel .bar{color:var(--garnet);padding:0 .12em;font-weight:600;}
-.mono{font-family:var(--mono);}
-
-/* ---- top nav bar ---- */
-.topbar{position:sticky;top:0;z-index:40;background:rgba(6,10,18,.94);backdrop-filter:saturate(140%) blur(6px);border-bottom:1px solid #1C2740;}
-.topbar .in{max-width:72rem;margin:0 auto;padding:.62rem 1.6rem;display:flex;align-items:center;gap:1.4rem;}
-.topbar a{color:var(--on-block-2);font-family:var(--mono);font-size:.74rem;letter-spacing:.05em;transition:color .15s;}
-.topbar a:hover{color:var(--on-block);}
-.topbar .brand{color:var(--on-block);letter-spacing:.14em;text-transform:uppercase;font-size:.72rem;}
-.topbar .brand b{color:#fff;font-weight:600;}
-.topbar .brand .bar{color:var(--garnet-2);}
-.topbar nav{margin-left:auto;display:flex;gap:1.3rem;flex-wrap:wrap;}
-@media(max-width:680px){.topbar nav{display:none;}}
-
-/* ---- hero / masthead ---- */
-.hero{background:var(--block);color:var(--on-block);position:relative;overflow:hidden;padding:clamp(3.4rem,9vw,6.5rem) 0 clamp(3rem,7vw,5rem);}
-.hero::after{content:"";position:absolute;left:calc(50% - 33rem);top:0;bottom:0;width:1px;background:var(--garnet);opacity:.9;}
-@media(max-width:1090px){.hero::after{left:1.6rem;}}
-.hero .wide{position:relative;z-index:2;}
-.hero .site-id{font-family:var(--mono);font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--on-block-2);}
-.hero .site-id b{color:var(--on-block);font-weight:500;}
-.hero-formula{font-family:var(--mono);font-size:clamp(1.05rem,3.2vw,1.6rem);color:var(--on-block-2);margin:2.2rem 0 1.2rem;letter-spacing:.02em;}
-.hero-formula .lit{color:var(--on-block);}
-.hero-formula .bar{color:var(--garnet-2);font-weight:600;}
-.hero h1{font-size:clamp(2.6rem,8vw,5.1rem);color:var(--on-block);letter-spacing:-.02em;line-height:.98;font-weight:340;}
-.hero h1 em{font-style:italic;color:var(--on-block);}
-.hero-sub{max-width:34rem;margin:1.6rem 0 0;font-size:clamp(1.02rem,2.3vw,1.24rem);color:var(--on-block);line-height:1.5;}
-.hero-sub .dim{color:var(--on-block-2);}
-.hero-by{margin-top:1.6rem;font-family:var(--mono);font-size:.76rem;letter-spacing:.05em;color:var(--on-block-3);line-height:1.7;}
-.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2.3rem;}
-.btn{font-family:var(--mono);font-size:.8rem;letter-spacing:.04em;padding:.72rem 1.15rem;border:1px solid var(--ink-3);color:var(--ink);transition:.2s;display:inline-flex;align-items:center;gap:.6ch;cursor:pointer;background:none;}
-.btn:hover{border-color:var(--ink);background:var(--paper-2);}
-.mast .btn,.demo-head .btn{border-color:var(--on-block-3);color:var(--on-block);}
-.mast .btn:hover,.demo-head .btn:hover{border-color:var(--ink);background:var(--paper-2);}
-.btn.pri{background:var(--garnet);border-color:var(--garnet);color:#fff;}
-.btn.pri:hover{background:var(--garnet-2);border-color:var(--garnet-2);}
-.btn.dark{border-color:var(--rule);color:var(--ink);}
-.btn.dark:hover{border-color:var(--ink);background:var(--paper-2);}
-.mast .btn,.band .btn,.demo-head .btn{border-color:var(--on-block-3);color:var(--on-block);}
-.mast .btn:hover,.band .btn:hover,.demo-head .btn:hover{border-color:var(--on-block);background:rgba(255,255,255,.04);}
-
-/* ---- paper masthead variant (reading pages) ---- */
-.mast{position:relative;padding:clamp(2.8rem,7vw,5rem) 0 clamp(2rem,4vw,3rem);border-bottom:1px solid var(--rule);}
-.mast .wide{position:relative;}
-.mast .kicker{font-family:var(--mono);font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--garnet);}
-.mast h1{font-size:clamp(2.4rem,6.4vw,4.4rem);margin:1.1rem 0 0;letter-spacing:-.02em;line-height:1.0;max-width:20ch;}
-.mast h1 em{font-style:italic;}
-.mast .standfirst{max-width:42rem;margin:1.5rem 0 0;font-size:clamp(1.1rem,2.2vw,1.32rem);line-height:1.5;color:var(--ink-2);}
-.mast .meta{margin-top:1.6rem;font-family:var(--mono);font-size:.75rem;letter-spacing:.04em;color:var(--ink-3);display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;}
-.mast .meta .rel{color:var(--ink-2);}
-.mast.indexed{padding-left:0;}
-.mast.indexed::before{content:"";position:absolute;left:calc(50% - 33rem);top:clamp(2.8rem,7vw,5rem);bottom:1.5rem;width:2px;background:var(--garnet);}
-@media(max-width:1120px){.mast.indexed::before{left:1.6rem;}}
-
-/* ---- sections ---- */
-section{padding:clamp(3rem,7vw,5rem) 0;border-bottom:1px solid var(--rule);}
-section.tight{padding:clamp(2.2rem,5vw,3.4rem) 0;}
-.sec-head{margin-bottom:2.2rem;}
-.sec-head .eyebrow,.sec-head .eyebrow-dim{display:block;margin-bottom:.9rem;}
-.sec-head h2{font-size:clamp(1.7rem,4vw,2.4rem);letter-spacing:-.015em;}
-.sec-head p{max-width:40rem;margin:1rem 0 0;color:var(--ink-2);font-size:1.06rem;line-height:1.55;}
-
-/* ---- prose ---- */
-.prose p{margin:0 0 1.15em;color:var(--ink-2);}
-.prose p.lead{font-size:1.24rem;line-height:1.52;color:var(--ink);}
-.prose h3{font-size:1.34rem;margin:2.2em 0 .5em;color:var(--ink);letter-spacing:-.01em;}
-.prose h4{font-size:1.06rem;margin:1.8em 0 .4em;color:var(--ink);font-family:var(--body);font-weight:600;letter-spacing:0;}
-.prose strong{color:var(--ink);}
-.prose em{color:inherit;}
-.prose a{color:var(--garnet);background-image:linear-gradient(var(--garnet),var(--garnet));background-size:100% 1px;background-repeat:no-repeat;background-position:0 100%;}
-.prose ul,.prose ol{margin:0 0 1.15em;padding-left:1.3em;color:var(--ink-2);}
-.prose li{margin:.3em 0;}
-.prose ul li::marker{color:var(--garnet);}
-.prose>*:first-child{margin-top:0;}
-
-/* ---- numbered reading sections with index rail ---- */
-.chapter{padding:clamp(2.6rem,6vw,4.2rem) 0;border-bottom:1px solid var(--rule);}
-.chapter .wide{display:grid;grid-template-columns:4.5rem 1fr;gap:0;align-items:start;}
-.chapter .idx{font-family:var(--mono);font-size:.82rem;color:var(--garnet);font-weight:600;letter-spacing:.06em;position:relative;padding-top:.35rem;}
-.chapter .idx::after{content:"";position:absolute;left:.05rem;top:2.2rem;bottom:-4.2rem;width:1px;background:var(--rule);}
-.chapter:last-of-type .idx::after{display:none;}
-.chapter .body{max-width:39rem;}
-.chapter h2{font-size:clamp(1.55rem,3.6vw,2.15rem);letter-spacing:-.015em;margin-bottom:1.1rem;}
-.chapter .body>.prose>p:first-child{margin-top:0;}
-@media(max-width:720px){
-  .chapter .wide{grid-template-columns:1fr;gap:0;}
-  .chapter .idx{padding-top:0;margin-bottom:.7rem;}
-  .chapter .idx::after{display:none;}
-}
-
-/* ---- callouts / figures / ledger ---- */
-.callout{border-left:2px solid var(--garnet);background:var(--garnet-wash);padding:1.15rem 1.3rem;margin:1.7rem 0;font-size:.99rem;line-height:1.58;color:var(--ink-2);}
-.callout .h{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--garnet);display:block;margin-bottom:.5rem;font-weight:600;}
-.callout p{margin:0 0 .7em;}.callout p:last-child{margin-bottom:0;}
-.callout strong{color:var(--ink);}
-
-.note{border-left:2px solid var(--rule);padding:1.05rem 1.25rem;margin:1.7rem 0;font-family:var(--mono);font-size:.82rem;line-height:1.62;color:var(--ink-3);}
-.note b{color:var(--ink-2);font-weight:600;}
-.notebar{font-family:var(--mono);font-size:.82rem;color:var(--ink-3);line-height:1.6;border-left:2px solid var(--rule);padding-left:1.1rem;margin-top:1.4rem;}
-
-.formula{font-family:var(--mono);background:var(--paper-2);border:1px solid var(--rule);padding:1.1rem 1.3rem;margin:1.6rem 0;font-size:.92rem;line-height:1.7;color:var(--ink);overflow-x:auto;}
-.formula .c{color:var(--ink-3);}
-.formula .g{color:var(--garnet);font-weight:600;}
-.formula .lbl{display:block;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin-bottom:.55rem;}
-
-.figure{margin:1.8rem 0;border:1px solid var(--rule);background:var(--paper-2);}
-.figure .cap{font-family:var(--mono);font-size:.74rem;color:var(--ink-3);line-height:1.55;padding:.85rem 1.1rem;border-top:1px solid var(--rule);}
-.figure .cap b{color:var(--ink-2);}
-.figure svg{display:block;width:100%;height:auto;}
-
-/* ---- attribute tokens (blank vs stated) ---- */
-.tok{font-family:var(--mono);font-size:.82em;padding:.08em .5ch;border:1px solid var(--garnet);white-space:nowrap;}
-.tok.blank{color:var(--garnet);border-style:dashed;background:none;}
-.tok.stated{color:#fff;background:var(--garnet);border-color:var(--garnet);}
-
-/* ---- three-up / two-up grids ---- */
-.moves,.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:1rem;}
-.move,.grid3>div{background:var(--paper-2);padding:1.7rem 1.5rem;}
-.move .n,.grid3 .n{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;color:var(--garnet);}
-.move h3,.grid3 h3{font-size:1.16rem;margin:.7rem 0 .5rem;letter-spacing:0;}
-.move p,.grid3 p{margin:0;font-size:.97rem;color:var(--ink-2);line-height:1.55;}
-.split,.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);}
-.split>div,.grid2>div{background:var(--paper-2);padding:1.7rem 1.5rem;}
-.split h3,.grid2 h3{font-size:1.14rem;margin:.6rem 0 .7rem;letter-spacing:0;}
-.split p,.grid2 p{margin:0 0 .8em;font-size:.97rem;color:var(--ink-2);line-height:1.55;}
-.split p:last-child,.grid2 p:last-child{margin-bottom:0;}
-
-/* ---- tables ---- */
-.tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;}
-.tbl{width:100%;border-collapse:collapse;font-family:var(--mono);font-size:.78rem;min-width:44rem;}
-.tbl th,.tbl td{text-align:left;padding:.62rem .75rem;border-bottom:1px solid var(--rule-2);vertical-align:top;}
-.tbl thead th{border-bottom:1.5px solid var(--ink);font-weight:600;}
-.tbl tbody tr:last-child td{border-bottom:none;}
-.tbl .me{background:var(--garnet-wash);}
-.tbl .me td:first-child{color:var(--garnet);font-weight:600;}
-.tbl-cap{font-family:var(--mono);font-size:.74rem;color:var(--ink-3);margin-top:.9rem;line-height:1.5;max-width:44rem;}
-
-/* ---- ledger (posted price list) ---- */
-.ledger{border-top:1.5px solid var(--ink);margin:1.4rem 0;}
-.ledger .row{display:grid;grid-template-columns:2.4rem 1fr auto;gap:1rem;align-items:baseline;padding:.72rem 0;border-bottom:1px solid var(--rule);}
-.ledger .q{font-family:var(--mono);font-size:.8rem;color:var(--garnet);font-weight:600;}
-.ledger .d{color:var(--ink-2);font-size:.98rem;line-height:1.45;}
-.ledger .d b{color:var(--ink);}
-.ledger .t{font-family:var(--mono);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);white-space:nowrap;text-align:right;}
-@media(max-width:600px){.ledger .row{grid-template-columns:2rem 1fr;}.ledger .t{grid-column:2;text-align:left;margin-top:.15rem;}}
-
-/* ---- papers ---- */
-.papers{border-top:1.5px solid var(--ink);}
-.paper{display:block;border-bottom:1px solid var(--rule);padding:1.25rem 0;transition:.15s;}
-.paper:hover{background:var(--paper-2);padding-left:.6rem;padding-right:.6rem;}
-.paper .pt{font-family:var(--display);font-size:1.14rem;color:var(--ink);line-height:1.25;letter-spacing:-.01em;}
-.paper .pm{font-family:var(--mono);font-size:.74rem;letter-spacing:.03em;color:var(--ink-3);margin-top:.45rem;}
-.paper.newest .pt{color:var(--garnet);}
-.paper .flag{display:inline-block;font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--garnet);padding:.12em .55ch;margin-left:.6ch;vertical-align:middle;}
-
-/* ---- nav grid ---- */
-.navgrid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);}
-.navgrid a{background:var(--paper-2);padding:1.4rem 1.4rem;transition:.15s;}
-.navgrid a:hover{background:var(--paper-3);}
-.navgrid .nt{font-family:var(--display);font-size:1.12rem;color:var(--ink);letter-spacing:-.01em;}
-.navgrid .nd{font-size:.92rem;color:var(--ink-3);margin-top:.35rem;line-height:1.5;}
-.navgrid .arr{color:var(--garnet);}
-
-/* ---- dark band (nexic / deep-time) ---- */
-.band{background:var(--block);color:var(--on-block);border-bottom:none;}
-.band .eyebrow{color:var(--gold-2);}
-.band h2,.band h3{color:var(--on-block);}
-.band .sec-head p,.band .prose p{color:var(--on-block-2);}
-.band .prose strong{color:var(--on-block);}
-.band .stat{font-family:var(--mono);color:var(--gold-2);}
-.band a.link{color:var(--gold-2);}
-.band .btn{border-color:var(--on-block-3);color:var(--on-block);}
-.band .btn:hover{border-color:var(--gold-2);}
-.band .callout{border-left-color:var(--gold);background:rgba(154,123,51,.09);color:var(--on-block-2);}
-.band .callout .h{color:var(--gold-2);}
-.band .callout strong{color:var(--on-block);}
-
-/* ---- disclosure ---- */
-details.disc{border-top:1px solid var(--rule);}
-details.disc>summary{cursor:pointer;list-style:none;padding:1rem 0;display:flex;gap:.9rem;align-items:baseline;font-family:var(--display);font-size:1.1rem;color:var(--ink);transition:color .15s;}
-details.disc>summary:hover{color:var(--garnet);}
-details.disc>summary::-webkit-details-marker{display:none;}
-details.disc>summary .qn{font-family:var(--mono);font-size:.78rem;color:var(--garnet);font-weight:600;flex:none;width:2.4rem;}
-details.disc>summary .mk{margin-left:auto;font-family:var(--mono);color:var(--ink-3);flex:none;transition:transform .2s;}
-details.disc[open]>summary .mk{transform:rotate(45deg);}
-details.disc .ans{padding:0 0 1.5rem 3.3rem;max-width:42rem;}
-details.disc .ans>.prose>p:first-child{margin-top:0;}
-@media(max-width:600px){details.disc .ans{padding-left:0;}}
-
-/* ---- pull quote ---- */
-.pull{font-family:var(--display);font-size:clamp(1.5rem,3.6vw,2.1rem);line-height:1.24;letter-spacing:-.015em;color:var(--ink);max-width:30ch;margin:2.2rem 0;padding-left:1.3rem;border-left:2px solid var(--garnet);}
-.pull em{font-style:italic;}
-
-/* ---- footer ---- */
-footer.site{background:var(--block);color:var(--on-block-2);padding:3.2rem 0 2.4rem;font-size:.9rem;border-top:1px solid #1C2740;}
-footer.site a{color:var(--on-block);}footer.site a:hover{color:#fff;}
-footer.site .foot-grid{display:flex;flex-wrap:wrap;gap:2.4rem 3.5rem;justify-content:space-between;}
-footer.site h4{font-family:var(--mono);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--on-block-3);margin:0 0 .9rem;font-weight:500;}
-footer.site ul{list-style:none;margin:0;padding:0;line-height:2;}
-footer.site .foot-note{color:var(--on-block-3);margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid #1C2740;font-size:.82rem;line-height:1.6;max-width:52rem;}
-
-/* ---- utility ---- */
-.stack>*+*{margin-top:1.1rem;}
-hr.div{border:none;border-top:1px solid var(--rule);margin:2.4rem 0;}
-@media(max-width:820px){.moves,.grid3,.split,.grid2,.navgrid{grid-template-columns:1fr;}}
-@media(max-width:720px){body{font-size:17.5px;}}
-</style>
-
-<header class="mast indexed">
+<!-- R1503 (Opus 5.6, Dec 25 2026), at the author's direction (his messages of Dec 25, 2026: "edit whatever else on the site you feel needs it right now" and "how do we professional-ize the website substantially"): the page is rewritten in plain language, at the strength that the guide and the papers state each claim. The live page had gone back to a text from before December 11, 2026 (R1348 had started from an older copy), so the changes of R1287 and R1288 are taken in here: nine posits, the three postulates among them, and the bridge to what is observed. One statement is corrected: it called the derivation of the sum over paths the stated next problem of the program, and by the author's ruling the sum is not to be derived from the postulates. The text before this round is in the history of this file (commit cafbc30). The wording is the model's. -->
+<header class="mast">
   <div class="wide">
-    <div class="kicker">Start here &middot; what this work is &middot; a five-minute read</div>
-    <h1>Modal logic,<br><em>taken to physics.</em></h1>
-    <p class="standfirst">This is a research program that takes the tools of modal logic &mdash; possibility, counterfactuals, what an agent has records of &mdash; and applies them to the foundations of physics. Its object is the <em>information state</em>; its result is a finite-domain representation of quantum measurement in which the quantum&ndash;classical boundary is a classification theorem and the measurement update is the representation of a stipulated restriction. Here is what that means, in the order a skeptical reader would want it.</p>
-    <div class="meta">
-      <span>Aethic reasoning</span>
-      <span class="rel">determinacy( q <span class="bar">&#8739;</span> A )</span>
-      <span>by Ajax Benander</span>
-      <span>modal logic &rarr; physics</span>
-      <span>not yet peer-reviewed</span>
-    </div>
+    <h1>What this work is</h1>
+    <p class="standfirst">Some things are settled and some are still open. Aethic reasoning holds that this always depends on whose records you ask, and it follows that one idea into quantum mechanics. Here is the idea, what it gives, and what it assumes.</p>
+    <div class="meta"><span>About five minutes</span></div>
   </div>
 </header>
 
-<!-- R1348 (Fable 5.2, Dec 14 2026), at the author's direction (his two messages of Dec 14, 2026, times not recorded, asking for displays of the pitches for the website and whether they should be their own thing or woven into the existing files): new: a line under the masthead that points to the three new pages, aethic-pitches.html, aethic-in-1500-words.html and aethic-full-argument.html. The line and its wording are by Claude (Fable 5.2). -->
-<section style="padding:1.6rem 0;border-bottom:1px solid var(--rule);">
-  <div class="wide">
-    <p style="margin:0;line-height:1.9;font-family:var(--mono);font-size:.78rem;letter-spacing:.03em;color:var(--ink-3);">
-      Other ways in: <a href="/aethic-pitches.html" style="color:var(--garnet);font-weight:600;">the framework pitched 45 ways</a>, from 25 words to 2,200; <a href="/aethic-in-1500-words.html" style="color:var(--garnet);font-weight:600;">in 1,500 words</a>, built up from everyday experience; and <a href="/aethic-full-argument.html" style="color:var(--garnet);font-weight:600;">the full argument</a> in five essays.
-    </p>
-  </div>
-</section>
-
 <section>
-  <div class="wide" style="max-width:44rem;">
+  <div class="wide text">
     <div class="prose">
-      <h3>What this is, concretely</h3>
-      <p>Modal logic studies what follows from what an agent knows, what could have been otherwise, and how a description is refined as records arrive. Physics has mostly kept that machinery at arm&rsquo;s length. This program does the opposite: it treats an observer&rsquo;s <strong>information state</strong> &mdash; the bookkeeping of which attributes have records and which are still open &mdash; as a mathematical object in its own right, writes down the consistency constraints such states must satisfy, and asks what physics looks like when those constraints are taken as primitive. The framework is called <em>Aethic reasoning</em>, after its object, the <em>Aethus</em>. Nothing in it is offered as a new ingredient of nature; it is a different choice of what to take as basic.</p>
+      <h2>The idea</h2>
+      <p>Flip a coin and cover it with your hand. The usual picture says that heads or tails already lies under there, and that you just don&rsquo;t know which. Aethic reasoning puts something else in its place. Relative to you, the coin is open. Relative to someone who has a record of it, the coin is settled. Both are true at once, the way a speed is always relative to something.</p>
+      <p>When you lift your hand, nothing happens to the coin. You move from one state of information to another. Such a state is the main object of the work, and Ajax Benander calls it an <em>Aethus</em>. It holds whatever is on record and leaves the rest blank. A blank is not a hidden answer that you haven&rsquo;t found yet. It is open, with all of its possible answers in it.</p>
 
-      <h3>The three constraints</h3>
-      <p>The first is <strong>indexing</strong>: a fact is determinate <em>relative to</em> an information state, never simpliciter &mdash; determinacy( <span class="rel">q <span class="bar">&#8739;</span> A</span> ) is a two-place relation. The second reads a <strong>blank</strong> &mdash; an attribute no record fixes &mdash; not as an unknown value awaiting lookup but as genuinely open: the whole answer space, held as structure. The third is a <strong>consistency-pruning rule</strong>: a description is valid only if some <em>declared refinement</em> of it (a proper child, written B ≤ A: a term of its decomposition whose coefficient is not measure-zero relative to the rest) has no descendant that contradicts a record, the quantifiers running over the full structure of declared refinements and not merely over whether a record might become available. That rule has a definite logical shape, an existential quantifier over a universal one. What follows combines these three constraints with further structure, named where it enters: a quantitative kernel for the statistics, a stipulated restriction for the measurement update, and a physical premise for applying the criterion to an observer&rsquo;s laboratory.</p>
+      <h2>Three rules</h2>
+      <ol>
+        <li><strong>Settled means settled relative to a state.</strong> There is no view from nowhere.</li>
+        <li><strong>Alternatives that no record can tell apart stay open together.</strong> None of them is the hidden answer, waiting to be looked up.</li>
+        <li><strong>A description stands only if there is a way to go on from it that never contradicts a record.</strong> One that runs into a contradiction whichever way you go on is struck.</li>
+      </ol>
 
-      <h3>What the constraints do on the standard puzzle</h3>
-      <p>Take the double slit. Relative to an information state with no record of which slit was taken, the two paths are a single open structure &mdash; and openness has a fingerprint, interference, because nothing anywhere records the difference between the alternatives. Add a detector, and the third constraint fires: a description asserting coherence across the two paths now contradicts a record that exists, so it is invalid, and what survives is the exclusive alternative &mdash; one path or the other, weights adding. Erase the record and the coherent description is valid again. In one line: <em>a blank relative to a state is a superposition relative to that state; a record that the state&rsquo;s declared refinements cannot escape ends it</em>. Blankness is indexed, and not every superposition is alike: alternatives can compose as mutually exclusive, the disagreeing regime, or as co-present without mutual negation, the agreeing regime, and the two differ in what they carry. The line between quantum and classical behavior is a fact about which records a configuration can produce, and the papers prove it as a classification theorem under one hypothesis, a complete and persistent record structure: every candidate superposition then falls into exactly one of three bins fixed by the partition the records induce. No cut is drawn by size, complexity, or observer.</p>
+      <h2>What the rules do to the double slit</h2>
+      <p>Send electrons toward two slits, and let nothing anywhere record which slit each one took. The two paths are then open together, and that kind of openness can be seen: the screen fills with the stripes of interference. Put a detector at one slit, and a record of the path exists. The description with both paths together now conflicts with that record, so the third rule strikes it. What remains is one path or the other, and the stripes are gone, whether or not anybody reads the detector.</p>
+      <p>Nothing disturbed the electron. What changed is which descriptions the records allow. That is how the work draws the line between the quantum world and the everyday one. Records draw it. Size, complexity and somebody watching do not. For records that are complete and lasting, the papers prove this as a theorem.</p>
 
-      <p>The same criterion is meant to govern an unread detector and an unread friend&rsquo;s laboratory, and what must be established differs by case:</p>
-      <table>
-        <thead><tr><th>Case</th><th>What the criterion needs</th><th>Status</th></tr></thead>
-        <tbody>
-          <tr><td>An unread which-path detector</td><td>A record exists that every declared refinement retains</td><td>Established by the configuration</td></tr>
-          <tr><td>A laboratory sealed for now</td><td>Sealing only postpones access; the question is whether every permitted refinement retains an avenue to the record</td><td>Sealing alone does not settle it</td></tr>
-          <tr><td>A laboratory with a genuinely safe refinement</td><td>Some declared refinement never reaches the record, so the coherent description stays valid</td><td>Whether any real laboratory admits one is the open physical question</td></tr>
-        </tbody>
-      </table>
+      <h2>What follows</h2>
+      <p>Add the one rule for numbers that quantum mechanics already uses, its sum over paths. On a finite set of paths the familiar mathematics then comes out: states as vectors, measurements as operators, and the usual statistics. Other results need no physics at all.</p>
+      <ul>
+        <li><strong>What-ifs.</strong> To ask what would have happened, reopen what you know, put in the difference, and see what survives. This needs no other worlds, and no ranking of which ones are most like ours.</li>
+        <li><strong>Choices.</strong> A rule for decisions that takes one box in Newcomb&rsquo;s problem, under assumptions that it states.</li>
+        <li><strong>Our own past.</strong> The same logic asks what our being here says about the history that led to us. That part of the work is called <a href="/nexic-reasoning-guide.html">Nexic reasoning</a>.</li>
+      </ul>
 
-      <h3>The technical result</h3>
-      <p>Add the one quantitative rule quantum mechanics already uses &mdash; a phase-weighted sum over alternatives, the path-integral kernel &mdash; and, on a fixed finite domain, the three constraints and the kernel yield a Hilbert-space representation of the admissible clusters with the Born statistics: states as vectors, superposition as the union of clusters, record observables as self-adjoint operators by a soundness result, no-signalling as an identity for a fixed record partition, and the projection postulate as the representation of a <em>stipulated</em> record-compatible restriction, realized as L&uuml;ders conditioning and not selected by the validity rule alone. The representation does not reach every Hilbert state on any one finite domain. The kernel is posited, as every formalism posits its quadratic law, and the restriction is stipulated; what is posited and what is derived is inventoried in the paper&rsquo;s first section.</p>
+      <h2>What is assumed, and what is open</h2>
+      <p>The papers list every starting point, nine in all. The three rules are among them, and these are the others to know about.</p>
+      <ul>
+        <li>The sum over paths is assumed. The numbers come from it, and it isn&rsquo;t meant to follow from the three rules.</li>
+        <li>What the rules strike never happens. That is a principle and not a theorem, and it is the one place where the formal side touches what we observe.</li>
+        <li>The change of state after a measurement is put in by hand, as a restriction to what the records allow. The rules permit it and don&rsquo;t force it.</li>
+        <li>One assumption is about physics: a laboratory with an observer in it can&rsquo;t keep its records from getting out. Here the work parts from the view that quantum mechanics holds at every scale without limit, so a physicist who doubts it should press here first. For a whole laboratory it is a hypothesis, and it hasn&rsquo;t been shown.</li>
+        <li>For everything the papers treat on a finite set of paths, the statistics are those of standard quantum mechanics. The long paper proposes one difference, with a way to test it.</li>
+      </ul>
+      <p>This is independent research, and it hasn&rsquo;t been peer-reviewed. The fair attitude to take toward it is interest, with caution.</p>
 
-      <h3>The sentence, earned</h3>
-      <p>A reader who has followed the paragraphs above can now be told the strong version at the grade the papers state it. The measurement problem, in its sharpest statement &mdash; Maudlin&rsquo;s trilemma of completeness, linearity, and definite outcomes &mdash; is addressed by denying completeness in a way not on the standard menu: the wavefunction is incomplete not because values are missing from it but because the index and the validity structure are. Given the kernel, the stipulated restriction, and one physical claim about records named below, definite outcomes follow relative to an index while the dynamics stays linear. The physical claim is a hypothesis, not a result; the claim is made after the machinery rather than before it, because it is only worth anything after.</p>
-
-      <h3>The price, posted</h3>
-      <p>Three things are assumed and one is open. The kernel is assumed &mdash; its derivation is the program&rsquo;s stated next problem. The record-compatible restriction that the measurement update represents is stipulated, not derived from validity. One physical claim is assumed: that a record-bearing system of observer grade cannot be kept from exporting its records, which is where the framework would part from universal unitarity and where a physicist who doubts it should press; establishing it for a whole laboratory is the open question. On the finite domain every statistic treated is the standard one; the one proposed divergence from universal unitarity, for a coherently prepared live-or-dud response device, is stated in the comprehensive treatment as a prediction with its premise. And the work is independent research, not yet peer-reviewed, with public preprints and step-by-step derivations &mdash; the appropriate posture toward it is provisional interest with the caution that the absence of review calls for. The papers close with a ledger that states every commitment, and the places where the claims outrun the proofs are named rather than hidden.</p>
-
-      <h3>The rest of the program</h3>
-      <p>The quantum wing is one branch. The same three constraints yield a <strong>counterfactual semantics</strong> with no possible worlds and no similarity ordering &mdash; and the ordering&rsquo;s absence is a theorem under the stated reading of conjunctive antecedents: the consequence relation fails Cautious Monotony by an explicit countermodel, so no smooth preferential model represents it. They yield a decision rule, adopted as a policy that indexed determinacy motivates but does not select, that delivers one-boxing in Newcomb&rsquo;s problem under stated dependence assumptions; a reading of anthropic reasoning in which typicality is relocated to information states; and, at the philosophical root, an account of time on which relativity&rsquo;s time is pure geometry and the resolution of what is open into what is stated belongs to the information state instead. The provenance is dated and checkable: the pruning rule&rsquo;s mechanism in a journal entry of August 22, 2022; the three constraints complete on May 8, 2023; the formal apparatus, all of it, built afterward on that unchanged base.</p>
+      <h2>Where it comes from</h2>
+      <p>The idea dates to one week of August 2022. The three rules were complete on May 8, 2023 and printed that month, and the formal side was built on them afterward. The <a href="/supporting/provenance.html">provenance record</a> has the dates and the documents, and it says when AI was used and for what.</p>
     </div>
   </div>
 </section>
 
 <section>
   <div class="wide">
-    <div class="sec-head"><span class="eyebrow">Go deeper</span><h2>One click down.</h2></div>
+    <div class="sec-head"><h2>Where to go next</h2></div>
     <div class="navgrid">
-      <a href="/aethic-reasoning-guide.html">
-        <div class="nt">The Aethic Guide <span class="arr">&rarr;</span></div>
-        <div class="nd">The framework at six depths &mdash; pick your level, from first contact to research grade, with the papers as level six and the Powerset Invalidation Theorem live at Level 4. Pick your depth; each level is self-contained.</div>
-      </a>
-      <a href="https://philpapers.org/rec/BENARI-3">
-        <div class="nt">&ldquo;In Brief&rdquo; &mdash; the paper &#8599;</div>
-        <div class="nd">The source: the overview from a counterfactual semantics to the finite-domain representation of quantum measurement, with the closing ledger of assumptions.</div>
-      </a>
-      <a href="/nexic-reasoning-guide.html">
-        <div class="nt">The Nexic Guide <span class="arr">&rarr;</span></div>
-        <div class="nd">The other wing: what your existence lets you deduce about the history that produced it &mdash; and the arithmetic of how rare that history was.</div>
-      </a>
-      <a href="/faq.html">
-        <div class="nt">Questions &amp; Context <span class="arr">&rarr;</span></div>
-        <div class="nd">The hardest objections answered directly &mdash; Many-Worlds, Bell, peer review &mdash; plus the human story behind the work.</div>
-      </a>
-      <a href="/aethic_genealogy.html">
-        <div class="nt">The Genealogy <span class="arr">&rarr;</span></div>
-        <div class="nd">How the move was found &mdash; the dated, checkable record of the framework&rsquo;s development, from a preschool epiphany to the papers.</div>
-      </a>
-      <a href="/constraints_map.html">
-        <div class="nt">Threading the Needle <span class="arr">&rarr;</span></div>
-        <div class="nd">How the framework was actually derived &mdash; twenty-four derivations read as constraint-fields, each threaded by a single move.</div>
-      </a>
+      <a href="/aethic-full-argument.html"><div class="nt">The full argument</div><div class="nd">Five essays, about fifty minutes, from a museum exhibit to the four paths of a quantum experiment.</div></a>
+      <a href="/aethic-in-1500-words.html"><div class="nt">In 1,500 words</div><div class="nd">The same idea built up in five short steps.</div></a>
+      <a href="/aethic-reasoning-guide.html"><div class="nt">The Aethic guide</div><div class="nd">The whole framework on one page, in plain language or in full.</div></a>
+      <a href="https://philpapers.org/rec/BENARI-3"><div class="nt">Aethic Reasoning in Brief</div><div class="nd">The overview paper. It ends with a list of everything that is assumed.</div></a>
+      <a href="https://philpapers.org/rec/BENARA-10"><div class="nt">The pocket guide</div><div class="nd">The framework at its shortest: nine starting points, and what follows from them.</div></a>
+      <a href="/faq.html"><div class="nt">Questions</div><div class="nd">The hardest objections, answered: Many-Worlds, Bell&rsquo;s theorem, peer review.</div></a>
+      <a href="/aethic-reasoning-in-order.html"><div class="nt">Six steps, in order</div><div class="nd">From a thought experiment to the axioms, with a four-slit demonstration you can run.</div></a>
+      <a href="/constraints_map.html"><div class="nt">How it was derived</div><div class="nd">Thirty-seven moves, each with its date and with what it had to satisfy.</div></a>
     </div>
   </div>
 </section>

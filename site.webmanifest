@@ -1,0 +1,26 @@
+{
+ "name": "aethus.org: the research of Ajax Benander",
+ "short_name": "aethus.org",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#0B1220",
+ "theme_color": "#0B1220",
+ "icons": [
+  {
+   "src": "/img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "/img/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

@@ -1,431 +1,67 @@
 ---
 layout: default
-title: "Aethic Reasoning, in Order | aethus.org"
-description: "An ordered introduction to Aethic reasoning: the hitchhiker thought experiment, the two-tag deduction, the powerset invalidation theorem with a live four-slit demonstrator, the validity feedback principle, counterfactuals by reopening, and the posits and algebra of the Aethic tree."
+title: "Aethic reasoning, in order"
+description: "Aethic reasoning in six ordered steps: the hitchhiker, the two-tag deduction, the powerset invalidation theorem, validity feedback, counterfactuals by reopening, and the algebra."
+toc: h2
 ---
+<!-- R1503 (Opus 5.6, Dec 25 2026), at the author's direction (his messages of Dec 25, 2026: "edit whatever else on the site you feel needs it right now" and "how do we professional-ize the website substantially"): one column and the list of contents of the other long pages in place of a second set of styles. The wording is the model's. -->
+<!-- R1503 (Opus 5.6, Dec 25 2026), at the author's direction (his messages of Dec 25, 2026: "edit whatever else on the site you feel needs it right now" and "how do we professional-ize the website substantially"): the look now comes from css/site.css, and the opening has one plain title and one paragraph. The wording is the model's. -->
 <!-- R1287 (Opus 5.5, Dec 11 2026), at the author's direction (his message of Dec 11, 2026, time not recorded: the page streamlined with the rest of the website and put in the top bar): made a page of the site on its default layout, which supplies the top bar and footer, so the page's own bar and footer are gone; the site's kit and dark palette, the page's own components scoped to it; the axioms step brought to the five posits on information states, with the four others named; the states entry of the unpacking brought to the constructive blank. His hitchhiker subsubsection and its footnote unchanged. -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340;9..144,420;9..144,560&family=Spectral:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+
 <style>
-/* ============ KIT — "Reality, Indexed" ============ */
-:root{
-  --ink:#E7ECF5;--ink-2:#B9C3D6;--ink-3:#8593AD;
-  --paper:#0B1220;--paper-2:#111A2C;--paper-3:#182338;
-  --rule:#243250;--rule-2:#1C2740;
-  --garnet:#6FA8FF;--garnet-2:#8FBCFF;--garnet-wash:rgba(111,168,255,.10);
-  --block:#060A12;--block-2:#0D1522;--on-block:#E7ECF5;--on-block-2:#9AA8C4;--on-block-3:#6E7C99;
-  --gold:#D7B56D;--gold-2:#E7C77E;--sel:#243250;--measure:39rem;
-  --display:"Fraunces",Georgia,serif;--body:"Spectral",Georgia,serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
-}
-*{box-sizing:border-box;}
-html{-webkit-text-size-adjust:100%;}
-@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth;}}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:19px;line-height:1.66;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;font-optical-sizing:auto;}
-::selection{background:var(--sel);}
-a{color:inherit;text-decoration:none;}
-h1,h2,h3,h4{font-family:var(--display);font-weight:400;letter-spacing:-.012em;line-height:1.08;margin:0;}
-em,i{font-style:italic;}strong,b{font-weight:600;}sup{font-size:.66em;line-height:0;}
-.wrap{max-width:var(--measure);margin:0 auto;padding:0 1.6rem;}
-.wide{max-width:66rem;margin:0 auto;padding:0 1.6rem;}
-.mid{max-width:52rem;margin:0 auto;padding:0 1.6rem;}
-.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--garnet);font-weight:500;}
-.eyebrow-dim{font-family:var(--mono);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);font-weight:500;}
-a.link{color:var(--garnet);background-image:linear-gradient(var(--garnet),var(--garnet));background-size:0 1px;background-repeat:no-repeat;background-position:0 100%;transition:background-size .25s ease;}
-a.link:hover{background-size:100% 1px;}
-a:focus-visible{outline:2px solid var(--garnet);outline-offset:3px;border-radius:1px;}
-.rel{font-family:var(--mono);white-space:nowrap;}
-.rel .bar{color:var(--garnet);padding:0 .12em;font-weight:600;}
-.mono{font-family:var(--mono);}
-
-/* ---- top nav bar ---- */
-.topbar{position:sticky;top:0;z-index:40;background:rgba(6,10,18,.94);backdrop-filter:saturate(140%) blur(6px);border-bottom:1px solid #1C2740;}
-.topbar .in{max-width:72rem;margin:0 auto;padding:.62rem 1.6rem;display:flex;align-items:center;gap:1.4rem;}
-.topbar a{color:var(--on-block-2);font-family:var(--mono);font-size:.74rem;letter-spacing:.05em;transition:color .15s;}
-.topbar a:hover{color:var(--on-block);}
-.topbar .brand{color:var(--on-block);letter-spacing:.14em;text-transform:uppercase;font-size:.72rem;}
-.topbar .brand b{color:#fff;font-weight:600;}
-.topbar .brand .bar{color:var(--garnet-2);}
-.topbar nav{margin-left:auto;display:flex;gap:1.3rem;flex-wrap:wrap;}
-@media(max-width:680px){.topbar nav{display:none;}}
-
-/* ---- hero / masthead ---- */
-.hero{background:var(--block);color:var(--on-block);position:relative;overflow:hidden;padding:clamp(3.4rem,9vw,6.5rem) 0 clamp(3rem,7vw,5rem);}
-.hero::after{content:"";position:absolute;left:calc(50% - 33rem);top:0;bottom:0;width:1px;background:var(--garnet);opacity:.9;}
-@media(max-width:1090px){.hero::after{left:1.6rem;}}
-.hero .wide{position:relative;z-index:2;}
-.hero .site-id{font-family:var(--mono);font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--on-block-2);}
-.hero .site-id b{color:var(--on-block);font-weight:500;}
-.hero-formula{font-family:var(--mono);font-size:clamp(1.05rem,3.2vw,1.6rem);color:var(--on-block-2);margin:2.2rem 0 1.2rem;letter-spacing:.02em;}
-.hero-formula .lit{color:var(--on-block);}
-.hero-formula .bar{color:var(--garnet-2);font-weight:600;}
-.hero h1{font-size:clamp(2.6rem,8vw,5.1rem);color:var(--on-block);letter-spacing:-.02em;line-height:.98;font-weight:340;}
-.hero h1 em{font-style:italic;color:var(--on-block);}
-.hero-sub{max-width:34rem;margin:1.6rem 0 0;font-size:clamp(1.02rem,2.3vw,1.24rem);color:var(--on-block);line-height:1.5;}
-.hero-sub .dim{color:var(--on-block-2);}
-.hero-by{margin-top:1.6rem;font-family:var(--mono);font-size:.76rem;letter-spacing:.05em;color:var(--on-block-3);line-height:1.7;}
-.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2.3rem;}
-.btn{font-family:var(--mono);font-size:.8rem;letter-spacing:.04em;padding:.72rem 1.15rem;border:1px solid var(--ink-3);color:var(--ink);transition:.2s;display:inline-flex;align-items:center;gap:.6ch;cursor:pointer;background:none;}
-.btn:hover{border-color:var(--ink);background:var(--paper-2);}
-.mast .btn,.demo-head .btn{border-color:var(--on-block-3);color:var(--on-block);}
-.mast .btn:hover,.demo-head .btn:hover{border-color:var(--ink);background:var(--paper-2);}
-.btn.pri{background:var(--garnet);border-color:var(--garnet);color:#fff;}
-.btn.pri:hover{background:var(--garnet-2);border-color:var(--garnet-2);}
-.btn.dark{border-color:var(--rule);color:var(--ink);}
-.btn.dark:hover{border-color:var(--ink);background:var(--paper-2);}
-.mast .btn,.band .btn,.demo-head .btn{border-color:var(--on-block-3);color:var(--on-block);}
-.mast .btn:hover,.band .btn:hover,.demo-head .btn:hover{border-color:var(--on-block);background:rgba(255,255,255,.04);}
-
-/* ---- paper masthead variant (reading pages) ---- */
-.mast{position:relative;padding:clamp(2.8rem,7vw,5rem) 0 clamp(2rem,4vw,3rem);border-bottom:1px solid var(--rule);}
-.mast .wide{position:relative;}
-.mast .kicker{font-family:var(--mono);font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--garnet);}
-.mast h1{font-size:clamp(2.4rem,6.4vw,4.4rem);margin:1.1rem 0 0;letter-spacing:-.02em;line-height:1.0;max-width:20ch;}
-.mast h1 em{font-style:italic;}
-.mast .standfirst{max-width:42rem;margin:1.5rem 0 0;font-size:clamp(1.1rem,2.2vw,1.32rem);line-height:1.5;color:var(--ink-2);}
-.mast .meta{margin-top:1.6rem;font-family:var(--mono);font-size:.75rem;letter-spacing:.04em;color:var(--ink-3);display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;}
-.mast .meta .rel{color:var(--ink-2);}
-.mast.indexed{padding-left:0;}
-.mast.indexed::before{content:"";position:absolute;left:calc(50% - 33rem);top:clamp(2.8rem,7vw,5rem);bottom:1.5rem;width:2px;background:var(--garnet);}
-@media(max-width:1120px){.mast.indexed::before{left:1.6rem;}}
-
-/* ---- sections ---- */
-section{padding:clamp(3rem,7vw,5rem) 0;border-bottom:1px solid var(--rule);}
-section.tight{padding:clamp(2.2rem,5vw,3.4rem) 0;}
-.sec-head{margin-bottom:2.2rem;}
-.sec-head .eyebrow,.sec-head .eyebrow-dim{display:block;margin-bottom:.9rem;}
-.sec-head h2{font-size:clamp(1.7rem,4vw,2.4rem);letter-spacing:-.015em;}
-.sec-head p{max-width:40rem;margin:1rem 0 0;color:var(--ink-2);font-size:1.06rem;line-height:1.55;}
-
-/* ---- prose ---- */
-.prose p{margin:0 0 1.15em;color:var(--ink-2);}
-.prose p.lead{font-size:1.24rem;line-height:1.52;color:var(--ink);}
-.prose h3{font-size:1.34rem;margin:2.2em 0 .5em;color:var(--ink);letter-spacing:-.01em;}
-.prose h4{font-size:1.06rem;margin:1.8em 0 .4em;color:var(--ink);font-family:var(--body);font-weight:600;letter-spacing:0;}
-.prose strong{color:var(--ink);}
-.prose em{color:inherit;}
-.prose a{color:var(--garnet);background-image:linear-gradient(var(--garnet),var(--garnet));background-size:100% 1px;background-repeat:no-repeat;background-position:0 100%;}
-.prose ul,.prose ol{margin:0 0 1.15em;padding-left:1.3em;color:var(--ink-2);}
-.prose li{margin:.3em 0;}
-.prose ul li::marker{color:var(--garnet);}
-.prose>*:first-child{margin-top:0;}
-
-/* ---- numbered reading sections with index rail ---- */
-.chapter{padding:clamp(2.6rem,6vw,4.2rem) 0;border-bottom:1px solid var(--rule);}
-.chapter .wide{display:grid;grid-template-columns:4.5rem 1fr;gap:0;align-items:start;}
-.chapter .idx{font-family:var(--mono);font-size:.82rem;color:var(--garnet);font-weight:600;letter-spacing:.06em;position:relative;padding-top:.35rem;}
-.chapter .idx::after{content:"";position:absolute;left:.05rem;top:2.2rem;bottom:-4.2rem;width:1px;background:var(--rule);}
-.chapter:last-of-type .idx::after{display:none;}
-.chapter .body{max-width:39rem;}
-.chapter h2{font-size:clamp(1.55rem,3.6vw,2.15rem);letter-spacing:-.015em;margin-bottom:1.1rem;}
-.chapter .body>.prose>p:first-child{margin-top:0;}
-@media(max-width:720px){
-  .chapter .wide{grid-template-columns:1fr;gap:0;}
-  .chapter .idx{padding-top:0;margin-bottom:.7rem;}
-  .chapter .idx::after{display:none;}
-}
-
-/* ---- callouts / figures / ledger ---- */
-.callout{border-left:2px solid var(--garnet);background:var(--garnet-wash);padding:1.15rem 1.3rem;margin:1.7rem 0;font-size:.99rem;line-height:1.58;color:var(--ink-2);}
-.callout .h{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--garnet);display:block;margin-bottom:.5rem;font-weight:600;}
-.callout p{margin:0 0 .7em;}.callout p:last-child{margin-bottom:0;}
-.callout strong{color:var(--ink);}
-
-.note{border-left:2px solid var(--rule);padding:1.05rem 1.25rem;margin:1.7rem 0;font-family:var(--mono);font-size:.82rem;line-height:1.62;color:var(--ink-3);}
-.note b{color:var(--ink-2);font-weight:600;}
-.notebar{font-family:var(--mono);font-size:.82rem;color:var(--ink-3);line-height:1.6;border-left:2px solid var(--rule);padding-left:1.1rem;margin-top:1.4rem;}
-
-.formula{font-family:var(--mono);background:var(--paper-2);border:1px solid var(--rule);padding:1.1rem 1.3rem;margin:1.6rem 0;font-size:.92rem;line-height:1.7;color:var(--ink);overflow-x:auto;}
-.formula .c{color:var(--ink-3);}
-.formula .g{color:var(--garnet);font-weight:600;}
-.formula .lbl{display:block;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin-bottom:.55rem;}
-
-.figure{margin:1.8rem 0;border:1px solid var(--rule);background:var(--paper-2);}
-.figure .cap{font-family:var(--mono);font-size:.74rem;color:var(--ink-3);line-height:1.55;padding:.85rem 1.1rem;border-top:1px solid var(--rule);}
-.figure .cap b{color:var(--ink-2);}
-.figure svg{display:block;width:100%;height:auto;}
-
-/* ---- attribute tokens (blank vs stated) ---- */
-.tok{font-family:var(--mono);font-size:.82em;padding:.08em .5ch;border:1px solid var(--garnet);white-space:nowrap;}
-.tok.blank{color:var(--garnet);border-style:dashed;background:none;}
-.tok.stated{color:#fff;background:var(--garnet);border-color:var(--garnet);}
-
-/* ---- three-up / two-up grids ---- */
-.moves,.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);margin-top:1rem;}
-.move,.grid3>div{background:var(--paper-2);padding:1.7rem 1.5rem;}
-.move .n,.grid3 .n{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;color:var(--garnet);}
-.move h3,.grid3 h3{font-size:1.16rem;margin:.7rem 0 .5rem;letter-spacing:0;}
-.move p,.grid3 p{margin:0;font-size:.97rem;color:var(--ink-2);line-height:1.55;}
-.split,.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);}
-.split>div,.grid2>div{background:var(--paper-2);padding:1.7rem 1.5rem;}
-.split h3,.grid2 h3{font-size:1.14rem;margin:.6rem 0 .7rem;letter-spacing:0;}
-.split p,.grid2 p{margin:0 0 .8em;font-size:.97rem;color:var(--ink-2);line-height:1.55;}
-.split p:last-child,.grid2 p:last-child{margin-bottom:0;}
-
-/* ---- tables ---- */
-.tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0;}
-.tbl{width:100%;border-collapse:collapse;font-family:var(--mono);font-size:.78rem;min-width:44rem;}
-.tbl th,.tbl td{text-align:left;padding:.62rem .75rem;border-bottom:1px solid var(--rule-2);vertical-align:top;}
-.tbl thead th{border-bottom:1.5px solid var(--ink);font-weight:600;}
-.tbl tbody tr:last-child td{border-bottom:none;}
-.tbl .me{background:var(--garnet-wash);}
-.tbl .me td:first-child{color:var(--garnet);font-weight:600;}
-.tbl-cap{font-family:var(--mono);font-size:.74rem;color:var(--ink-3);margin-top:.9rem;line-height:1.5;max-width:44rem;}
-
-/* ---- ledger (posted price list) ---- */
-.ledger{border-top:1.5px solid var(--ink);margin:1.4rem 0;}
-.ledger .row{display:grid;grid-template-columns:2.4rem 1fr auto;gap:1rem;align-items:baseline;padding:.72rem 0;border-bottom:1px solid var(--rule);}
-.ledger .q{font-family:var(--mono);font-size:.8rem;color:var(--garnet);font-weight:600;}
-.ledger .d{color:var(--ink-2);font-size:.98rem;line-height:1.45;}
-.ledger .d b{color:var(--ink);}
-.ledger .t{font-family:var(--mono);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);white-space:nowrap;text-align:right;}
-@media(max-width:600px){.ledger .row{grid-template-columns:2rem 1fr;}.ledger .t{grid-column:2;text-align:left;margin-top:.15rem;}}
-
-/* ---- papers ---- */
-.papers{border-top:1.5px solid var(--ink);}
-.paper{display:block;border-bottom:1px solid var(--rule);padding:1.25rem 0;transition:.15s;}
-.paper:hover{background:var(--paper-2);padding-left:.6rem;padding-right:.6rem;}
-.paper .pt{font-family:var(--display);font-size:1.14rem;color:var(--ink);line-height:1.25;letter-spacing:-.01em;}
-.paper .pm{font-family:var(--mono);font-size:.74rem;letter-spacing:.03em;color:var(--ink-3);margin-top:.45rem;}
-.paper.newest .pt{color:var(--garnet);}
-.paper .flag{display:inline-block;font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--garnet);padding:.12em .55ch;margin-left:.6ch;vertical-align:middle;}
-
-/* ---- nav grid ---- */
-.navgrid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);}
-.navgrid a{background:var(--paper-2);padding:1.4rem 1.4rem;transition:.15s;}
-.navgrid a:hover{background:var(--paper-3);}
-.navgrid .nt{font-family:var(--display);font-size:1.12rem;color:var(--ink);letter-spacing:-.01em;}
-.navgrid .nd{font-size:.92rem;color:var(--ink-3);margin-top:.35rem;line-height:1.5;}
-.navgrid .arr{color:var(--garnet);}
-
-/* ---- dark band (nexic / deep-time) ---- */
-.band{background:var(--block);color:var(--on-block);border-bottom:none;}
-.band .eyebrow{color:var(--gold-2);}
-.band h2,.band h3{color:var(--on-block);}
-.band .sec-head p,.band .prose p{color:var(--on-block-2);}
-.band .prose strong{color:var(--on-block);}
-.band .stat{font-family:var(--mono);color:var(--gold-2);}
-.band a.link{color:var(--gold-2);}
-.band .btn{border-color:var(--on-block-3);color:var(--on-block);}
-.band .btn:hover{border-color:var(--gold-2);}
-.band .callout{border-left-color:var(--gold);background:rgba(154,123,51,.09);color:var(--on-block-2);}
-.band .callout .h{color:var(--gold-2);}
-.band .callout strong{color:var(--on-block);}
-
-/* ---- disclosure ---- */
-details.disc{border-top:1px solid var(--rule);}
-details.disc>summary{cursor:pointer;list-style:none;padding:1rem 0;display:flex;gap:.9rem;align-items:baseline;font-family:var(--display);font-size:1.1rem;color:var(--ink);transition:color .15s;}
-details.disc>summary:hover{color:var(--garnet);}
-details.disc>summary::-webkit-details-marker{display:none;}
-details.disc>summary .qn{font-family:var(--mono);font-size:.78rem;color:var(--garnet);font-weight:600;flex:none;width:2.4rem;}
-details.disc>summary .mk{margin-left:auto;font-family:var(--mono);color:var(--ink-3);flex:none;transition:transform .2s;}
-details.disc[open]>summary .mk{transform:rotate(45deg);}
-details.disc .ans{padding:0 0 1.5rem 3.3rem;max-width:42rem;}
-details.disc .ans>.prose>p:first-child{margin-top:0;}
-@media(max-width:600px){details.disc .ans{padding-left:0;}}
-
-/* ---- pull quote ---- */
-.pull{font-family:var(--display);font-size:clamp(1.5rem,3.6vw,2.1rem);line-height:1.24;letter-spacing:-.015em;color:var(--ink);max-width:30ch;margin:2.2rem 0;padding-left:1.3rem;border-left:2px solid var(--garnet);}
-.pull em{font-style:italic;}
-
-/* ---- footer ---- */
-footer.site{background:var(--block);color:var(--on-block-2);padding:3.2rem 0 2.4rem;font-size:.9rem;border-top:1px solid #1C2740;}
-footer.site a{color:var(--on-block);}footer.site a:hover{color:#fff;}
-footer.site .foot-grid{display:flex;flex-wrap:wrap;gap:2.4rem 3.5rem;justify-content:space-between;}
-footer.site h4{font-family:var(--mono);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--on-block-3);margin:0 0 .9rem;font-weight:500;}
-footer.site ul{list-style:none;margin:0;padding:0;line-height:2;}
-footer.site .foot-note{color:var(--on-block-3);margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid #1C2740;font-size:.82rem;line-height:1.6;max-width:52rem;}
-
-/* ---- utility ---- */
-.stack>*+*{margin-top:1.1rem;}
-hr.div{border:none;border-top:1px solid var(--rule);margin:2.4rem 0;}
-@media(max-width:820px){.moves,.grid3,.split,.grid2,.navgrid{grid-template-columns:1fr;}}
-@media(max-width:720px){body{font-size:17.5px;}}
+/* this page's own parts; everything else is in css/site.css */
+.inorder{--ink-quiet:var(--ink-2);--ledger:var(--blue);--paper-raised:var(--paper-2);--valid:#7FC7B0;--invalid:#E39A84;--road:var(--paper-3);max-width:66rem;margin:0 auto;padding:0 1.6rem 3rem;font-variant-numeric:lining-nums;}
+.inorder a{color:var(--blue);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em;text-decoration-color:rgba(128,195,255,.45);} .inorder a:hover{text-decoration-color:currentColor;}
+.inorder .station{display:grid;grid-template-columns:4.5rem minmax(0,1fr);padding:clamp(2.8rem,6vw,4.2rem) 0;border-bottom:1px solid var(--rule-2);} .inorder .station:last-of-type{border-bottom:0;}
+.inorder .rail .num{font-family:var(--display);font-size:1.5rem;line-height:1.35;color:var(--ink-3);} .inorder .rail{display:block;position:static;width:auto;}
+@media(max-width:720px){.inorder .station{grid-template-columns:minmax(0,1fr);}}
+.inorder .body{min-width:0;max-width:39rem;}
+.inorder h2{font-size:clamp(1.55rem,3.4vw,2.1rem);line-height:1.16;letter-spacing:-.015em;margin:0 0 .4rem;} .inorder .sub{font-family:var(--ui);font-size:.92rem;color:var(--ink-3);margin:0 0 1.5rem;}
+.inorder h3{font-size:1.36rem;margin:2.2em 0 .6em;} .inorder h4{font-family:var(--ui);font-size:.94rem;font-weight:600;letter-spacing:0;margin:0 0 .4rem;}
+.inorder p{margin:0 0 1.05rem;color:var(--read);} .inorder li,.inorder dd{color:var(--read);} .inorder strong{color:var(--ink);} .inorder ol,.inorder ul{padding-left:1.35rem;} .inorder li{margin-bottom:.8rem;} .inorder li::marker{color:var(--ink-3);}
+.inorder .why,.inorder .source{color:var(--ink-2);} .inorder .source{font-size:1rem;margin-top:1.5rem;}
+.inorder .fnref{font-size:.75em;vertical-align:super;line-height:0;text-decoration:none;}
+.inorder .note{font-size:1rem;line-height:1.56;color:var(--ink-2);background:var(--paper-2);border-radius:4px;padding:1.1rem 1.3rem;margin:1.5rem 0;} .inorder .note .label{color:var(--ink);font-weight:600;} .inorder .note p{color:inherit;margin:0;}
+.inorder figure{margin:2rem 0;} .inorder figure svg{width:100%;height:auto;display:block;} .inorder figure svg text{font-family:var(--ui) !important;font-style:normal;} .inorder figcaption{font-family:var(--ui);font-size:.88rem;line-height:1.55;color:var(--ink-3);margin-top:.7rem;}
+.inorder .svg-ink{fill:var(--ink);} .inorder .svg-quiet{fill:var(--ink-2);} .inorder .svg-road{fill:var(--road);} .inorder .svg-stroke{stroke:var(--ink);} .inorder .svg-line{stroke:var(--paper);} .inorder .svg-tag{fill:var(--paper-2);stroke:var(--rule);} .inorder .svg-x{stroke:var(--invalid);} .inorder .svg-xbox{stroke:var(--invalid);fill:none;}
+.inorder .formal,.inorder .axiom{background:var(--paper-2);border-radius:4px;padding:1.15rem 1.35rem;margin:1.5rem 0;} .inorder .formal .head{font-weight:600;color:var(--ink);} .inorder .formal .head em{font-weight:400;} .inorder .formal p:last-child{margin-bottom:0;}
+.inorder dl.terms{margin:0 0 1.25rem;display:grid;grid-template-columns:minmax(0,1fr);} .inorder dl.terms dt{font-style:italic;margin-top:.45rem;} .inorder dl.terms dd{margin:0;} @media(min-width:40rem){.inorder dl.terms{grid-template-columns:9rem minmax(0,1fr);column-gap:1.25rem;} .inorder dl.terms dd{margin-top:.45rem;}}
+.inorder ol.steps{counter-reset:step;list-style:none;padding:0;margin:1.4rem 0;display:block;border:0;font:inherit;color:inherit;} .inorder ol.steps>li{counter-increment:step;position:relative;padding-left:2.4rem;margin-bottom:1.3rem;} .inorder ol.steps>li::before{content:counter(step);position:absolute;left:0;top:0;font-family:var(--display);font-size:1.2rem;color:var(--ink-3);} .inorder ol.steps .t{font-weight:600;color:var(--ink);}
+.inorder .two-laws{display:grid;gap:1.4rem;margin:1.6rem 0;padding:0;} @media(min-width:44rem){.inorder .two-laws{grid-template-columns:1fr 1fr;}} .inorder .two-laws section{padding:.9rem 0 0;border:0;border-top:1px solid var(--ink-3);} .inorder .two-laws p{margin:0 0 .5rem;font-size:1rem;}
+.inorder .wide{max-width:none;margin-left:0;margin-right:0;padding-left:0;padding-right:0;}
+.inorder table.audit,.inorder table.witness{width:100%;border-collapse:collapse;font-family:var(--ui);font-size:.88rem;line-height:1.5;margin:1rem 0 1.5rem;} .inorder table.audit th,.inorder table.audit td,.inorder table.witness th,.inorder table.witness td{text-align:left;vertical-align:top;padding:.6rem .75rem .6rem 0;border-bottom:1px solid var(--rule-2);color:var(--ink-2);} .inorder table.audit th,.inorder table.witness th{font-weight:600;color:var(--ink);} .inorder thead th{border-bottom-color:var(--ink-3) !important;}
+.inorder .table-wrap{overflow-x:auto;} .inorder .katex{font-size:1.04em;} .inorder .katex-display{overflow-x:auto;overflow-y:hidden;padding:.15rem 0;margin:1rem 0;}
+.inorder .demo{border:1px solid var(--rule-2);border-radius:4px;background:var(--paper-2);padding:1.3rem 1.4rem 1.4rem;margin:1.9rem 0;} .inorder .demo h3{margin:0 0 .6rem;font-size:1.24rem;}
+.inorder .controls{display:grid;gap:.75rem;margin:.75rem 0 1rem;justify-items:start;} .inorder table.detectors{border-collapse:collapse;font-family:var(--ui);font-size:.92rem;} .inorder table.detectors th,.inorder table.detectors td{padding:.25rem .6rem .25rem 0;text-align:center;font-weight:400;} .inorder table.detectors th[scope="row"]{text-align:left;padding-right:1rem;} .inorder table.detectors input{width:1.15rem;height:1.15rem;accent-color:var(--blue);cursor:pointer;}
+.inorder .presets{display:flex;flex-wrap:wrap;gap:.5rem;} .inorder .presets button{font-family:var(--ui);font-size:.88rem;color:var(--ink-2);background:none;border:1px solid var(--rule);border-radius:3px;padding:.42rem .8rem;cursor:pointer;} .inorder .presets button:hover{color:#fff;border-color:var(--ink-3);} .inorder .presets button[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#0B1220;font-weight:500;}
+.inorder .readout{margin:0 0 1rem;font-size:1rem;} .inorder .lattice{display:grid;gap:.55rem;} .inorder .rank{display:flex;flex-wrap:wrap;justify-content:center;gap:.45rem;}
+.inorder .cell{display:inline-flex;align-items:center;gap:.45rem;padding:.34rem .6rem .34rem .45rem;border:1px solid var(--rule);border-radius:3px;background:var(--paper);font-size:.98rem;min-width:6.4rem;} .inorder .cell .set{font-style:italic;} .inorder .cell .tag{font-family:var(--ui);font-size:.78rem;} .inorder .cell.valid{border-color:var(--valid);} .inorder .cell.valid .tag{color:var(--valid);} .inorder .cell.p2 .tag,.inorder .cell.p3 .tag{color:var(--invalid);}
+.inorder .mark{width:1rem;height:1rem;flex:none;} .inorder .legend{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;font-family:var(--ui);font-size:.88rem;color:var(--ink-2);margin-top:1rem;} .inorder .legend span{display:inline-flex;align-items:center;gap:.4rem;}
+.inorder .axioms{display:grid;gap:.9rem;margin:1.25rem 0 1.75rem;} .inorder .axiom{margin:0;} .inorder .axiom p{margin:0;} .inorder .axiom .katex-display{margin:.6rem 0 0;}
+.inorder dl.unpack{margin:0 0 1rem;} .inorder dl.unpack dt{font-weight:600;margin-top:1.1rem;} .inorder dl.unpack dd{margin:.25rem 0 0;} .inorder .nowrap{white-space:nowrap;}
 </style>
-<style>
-/* Aethic Reasoning, in Order: the page's own components, scoped, on the kit's palette */
-.inorder{--paper-raised:var(--paper-2);--ink-quiet:var(--ink-2);--ledger:var(--garnet);--valid:#7fc495;--invalid:#e08b8b;--road:var(--paper-3);--measure:40rem;
-  max-width:74rem;margin:0 auto;padding:0 1.6rem 4rem;font-family:var(--body);color:var(--ink);}
-.inorder h2,.inorder h3,.inorder h4,.inorder .rail .num{font-family:var(--display);}
-.inorder a{color:var(--garnet);text-underline-offset:.18em;}
-.inorder .route{list-style:none;margin:2rem 0 0;padding:0;display:grid;gap:.35rem 2.5rem;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));max-width:44rem;}
-.inorder {
-    margin: 0;
-    background: var(--paper);
-    color: var(--ink);
-    font-family: "STIX Two Text", "STIX Two", Georgia, serif;
-    font-size: 1.125rem;
-    line-height: 1.62;
-    font-variant-numeric: oldstyle-nums;
-  }
-.inorder a { color: var(--ledger); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
-.inorder a:hover { text-decoration-thickness: 2px; }
-.inorder :focus-visible { outline: 2px solid var(--ledger); outline-offset: 3px; border-radius: 2px; }
-.inorder { max-width: 74rem; margin: 0 auto; padding: 0 1rem 4rem; }
-.inorder .opening { padding: 3.5rem 0 2.5rem; border-bottom: 1px solid var(--rule); }
-.inorder .opening h1 {
-    font-size: clamp(2.3rem, 5.5vw, 3.6rem);
-    line-height: 1.08; font-weight: 400; letter-spacing: -0.01em;
-    margin: 0 0 1.1rem; max-width: 24ch;
-  }
-.inorder .opening p { max-width: var(--measure); margin: 0; color: var(--ink-quiet); font-size: 1.2rem; }
-.inorder .route { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; gap: 0.35rem 2.5rem;
-           grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); max-width: 44rem; }
-.inorder .route li { display: flex; gap: 0.6rem; align-items: baseline; }
-.inorder .route .n { font-variant-numeric: lining-nums; color: var(--ledger); font-weight: 600; min-width: 1ch; }
-.inorder .route a { color: var(--ink); text-decoration: none; }
-.inorder .route a:hover { color: var(--ledger); text-decoration: underline; }
-.inorder .station { padding: 3rem 0 3.25rem; border-bottom: 1px solid var(--rule); display: grid; grid-template-columns: minmax(0, 1fr); }
-.inorder .station:last-of-type { border-bottom: 0; }
-.inorder .rail { margin-bottom: 1rem; }
-.inorder .rail .num {
-    display: block; font-size: 3.4rem; line-height: 1; font-weight: 400;
-    color: var(--ledger); font-variant-numeric: lining-nums;
-  }
-.inorder .rail .what { display: block; color: var(--ink-quiet); font-style: italic; font-size: 1rem; margin-top: 0.35rem; }
-.inorder .body { min-width: 0; }
-.inorder .body > * { max-width: var(--measure); }
-.inorder .body > .wide { max-width: 50rem; }
-.inorder h2 { font-size: clamp(1.6rem, 3.2vw, 2.1rem); line-height: 1.18; font-weight: 400; margin: 0 0 1.2rem; letter-spacing: -0.005em; }
-.inorder h3 { font-size: 1.2rem; font-weight: 600; margin: 2.2rem 0 0.6rem; }
-.inorder p { margin: 0 0 1rem; }
-.inorder .why { color: var(--ink-quiet); font-style: italic; }
-.inorder .source { font-size: 0.95rem; color: var(--ink-quiet); margin-top: 1.5rem; }
-.inorder .verbatim ol { padding-left: 1.4rem; }
-.inorder .verbatim li { margin-bottom: 0.9rem; padding-left: 0.2rem; }
-.inorder .verbatim li::marker { color: var(--ledger); font-variant-numeric: lining-nums; }
-.inorder .fnref { font-size: 0.75em; vertical-align: super; line-height: 0; text-decoration: none; font-variant-numeric: lining-nums; }
-.inorder .note {
-    font-size: 0.95rem; line-height: 1.55; color: var(--ink-quiet);
-    border-left: 2px solid var(--rule); padding: 0.1rem 0 0.1rem 1rem; margin: 0 0 1.5rem;
-  }
-.inorder .note .label { font-style: italic; color: var(--ink); }
-.inorder figure { margin: 2rem 0; }
-.inorder figure svg { width: 100%; height: auto; display: block; }
-.inorder figcaption { font-size: 0.95rem; color: var(--ink-quiet); margin-top: 0.6rem; max-width: var(--measure); }
-.inorder .svg-ink { fill: var(--ink); }
-.inorder .svg-quiet { fill: var(--ink-quiet); }
-.inorder .svg-road { fill: var(--road); }
-.inorder .svg-stroke { stroke: var(--ink); }
-.inorder .svg-line { stroke: var(--paper); }
-.inorder .svg-tag { fill: var(--paper-raised); stroke: var(--rule); }
-.inorder .svg-x { stroke: var(--invalid); }
-.inorder .svg-xbox { stroke: var(--invalid); fill: none; }
-.inorder .formal {
-    background: var(--paper-raised); border: 1px solid var(--rule); border-left: 3px solid var(--ledger);
-    padding: 1rem 1.25rem; margin: 1.5rem 0;
-  }
-.inorder .formal .head { font-weight: 700; }
-.inorder .formal .head em { font-weight: 400; }
-.inorder .formal p:last-child { margin-bottom: 0; }
-.inorder dl.terms { margin: 0 0 1.25rem; display: grid; grid-template-columns: minmax(0, 1fr); }
-.inorder dl.terms dt { font-style: italic; margin-top: 0.55rem; }
-.inorder dl.terms dd { margin: 0; }
-@media (min-width: 40rem) {.inorder dl.terms { grid-template-columns: 9rem minmax(0, 1fr); column-gap: 1.25rem; }
-.inorder dl.terms dt { margin-top: 0.45rem; }
-.inorder dl.terms dd { margin-top: 0.45rem; }}
-.inorder ol.steps { counter-reset: step; list-style: none; padding: 0; margin: 1.25rem 0; }
-.inorder ol.steps > li { counter-increment: step; position: relative; padding-left: 2.6rem; margin-bottom: 1.3rem; }
-.inorder ol.steps > li::before {
-    content: counter(step); position: absolute; left: 0; top: 0.05rem;
-    width: 1.8rem; height: 1.8rem; border: 1px solid var(--ledger); color: var(--ledger);
-    display: grid; place-items: center; font-size: 0.95rem; font-variant-numeric: lining-nums;
-  }
-.inorder ol.steps .t { font-style: italic; }
-.inorder .two-laws { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; margin: 1.5rem 0; }
-@media (min-width: 44rem) {.inorder .two-laws { grid-template-columns: 1fr 1fr; }}
-.inorder .two-laws section { border-top: 2px solid var(--ink); padding-top: 0.6rem; }
-.inorder .two-laws h4 { margin: 0 0 0.4rem; font-size: 1.05rem; font-weight: 600; }
-.inorder .two-laws p { margin: 0 0 0.5rem; }
-.inorder table.audit { width: 100%; border-collapse: collapse; font-size: 0.95rem; line-height: 1.45; margin: 1rem 0 1.5rem; }
-.inorder table.audit th, .inorder table.audit td { text-align: left; vertical-align: top; padding: 0.55rem 0.75rem 0.55rem 0; border-bottom: 1px solid var(--rule); }
-.inorder table.audit th { font-weight: 600; border-bottom: 1px solid var(--ink); }
-.inorder .table-wrap { overflow-x: auto; }
-.inorder .katex { font-size: 1.04em; }
-.inorder .katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.15rem 0; margin: 1rem 0; }
-.inorder .demo { border: 1px solid var(--rule); background: var(--paper-raised); padding: 1.1rem 1.1rem 1.25rem; margin: 1.75rem 0; }
-.inorder .demo h3 { margin-top: 0; }
-.inorder .controls { display: grid; gap: 0.75rem; margin: 0.75rem 0 1rem; justify-items: start; }
-.inorder table.detectors { border-collapse: collapse; }
-.inorder table.detectors th, .inorder table.detectors td { padding: 0.25rem 0.6rem 0.25rem 0; text-align: center; font-weight: 400; }
-.inorder table.detectors th[scope="row"] { text-align: left; font-style: italic; padding-right: 1rem; }
-.inorder table.detectors input { width: 1.15rem; height: 1.15rem; accent-color: var(--ledger); cursor: pointer; }
-.inorder .presets { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-.inorder .presets button {
-    font: inherit; font-size: 0.95rem; color: var(--ink); background: transparent;
-    border: 1px solid var(--rule); padding: 0.3rem 0.7rem; cursor: pointer;
-  }
-.inorder .presets button:hover { border-color: var(--ledger); color: var(--ledger); }
-.inorder .presets button[aria-pressed="true"] { border-color: var(--ledger); background: var(--paper); color: var(--ledger); }
-.inorder .readout { margin: 0 0 0.9rem; }
-.inorder .lattice { display: grid; gap: 0.55rem; }
-.inorder .rank { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.45rem; }
-.inorder .cell {
-    display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.3rem 0.55rem 0.3rem 0.4rem;
-    border: 1px solid var(--rule); background: var(--paper); font-size: 0.98rem; min-width: 6.4rem;
-  }
-.inorder .cell .set { font-style: italic; }
-.inorder .cell .tag { font-size: 0.78rem; font-variant-numeric: lining-nums; }
-.inorder .cell.valid { border-color: var(--valid); }
-.inorder .cell.valid .tag { color: var(--valid); }
-.inorder .cell.p2 .tag, .inorder .cell.p3 .tag { color: var(--invalid); }
-.inorder .mark { width: 1rem; height: 1rem; flex: none; }
-.inorder .legend { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; font-size: 0.95rem; color: var(--ink-quiet); margin-top: 1rem; }
-.inorder .legend span { display: inline-flex; align-items: center; gap: 0.4rem; }
-.inorder table.witness { border-collapse: collapse; font-size: 0.97rem; margin: 0.75rem 0 1rem; }
-.inorder table.witness th, .inorder table.witness td { text-align: left; vertical-align: top; padding: 0.45rem 1.1rem 0.45rem 0; border-bottom: 1px solid var(--rule); }
-.inorder table.witness th { font-weight: 600; border-bottom: 1px solid var(--ink); }
-.inorder .axioms { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.9rem; margin: 1.25rem 0 1.75rem; }
-.inorder .axiom { border: 1px solid var(--rule); border-left: 3px solid var(--ledger); background: var(--paper-raised); padding: 0.85rem 1.1rem; }
-.inorder .axiom h4 { margin: 0 0 0.35rem; font-size: 1rem; font-weight: 600; }
-.inorder .axiom p { margin: 0; }
-.inorder .axiom .katex-display { margin: 0.6rem 0 0; }
-.inorder dl.unpack { margin: 0 0 1rem; }
-.inorder dl.unpack dt { font-weight: 600; margin-top: 1.1rem; }
-.inorder dl.unpack dd { margin: 0.25rem 0 0; }
-.inorder ol.procedure { padding-left: 1.4rem; }
-.inorder ol.procedure li { margin-bottom: 0.5rem; }
-.inorder ol.procedure li::marker { color: var(--ledger); font-variant-numeric: lining-nums; }
-.inorder .nowrap { white-space: nowrap; }
-.inorder .channels { padding-left: 1.2rem; }
-.inorder .channels li { margin-bottom: 0.45rem; }
-@media (min-width: 66rem) {.inorder .station { grid-template-columns: 9rem minmax(0, 1fr); column-gap: 3rem; }
-.inorder .rail { margin: 0; }
-.inorder .rail-inner { position: sticky; top: 1.5rem; }
-.inorder .station-1 .body { display: grid; grid-template-columns: minmax(0, var(--measure)) minmax(0, 17rem); column-gap: 2.5rem; align-items: start; }
-.inorder .station-1 .body > * { grid-column: 1; }
-.inorder .station-1 .body > .side { grid-column: 2; grid-row: 2 / span 2; max-width: none; }
-.inorder .station-1 .body > figure, .inorder .station-1 .body > .after { grid-column: 1 / -1; }}
-</style>
-<header class="mast indexed">
+<header class="mast">
   <div class="wide">
-    <div class="kicker">Aethic reasoning &middot; six steps &middot; in the author&rsquo;s order</div>
-    <h1>Aethic reasoning,<br><em>in order.</em></h1>
-    <p class="standfirst">Six steps, taken in the order that makes the framework legible: a thought experiment, a derivation from the postulates to a measured pattern, the theorem underneath the derivation, the principle the theorem becomes when it is iterated, the same machinery read as a semantics for counterfactuals, and the axioms and algebra everything runs on.</p>
-    <div class="meta"><span>six steps</span><span>a live four-slit demonstrator</span><span>by Ajax Benander</span><span>not yet peer-reviewed</span></div>
+    <h1>Aethic reasoning, in order</h1>
+    <p class="standfirst">Six steps, in the order that makes the framework clearest: a thought experiment, a derivation from the postulates to a measured pattern, the theorem under the derivation, what the theorem becomes when it is repeated, the same machinery as a semantics for counterfactuals, and the axioms and algebra under all of it.</p>
+    <div class="meta"><span>With a four-slit demonstration you can run</span><span>By Ajax Benander</span><span>Not yet peer-reviewed</span></div>
   </div>
 </header>
 
 <div class="inorder">
-<nav aria-label="The six steps"><ol class="route" aria-label="The six steps">
-      <li><span class="n">1</span><a href="#hitchhiker">The hitchhiker on the backroads</a></li>
-      <li><span class="n">2</span><a href="#two-tag">The two-tag deduction</a></li>
-      <li><span class="n">3</span><a href="#powerset">The powerset invalidation theorem</a></li>
-      <li><span class="n">4</span><a href="#feedback">The validity feedback principle</a></li>
-      <li><span class="n">5</span><a href="#counterfactuals">Counterfactuals by reopening</a></li>
-      <li><span class="n">6</span><a href="#tree">The Aethic tree: axioms and algebra</a></li>
-    </ol></nav>
+<nav aria-label="The six steps"></nav>
 
   
 
   <!-- 1 ======================================================================================== -->
   <section class="station station-1" id="hitchhiker" aria-labelledby="h-1">
-    <div class="rail"><div class="rail-inner"><span class="num">1</span><span class="what">The thought experiment</span></div></div>
+    <div class="rail"><span class="num">1</span></div>
     <div class="body">
       <h2 id="h-1">Illustrative thought experiment on the Aethic “Big Three” principles</h2>
+<p class="sub">The thought experiment</p>
       <div class="verbatim">
         <p>Alice and Bob drive in their car on the backroads. Alice, the driver, spots a hitchhiker on the side of the road, and mentions this to Bob. Bob (whose Aethus we will call “Bob before”), wonders which side of the road the hitchhiker is on, then immediately afterwards looks out the window. Upon seeing that the hitchhiker is on their side of the road, Bob transitions to the Aethus “Bob after”.</p>
         <ol>
@@ -493,9 +129,10 @@ hr.div{border:none;border-top:1px solid var(--rule);margin:2.4rem 0;}
 
   <!-- 2 ======================================================================================== -->
   <section class="station" id="two-tag" aria-labelledby="h-2">
-    <div class="rail"><div class="rail-inner"><span class="num">2</span><span class="what">The derivation</span></div></div>
+    <div class="rail"><span class="num">2</span></div>
     <div class="body">
       <h2 id="h-2">The two-tag deduction</h2>
+<p class="sub">The derivation</p>
       <p>The polarized double slit, walked from the postulates to both of its empirical faces: the analyzer’s readout probabilities and the screen’s intensity pattern. Every trigonometric factor is the Bloch face’s contribution and every \(x\)-dependence is spacetime’s; the elementary alternatives are their products, a spacetime route through one slit carrying a Bloch route to that slit’s tag.</p>
 
       <h3>Terms</h3>
@@ -563,9 +200,10 @@ hr.div{border:none;border-top:1px solid var(--rule);margin:2.4rem 0;}
 
   <!-- 3 ======================================================================================== -->
   <section class="station" id="powerset" aria-labelledby="h-3">
-    <div class="rail"><div class="rail-inner"><span class="num">3</span><span class="what">The theorem underneath</span></div></div>
+    <div class="rail"><span class="num">3</span></div>
     <div class="body">
       <h2 id="h-3">The powerset invalidation theorem</h2>
+<p class="sub">The theorem underneath</p>
       <p>The two-tag deduction is one instance of a classification that covers every multi-slit experiment under every detector configuration. It replaces the Heisenberg cut with a partition: coherence survives within a class of slits no record can tell apart, and dies across any two classes some record separates. Nothing else decides it: no size, no mass, no observer.</p>
 
       <div class="formal">
@@ -612,9 +250,10 @@ hr.div{border:none;border-top:1px solid var(--rule);margin:2.4rem 0;}
 
   <!-- 4 ======================================================================================== -->
   <section class="station" id="feedback" aria-labelledby="h-4">
-    <div class="rail"><div class="rail-inner"><span class="num">4</span><span class="what">The theorem, iterated</span></div></div>
+    <div class="rail"><span class="num">4</span></div>
     <div class="body">
       <h2 id="h-4">The validity feedback principle</h2>
+<p class="sub">The theorem, iterated</p>
       <p>A record is any degree of freedom correlated with an alternative and stated in some refinement of some Aethus. Nothing called measurement appears in that definition. So once collapse is read as invalidity, anybody gets a say in it.</p>
 
       <div class="formal">
@@ -642,9 +281,10 @@ hr.div{border:none;border-top:1px solid var(--rule);margin:2.4rem 0;}
 
   <!-- 5 ======================================================================================== -->
   <section class="station" id="counterfactuals" aria-labelledby="h-5">
-    <div class="rail"><div class="rail-inner"><span class="num">5</span><span class="what">The modal face</span></div></div>
+    <div class="rail"><span class="num">5</span></div>
     <div class="body">
       <h2 id="h-5">Counterfactuals by reopening</h2>
+<p class="sub">The modal face</p>
       <p>The machinery validity feedback runs in physics is first a semantics for counterfactuals, and it needs no similarity ordering over worlds. To evaluate <em>if \(X\) had been the case, \(Y\) would have been</em> at an information state \(A\):</p>
       <ol class="procedure">
         <li><em>Reopen.</em> Blank the antecedent’s attributes, clearing what they are declared to rest on, while keeping the content the chosen scope protects. The intermediates are the largest restrictions of \(A\) that do this.</li>
@@ -677,9 +317,10 @@ hr.div{border:none;border-top:1px solid var(--rule);margin:2.4rem 0;}
 
   <!-- 6 ======================================================================================== -->
   <section class="station" id="tree" aria-labelledby="h-6">
-    <div class="rail"><div class="rail-inner"><span class="num">6</span><span class="what">The axioms</span></div></div>
+    <div class="rail"><span class="num">6</span></div>
     <div class="body">
       <h2 id="h-6">The Aethic tree: axioms and algebra</h2>
+<p class="sub">The axioms</p>
       <p>Everything above runs on four statements and one composition. They are listed first, in the wording the long paper fixes, and then unpacked as algebra.</p>
 
       <div class="axioms">

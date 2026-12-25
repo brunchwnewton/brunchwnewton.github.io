@@ -1,88 +1,96 @@
 <style>
 /* ===== Full-generality Powerset widget ===== */
-.pst-drawer{margin:2rem 0;border:1px solid var(--ink,#1A1B18);background:var(--paper-2,#F7F6F0);}
+.pst-drawer{margin:2rem 0;border:1px solid var(--ink);background:var(--paper-2);}
 .pst-drawer>summary{list-style:none;cursor:pointer;padding:1.1rem 1.4rem;display:flex;align-items:center;gap:1rem;}
 .pst-drawer>summary::-webkit-details-marker{display:none;}
 .pst-drawer>summary::marker{content:"";}
-.pst-drawer>summary:hover{background:var(--paper-3,#E7E5DB);}
-.pst-kicker{font-family:var(--mono,"IBM Plex Mono",ui-monospace,Menlo,monospace);font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--garnet,#7E1D2E);font-weight:600;margin-bottom:.3rem;}
-.pst-title{font-family:var(--display,"Fraunces",Georgia,serif);font-size:1.18rem;color:var(--ink,#1A1B18);line-height:1.3;}
-.pst-sub{font-size:.82rem;color:var(--ink-3,#6E6F65);margin-top:.25rem;line-height:1.5;}
-.pst-chevron{margin-left:auto;color:var(--garnet,#7E1D2E);font-family:var(--mono,"IBM Plex Mono",ui-monospace,Menlo,monospace);font-size:1rem;transition:transform .2s ease;flex-shrink:0;}
+.pst-drawer>summary:hover{background:var(--paper-3);}
+.pst-kicker{font-family:var(--ui);font-size:0.8rem;color:var(--garnet);font-weight:600;margin-bottom:.3rem;}
+.pst-title{font-family:var(--display);font-size:1.18rem;color:var(--ink);line-height:1.3;}
+.pst-sub{font-size:0.98rem;color:var(--ink-3);margin-top:.25rem;line-height:1.5;}
+.pst-chevron{margin-left:auto;color:var(--garnet);font-family:var(--ui);font-size:1rem;transition:transform .2s ease;flex-shrink:0;}
 .pst-drawer[open] .pst-chevron{transform:rotate(90deg);}
 @media (prefers-reduced-motion: reduce){.pst-chevron{transition:none;}}
-.pst-widget{padding:.6rem 1.4rem 1.4rem;border-top:1px solid var(--rule,#D6D4C9);color:var(--ink-2,#43443E);}
-.pst-widget h4{font-family:var(--mono,"IBM Plex Mono",ui-monospace,Menlo,monospace);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--garnet,#7E1D2E);margin:1.2rem 0 .55rem;font-weight:600;}
+.pst-widget{padding:.6rem 1.4rem 1.4rem;border-top:1px solid var(--rule);color:var(--ink-2);}
+.pst-widget h4{font-family:var(--ui);font-size:0.8rem;color:var(--garnet);margin:1.2rem 0 .55rem;font-weight:600;}
 .pst-widget h4:first-child{margin-top:.7rem;}
 .pst-slit-selector{display:flex;gap:.4rem;margin-bottom:.8rem;}
-.pst-slit-selector button{flex:1;padding:.45rem;background:var(--paper,#EEEDE6);border:1px solid var(--rule,#D6D4C9);color:var(--ink,#1A1B18);cursor:pointer;font-family:var(--mono,"IBM Plex Mono",ui-monospace,Menlo,monospace);font-size:.85rem;transition:.14s;}
-.pst-slit-selector button:hover{color:var(--ink,#1A1B18);border-color:var(--ink-3,#6E6F65);}
-.pst-slit-selector button.active{background:var(--garnet,#7E1D2E);border-color:var(--garnet,#7E1D2E);color:#fff;}
+.pst-slit-selector button{flex:1;padding:.45rem;background:var(--paper);border:1px solid var(--rule);color:var(--ink);cursor:pointer;font-family:var(--ui);font-size:1.02rem;transition:.14s;}
+.pst-slit-selector button:hover{color:var(--ink);border-color:var(--ink-3);}
+.pst-slit-selector button.active{background:var(--garnet);border-color:var(--garnet);color:#fff;}
 .pst-slit-viz{margin-bottom:.9rem;display:flex;justify-content:center;}
 .pst-detector-list{margin-bottom:.75rem;}
-.pst-detector-card{background:var(--paper,#EEEDE6);border:1px solid var(--rule,#D6D4C9);padding:.7rem .85rem;margin-bottom:.45rem;}
+.pst-detector-card{background:var(--paper);border:1px solid var(--rule);padding:.7rem .85rem;margin-bottom:.45rem;}
 .pst-detector-header{display:flex;align-items:center;gap:.6rem;margin-bottom:.5rem;}
-.pst-detector-name{font-family:var(--mono,"IBM Plex Mono",ui-monospace,Menlo,monospace);font-size:.82rem;color:var(--ink,#1A1B18);font-weight:600;}
-.pst-detector-summary{font-family:var(--mono,"IBM Plex Mono",ui-monospace,Menlo,monospace);font-size:.74rem;color:var(--ink-2,#43443E);flex:1;}
-.pst-btn-remove{background:transparent;border:none;color:var(--ink-2,#43443E);cursor:pointer;font-size:1.1rem;padding:0 .3rem;line-height:1;}
-.pst-btn-remove:hover{color:var(--garnet,#7E1D2E);}
+.pst-detector-name{font-family:var(--ui);font-size:0.98rem;color:var(--ink);font-weight:600;}
+.pst-detector-summary{font-family:var(--ui);font-size:0.89rem;color:var(--ink-2);flex:1;}
+.pst-btn-remove{background:transparent;border:none;color:var(--ink-2);cursor:pointer;font-size:1.1rem;padding:0 .3rem;line-height:1;}
+.pst-btn-remove:hover{color:var(--garnet);}
 .pst-slit-toggles{display:flex;gap:.3rem;flex-wrap:wrap;}
-.pst-slit-toggle{padding:.3rem .6rem;background:var(--paper-2,#F7F6F0);border:1px solid var(--rule,#D6D4C9);color:var(--ink-2,#43443E);cursor:pointer;font-family:var(--mono,"IBM Plex Mono",ui-monospace,Menlo,monospace);font-size:.76rem;transition:.14s;}
-.pst-slit-toggle:hover{color:var(--ink,#1A1B18);}
-.pst-slit-toggle.on{background:var(--garnet,#7E1D2E);border-color:var(--garnet,#7E1D2E);color:#fff;}
-.pst-empty-state{padding:.8rem;border:1px dashed var(--rule,#D6D4C9);text-align:center;color:var(--ink-3,#6E6F65);font-size:.82rem;}
+.pst-slit-toggle{padding:.3rem .6rem;background:var(--paper-2);border:1px solid var(--rule);color:var(--ink-2);cursor:pointer;font-family:var(--ui);font-size:0.91rem;transition:.14s;}
+.pst-slit-toggle:hover{color:var(--ink);}
+.pst-slit-toggle.on{background:var(--garnet);border-color:var(--garnet);color:#fff;}
+.pst-empty-state{padding:.8rem;border:1px solid var(--rule);text-align:center;color:var(--ink-3);font-size:0.98rem;}
 .pst-btn-row{display:flex;gap:.5rem;flex-wrap:wrap;}
-.pst-btn{padding:.5rem 1rem;cursor:pointer;font-family:var(--mono,"IBM Plex Mono",ui-monospace,Menlo,monospace);font-size:.78rem;letter-spacing:.02em;border:1px solid transparent;transition:.14s;}
-.pst-btn-add{background:var(--paper,#EEEDE6);border-color:var(--rule,#D6D4C9);color:var(--ink-2,#43443E);}
-.pst-btn-add:hover{border-color:var(--ink-3,#6E6F65);}
-.pst-btn-apply{background:var(--garnet,#7E1D2E);border-color:var(--garnet,#7E1D2E);color:#fff;font-weight:600;}
-.pst-btn-apply:hover{background:var(--garnet-2,#9C2A3C);}
-.pst-btn-reset{background:transparent;border-color:var(--rule,#D6D4C9);color:var(--ink-3,#6E6F65);}
-.pst-btn-reset:hover{color:var(--ink,#1A1B18);}
+.pst-btn{padding:.5rem 1rem;cursor:pointer;font-family:var(--ui);font-size:0.94rem;border:1px solid transparent;transition:.14s;}
+.pst-btn-add{background:var(--paper);border-color:var(--rule);color:var(--ink-2);}
+.pst-btn-add:hover{border-color:var(--ink-3);}
+.pst-btn-apply{background:var(--garnet);border-color:var(--garnet);color:#fff;font-weight:600;}
+.pst-btn-apply:hover{background:var(--garnet-2);}
+.pst-btn-reset{background:transparent;border-color:var(--rule);color:var(--ink-3);}
+.pst-btn-reset:hover{color:var(--ink);}
 .pst-legend{display:flex;gap:1.1rem;justify-content:center;margin-bottom:.75rem;flex-wrap:wrap;}
-.pst-legend-item{display:flex;align-items:center;gap:.4rem;font-family:var(--mono,"IBM Plex Mono",ui-monospace,Menlo,monospace);font-size:.68rem;color:var(--ink-3,#6E6F65);}
+.pst-legend-item{display:flex;align-items:center;gap:.4rem;font-family:var(--ui);font-size:0.82rem;color:var(--ink-3);}
 .pst-legend-swatch{width:11px;height:11px;}
-.pst-legend-swatch.sw-valid{background:rgba(126,29,46,.12);border:1px solid var(--garnet,#7E1D2E);}
-.pst-legend-swatch.sw-p2{background:var(--paper-3,#E7E5DB);border:1px dashed var(--ink-3,#6E6F65);}
-.pst-legend-swatch.sw-p3{background:rgba(126,29,46,.10);border:1px dashed var(--garnet,#7E1D2E);}
-.pst-grid-scroll{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:var(--rule,#D6D4C9) transparent;}
+.pst-legend-swatch.sw-valid{background:rgba(128,195,255,.12);border:1px solid var(--garnet);}
+.pst-legend-swatch.sw-p2{background:var(--paper-3);border:1px solid var(--ink-3);}
+.pst-legend-swatch.sw-p3{background:rgba(128,195,255,.10);border:1px solid var(--garnet);}
+.pst-grid-scroll{overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:var(--rule) transparent;}
 .pst-grid-scroll::-webkit-scrollbar{height:6px;}
 .pst-grid-scroll::-webkit-scrollbar-track{background:transparent;}
-.pst-grid-scroll::-webkit-scrollbar-thumb{background:var(--rule,#D6D4C9);}
+.pst-grid-scroll::-webkit-scrollbar-thumb{background:var(--rule);}
 .pst-powerset-grid{display:grid;gap:.35rem;}
-.pst-grid-cell{padding:.5rem .3rem;background:var(--paper,#EEEDE6);border:1px solid var(--rule,#D6D4C9);display:flex;flex-direction:column;align-items:center;gap:.32rem;position:relative;transition:background .2s,border-color .2s;min-width:0;}
+.pst-grid-cell{padding:.5rem .3rem;background:var(--paper);border:1px solid var(--rule);display:flex;flex-direction:column;align-items:center;gap:.32rem;position:relative;transition:background .2s,border-color .2s;min-width:0;}
 .pst-cell-circles{display:flex;gap:.22rem;}
 .pst-circle{width:11px;height:11px;border-radius:50%;border:1.5px solid;transition:.2s;flex-shrink:0;}
-.pst-cell-label{font-family:var(--mono,"IBM Plex Mono",ui-monospace,Menlo,monospace);font-size:.64rem;white-space:nowrap;}
-.pst-grid-cell.pst-valid{background:rgba(126,29,46,.05);border-color:var(--garnet,#7E1D2E);}
-.pst-grid-cell.pst-valid:hover{background:rgba(126,29,46,.12);}
-.pst-grid-cell.pst-valid .pst-circle{border-color:var(--garnet,#7E1D2E);}
-.pst-grid-cell.pst-valid .pst-circle.filled{background:var(--garnet,#7E1D2E);}
-.pst-grid-cell.pst-valid .pst-cell-label{color:var(--garnet,#7E1D2E);font-weight:600;}
-.pst-grid-cell.pst-invalid-p2,.pst-grid-cell.pst-invalid-p3{opacity:.5;background:var(--paper-2,#F7F6F0);border-style:dashed;border-color:var(--rule,#D6D4C9);}
-.pst-grid-cell.pst-invalid-p2 .pst-circle,.pst-grid-cell.pst-invalid-p3 .pst-circle{border-color:var(--ink-3,#6E6F65);}
-.pst-grid-cell.pst-invalid-p2 .pst-circle.filled{background:var(--ink-3,#6E6F65);border-color:var(--ink-3,#6E6F65);}
-.pst-grid-cell.pst-invalid-p3 .pst-circle.filled{background:var(--garnet-2,#9C2A3C);border-color:var(--garnet-2,#9C2A3C);}
-.pst-grid-cell.pst-invalid-p2 .pst-cell-label{color:var(--ink-3,#6E6F65);text-decoration:line-through;text-decoration-thickness:1px;}
-.pst-grid-cell.pst-invalid-p3 .pst-cell-label{color:var(--garnet-2,#9C2A3C);text-decoration:line-through;text-decoration-thickness:1px;}
+.pst-cell-label{font-family:var(--ui);font-size:0.8rem;white-space:nowrap;}
+.pst-grid-cell.pst-valid{background:rgba(128,195,255,.05);border-color:var(--garnet);}
+.pst-grid-cell.pst-valid:hover{background:rgba(128,195,255,.12);}
+.pst-grid-cell.pst-valid .pst-circle{border-color:var(--garnet);}
+.pst-grid-cell.pst-valid .pst-circle.filled{background:var(--garnet);}
+.pst-grid-cell.pst-valid .pst-cell-label{color:var(--garnet);font-weight:600;}
+.pst-grid-cell.pst-invalid-p2,.pst-grid-cell.pst-invalid-p3{opacity:.5;background:var(--paper-2);border-style:solid;border-color:var(--rule);}
+.pst-grid-cell.pst-invalid-p2 .pst-circle,.pst-grid-cell.pst-invalid-p3 .pst-circle{border-color:var(--ink-3);}
+.pst-grid-cell.pst-invalid-p2 .pst-circle.filled{background:var(--ink-3);border-color:var(--ink-3);}
+.pst-grid-cell.pst-invalid-p3 .pst-circle.filled{background:var(--garnet-2);border-color:var(--garnet-2);}
+.pst-grid-cell.pst-invalid-p2 .pst-cell-label{color:var(--ink-3);text-decoration:line-through;text-decoration-thickness:1px;}
+.pst-grid-cell.pst-invalid-p3 .pst-cell-label{color:var(--garnet-2);text-decoration:line-through;text-decoration-thickness:1px;}
 .pst-x-overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;}
-.pst-caption{text-align:center;font-family:var(--mono,"IBM Plex Mono",ui-monospace,Menlo,monospace);font-size:.72rem;color:var(--ink-3,#6E6F65);line-height:1.55;margin-top:.6rem;}
+.pst-caption{text-align:center;font-family:var(--ui);font-size:0.86rem;color:var(--ink-3);line-height:1.55;margin-top:.6rem;}
 .pst-grid-cell.pst-compact{padding:.32rem .18rem;gap:.2rem;}
 .pst-grid-cell.pst-compact .pst-circle{width:8px;height:8px;}
-.pst-grid-cell.pst-compact .pst-cell-label{font-size:.52rem;}
+.pst-grid-cell.pst-compact .pst-cell-label{font-size:0.52rem;}
 .pst-grid-cell.pst-compact .pst-cell-circles{gap:.12rem;}
 .pst-grid-cell.pst-extra-compact{padding:.26rem .12rem;gap:.15rem;}
 .pst-grid-cell.pst-extra-compact .pst-circle{width:6px;height:6px;border-width:1px;}
-.pst-grid-cell.pst-extra-compact .pst-cell-label{font-size:.46rem;}
+.pst-grid-cell.pst-extra-compact .pst-cell-label{font-size:0.46rem;}
 .pst-grid-cell.pst-extra-compact .pst-cell-circles{gap:.08rem;}
+/* R1503 */
+.pst-drawer{border:1px solid var(--rule);border-radius:4px;background:var(--paper);} .pst-drawer>summary:hover{background:var(--paper-3);} .pst-kicker{display:none;} .pst-title{font-size:1.24rem;} .pst-sub{font-family:var(--body);font-size:1rem;color:var(--ink-2);}
+.pst-widget h4{font-size:.94rem;color:var(--ink);} .pst-slit-selector button,.pst-slit-toggle,.pst-btn,.pst-detector-card{border-radius:3px;} .pst-slit-selector button.active,.pst-slit-toggle.on,.pst-btn-apply{color:#0B1220;font-weight:500;}
+.pst-detector-card,.pst-slit-selector button,.pst-grid-cell{background:var(--paper-2);} .pst-grid-cell{border-radius:3px;}
+.pst-grid-cell.pst-valid,.pst-legend-swatch.sw-valid{background:rgba(127,199,176,.12);border-color:#7FC7B0;} .pst-grid-cell.pst-valid .pst-circle{border-color:#7FC7B0;} .pst-grid-cell.pst-valid .pst-circle.filled{background:#7FC7B0;} .pst-grid-cell.pst-valid .pst-cell-label{color:#7FC7B0;} .pst-grid-cell.pst-valid:hover{background:rgba(127,199,176,.2);}
+.pst-legend-swatch.sw-p3{background:rgba(227,154,132,.14);border-color:#E39A84;} .pst-grid-cell.pst-invalid-p3 .pst-circle.filled{background:#E39A84;border-color:#E39A84;} .pst-grid-cell.pst-invalid-p3 .pst-cell-label{color:#E39A84;}
+.pst-grid-cell.pst-invalid-p2,.pst-grid-cell.pst-invalid-p3{opacity:.72;}
+.pst-caption{margin:1rem 0 0;text-align:left;font-size:.9rem;}
 </style>
 
 <details class="pst-drawer">
   <summary>
     <div>
       <div class="pst-kicker">The full instrument</div>
-      <div class="pst-title">Powerset Invalidation, in full generality</div>
-      <div class="pst-sub">The Powerset Invalidation Theorem as a working instrument &mdash; the general case, with full control. Choose two to six slits, wire detectors to <em>any</em> combination of them (a detector can blink for A&thinsp;&or;&thinsp;B), then apply the postulates and watch the powerset prune &mdash; P2 strikes the too-narrow, P3 checkmates the too-broad.</div>
+      <div class="pst-title">Try the theorem yourself</div>
+      <div class="pst-sub">The powerset invalidation theorem in the general case. Choose two to six slits, connect detectors to any combination of them (one detector can cover A and B together), and apply the postulates. The second strikes what is too narrow, and the third checkmates what is too broad.</div>
     </div>
     <span class="pst-chevron">&rsaquo;</span>
   </summary>
@@ -94,16 +102,16 @@
     <h4>Detectors</h4>
     <div class="pst-detector-list" id="pst-detector-list"></div>
     <div class="pst-btn-row">
-      <button class="pst-btn pst-btn-add" id="pst-add-btn">+ Add Detector</button>
-      <button class="pst-btn pst-btn-apply" id="pst-apply-btn">Apply Postulates</button>
+      <button class="pst-btn pst-btn-add" id="pst-add-btn">Add a detector</button>
+      <button class="pst-btn pst-btn-apply" id="pst-apply-btn">Apply the postulates</button>
       <button class="pst-btn pst-btn-reset" id="pst-reset-btn">Reset</button>
     </div>
 
     <h4>Powerset</h4>
     <div class="pst-legend" id="pst-legend" style="display:none;">
       <div class="pst-legend-item"><div class="pst-legend-swatch sw-valid"></div>Valid</div>
-      <div class="pst-legend-item"><div class="pst-legend-swatch sw-p2"></div>P2&mdash;unknowing</div>
-      <div class="pst-legend-item"><div class="pst-legend-swatch sw-p3"></div>P3&mdash;checkmate</div>
+      <div class="pst-legend-item"><div class="pst-legend-swatch sw-p2"></div>Struck by the second postulate</div>
+      <div class="pst-legend-item"><div class="pst-legend-swatch sw-p3"></div>Checkmated by the third</div>
     </div>
     <div class="pst-grid-scroll">
       <div class="pst-powerset-grid" id="pst-powerset-grid"></div>
@@ -113,6 +121,7 @@
 </details>
 
 <script>
+/* R1503 (Opus 5.6, Dec 25 2026), at the author's direction (to make the site substantially more professional): the look of the site and plainer labels; the logic is untouched. */
 /* Powerset Invalidation Theorem widget — adapted from aethus.org/powerset-invalidation-demo */
 (function() {
   var sel = document.getElementById('pst-slit-selector');
@@ -124,7 +133,7 @@
   var INK3   = _v('--ink-3',  '#6E6F65');
   var RULE   = _v('--rule',   '#D6D4C9');
   var PAPER3 = _v('--paper-3','#E7E5DB');
-  var GARNET = _v('--garnet-2','#9C2A3C');
+  var GARNET = _v('--blue','#80C3FF');
 
   var LABELS = ['A','B','C','D','E','F'];
   var nSlits = 3;
@@ -163,8 +172,8 @@
     svg += '<rect x="10" y="18" width="' + (w-20) + '" height="72" rx="4" fill="' + PAPER3 + '" stroke="' + RULE + '" stroke-width="1"/>';
     for (var i = 0; i < nSlits; i++) {
       var cx = gap * (i + 1);
-      svg += '<rect x="' + (cx-slitW/2) + '" y="18" width="' + slitW + '" height="72" rx="2" fill="rgba(126,29,46,0.07)" stroke="' + GARNET + '" stroke-width="1.5"/>';
-      svg += '<text x="' + cx + '" y="60" text-anchor="middle" fill="' + INK + '" font-family="monospace" font-size="13" font-weight="600">' + LABELS[i] + '</text>';
+      svg += '<rect x="' + (cx-slitW/2) + '" y="18" width="' + slitW + '" height="72" rx="2" fill="rgba(128,195,255,0.10)" stroke="' + GARNET + '" stroke-width="1.5"/>';
+      svg += '<text x="' + cx + '" y="60" text-anchor="middle" fill="' + INK + '" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="600">' + LABELS[i] + '</text>';
       svg += '<line x1="' + cx + '" y1="6" x2="' + cx + '" y2="18" stroke="' + RULE + '" stroke-width="1" stroke-dasharray="3,3"/>';
       svg += '<line x1="' + cx + '" y1="90" x2="' + cx + '" y2="104" stroke="' + RULE + '" stroke-width="1" stroke-dasharray="3,3"/>';
     }
@@ -178,7 +187,7 @@
     var el = document.getElementById('pst-detector-list');
     el.innerHTML = '';
     if (detectors.length === 0) {
-      el.innerHTML = '<div class="pst-empty-state">No detectors. Click &ldquo;+ Add Detector&rdquo; to wire one up, or press Apply to see the unobserved case.</div>';
+      el.innerHTML = '<div class="pst-empty-state">No detectors. Click &ldquo;Add a detector&rdquo; to wire one up, or press Apply to see the unobserved case.</div>';
       return;
     }
     detectors.forEach(function(det, di) {
@@ -318,7 +327,7 @@
         var x = document.createElement('div');
         x.className = 'pst-x-overlay';
         var sz = extraCompact ? 18 : compact ? 24 : 34;
-        var col = status === 'p2' ? INK3 : GARNET;
+        var col = status === 'p2' ? INK3 : '#E39A84';
         x.innerHTML = '<svg width="' + sz + '" height="' + sz + '" viewBox="0 0 28 28"><line x1="4" y1="4" x2="24" y2="24" stroke="' + col + '" stroke-width="2.5" stroke-linecap="round"/><line x1="24" y1="4" x2="4" y2="24" stroke="' + col + '" stroke-width="2.5" stroke-linecap="round"/></svg>';
         cell.appendChild(x);
       }
@@ -326,7 +335,7 @@
     }
 
     if (!data) {
-      caption.textContent = 'All ' + total + ' elements of the powerset. Add detectors and press Apply to see the postulates in action.';
+      caption.textContent = 'All ' + total + ' elements of the powerset. Add detectors, then apply the postulates.';
     } else {
       var v = data.results.filter(function(r){ return r.status === 'valid'; }).length;
       var p2 = data.results.filter(function(r){ return r.status === 'p2'; }).length;
@@ -334,7 +343,7 @@
       var eqStr = data.eqClasses.map(function(cls){
         return '{' + cls.map(function(s){ return LABELS[s]; }).join(',') + '}';
       }).join(', ');
-      caption.textContent = 'Reduced form: ' + v + ' valid, ' + p2 + ' pruned by P2 (unknowing), ' + p3 + ' pruned by P3 (checkmate). Equivalence classes: ' + eqStr + '.';
+      caption.textContent = v + ' valid, ' + p2 + ' struck by the second postulate, ' + p3 + ' checkmated by the third. Slits that no detector tells apart: ' + eqStr + '.';
     }
   }
 

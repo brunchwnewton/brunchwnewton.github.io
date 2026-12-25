@@ -1,178 +1,63 @@
 ---
 layout: default
-title: "The Aethic Guide — The Whole Framework on One Page | aethus.org"
-description: "Aethic reasoning in one read: the one move, the object and its two dials, the nine posits, what follows and at what grade, the central ideas each priced, what the framework does across physics and philosophy, and what is open, with an Explorer mode that tells it in plain language."
+title: "The Aethic guide"
+description: "The whole of Aethic reasoning on one page, in plain language or in full: the one move, the object, the nine posits, what follows, what it costs, and what is open."
+toc: h2
+toc_sub: h3
 ---
+<!-- R1503 (Opus 5.6, Dec 25 2026), at the author's direction (his messages of Dec 25, 2026: "edit whatever else on the site you feel needs it right now" and "how do we professional-ize the website substantially"): the four aids for finding one's way (a box, a strip, a gauge, a column of dots) are one list of contents; the headings show at their size again, since the old styles named a typeface that nothing defined; a first visit opens in Explorer. The paragraph on provenance agrees with the provenance record now: out are the words on the years before any AI involvement and the list of what the help of 2026 was for, which the record itself gives. Two papers in the last list have the titles they are deposited under now (found, not asked for). The wording is the model's. -->
 <!-- R1287 (Opus 5.5, Dec 11 2026), at the author's direction (his messages of Dec 11, 2026, times not recorded: the guides heavily cleaned up, being sprawling, which will not help with skeptics; the central ideas page folded in): the technical track rewritten as one pass of six parts (the idea; the framework: object, two dials, nine posits, collapse as a change of index, the boundary; the central ideas, each priced; what it does; status, price and where to press; the papers), about 10,000 words in place of about 27,000 that covered the framework three or four times over; every claim at the grade of the Brief's results table; the dependency graph of August 2026, which still drew the second postulate in its earlier form, retired; the Explorer track kept and corrected (the constructive blank and agreeing unity, the third postulate's dated history, the projection rule represented and not derived); the tooltips rebuilt from the refreshed glossary. The previous version is in the round's backup and the site's history. -->
 <!-- R1291 (Opus 5.5, Dec 11 2026), at the author's direction (his message of Dec 11, 2026, time not recorded, on the sealed-laboratory error in the treatment of Wigner's friend): the Explorer passage on Wigner's friend and Part IV.2 said that Wigner's treatment of the sealed laboratory as a superposition and the friend's outcome are both right, which reads as the coherent assignment being right relative to Wigner; both now say that what is right relative to Wigner is the openness, that shutting the door decides nothing, and that the pruning rule looks at every possible future, and IV.2 ends with the regime relative to Wigner on the record premise. Was: "A friend inside a sealed lab measures something; Wigner outside treats the whole lab as a superposition. Who is right? Both, relative to their own Aethus &mdash; and they cannot contradict each other about anything either one has a record of, because a description in which they did would be pruned." "Wigner&rsquo;s friend measures inside a sealed laboratory, and Wigner outside treats the laboratory as a superposition. Each is right relative to his own Aethus. They cannot contradict each other about anything either has a record of, because a description in which they did is pruned." "that is the combination the criterion excludes." -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340;9..144,420;9..144,560;9..144,640&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']],macros:{Cl:'\\mathrm{Cl}',lca:'\\operatorname{lca}',Base:'\\mathrm{Base}',Rf:'\\mathcal{R}',ind:'\\perp\\!\\!\\!\\perp',cf:'\\mathrel{\\square\\!\\!\\rightarrow}',mf:'\\mathrel{\\lozenge\\!\\!\\rightarrow}',res:'\\upharpoonright',snk:'{\\mathrel{|\\!\\sim}}',nsnk:'{\\mathrel{\\,\\cancel{|\\!\\sim}\\,}}'}},options:{skipHtmlTags:['script','noscript','style','textarea','pre']}};</script>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.min.js"></script>
 
 <style>
-:root{
-  --ink:#E7ECF5;--ink-2:#B9C3D6;--ink-3:#8593AD;
-  --paper:#0B1220;--paper-2:#111A2C;--paper-3:#182338;
-  --rule:#243250;--rule-2:#1C2740;
-  --garnet:#6FA8FF;--garnet-2:#8FBCFF;--garnet-wash:rgba(111,168,255,.10);
-  --block:#060A12;--block-2:#0D1522;--on-block:#E7ECF5;--on-block-2:#9AA8C4;--on-block-3:#6E7C99;
-  --gold:#D7B56D;--gold-2:#E7C77E;--sel:#243250;--measure:39rem;
-  --display:"Fraunces",Georgia,serif;--body:"Spectral",Georgia,serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
-
-  --ink2:#B9C3D6; --paper2:#111A2C; --line:#243250; --stamp:#182338; --indigo:#8FBCFF; --verdigris:#3E7C6B; --rust:#A6503C; --violet:#7A5C93; --graphite:#8593AD;
-}
-*{box-sizing:border-box;}
-html{-webkit-text-size-adjust:100%;}
-@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth;}}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:19px;line-height:1.64;-webkit-font-smoothing:antialiased;font-optical-sizing:auto;}
-::selection{background:var(--sel);}
-h1,h2,h3,h4{font-family:var(--display);font-weight:400;letter-spacing:-.012em;line-height:1.1;margin:0;}
-strong,b{font-weight:600;} sup{font-size:.66em;line-height:0;}
-a:focus-visible,button:focus-visible{outline:2px solid var(--indigo);outline-offset:3px;border-radius:1px;}/* ---- top nav bar ---- *//* footer */
-
-header.hero{background:var(--block);color:var(--on-block);position:relative;overflow:hidden;padding:clamp(3rem,7.5vw,5.2rem) 0 clamp(2.4rem,5.5vw,4rem);}
-header.hero::after{content:"";position:absolute;left:calc(50% - 33rem);top:0;bottom:0;width:1px;background:var(--indigo);opacity:.9;}
-@media(max-width:1090px){header.hero::after{left:1.6rem;}}
-header.hero h1{font-size:clamp(2.3rem,6.4vw,4.1rem);color:var(--on-block);letter-spacing:-.02em;line-height:1.0;font-weight:340;max-width:22ch;}
-header.hero h1 em{font-style:italic;}
-.deck{max-width:38rem;margin:1.5rem 0 0;font-size:clamp(1.02rem,2.2vw,1.2rem);color:var(--on-block-2);line-height:1.55;font-style:italic;}
-.deck em{font-style:normal;color:var(--on-block);}
-.notebar{font-family:var(--mono);font-size:.82rem;color:var(--graphite);line-height:1.65;border-left:2px solid var(--rule);padding-left:1.1rem;margin:3rem 0 4rem;}
-.notebar a{color:var(--indigo);}
-
-/* ---- page ---- */
-a{color:var(--indigo);text-decoration:none;background-image:linear-gradient(var(--indigo),var(--indigo));background-size:100% 1px;background-repeat:no-repeat;background-position:0 100%;}
-header.hero a,.tabs a{background:none;}
-
-@media (prefers-reduced-motion:reduce){ *{transition:none!important;animation:none!important}}
-a:hover{color:#22335c} .wrap{max-width:47.5rem;margin:0 auto;padding:0 24px}
-header.hero{padding:58px 0 0}
-.eyebrow{font:500 11.5px/1.5 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--graphite)}
-.eyebrow b{color:var(--indigo);font-weight:500}
-h1{font:640 clamp(32px,4.6vw,52px)/1.08 var(--disp);letter-spacing:-.012em;margin:.35em 0 .4em}
-.deck{font-size:20px;color:var(--ink2);font-style:italic;margin:0 0 26px}
-/* ---- one-page subnav + reading gauge ---- */
-.waysin{border:1px solid var(--rule);background:var(--paper2);border-radius:12px;padding:15px 20px 13px;margin:6px 0 16px;font-size:.95rem;line-height:1.6}
-.waysin .eyebrow{margin-bottom:5px}
-.subnav{position:sticky;top:0;z-index:9;background:linear-gradient(var(--paper) 82%,transparent);padding:10px 0 12px;margin:2px 0 6px}
-.subnav .in{display:flex;gap:15px;overflow-x:auto;font:500 11px var(--mono);letter-spacing:.09em;text-transform:uppercase;-webkit-overflow-scrolling:touch;scrollbar-width:none}
-.subnav .in::-webkit-scrollbar{display:none}
-.subnav a{color:var(--graphite);background:none;white-space:nowrap;padding:2px 0}
-.subnav a:hover{color:var(--indigo)}
-.gauge{height:3px;background:var(--line);border-radius:2px;margin-top:9px;position:relative;overflow:hidden}
-.gauge i{position:absolute;top:0;bottom:0;left:0;background:var(--indigo);border-radius:2px;transition:width .2s}
-[id]{scroll-margin-top:84px}
-/* ---- panels ---- */
-.bigpart{padding:6px 0 64px;border-top:1px solid var(--line);margin-top:28px}
-.bigpart:first-of-type{border-top:0;margin-top:4px}
-.stampline{display:flex;gap:10px;align-items:baseline;font:400 12px var(--mono);letter-spacing:.06em;color:var(--graphite);
-  text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:12px;margin:10px 0 6px}
-.stampline b{color:var(--paper2);background:var(--verdigris);border-radius:4px;padding:2.5px 8px;font-weight:500;letter-spacing:.1em;text-transform:none}
-h2{font:600 30px/1.15 var(--disp);letter-spacing:-.01em;margin:1.1em 0 .55em}
-h3{font:560 20.5px/1.3 var(--disp);margin:1.8em 0 .5em}
-p{margin:.85em 0} strong{font-weight:600} 
-ul,ol{padding-left:1.25em;margin:.9em 0} li{margin:.5em 0}
-li::marker{color:var(--indigo)} ol li::marker{font:500 .78em var(--mono);color:var(--indigo)}
-.bigpart>p:first-of-type::first-letter{font:640 3em/0.86 var(--disp);float:left;padding:5px 9px 0 0;color:var(--indigo)}
-figure.dg{margin:1.6em 0;background:var(--paper2);border:1px solid var(--line);border-radius:12px;padding:14px 14px 6px}
-figure.dg > svg{width:100%;height:auto;display:block}
-figure.dg figure svg, figure.dg .widget svg, figure.dg [class*="pw"] svg, figure.dg [class*="powerset"] svg{width:auto;height:1.05em;display:inline-block;vertical-align:-.1em}
-figure.dg figcaption{font:400 13.5px/1.55 var(--mono);color:var(--ink2);padding:8px 6px 8px}
-mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:6px 0;max-width:100%}
-footer{border-top:1px solid var(--line);padding:26px 0 60px;font-size:15px;color:var(--graphite)}
-@media (max-width:620px){ body{font-size:17.5px}}
-
-/* light hero (Aethic pages) */
-header.hero{background:none;color:var(--ink);padding:58px 0 0;overflow:visible;}
-header.hero::after{display:none;}
-header.hero .eyebrow{font:500 11.5px/1.6 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--graphite);}
-header.hero .eyebrow b{color:var(--indigo);font-weight:500;}
-header.hero h1{font:640 clamp(32px,4.6vw,52px)/1.08 var(--disp);color:var(--ink);letter-spacing:-.012em;margin:.35em 0 .4em;max-width:none;}
-.deck{font-size:20px;color:var(--ink2);font-style:italic;margin:0 0 26px;max-width:none;line-height:1.55;}
-.deck em{font-style:normal;color:var(--ink);}/* ================= dependency walk (Part III) ================= */
-.eq{position:relative;background:var(--paper2);border:1px solid var(--rule);border-left:3px solid var(--indigo);border-radius:0 10px 10px 0;padding:13px 18px;margin:1.5em 0;overflow-x:auto}
-.eq .cap{display:block;font:400 12.5px/1.55 var(--mono);color:var(--graphite);margin-top:8px}
-
-/* ---- reading mode (Explorer / Technical) ---- */
-.modebar{position:sticky;top:0;z-index:39;background:rgba(6,10,18,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule-2);}
-.modebar .in{max-width:72rem;margin:0 auto;padding:.5rem 1.6rem;display:flex;align-items:center;gap:1rem;flex-wrap:wrap;font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;color:var(--on-block-2);}
-.modebar .lbl{text-transform:uppercase;letter-spacing:.16em;color:var(--on-block-3);}
-.modebar button{font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;padding:.32rem .8rem;border-radius:999px;border:1px solid var(--rule);background:transparent;color:var(--on-block-2);cursor:pointer;}
-.modebar button[aria-pressed="true"]{background:var(--garnet);border-color:var(--garnet);color:#06101f;font-weight:600;}
-.modebar .status{margin-left:auto;color:var(--on-block-3);}
-body.mode-explorer .technical-only{display:none !important;}
-body.mode-explorer .explorer-note{display:block;}
-.explorer-note{display:none;border:1px dashed var(--rule);background:var(--paper2);border-radius:12px;padding:14px 18px;margin:1.2em 0;font-size:.95rem;color:var(--ink-2);}
-.onramp{border:1px solid var(--rule);background:var(--paper2);border-radius:12px;padding:16px 20px 14px;margin:8px 0 18px;}
-.onramp .eyebrow{margin-bottom:.5rem;}
-.onramp table{width:100%;border-collapse:collapse;font-size:.9rem;margin:.6rem 0 .2rem;}
-.onramp td{padding:.3rem .4rem;vertical-align:top;border-top:1px solid var(--rule-2);}
-.onramp td:first-child{font-family:var(--mono);color:var(--garnet);white-space:nowrap;}
-.analogy{border-left:3px solid var(--gold);background:rgba(215,181,109,.08);border-radius:0 10px 10px 0;padding:12px 16px;margin:1.3em 0;font-size:.97em;}
-
-/* ---- term tooltips (the original guide's premise, with glossary definitions) ---- */
-.term{border-bottom:1px dotted var(--garnet);cursor:help;color:var(--garnet-2);position:relative;}
-.term:hover,.term:focus{border-bottom-style:solid;}
-#termtip{position:fixed;z-index:60;max-width:22rem;background:var(--block-2);color:var(--on-block);border:1px solid var(--rule);border-radius:10px;padding:.6rem .8rem;font-family:var(--body);font-size:.86rem;line-height:1.45;box-shadow:0 8px 28px rgba(0,0,0,.45);pointer-events:none;opacity:0;transition:opacity .12s;}
-#termtip.on{opacity:1;}
-#termtip b{display:block;font-family:var(--mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--garnet-2);margin-bottom:.25rem;}
-/* ---- section dots (the original guide's sidebar) ---- */
-.navdots{position:fixed;right:14px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px;z-index:35;}
-.navdots a{width:10px;height:10px;border-radius:50%;background:var(--rule);border:1px solid var(--rule-2);position:relative;display:block;}
-.navdots a.active,.navdots a:hover{background:var(--garnet);}
-.navdots a span{position:absolute;right:18px;top:50%;transform:translateY(-50%);background:var(--block-2);color:var(--on-block);padding:.25rem .6rem;border-radius:5px;font:500 .7rem var(--mono);white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .15s;border:1px solid var(--rule);}
-.navdots a:hover span{opacity:1;}
-@media(max-width:900px){.navdots{display:none;}}
-
-/* ---- explorer track: a complete parallel document ---- */
-.explorer-track{display:none;}
-body.mode-explorer .explorer-track{display:block;}
-body.mode-explorer main.technical-track, body.mode-explorer .waysin, body.mode-explorer .subnav, body.mode-explorer .navdots{display:none !important;}
-.takeaway{border:1px solid var(--rule);border-left:3px solid var(--garnet);background:var(--paper2);border-radius:0 10px 10px 0;padding:14px 18px;margin:1.4em 0 .4em;}
-.explorer-track .analogy{border-left:3px solid var(--gold);background:rgba(215,181,109,.08);border-radius:0 10px 10px 0;padding:12px 16px;margin:1.3em 0;font-size:.97em;}
-.posits{counter-reset:none}.posits li{margin:.7em 0}
-.idea{border-top:1px solid var(--line);padding:.4rem 0 .2rem;margin-top:1.4rem}.idea h3{margin-top:.9em}.idea p{margin:.55em 0}.idea .cost{color:var(--ink-2)}
-table.res{width:100%;border-collapse:collapse;font-size:.9rem;margin:1rem 0 .3rem}table.res th{text-align:left;font:600 .74rem var(--mono);letter-spacing:.04em;color:var(--ink-2);border-bottom:1px solid var(--rule);padding:.4rem}table.res td{padding:.4rem;vertical-align:top;border-top:1px solid var(--rule-2)}
-@media(max-width:640px){table.res{font-size:.82rem}table.res td,table.res th{padding:.3rem .25rem}}
-.bigpart,.bigpart h3[id]{scroll-margin-top:110px}@media(max-width:640px){.bigpart,.bigpart h3[id]{scroll-margin-top:170px}}
+/* this guide's own parts; everything else is in css/site.css */
+.explorer-track{display:none;} body.mode-explorer .explorer-track{display:block;} body.mode-explorer .technical-track{display:none;}
+.guide .bigpart{padding:0;border:0;margin:0 0 4.4rem;}
+.guide h2{font-size:clamp(1.65rem,3.6vw,2.2rem);letter-spacing:-.016em;margin:0 0 .5rem;}
+.guide .sub{font-family:var(--ui);font-size:.92rem;line-height:1.5;color:var(--ink-3);margin:0 0 1.5rem;}
+.guide h3{font-size:1.36rem;line-height:1.2;margin:2.3em 0 .6em;}
+.guide p{margin:0 0 1.1em;color:var(--read);} .guide strong,.guide b{color:var(--ink);}
+.guide ul,.guide ol{margin:0 0 1.2em;padding-left:1.35em;color:var(--read);} .guide li{margin:.5em 0;} .guide li::marker{color:var(--ink-3);} .guide ol li::marker{font-family:var(--ui);font-size:.86em;}
+.guide a{color:var(--blue);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em;text-decoration-color:rgba(128,195,255,.45);} .guide a:hover{text-decoration-color:currentColor;}
+.panel,.analogy,.takeaway,.eq{background:var(--paper-2);border-radius:4px;padding:1.15rem 1.35rem;margin:1.6rem 0;color:var(--read);}
+.analogy{background:var(--gold-wash);}
+.panel h3{margin:0 0 .5rem;font-size:1.18rem;} .panel h3:not(:first-child){margin-top:1.4rem;} .panel p{font-size:1rem;margin:0 0 .6em;}
+.panel table{width:100%;border-collapse:collapse;font-family:var(--ui);font-size:.88rem;line-height:1.5;margin:.6rem 0 0;}
+.panel td{padding:.5rem .6rem .5rem 0;vertical-align:top;border-top:1px solid var(--rule-2);color:var(--ink-2);} .panel td:first-child{color:var(--ink);white-space:nowrap;width:4.6rem;} .panel td em{font-style:normal;color:var(--ink-3);}
+.eq{position:relative;overflow-x:auto;} .eq .cap{display:block;font-family:var(--ui);font-size:.88rem;line-height:1.55;color:var(--ink-3);margin-top:.6rem;}
+mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:6px 0;max-width:100%;}
+figure.dg{margin:1.8rem 0;border:1px solid var(--rule-2);background:var(--paper-2);border-radius:4px;padding:1rem 1rem .4rem;}
+figure.dg>svg{width:100%;height:auto;display:block;}
+figure.dg figure svg,figure.dg .widget svg,figure.dg [class*="pw"] svg,figure.dg [class*="powerset"] svg{width:auto;height:1.05em;display:inline-block;vertical-align:-.1em;}
+figure.dg figcaption{font-family:var(--ui);font-size:.88rem;line-height:1.55;color:var(--ink-3);padding:.7rem .2rem;}
+.idea{border-top:1px solid var(--rule-2);padding-top:1.5rem;margin-top:1.8rem;} .idea h3{margin-top:0;} .idea p{margin:0 0 .7em;}
+table.res{width:100%;border-collapse:collapse;font-family:var(--ui);font-size:.88rem;line-height:1.5;margin:1.3rem 0 1.5rem;}
+table.res th{text-align:left;font-weight:600;color:var(--ink);border-bottom:1px solid var(--ink-3);padding:.5rem .7rem .5rem 0;} table.res td{padding:.6rem .7rem .6rem 0;vertical-align:top;border-top:1px solid var(--rule-2);color:var(--ink-2);}
+@media(max-width:640px){table.res{font-size:.82rem;} table.res td,table.res th{padding-right:.4rem;}}
+.notebar{margin-top:2.6rem;}
+.term{border-bottom:1px dotted var(--ink-3);cursor:help;} .term:hover,.term:focus{border-bottom-color:var(--blue);}
+#termtip{position:fixed;z-index:60;max-width:23rem;background:var(--paper-3);color:var(--ink-2);border:1px solid var(--rule);border-radius:4px;padding:.75rem .95rem;font-family:var(--ui);font-size:.86rem;line-height:1.5;box-shadow:0 10px 30px rgba(0,0,0,.45);pointer-events:none;opacity:0;transition:opacity .12s;}
+#termtip.on{opacity:1;} #termtip b{display:block;color:var(--ink);font-weight:600;margin-bottom:.25rem;}
 </style>
-<div class="modebar" id="modebar">
-  <div class="in">
-    <span class="lbl">Reading mode</span>
-    <button type="button" id="mode-explorer" aria-pressed="false" onclick="setMode('explorer')">Explorer</button>
-    <button type="button" id="mode-technical" aria-pressed="true" onclick="setMode('technical')">Technical</button>
-    <span class="status" id="mode-status">Showing the full document: six parts, formal statements and the status of every result included.</span>
+{% include reading-mode.html key="aethic-guide-mode" explorer="In plain language, in eight stops. About thirty-five minutes." technical="In full, with the formal statements and where every result stands. About an hour." %}
+<header class="mast">
+  <div class="wide">
+    <h1>The Aethic guide</h1>
+    <p class="standfirst">Aethic reasoning on one page: what is settled, for whom, and what that does to quantum measurement. The switch above chooses the reading. Explorer tells it from the beginning in plain language. Technical is the whole framework, with its nine posits, its results and what each one rests on.</p>
   </div>
-</div>
-<div class="wrap">
-<header class="hero">
-  <div class="eyebrow">aethus.org · <b>the framework</b> · one read · <span class="mono" style="letter-spacing:.02em;text-transform:none;">determinacy( q <span style="color:var(--indigo);font-weight:600">∣</span> A )</span></div>
-  <h1>Aethic Reasoning: The Guide</h1>
-  <p class="deck">The whole framework in one read: the one move, the object and its two dials, the nine posits, what follows and at what grade, the central ideas each priced, what it does across physics and philosophy, and what is open. New here? The <strong>Explorer</strong> switch at the top tells the same framework from the beginning in plain language, in eight stops.</p>
 </header>
-
-<div class="waysin">
-  <div class="eyebrow"><b>Ways in</b> — six parts, each assuming only the ones before</div>
-  Newcomers: start at <a href="#plain">Part I</a> and stop whenever satisfied. The framework itself is <a href="#sitting">Part II</a>; the ideas it runs on, each priced, are <a href="#ideas">Part III</a>; what it does across physics and philosophy is <a href="#reach">Part IV</a>; the status of every result and where to press is <a href="#status">Part V</a>; the papers are <a href="#papers">Part VI</a>. The thin bar below tracks how deep you are.
-</div>
-
-<nav class="subnav" aria-label="On this page">
-  <div class="in">
-    <a href="#plain">I · The idea</a><a href="#sitting">II · The framework</a><a href="#ideas">III · Central ideas</a><a href="#reach">IV · What it does</a><a href="#status">V · Status</a><a href="#papers">VI · Papers</a>
-  </div>
-  <div class="gauge" aria-hidden="true"><i id="gfill"></i></div>
-</nav>
+<section><div class="wide text guide">
 <div class="explorer-track" id="explorer-track">
 
-<section class="bigpart" id="x-start"><div class="stampline"><b>EXPLORER · 1</b><span>Assumes nothing. About thirty-five minutes end to end.</span></div>
+<section class="bigpart" id="x-start">
 <h2>Before you begin</h2>
+<p class="sub">Stop 1 of 8. Assumes nothing. About thirty-five minutes end to end.</p>
 <p>Quantum mechanics works. Its predictions are confirmed to a precision nothing else in science approaches. But it has never settled how its linear evolution, the records a measurement leaves, and the definite outcome an observer finds fit together without an added rule for measurement. For a century the measurement problem has been treated as either an unsolvable mystery or a matter of taste. This guide walks you through a framework that says it is neither &mdash; that it is a <em>logical</em> problem with a logical solution &mdash; and it does so in eight short stops, each with a takeaway you can carry to the next one. You will meet three characters along the way: Jenny, who learned Japanese; Kevin, a rabbit; and an electron that does not care whether you are watching. If at any point you want the mathematics behind a claim, flip the bar at the top to <strong>Technical</strong> and the same page turns into the full document.</p>
-<div class="onramp">
-  <div class="eyebrow"><b>What counts as a solution?</b></div>
-  <p style="margin:0 0 .4rem;">In 2022 two physicists, Sabine Hossenfelder and Jonte Hance, published five requirements any real solution to the measurement problem has to meet. They are one proposed assessment framework, not a standard the physics community has adopted, and the stops below show how the proposal addresses each.</p>
+<div class="panel" data-no-toc>
+  <h3>What counts as a solution?</h3>
+  <p>In 2022 two physicists, Sabine Hossenfelder and Jonte Hance, published five requirements any real solution to the measurement problem has to meet. They are one proposed assessment framework, not a standard the physics community has adopted, and the stops below show how the proposal addresses each.</p>
   <table>
     <tr><td>R1</td><td>Agree with all the data. <em>(Stop 7: on the finite domain every statistic treated is the standard one; one proposed divergence from universal unitarity is stated with its premise.)</em></td></tr>
     <tr><td>R2</td><td>Give you back quantum mechanics, collapse and the Born rule included. <em>(Stops 4 and 7.)</em></td></tr>
@@ -183,8 +68,9 @@ table.res{width:100%;border-collapse:collapse;font-size:.9rem;margin:1rem 0 .3re
 </div>
 </section>
 
-<section class="bigpart" id="x-move"><div class="stampline"><b>EXPLORER · 2</b><span>The one move everything else follows from.</span></div>
+<section class="bigpart" id="x-move">
 <h2>Looking at something doesn&rsquo;t change it. You move.</h2>
+<p class="sub">Stop 2 of 8. The one move everything else follows from.</p>
 <p>Flip a coin and cover it with your hand. Ask yourself what, exactly, is under there. The answer everyone carries &mdash; so old it doesn&rsquo;t feel like an answer &mdash; is that there is a fact under your hand, heads or tails, and you just don&rsquo;t know it yet. The world finished the job; your knowledge is lagging behind.</p>
 <p>This framework makes one move against that picture, and everything else in it is a consequence of the move. The move: <strong>the alternatives are not somewhere else.</strong> The openness of the covered coin is not your ignorance of a finished fact. It is part of the structure of the room you are standing in, <em>relative to you</em>. When you lift your hand and see heads, nothing anywhere &ldquo;collapses.&rdquo; You step into a complete, permanent version of the world in which the coin was always heads &mdash; and the version you were just in, the one with both faces open, is still there, exactly as it was, just no longer yours. The framework&rsquo;s own way of saying it, in one line: <em>the multiverse does not contain the room; the room contains the multiverse.</em></p>
 <div class="analogy"><strong>Jenny learned Japanese twenty years ago. You only travelled back three hours. And it still re-rolled.</strong> Imagine a time machine that takes you back three hours &mdash; to before a friend told you that Jenny speaks Japanese. On the old picture, Jenny still speaks Japanese; you just haven&rsquo;t heard yet. On this picture, relative to where you now stand, whether Jenny speaks Japanese is <em>open again</em> &mdash; because what matters is not when the fact happened but when <em>you</em> got the record of it. Rewind past that moment and it re-rolls. Keep rewinding &mdash; past the day you learned her favorite song, her odd hobby, her childhood nickname &mdash; and each of those re-rolls too, piece by piece, like a Ship of Theseus, until you have to ask whether this is even still Jenny.</div>
@@ -192,24 +78,27 @@ table.res{width:100%;border-collapse:collapse;font-size:.9rem;margin:1rem 0 .3re
 <div class="takeaway"><strong>The takeaway:</strong> When you observe something you don&rsquo;t collapse it or change it. You transition to a different, complete version of reality that was always consistent with what you just learned, and the version you left keeps its openness forever. The framework calls this the <strong>Extrusion Principle</strong>, and it is the foundation everything else is built on.</div>
 </section>
 
-<section class="bigpart" id="x-index"><div class="stampline"><b>EXPLORER · 3</b><span>Whose reality? The first rule, and what it is not.</span></div>
+<section class="bigpart" id="x-index">
 <h2>There is no view from nowhere. But there is a world.</h2>
+<p class="sub">Stop 3 of 8. Whose reality? The first rule, and what it is not.</p>
 <p>If learning is moving between versions of reality, the obvious question is: versions relative to <em>whom</em>? The framework&rsquo;s answer is its first rule, and it is stricter than it sounds. Every fact is settled <em>relative to an information state</em> &mdash; the complete record of what some observer has evidence of, everything settled for them plus everything genuinely open to them. The framework names that state an <strong>Aethus</strong> (plural <em>Aethae</em>; think &ldquo;aether&rdquo; with the ending swapped). You have one right now. So does a camera. So does a Geiger counter, a rock that has been warmed by the sun, and a rabbit.</p>
 <div class="analogy"><strong>Kevin the rabbit&rsquo;s chances of being eaten do not depend on Kevin&rsquo;s beliefs.</strong> A confident rabbit and a terrified rabbit are equally catchable. This is the part people get wrong on first hearing: the framework is <em>not</em> saying reality is whatever you think it is. An Aethus is not a mind and not a set of opinions. It is a record &mdash; what has actually left a mark on you, whether you noticed or not. Two people in the same room with the same evidence have, for the purposes of the framework, the same Aethus, and they cannot disagree about anything either of them has a record of. That last sentence is not a hope; later on it is a theorem.</div>
 <p>So the first rule is: <em>determinacy is a two-place relation.</em> Not &ldquo;the coin is heads,&rdquo; full stop, but &ldquo;the coin is heads <em>relative to this Aethus</em>.&rdquo; The world is one world. What is indexed is not its <em>existence</em> but which of its facts count as settled for whom. Physicists already accept something with exactly this shape: a velocity is always a velocity relative to a reference frame, and nobody thinks that makes motion subjective. This is the same idea applied to determinacy instead of motion.</p>
 <div class="takeaway"><strong>The takeaway:</strong> Reality is always indexed to an observer&rsquo;s information state &mdash; the Aethus &mdash; the way motion is always indexed to a reference frame. That is the <strong>First Postulate</strong>. It is realism with an index, not relativism with equations: Kevin is exactly as catchable either way.</div>
 </section>
 
-<section class="bigpart" id="x-blanks"><div class="stampline"><b>EXPLORER · 4</b><span>What a gap in your knowledge actually is.</span></div>
+<section class="bigpart" id="x-blanks">
 <h2>A blank is not a secret. It is open.</h2>
+<p class="sub">Stop 4 of 8. What a gap in your knowledge actually is.</p>
 <p>Here is the rule that does the most work and takes the most getting used to. When your Aethus has no record of something &mdash; which parking space your friend&rsquo;s car is in, which slit an electron went through &mdash; the framework says that entry is <strong>blank</strong>, and a blank is not a hidden value waiting to be looked up. It is <em>genuinely open</em>: relative to you, the world holds all the alternatives at once, as real structure, right here. Your friend&rsquo;s car is, relative to your Aethus, in every space of the lot. Not &ldquo;you don&rsquo;t know which&rdquo; &mdash; in <em>every space</em>.</p>
 <p>Now, you will object that this is absurd, and the framework agrees that you will: we are, it says, wired to object. So let it earn the claim with the one place nature shows the difference between &ldquo;unknown&rdquo; and &ldquo;open&rdquo; out loud. Fire electrons at a wall with two slits and no detectors, and the pattern on the far screen has stripes &mdash; interference &mdash; which only happens if each electron&rsquo;s path is genuinely both slits. Now put a detector on one slit so that a record of the path exists somewhere. The stripes vanish. Erase that record, even after the fact, and the stripes come back. Nothing about the electron changed. What changed is whether a record of the difference between the alternatives exists <em>anywhere at all</em>.</p>
 <p>The framework&rsquo;s reading is that this is not a quantum specialty. It is the general fact about blanks, visible in the one setting where a blank can be kept blank in principle. Your friend&rsquo;s car is also &ldquo;in every space&rdquo; relative to you &mdash; but the car left tire marks, warmed a patch of asphalt, was seen by a passing seagull, so to speak; clues about it are everywhere, and clues are records. The alternatives cannot stay consistently open. They get pruned. The whole double-slit experiment in one line: <strong>a blank relative to a state is a superposition relative to that state; a record that every way of refining the state keeps ends the interference.</strong></p>
 <div class="takeaway"><strong>The takeaway:</strong> What you have no record of is not secretly settled; relative to you it is a real superposition of the alternatives. That is the <strong>constructive blank</strong>, which the framework carries with the extrusion principle as one rule. Quantum mechanics is where nature shows it openly, because an electron&rsquo;s path is the rare kind of fact that can leave no record anywhere.</div>
 </section>
 
-<section class="bigpart" id="x-two"><div class="stampline"><b>EXPLORER · 5</b><span>Two kinds of &ldquo;or,&rdquo; and the whole quantum/classical divide.</span></div>
+<section class="bigpart" id="x-two">
 <h2>Two kinds of superposition. The difference is what&rsquo;s written inside.</h2>
+<p class="sub">Stop 5 of 8. Two kinds of &ldquo;or,&rdquo; and the whole quantum/classical divide.</p>
 <p>If everything you don&rsquo;t know is a superposition, why does the world look classical? Because there are two kinds of superposition, and the difference between them is the framework&rsquo;s signature idea. Consider &ldquo;the coin is heads <em>or</em> tails.&rdquo; In the everyday kind, each alternative comes with its exclusion written inside it: &ldquo;heads &mdash; and not tails,&rdquo; &ldquo;tails &mdash; and not heads.&rdquo; The alternatives are like two rooms with the doors closed; you are in one or the other, and nothing passes between. The framework calls this a <strong>disagreeing</strong> superposition. It is the classical world. Probability lives here: weights over closed rooms.</p>
 <p>In the other kind, the alternatives carry <em>no</em> exclusions inside them at all. &ldquo;Slit A&rdquo; does not say &ldquo;and not slit B.&rdquo; The rooms have no walls between them; the alternatives are one open structure and they <em>interact</em> &mdash; which is what interference is. The framework calls this an <strong>agreeing</strong> superposition, and it is the quantum regime. Here is the move that most people find surprising once they see it: the two are made of the same logical &ldquo;or.&rdquo; The difference is not that one is physical and the other imaginary, or that one is big and the other small. The difference is purely whether the exclusions are written into the alternatives. <em>Exclusion is an achievement</em> &mdash; something records accomplish &mdash; not a default.</p>
 <div class="analogy"><strong>Think of a group chat.</strong> In one version, everybody has muted everybody else: each person&rsquo;s message stands alone, and the &ldquo;conversation&rdquo; is just a list. That is disagreeing &mdash; alternatives with the walls up. In the other version nobody is muted and the messages interact, build on each other, cancel each other. That is agreeing. Same people, same messages. The only difference is what is written into each participant&rsquo;s settings.</div>
@@ -217,16 +106,18 @@ table.res{width:100%;border-collapse:collapse;font-size:.9rem;margin:1rem 0 .3re
 <div class="takeaway"><strong>The takeaway:</strong> Agreeing superpositions (no walls: interference, the quantum regime) and disagreeing superpositions (walls written in: probability, the classical world) are one kind of thing in two conditions. That is the <strong>Union Principle</strong>. Where no record could ever tell the alternatives apart, they stand in the agreeing kind: that is the <strong>Second Postulate</strong>. The quantum/classical divide is a difference in records, not in size.</div>
 </section>
 
-<section class="bigpart" id="x-prune"><div class="stampline"><b>EXPLORER · 6</b><span>The rule that does collapse&rsquo;s job, and the checkmate picture.</span></div>
+<section class="bigpart" id="x-prune">
 <h2>Check, checkmate, and the rule that prunes.</h2>
+<p class="sub">Stop 6 of 8. The rule that does collapse&rsquo;s job, and the checkmate picture.</p>
 <p>We now have blanks that are open, and two kinds of openness. What decides which descriptions of the world are allowed to stand? The third rule, and it is the framework&rsquo;s engine. Say a description of the world &mdash; an Aethus &mdash; is <em>valid</em> if it can keep being refined, as records come in, without ever running into a contradiction. Now think of it like chess. A description that <em>could</em> be contradicted by some future record is in check: there is a threat, but there may be moves that escape it. A description that is in check <em>no matter what you do</em> &mdash; where every possible future runs into the contradiction &mdash; is checkmated. And a checkmated description is not &ldquo;going to become invalid.&rdquo; It is invalid <em>now</em>.</p>
 <p>Apply that to the double slit. With no detectors, &ldquo;the electron went through both slits&rdquo; can be refined forever without contradiction: no record could ever say otherwise. Valid. Turn on a detector at slit A. Now &ldquo;both slits&rdquo; is checkmated: every possible future contains a record &mdash; the detector&rsquo;s reading &mdash; that separates the two alternatives, and a coherent &ldquo;both&rdquo; cannot survive it. So &ldquo;both slits&rdquo; is invalid <em>the moment the detector is running</em>, whether or not anyone has looked at it yet. What survives is the disagreeing pair &mdash; &ldquo;A, not B&rdquo; or &ldquo;B, not A&rdquo; &mdash; with weights. That is the stripes vanishing, and it is what the word &ldquo;collapse&rdquo; was always pointing at.</p>
 <div class="analogy"><strong>Why the rule has to be two moves deep.</strong> The framework&rsquo;s author met the problem in August 2022, in a thought experiment that ran the double slit with people walking through doors on a soccer field, and found the rule&rsquo;s shape in May 2023 by trying the obvious versions and watching them fail. &ldquo;A description is invalid if <em>any</em> future contradicts it&rdquo; is too strong &mdash; it condemns perfectly good descriptions that merely <em>could</em> be refined badly. &ldquo;Invalid only if <em>every</em> future contradicts it&rdquo; is right, but it is a statement about all futures at once, and it takes exactly two quantifiers to say: there must exist a proper child from which every proper child is safe — the relation being transitive, no step size is meant, and the two generations are the two quantifiers. That is check versus checkmate, and it is why the rule is written the way it is.</div>
 <div class="takeaway"><strong>The takeaway:</strong> A description is valid only if it has some proper child all of whose proper children stay valid; a superposition that every proper child retains a contradicting record for is invalid now, while a record that merely could exist excludes nothing. That is the <strong>Third Postulate</strong>. Collapse is what its pruning looks like when a record exists &mdash; checkmate, not an event.</div>
 </section>
 
-<section class="bigpart" id="x-buys"><div class="stampline"><b>EXPLORER · 7</b><span>What the rules buy, across a century of puzzles.</span></div>
+<section class="bigpart" id="x-buys">
 <h2>The same machine, run on five famous problems.</h2>
+<p class="sub">Stop 7 of 8. What the rules buy, across a century of puzzles.</p>
 <p><strong>Where is the quantum/classical boundary?</strong> It is wherever the records are. Set up any number of slits and any arrangement of detectors, and the framework proves &mdash; as a theorem, given that records are complete and persistent &mdash; that every candidate &ldquo;these slits are coherent together&rdquo; claim falls into exactly one of three bins: valid, too narrow (claiming a distinction no record could ever make), or checkmated (claiming coherence across alternatives some record separates). Move a detector and every case re-sorts. So the boundary <em>slides with the detectors</em>, never with mass, size, or minds. There is no Heisenberg cut, because there is no place to put one.</p>
 <p><strong>Two particles, far apart, that always agree (EPR).</strong> Alice and Bob each measure one of an entangled pair and their answers are correlated in a way no signal could produce. On this framework nothing travels. The correlation is a fact about which <em>combinations</em> are jointly allowed: &ldquo;Alice sees up <em>and</em> Bob sees up&rdquo; is simply not a valid combination relative to either of their Aethae, so it is pruned, and what survives is the correlated pair. The framework has a name for this move &mdash; <strong>joint invalidity in place of causation</strong> &mdash; and it is the same move that handles Newcomb&rsquo;s predictor and the &ldquo;common cause&rdquo; principle: correlations are accounted for by what is jointly impossible, with no arrow and no mechanism.</p>
 <p><strong>Wigner&rsquo;s friend, and friends of friends.</strong> A friend inside a lab measures something; Wigner outside treats the whole lab, friend included, as a coherent quantum superposition. Relative to Wigner the outcome is indeed open, and relative to the friend it is settled, so both are right about whose fact it is. But whether the lab is in a coherent superposition relative to Wigner is a different question, and shutting the door does not settle it: the pruning rule looks at every possible future and asks whether some way of continuing would close off every route by which the friend&rsquo;s record could ever reach Wigner. If none would, the coherent description is pruned, and relative to Wigner the lab holds one outcome he has not learned, never a blend of both. They cannot contradict each other about anything either one has a record of, because a description in which they did would be pruned. The nested-observer paradoxes dissolve with no line drawn between &ldquo;small&rdquo; systems and &ldquo;observers.&rdquo; The one thing the framework <em>does</em> assume here is worth saying plainly: that anything record-bearing enough to count as an observer cannot be kept from leaking its records. That is where a doubting physicist should push.</p>
@@ -235,8 +126,9 @@ table.res{width:100%;border-collapse:collapse;font-size:.9rem;margin:1rem 0 .3re
 <div class="takeaway"><strong>The takeaway:</strong> One pruning rule, under different weights, runs the double slit, EPR, Wigner&rsquo;s friend, counterfactuals, and the arrow of time &mdash; problems from four literatures, one machine.</div>
 </section>
 
-<section class="bigpart" id="x-proves"><div class="stampline"><b>EXPLORER · 8</b><span>What has been proved, what is assumed, and where to press.</span></div>
+<section class="bigpart" id="x-proves">
 <h2>The part that took until 2026 to say properly.</h2>
+<p class="sub">Stop 8 of 8. What has been proved, what is assumed, and where to press.</p>
 <p>Standard quantum mechanics is usually written down as seven rules. Six of them describe the smooth, well-behaved part of the theory. One &mdash; the projection rule, &ldquo;when a measurement happens, jump to an outcome&rdquo; &mdash; is the odd one out: discontinuous where everything else is continuous, applied at a moment nobody can name, by an agent nobody can define. That rule <em>is</em> the measurement problem, written as an axiom.</p>
 <p>Here is what the 2026 version of the framework proves, on a finite domain. Take the rules from Stops 3 to 6 and add the one piece of arithmetic quantum mechanics already uses (a phase-weighted sum over paths &mdash; the thing Feynman drew). Out come the standard rules. The rule for observables is a consequence once the arithmetic is in place. The state space, superposition, composite systems and unitary evolution are what the arithmetic itself says. The Born rule is folded into the one weight rule rather than posited beside it. The projection rule is <em>represented</em> rather than derived: it becomes a restriction to what the records allow, realized as the standard update. The comprehensive paper reads it as Stop 6&rsquo;s pruning meeting a record; the physics paper, more cautiously, lists the restriction among what is assumed. This is a <em>re-axiomatization</em>: a different set of starting rules for the same theory.</p>
 <div class="analogy"><strong>&ldquo;So does it solve the measurement problem, or not?&rdquo;</strong> The sharpest way to state the problem is Maudlin&rsquo;s: the wavefunction is complete, it evolves smoothly, measurements have definite outcomes &mdash; pick two. Everyone gives up one. Hidden-variable theories give up completeness by adding secret values; collapse theories give up smoothness; many-worlds gives up definite outcomes. This framework gives up completeness too, but in a way that isn&rsquo;t on that menu: the wavefunction is incomplete not because <em>values</em> are missing but because the <em>index</em> is &mdash; relative to which Aethus &mdash; along with the pruning rule. Add those and definite outcomes come out as a theorem relative to an index, the smooth evolution stays smooth, and there are no secret values for Bell&rsquo;s theorem to charge you for. So: yes, at that grade, given what is assumed.</div>
@@ -247,19 +139,22 @@ table.res{width:100%;border-collapse:collapse;font-size:.9rem;margin:1rem 0 .3re
 </div>
 
 <main class="technical-track">
-<section class="bigpart" id="plain"><div class="stampline"><b>PART I</b><span>Assumes nothing. The one move, what it is for, and what is claimed.</span></div><h2>The idea</h2>
-<div class="onramp">
-  <div class="eyebrow"><b>Before you begin</b> &mdash; the map, the reading time, and the goalposts</div>
-  <p style="margin:0 0 .4rem;">The page runs in six parts and reads in about an hour. Each part assumes only the ones before it, and nothing later is needed to understand anything earlier. Every result is given with its grade, and the papers in Part VI carry the proofs.</p>
+<section class="bigpart" id="plain">
+<h2>Part I. The idea</h2>
+<p class="sub">Assumes nothing. The one move, what it is for, and what is claimed.</p>
+<div class="panel" data-no-toc>
+  <h3>Before you begin</h3>
+  <p>The page runs in six parts and reads in about an hour. Each part assumes only the ones before it, and nothing later is needed to understand anything earlier. Every result is given with its grade, and the papers in Part VI carry the proofs.</p>
   <table>
     <tr><td>Part I</td><td>The idea: the one move, and what is claimed. <em>~6 min.</em></td></tr>
     <tr><td>Part II</td><td>The framework: the object, the two dials, the nine posits, what they give at once, and the double slit step by step. <em>~22 min.</em></td></tr>
-    <tr><td>Part III</td><td>The central ideas, each priced. <em>~10 min.</em></td></tr>
+    <tr><td>Part III</td><td>The central ideas. <em>~10 min.</em></td></tr>
     <tr><td>Part IV</td><td>What it does: measurement, nested observers, Bell, counterfactuals, causation, time, decision, evidence, and where it sits among the interpretations. <em>~25 min.</em></td></tr>
-    <tr><td>Part V</td><td>Status, price, and where to press. <em>~8 min.</em></td></tr>
+    <tr><td>Part V</td><td>What is assumed, and where to press. <em>~8 min.</em></td></tr>
     <tr><td>Part VI</td><td>The papers.</td></tr>
   </table>
-  <p style="margin:.7rem 0 .3rem;"><strong>What counts as a solution?</strong> In 2022 Sabine Hossenfelder and Jonte Hance proposed five requirements for a solution to the measurement problem. They are one proposed assessment framework, not a standard the physics community has adopted. The page shows where each is met and at what grade.</p>
+  <h3>What counts as a solution?</h3>
+  <p> In 2022 Sabine Hossenfelder and Jonte Hance proposed five requirements for a solution to the measurement problem. They are one proposed assessment framework, not a standard the physics community has adopted. The page shows where each is met and at what grade.</p>
   <table>
     <tr><td>R1</td><td>Agree with all existing data. &mdash; <em>IV.1: on the finite domain every statistic treated is the standard one; one proposed divergence is stated with its premise.</em></td></tr>
     <tr><td>R2</td><td>Reproduce quantum mechanics, collapse and the Born rule included. &mdash; <em>II.5 and IV.1: collapse as a change of index; Born statistics from the kernel; projection represented, not derived.</em></td></tr>
@@ -281,7 +176,9 @@ table.res{width:100%;border-collapse:collapse;font-size:.9rem;margin:1rem 0 .3re
 <p>The claim is not new physics. On the finite domain every statistic treated is the standard one. The framework does not derive the quantum weights; it posits them, as every formalism does. The projection postulate is represented as a stipulated restriction to what the records allow, not derived from the validity rule alone. One physical premise, that an observer-grade laboratory cannot be kept from exporting its records, is stated as a hypothesis. The work is independent and not yet peer-reviewed.</p>
 </section>
 
-<section class="bigpart" id="sitting"><div class="stampline"><b>PART II</b><span>The framework itself: the object, its two dials, its nine posits, and what they give at once.</span></div><h2>The framework</h2>
+<section class="bigpart" id="sitting">
+<h2>Part II. The framework</h2>
+<p class="sub">The framework itself: the object, its two dials, its nine posits, and what they give at once.</p>
 
 <h3 id="object">II.1 &nbsp;The object</h3>
 <p>An <strong>attribute</strong> is a question with a set of possible answers; the answers are its <strong>pins</strong>. A state of an attribute says which pins are still possible. An <strong>Aethus</strong> is everything an observer&rsquo;s records settle, closed under deduction: if its entries entail an answer, the answer is in it. An attribute it settles is <strong>stated</strong>; an attribute for which it leaves two or more pins open is <strong>blank</strong>. An Aethus is not a mind and not a set of beliefs. A camera, a Geiger counter and a rock warmed by the sun each have one, because each carries records.</p>
@@ -294,7 +191,7 @@ table.res{width:100%;border-collapse:collapse;font-size:.9rem;margin:1rem 0 .3re
 <h3 id="dials">II.2 &nbsp;The two dials</h3>
 <p>What a state leaves open about an attribute varies along two independent dials. <strong>Coverage</strong> is which pins are open: one pin is <em>determinate</em>; two or more is <em>blank</em>; a blank that excludes no pin is <em>fullblank</em>, and otherwise <em>semiblank</em>. <strong>Class</strong> is how the open pins stand to one another, read from how the terms of a superposition overlap. The superposition is <em>agreeing</em> when the pins stand together in one term, and <em>disagreeing</em> when no pin stands in two terms. It is <em>hybrid</em> otherwise. A disagreeing state that is complete is <em>classical</em>: each alternative carries the exclusion of the others.</p>
 <figure class="dg"><svg id="twosup" viewBox="0 0 720 240" role="img" aria-label="Agreeing versus disagreeing superposition">
-<defs><style>#twosup .t{font:500 12px 'IBM Plex Mono',monospace;fill:#E7ECF5}#twosup .s{font:400 11px 'IBM Plex Mono',monospace;fill:#8593AD}</style></defs>
+<defs></defs>
 <text class="t" x="178" y="24" text-anchor="middle">AGREEING — one term, no stated exclusion</text>
 <g opacity="0.9">
 <ellipse cx="140" cy="118" rx="86" ry="58" fill="#3E7C6B22" stroke="#3E7C6B" stroke-width="1.6"/>
@@ -302,7 +199,7 @@ table.res{width:100%;border-collapse:collapse;font-size:.9rem;margin:1rem 0 .3re
 <text class="t" x="118" y="122">A</text><text class="t" x="234" y="122">B</text>
 <text class="s" x="178" y="196" text-anchor="middle">the alternatives state nothing against each other</text>
 <text class="s" x="178" y="214" text-anchor="middle">interference lives here</text></g>
-<line x1="360" y1="16" x2="360" y2="224" stroke="#243250" stroke-width="1.4"/>
+<line x1="360" y1="16" x2="360" y2="224" stroke="#26345A" stroke-width="1.4"/>
 <text class="t" x="540" y="24" text-anchor="middle">DISAGREEING — exclusions stated inside</text>
 <g>
 <rect x="404" y="62" width="120" height="110" rx="10" fill="#111A2C" stroke="#A6503C" stroke-width="1.6"/>
@@ -372,10 +269,12 @@ Let \(\Base\) be the Aethae invalid by a direct contradiction, with the terms th
 <p>At no step does anything happen to the electron. What changes from step to step is which descriptions of the path the records allow.</p>
 </section>
 
-<section class="bigpart" id="ideas"><div class="stampline"><b>PART III</b><span>The ideas the framework runs on, one at a time, each with what it costs.</span></div><h2>The central ideas, each priced</h2>
+<section class="bigpart" id="ideas">
+<h2>Part III. The central ideas</h2>
+<p class="sub">The ideas the framework runs on, one at a time, each with what it costs.</p>
 <p>An idea is listed here when it meets three conditions together. It does a great deal with very little. It is forced: the alternatives were tried and failed visibly. And it dissolves a question rather than answering it, so that the question stops needing to be asked. Each idea also carries a line marked <em>cost</em>, naming the posit or convention it consumes. The grades are the papers&rsquo;, and the papers&rsquo; closing ledgers list everything these ideas consume.</p>
 
-<div class="idea"><h3>1. Exclusion as an achievement</h3>
+<div class="idea"><h3 id="union">1. Exclusion as an achievement</h3>
 <p><b>In one sentence.</b> A classical <em>or</em> and a quantum superposition are the same jointness, differing only in whether the alternatives carry their exclusions written inside them. This is the union principle.</p>
 <p><b>What it does.</b> One reform, made one layer below where quantum logic tried to reform, and the two regimes fall out: agreeing, where the alternatives carry no exclusions and interfere, and disagreeing, where each says &ldquo;and not the others&rdquo; and they stand apart. Distributivity is kept, and ordinary reasoning is kept with it. The same grammar covers statistical evidence: Dempster&rsquo;s rule of combination is the third of three grades of identity on one attribute.</p>
 <p><b>Why it is forced.</b> If blanks are open, something must stop every blank in the world from interfering. It had to be a property of the alternatives, and this is the property.</p>
@@ -435,7 +334,9 @@ Let \(\Base\) be the Aethae invalid by a direct contradiction, with the terms th
 <p><strong>What is not on the list.</strong> The two-tag interferometer, which shows both composition laws in one experiment, demonstrates that the machinery has the right grain but is not a source of it. The relativity of determinacy itself is the foundation rather than one of the ideas; everything above is what it makes possible.</p>
 </section>
 
-<section class="bigpart" id="reach"><div class="stampline"><b>PART IV</b><span>The same posits at work on standing problems, each with its grade.</span></div><h2>What it does</h2>
+<section class="bigpart" id="reach">
+<h2>Part IV. What it does</h2>
+<p class="sub">The same posits at work on standing problems, each with its grade.</p>
 
 <h3 id="measurement">IV.1 &nbsp;Quantum measurement</h3>
 <p>Add the kernel, the phase-weighted sum over paths. On a fixed finite domain, the three postulates, the union principle and the kernel then give a Hilbert-space representation of the admissible clusters of alternatives. In it, states are valid agreeing clusters and superposition is the agreeing union. Record observables are self-adjoint operators, by a soundness result. The Born statistics are the weight of a cluster restricted to a record class. Products of path spaces give composite systems, and the kernel&rsquo;s composition law gives unitary evolution. No-signalling holds as an identity: for a fixed record partition, the statistics of commuting observables are preserved.</p>
@@ -508,7 +409,9 @@ Let \(\Base\) be the Aethae invalid by a direct contradiction, with the terms th
 <p>The same indexing, aimed at deep time, gives Nexic reasoning. If determinacy is relative to an information state, there is no principled line between the physical constants anthropic reasoning already studies and the contingent events of natural history that produced observers. The Accordance Principle bounds how often a realized feature of one&rsquo;s history can be the observer-unfavored side of its pair. It is a probabilistic bound, run attribute by attribute. The <a href="/nexic-reasoning-guide.html">Nexic guide</a> sets it out.</p>
 </section>
 
-<section class="bigpart" id="status"><div class="stampline"><b>PART V</b><span>What is proved, under what, by which paper; what is posited; what is open; where to press.</span></div><h2>Status, price, and where to press</h2>
+<section class="bigpart" id="status">
+<h2>Part V. What is assumed, and where to press</h2>
+<p class="sub">What is proved, under what, by which paper; what is posited; what is open; where to press.</p>
 <table class="res">
   <tr><th>Result</th><th>Essential assumptions</th><th>Status</th></tr>
   <tr><td>The counterfactual consequence relation fails Cautious Monotony, so no preferential relation extends it</td><td>The dual-pin reading of conjunctive antecedents; finite models with positive weight on every surviving alternative</td><td>Proved; graded representability open</td></tr>
@@ -540,26 +443,27 @@ Let \(\Base\) be the Aethae invalid by a direct contradiction, with the terms th
 </ul>
 
 <h3 id="provenance">Provenance</h3>
-<p>The extrusion principle dates to August 2022, and the three postulates were complete on May 8, 2023 and printed on May 20, 2023, years before any AI involvement. The complete formalism was deposited at PhilArchive in November 2024. The 2026 assistance was confined to formalization, the streamlining of the author&rsquo;s deductions, drafting under his direction and the interface with the literature, and it is credited at the point of use. The <a href="/supporting/aethic_genealogy.html">genealogy</a> reconstructs the record hub by hub, the <a href="/supporting/provenance.html">provenance record</a> itemizes the assistance, and <a href="/constraints_map.html">Threading the Needle</a> follows each move with its date.</p>
+<p>The extrusion principle dates to August 2022, and the three postulates were complete on May 8, 2023 and printed on May 20, 2023. The complete formalism was deposited at PhilArchive in November 2024. The <a href="/supporting/aethic_genealogy.html">genealogy</a> reconstructs the record hub by hub, the <a href="/supporting/provenance.html">provenance record</a> says when AI was used and for what, and <a href="/constraints_map.html">Threading the Needle</a> follows each move with its date.</p>
 </section>
 
-<section class="bigpart" id="papers"><div class="stampline"><b>PART VI</b><span>The sources: every claim above, argued on its home field&rsquo;s terms.</span></div><h2>The papers</h2>
+<section class="bigpart" id="papers">
+<h2>Part VI. The papers</h2>
+<p class="sub">The sources: every claim above, argued on its home field&rsquo;s terms.</p>
 <p>Everything on this page compresses papers that argue their claims properly, with derivations displayed and assumptions inventoried. The extractions are built to stand alone; enter through the field you know best.</p>
 <ul>
-<li><strong>Modality.</strong> <em>Counterfactual Evaluation by Perturbation of Information States.</em> <a href="https://philpapers.org/archive/BENCEB-2.pdf">PDF</a> &middot; <a href="https://philpapers.org/rec/BENCEB-2">record</a></li>
-<li><strong>Logic.</strong> <em>Exclusivity as Achievement.</em> The union principle at full strength. <a href="https://philpapers.org/archive/BENEAA-9.pdf">PDF</a> &middot; <a href="https://philpapers.org/rec/BENEAA-9">record</a></li>
-<li><strong>Measurement.</strong> <em>The Quantum&ndash;Classical Boundary as an Informational Classification.</em> <a href="https://philpapers.org/archive/BENTQB.pdf">PDF</a> &middot; <a href="https://philpapers.org/rec/BENTQB">record</a></li>
-<li><strong>Decision theory.</strong> <em>Newcomb&rsquo;s Problem Without a Fixed Past.</em> <a href="https://philpapers.org/archive/BENNPW.pdf">PDF</a> &middot; <a href="https://philpapers.org/rec/BENNPW">record</a></li>
-<li><strong>Causation.</strong> <em>Causality Without the Classical Triad.</em> <a href="https://philpapers.org/archive/BENCWT-4.pdf">PDF</a> &middot; <a href="https://philpapers.org/rec/BENCWT-4">record</a></li>
-<li><strong>Algebra.</strong> <em>The Weight Algebra of Aethae.</em> <a href="https://philpapers.org/archive/BENTWA-5.pdf">PDF</a> &middot; <a href="https://philpapers.org/rec/BENTWA-5">record</a></li>
+<li><strong>Modality.</strong> <em>Counterfactual Evaluation by Perturbation of Information States.</em> <a href="https://philpapers.org/archive/BENCEB-2.pdf">PDF</a>, <a href="https://philpapers.org/rec/BENCEB-2">record</a></li>
+<li><strong>Logic.</strong> <em>Exclusivity as Achievement.</em> The union principle at full strength. <a href="https://philpapers.org/archive/BENEAA-9.pdf">PDF</a>, <a href="https://philpapers.org/rec/BENEAA-9">record</a></li>
+<li><strong>Measurement.</strong> <em>Quantum Mechanics from Records.</em> <a href="https://philpapers.org/archive/BENTQB.pdf">PDF</a>, <a href="https://philpapers.org/rec/BENTQB">record</a></li>
+<li><strong>Decision theory.</strong> <em>Newcomb&rsquo;s Problem Without a Fixed Past.</em> <a href="https://philpapers.org/archive/BENNPW.pdf">PDF</a>, <a href="https://philpapers.org/rec/BENNPW">record</a></li>
+<li><strong>Causation.</strong> <em>Causality from Indexed Information States.</em> <a href="https://philpapers.org/archive/BENCWT-4.pdf">PDF</a>, <a href="https://philpapers.org/rec/BENCWT-4">record</a></li>
+<li><strong>Algebra.</strong> <em>The Weight Algebra of Aethae.</em> <a href="https://philpapers.org/archive/BENTWA-5.pdf">PDF</a>, <a href="https://philpapers.org/rec/BENTWA-5">record</a></li>
 <li><strong>Anthropics.</strong> <em>The Copernican Method Against the Copernican Principle</em> (<a href="https://philpapers.org/rec/BENTCM-7">record</a>) and <em>The Optimal Earth</em> (<a href="https://philpapers.org/rec/BENTOE-4">record</a>).</li>
 </ul>
 <p>The longer works behind the extractions: <a href="https://philpapers.org/rec/BENARI-3">Aethic Reasoning in Brief</a>, the overview with the results table; the comprehensive development (<a href="https://philpapers.org/rec/BENARA-5">PhilArchive record</a>), the source of record; and <a href="https://philpapers.org/rec/BENNRD">Nexic Reasoning</a> for the anthropic wing. The full set, with abstracts, is at <a href="/short-papers/">aethus.org/short-papers</a>.</p>
 <p class="notebar">This page was rebuilt on December 11, 2026 within the framework&rsquo;s AI-assisted collaboration (Claude Opus 5.5), at the author&rsquo;s direction, as a one-read compression of the papers. Every claim traces to them. Not yet peer-reviewed; evaluate the papers on their own terms.</p>
 </section>
 </main>
-
-</div>
+</div></section>
 <script>
 (function(){
   // deep links from earlier versions of the guide, sent to the part that now carries their content
@@ -567,44 +471,10 @@ Let \(\Base\) be the Aethae invalid by a direct contradiction, with the terms th
   var h=(location.hash||'').slice(1);
   if(legacy[h]){try{history.replaceState(null,'','#'+legacy[h]);}catch(e){}
     var t=document.getElementById(legacy[h]); if(t){t.scrollIntoView();}}
-  // reading gauge
-  var g=document.getElementById('gfill');
-  function gauge(){
-    var d=document.documentElement, max=d.scrollHeight-d.clientHeight;
-    if(g) g.style.width=(max>0?Math.min(100,100*d.scrollTop/max):0)+'%';
-  }
-  addEventListener('scroll',gauge,{passive:true}); gauge();
 })();
 </script>
 
-<script>
-(function(){
-  function apply(m){
-    document.body.classList.toggle('mode-explorer', m==='explorer');
-    document.getElementById('mode-explorer').setAttribute('aria-pressed', m==='explorer');
-    document.getElementById('mode-technical').setAttribute('aria-pressed', m!=='explorer');
-    document.getElementById('mode-status').textContent = m==='explorer'
-      ? 'Explorer: the framework told from the beginning in plain language, in eight stops with a takeaway each. Switch to Technical for the full document, the status of every result, and the papers.'
-      : 'Showing the full document: six parts, formal statements and the status of every result included.';
-  }
-  window.setMode=function(m){ try{localStorage.setItem('aethic-guide-mode',m);}catch(e){} apply(m); };
-  var m='technical'; try{ m=localStorage.getItem('aethic-guide-mode')||'technical'; }catch(e){}
-  apply(m);
-})();
-</script>
 
-<script>
-(function(){
-  // keep the mode/tone bar tucked beneath the site's sticky top bar, if the layout has one
-  function tuck(){
-    var bar=document.querySelector('.tonebar, .modebar'); if(!bar) return;
-    var tb=document.querySelector('.topbar, header.site-header, .site-nav');
-    var h=tb? tb.getBoundingClientRect().height : 0;
-    bar.style.top=(h>0? h : 0)+'px'; bar.style.zIndex='39';
-  }
-  window.addEventListener('load', tuck); window.addEventListener('resize', tuck); tuck();
-})();
-</script>
 
 <script>
 (function(){
@@ -617,7 +487,7 @@ Let \(\Base\) be the Aethae invalid by a direct contradiction, with the terms th
   // mark the first occurrence of each term within each top-level section
   document.querySelectorAll('main > section, main > div, .explorer-track > section').forEach(function(sec){
     var seen={};
-    var walker=document.createTreeWalker(sec, NodeFilter.SHOW_TEXT, { acceptNode:function(n){ var p=n.parentNode; if(!p) return NodeFilter.FILTER_REJECT; var tag=p.tagName; if(/^(A|CODE|PRE|SCRIPT|STYLE|H1|H2|H3|H4|SVG|TEXT|BUTTON|SUMMARY)$/.test(tag)||p.closest('a,code,pre,h1,h2,h3,h4,svg,.eq,.modebar,.navdots,.onramp table')) return NodeFilter.FILTER_REJECT; return NodeFilter.FILTER_ACCEPT; } });
+    var walker=document.createTreeWalker(sec, NodeFilter.SHOW_TEXT, { acceptNode:function(n){ var p=n.parentNode; if(!p) return NodeFilter.FILTER_REJECT; var tag=p.tagName; if(/^(A|CODE|PRE|SCRIPT|STYLE|H1|H2|H3|H4|SVG|TEXT|BUTTON|SUMMARY)$/.test(tag)||p.closest('a,code,pre,h1,h2,h3,h4,svg,.eq,.modebar,.panel table')) return NodeFilter.FILTER_REJECT; return NodeFilter.FILTER_ACCEPT; } });
     var nodes=[]; while(walker.nextNode()) nodes.push(walker.currentNode);
     nodes.forEach(function(n){
       keys.forEach(function(k){
@@ -637,12 +507,5 @@ Let \(\Base\) be the Aethae invalid by a direct contradiction, with the terms th
   document.addEventListener('mouseout', function(e){ if(e.target.closest && e.target.closest('.term')) hide(); });
   document.addEventListener('focusin', function(e){ var t=e.target.closest && e.target.closest('.term'); if(t) show(t); });
   document.addEventListener('focusout', hide);
-  // section dots
-  var secs=[['#plain','I · The idea'],['#sitting','II · The framework'],['#ideas','III · Central ideas'],['#reach','IV · What it does'],['#status','V · Status'],['#papers','VI · Papers']];
-  var nav=document.createElement('nav'); nav.className='navdots'; nav.setAttribute('aria-label','Sections');
-  secs.forEach(function(p){ var a=document.createElement('a'); a.href=p[0]; a.innerHTML='<span>'+p[1]+'</span>'; nav.appendChild(a); });
-  document.body.appendChild(nav);
-  function upd(){ var y=window.scrollY+120, act=0; secs.forEach(function(p,i){ var el=document.querySelector(p[0]); if(el && el.offsetTop<=y) act=i; }); nav.querySelectorAll('a').forEach(function(a,i){ a.classList.toggle('active', i===act); }); }
-  window.addEventListener('scroll', upd); upd();
 })();
 </script>
