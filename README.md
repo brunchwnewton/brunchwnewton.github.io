@@ -15,7 +15,7 @@ GitHub Pages builds the site with Jekyll. There is nothing to install.
 - `_includes/reading-mode.html` is the Explorer and Technical switch of the three guides.
 - `_data/papers.yml` is the list of papers. The part `home` is the short list on the home page, and `rows` is what `/short-papers/` shows.
 - `_data/compendium.yml` holds the entries of the compendium.
-- `img/symbol.svg` is the symbol of the site, and the icons in `img/` are made from it.
+- `img/symbol.svg` is the symbol of the site, and the icons in `img/` are made from it. `img/mark.svg` is its version for small sizes, used in the bar, the foot and the tab of the browser. `symbol-black-white`, `symbol-circle` and `symbol-black` are for other grounds. The page `/supporting/icon.html` shows them all and says how the symbol is made.
 
 A new page starts with this, and then its own content:
 
