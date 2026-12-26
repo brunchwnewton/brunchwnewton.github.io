@@ -4,7 +4,7 @@
 # archive list. Add a paper here and it appears in every place that draws
 # from this file; nothing else needs editing.
 #
-# Every link is built as {template}{code}, so a code appears exactly once.
+# Every link is built as {template}{code}, so a code appears exactly once. A paper with a `pdf` of its own opens that instead.
 #   PDF    -> pp_pdf + code + ".pdf"
 #   record -> pp_rec + code
 #
@@ -138,9 +138,12 @@ rows:
       - key: exclusivity
         code: "BENEAA-9"
         file: "union_principle"
+        # R1506 (Opus 5.6, Dec 25 2026), at the author's direction ("Right, please even fix this now"): the new title, without a subtitle; the wording is
+        # the model's, approved by him. The PDF opens from this site until the PhilPapers record has the new title too.
+        # was: title: "Exclusivity as Achievement"; subtitle: "Relocating mutual exclusion to the interior, and the composition regime that falls out"
+        pdf: "/aethic-code/development/papers/union_principle.pdf"
         label: "Logic"
-        title: "Exclusivity as Achievement"
-        subtitle: "Relocating mutual exclusion to the interior, and the composition regime that falls out"
+        title: "Why Alternatives Exclude Each Other"
         blurb: >-
           What if alternatives exclude one another because of content they carry, rather
           than because exclusion is built into their composition? Given a primitive
@@ -150,7 +153,7 @@ rows:
           proposal from the physical question of its realization.
         meta: "Logic and metaphysics. The physics is kept separate. First posted July 2026, revised."
         flag: "Trio · № 2"
-        list_title: "Exclusivity as Achievement: Relocating Mutual Exclusion to the Interior, and the Composition Regime That Falls Out"
+        list_title: "Why Alternatives Exclude Each Other"
         list_meta: "First posted July 2026, revised · extraction paper · logic &amp; metaphysics · direct PDF"
 
       - key: boundary
@@ -427,7 +430,7 @@ home:
       - {file: "realist_short", pages: 16, title: "Indexed Determinacy and the Role of Records in Wigner's Friend", line: "The friend has seen the result and Wigner has not. Both can be right, until a record gets out."}
   - label: "What is open"
     papers:
-      - {file: "union_principle", pages: 24, title: "Exclusivity as Achievement", line: "Why can't a coin land both heads and tails? The paper finds the answer inside the alternatives, which leaves room for a second kind of superposition."}
+      - {file: "union_principle", pages: 24, title: "Why Alternatives Exclude Each Other", line: "Why can't a coin land both heads and tails? The paper finds the answer inside the alternatives, which leaves room for a second kind of superposition."}
       - {file: "table_erasure", pages: 9, title: "What a Probability Table Leaves Out", line: "Excluded and probability zero look the same in a table. Which operations can tell them apart."}
   - label: "What records do"
     papers:

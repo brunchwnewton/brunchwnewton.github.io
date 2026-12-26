@@ -35,12 +35,12 @@
     <div class="pg" id="{{ row.id }}">
       <div><h3>{% include curl.html s=row.label %}</h3><p class="pg-n">{% include curl.html s=row.note %}</p></div>
       <ul class="pl">
-        {% for p in row.papers %}
+        {% for p in row.papers %}{% capture pp %}{{ D.pp_pdf }}{{ p.code }}.pdf{% endcapture %}{% assign u = p.pdf | default: pp %}
         <li>
-          {% if p.code %}<a class="pt" href="{{ D.pp_pdf }}{{ p.code }}.pdf">{% include curl.html s=p.title %}</a>{% else %}<span class="pt">{% include curl.html s=p.title %}</span>{% endif %}
-          <p class="ps">{% include curl.html s=p.subtitle %}</p>
+          {% if p.code %}<a class="pt" href="{{ u }}">{% include curl.html s=p.title %}</a>{% else %}<span class="pt">{% include curl.html s=p.title %}</span>{% endif %}
+          {% if p.subtitle %}<p class="ps">{% include curl.html s=p.subtitle %}</p>{% endif %}
           <p class="pm">{% include curl.html s=p.meta %}</p>
-          <div class="pf">{% if p.code %}<a href="{{ D.pp_pdf }}{{ p.code }}.pdf" aria-label="PDF of {{ p.title | escape }}">PDF</a><a href="{{ D.pp_rec }}{{ p.code }}" aria-label="Record of {{ p.title | escape }}">Record</a>{% else %}<span>{{ p.status | default: "Forthcoming" }}</span>{% endif %}<details><summary>What it argues</summary><p>{% include curl.html s=p.blurb %}</p></details></div>
+          <div class="pf">{% if p.code %}<a href="{{ u }}" aria-label="PDF of {{ p.title | escape }}">PDF</a><a href="{{ D.pp_rec }}{{ p.code }}" aria-label="Record of {{ p.title | escape }}">Record</a>{% else %}<span>{{ p.status | default: "Forthcoming" }}</span>{% endif %}<details><summary>What it argues</summary><p>{% include curl.html s=p.blurb %}</p></details></div>
         </li>
         {% endfor %}
       </ul>
