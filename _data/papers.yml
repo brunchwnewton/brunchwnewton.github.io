@@ -167,7 +167,9 @@ rows:
         # the paper has had since December 13, 2026. The PDF opens from this site until the PhilPapers record has it too.
         # was: title: "Quantum Mechanics from Records"; subtitle: "Measurement structure on a finite path-kernel domain"
         pdf: "/aethic-code/development/papers/quant.pdf"
-        title: "Record Partitions and Quantum Representation on Finite Path Domains"
+        # R1508 (Opus 5.6, Dec 25 2026), at the author's direction ("Right, all good calls, thanks!"): the new title; the wording is the model's, approved by him.
+        # was: title: "Record Partitions and Quantum Representation on Finite Path Domains"
+        title: "Quantum Measurement from Records"
         blurb: >-
           On a finite path-kernel domain, consistency constraints classify candidate path
           sets relative to a complete, persistent record structure. An explicit kernel
@@ -178,7 +180,7 @@ rows:
           criterion to a friend's laboratory.
         meta: "Quantum foundations. Lists its assumptions. First posted July 2026, revised."
         flag: "Trio · № 3"
-        list_title: "Record Partitions and Quantum Representation on Finite Path Domains"
+        list_title: "Quantum Measurement from Records"
         list_meta: "First posted July 2026, revised · extraction paper · quantum foundations · direct PDF"
 
 
@@ -323,7 +325,9 @@ rows:
         # the paper has had since December 13, 2026. The PDF opens from this site until the PhilPapers record has it too.
         # was: title: "Dempster's Rule as a Quotient"; subtitle: "Evidence combination in a semiring that keeps its contradictions"
         pdf: "/aethic-code/development/papers/evidence.pdf"
-        title: "Recovering Conflict from Evidence Products and Their Quotients"
+        # R1508 (Opus 5.6, Dec 25 2026), at the author's direction ("Right, all good calls, thanks!"): the new title; the wording is the model's, approved by him.
+        # was: title: "Recovering Conflict from Evidence Products and Their Quotients"
+        title: "Dempster's Rule as a Quotient"
         blurb: >-
           Once two bodies of evidence are combined, which of their disagreements can be
           recovered? On one attribute the weight algebra identifies weighted states at three
@@ -333,7 +337,7 @@ rows:
           that are functions of the first tier, Yager's among them, and shows that ignorance
           is identified with indifference exactly where no agreeing filling is admitted.
         meta: "Theory of evidence. Assumes no physics. First posted December 2026."
-        list_title: "Recovering Conflict from Evidence Products and Their Quotients"
+        list_title: "Dempster's Rule as a Quotient"
         list_meta: "First posted December 2026 · extraction paper · theory of evidence · direct PDF"
 
 # `file:` names the paper's stem in aethic-code's development/papers/ (its .pdf and .tex there). The download page at
