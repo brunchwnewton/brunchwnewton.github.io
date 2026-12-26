@@ -269,10 +269,10 @@ entries:
       the single-sample-space models the Bell statistics exclude. Internal: a completion preserving constructive openness
       cannot also assign a value at the same index.'
     assumptions: four commitments stated in advance; a reader may decline them
-    source: realist (Determinacy as a Two-Place Relation), the two-part no-go
+    source: realist (Determinacy Relative to Information States), the two-part no-go
     last_checked: '2026-10-04'
   assumptions: four commitments stated in advance; a reader may decline them
-  source: realist (Determinacy as a Two-Place Relation), the two-part no-go
+  source: realist (Determinacy Relative to Information States), the two-part no-go
   role: foundational
   domain: quantum interpretation
   scope: ''
@@ -30679,7 +30679,7 @@ entries:
   history_status: current
   history: []
   parent: 01 558 608
-  date: the realist paper (Determinacy as a Two-Place Relation), current version (November 2026); June–August 2026 (the eighteen
+  date: the realist paper (Determinacy Relative to Information States), current version (November 2026); June–August 2026 (the eighteen
     moves against their standard-literature coordinates); the long Aethic paper, current version (November 2026)
   claims: []
   relations:
