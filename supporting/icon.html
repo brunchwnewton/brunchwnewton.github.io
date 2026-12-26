@@ -1,0 +1,71 @@
+---
+layout: default
+title: "How the icon is made"
+description: "How to draw the icon of aethus.org from nine equal circles and one turn of 45 degrees, with its measures and colors."
+---
+<!-- R1510 (Opus 5.6, Dec 26 2026), at the author's direction (his message of Dec 26, 2026: "please definitely store somewhere on the site exactly this guide for reconstructing it, assuming the modern colors though note!"): new page. The design is Ajax's, made by him in Adobe Illustrator. The reconstruction, the drawings, the measures and the wording are the model's: it was worked out from the finished picture (aethic-code: files/timeline/img/Symbol Icon.png, 7680 by 7680 pixels) and compared with it pixel by pixel. The two differ only in strips along the edges, at most about 4 pixels thick. -->
+<style>
+  .make{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3rem 3.4rem;}
+  .make svg{display:block;width:100%;max-width:19rem;height:auto;margin:0 0 1.2rem;}
+  .make h2{font-size:1.45rem;margin:0 0 .5rem;}
+  .make p{margin:0;color:var(--read);max-width:27rem;}
+  .make .guide{fill:none;stroke:var(--ink-3);stroke-width:.35;}
+  .sw{display:inline-block;width:1.05em;height:1.05em;margin-right:.6em;vertical-align:-.17em;border:1px solid var(--ink-3);border-radius:2px;}
+  @media(max-width:640px){.make{grid-template-columns:1fr;gap:2.6rem;}}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <path id="petal" d="M32 32A32 32 0 0 0 16 4.287A32 32 0 0 0 4.287 16A32 32 0 0 0 32 32Z"/>
+  <path id="spike" d="M32 0A32 32 0 0 1 27.713 16A32 32 0 0 1 32 32A32 32 0 0 1 36.287 16A32 32 0 0 1 32 0Z"/>
+  <g id="petals"><use href="#petal"/><use href="#petal" transform="rotate(90 32 32)"/><use href="#petal" transform="rotate(180 32 32)"/><use href="#petal" transform="rotate(270 32 32)"/></g>
+  <g id="spikes"><use href="#spike"/><use href="#spike" transform="rotate(90 32 32)"/><use href="#spike" transform="rotate(180 32 32)"/><use href="#spike" transform="rotate(270 32 32)"/></g>
+</defs></svg>
+<header class="mast">
+  <div class="wide">
+    <h1>How the icon is made</h1>
+    <p class="standfirst">Ajax drew the icon of this site in Adobe Illustrator and used it on his timeline of 2021. It can be rebuilt from nine equal circles and one turn of 45 degrees.</p>
+  </div>
+</header>
+<section><div class="wide">
+  <ol class="make">
+    <li>
+      <svg viewBox="-1 -1 66 66" role="img" aria-label="Nine equal circles in a grid of three by three. The middle one is drawn thicker."><g class="guide"><circle cx="16" cy="16" r="16"/><circle cx="32" cy="16" r="16"/><circle cx="48" cy="16" r="16"/><circle cx="16" cy="32" r="16"/><circle cx="48" cy="32" r="16"/><circle cx="16" cy="48" r="16"/><circle cx="32" cy="48" r="16"/><circle cx="48" cy="48" r="16"/></g><circle cx="32" cy="32" r="16" fill="none" stroke="#4F8BFF" stroke-width="1"/></svg>
+      <h2>1. Circles</h2>
+      <p>Draw nine equal circles in a grid of three by three, with their centers one radius apart. Everything you keep is inside the middle one. The next drawings show that circle larger.</p>
+    </li>
+    <li>
+      <svg viewBox="-1 -1 66 66" role="img" aria-label="Four petals inside the middle circle, one toward each corner."><use href="#petals" fill="#4F8BFF"/><circle class="guide" cx="32" cy="32" r="32"/></svg>
+      <h2>2. Petals</h2>
+      <p>Four circles have their centers directly above, below, left and right of the middle. Inside the middle circle, fill the four places where two of these overlap. Color them cobalt.</p>
+    </li>
+    <li>
+      <svg viewBox="-1 -1 66 66" role="img" aria-label="Four spikes between the outlines of the petals, pointing up, down, left and right."><use href="#spikes" fill="#F6B73C"/><circle class="guide" cx="32" cy="32" r="32"/><use class="guide" href="#petals"/></svg>
+      <h2>3. Spikes</h2>
+      <p>Still inside the middle circle, fill the four places that only one of the other eight circles reaches. Color them amber.</p>
+    </li>
+    <li>
+      <svg viewBox="-1 -1 66 66" role="img" aria-label="The finished icon. Dark copies of the spikes lie on the petals."><use href="#spikes" fill="#F6B73C"/><use href="#petals" fill="#4F8BFF"/><use href="#spikes" fill="#0B1220" transform="rotate(45 32 32)"/></svg>
+      <h2>4. Turned copy</h2>
+      <p>Copy the four spikes, turn the copy 45 degrees about the center, and lay it on the petals. Color it navy, which is also the color of this page.</p>
+    </li>
+  </ol>
+</div></section>
+<section><div class="wide text"><div class="prose">
+  <h2>In Illustrator</h2>
+  <p>Draw the circles with the Ellipse tool, 64 points across, with their centers 32 points apart. Select all nine and use the Shape Builder tool to join the pieces of each petal and of each spike, and delete the rest. For the last step, select the spikes, choose Object, Transform, Rotate, enter 45 degrees and press Copy.</p>
+  <h2>What comes out of it</h2>
+  <ul>
+    <li>Every edge is an arc of one circle size.</li>
+    <li>The dark shapes on the petals are exactly the amber spikes, turned.</li>
+    <li>The eight outer corners of the petals and the four tips of the spikes are twelve evenly spaced points on the middle circle, like the hours on a clock.</li>
+  </ul>
+  <h2>Colors</h2>
+  <table>
+    <thead><tr><th>Part</th><th>Color now</th><th>In 2021</th></tr></thead>
+    <tbody>
+      <tr><td>Petals</td><td><span class="sw" style="background:#4F8BFF"></span>Cobalt, #4F8BFF</td><td><span class="sw" style="background:#80C3FF"></span>Sky blue, #80C3FF</td></tr>
+      <tr><td>Spikes</td><td><span class="sw" style="background:#F6B73C"></span>Amber, #F6B73C</td><td><span class="sw" style="background:#BC7731"></span>Bronze, #BC7731</td></tr>
+      <tr><td>Turned copy</td><td><span class="sw" style="background:#0B1220"></span>Navy, #0B1220</td><td><span class="sw" style="background:#000"></span>Black, #000000</td></tr>
+    </tbody>
+  </table>
+  <p>The steps were worked out from the finished picture, so Ajax may have drawn the parts in another order. The finished icon is here as a <a href="/img/symbol.svg">vector file</a>, and the picture of 2021 is in the <a href="/aethic-code/files/timeline/img/Symbol%20Icon.png">archive</a>.</p>
+</div></div></section>
