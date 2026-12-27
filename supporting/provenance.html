@@ -4,6 +4,7 @@ title: "Provenance record"
 description: "Who originated Aethic reasoning, and what role AI played: every claim points to a dated record and says who holds it."
 toc: h2
 ---
+<!-- R1519 (Opus 5.6, Dec 26 2026), at the author's direction (his message of that evening: "make sure the main provenance page has a link or rendition of this page front in center, so you can't miss it in each and every segment of the page and all!", on the page https://aethus.org/aethic-code/provenance/atlas/who.html, to which this page had no link): the page Who built what stands at the top with six entries of each side and both lists to open in place, a bar with the way to it stays in view through the whole page, each section opens with a line that says what it has on that section, and it is the first row of the table. The choice of the six entries and the wording are the model's. The numbers are counted from the page's data file. Found, not asked for: the two questions at the end stand out from their answers again. -->
 <!-- R1503 (Opus 5.6, Dec 25 2026), at the author's direction (his messages of Dec 25, 2026: "edit whatever else on the site you feel needs it right now" and "how do we professional-ize the website substantially"): the page has the look and the menu of the site, and the short answer comes first. Its record is as it was. The wording is the model's. -->
 <header class="mast">
   <div class="wide">
@@ -13,16 +14,75 @@ toc: h2
   </div>
 </header>
 
+<style>
+/* this page's own part: Who built what, at the top, in the bar and in each section (R1519) */
+.mast{padding:clamp(2rem,4.6vw,3.1rem) 0 clamp(1.4rem,2.6vw,1.8rem);} .whotop{position:relative;z-index:2;background:var(--paper);padding:clamp(1.8rem,3.6vw,2.6rem) 0 clamp(2.2rem,4.4vw,3.2rem);} .whotop h2{font-size:clamp(1.9rem,4.2vw,2.6rem);letter-spacing:-.018em;} .whotop h2 a:hover{color:var(--blue);}
+.whotop .ld{max-width:44rem;margin:.8rem 0 1.5rem;color:var(--ink-2);font-size:1.08rem;line-height:1.55;}
+.sides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem;align-items:start;}
+.side{background:var(--paper-2);border:1px solid var(--rule);border-radius:4px;padding:1.25rem 1.35rem .4rem;}
+.side h3{font-size:1.36rem;line-height:1.2;} .side h3 a{color:var(--ink);} .side h3 a:hover{color:var(--blue);} .side .ct{margin:.3rem 0 .9rem;font-family:var(--ui);font-size:.9rem;color:var(--ink-3);}
+.side ul{list-style:none;margin:0;padding:0;} .side li{display:grid;grid-template-columns:5.4rem minmax(0,1fr);gap:0 .9rem;padding:.5rem 0;border-top:1px solid var(--rule);font-family:var(--ui);font-size:.94rem;line-height:1.4;color:var(--ink);} .side li span:first-child{color:var(--gold);white-space:nowrap;} .side li small{font-size:.92em;color:var(--ink-3);white-space:nowrap;}
+.side details{border-top:1px solid var(--rule);} .side summary{cursor:pointer;list-style:none;padding:.85rem 0;font-family:var(--ui);font-size:.96rem;font-weight:500;color:var(--blue);} .side summary::-webkit-details-marker{display:none;} .side summary::after{content:"";display:inline-block;width:.42em;height:.42em;margin-left:.7em;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-.2em) rotate(45deg);} .side details[open] summary::after{transform:translateY(.05em) rotate(-135deg);} .side summary .cl,.side details[open] summary .op{display:none;} .side details[open] summary .cl{display:inline;}
+.side iframe{display:block;width:100%;height:min(66vh,34rem);border:1px solid var(--rule);border-radius:4px;background:var(--paper);margin:0 0 1rem;}
+.whotop .go{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.3rem;margin:1.5rem 0 0;font-family:var(--ui);font-size:.94rem;line-height:1.5;color:var(--ink-3);} .whotop .go span{flex:1 1 20rem;}
+.whobar{position:sticky;} .whobar .in{gap:.3rem 1.5rem;padding:.62rem 1.6rem;} .whobar a{color:var(--ink-2);} .whobar a:first-child{color:var(--ink);font-weight:600;} .whobar a:hover{color:var(--blue);} .whobar b{font-weight:500;color:var(--blue);margin-left:.35em;font-variant-numeric:tabular-nums;} html:has(.whobar){scroll-padding-top:7.6rem;}
+.record .whoat{margin:0 0 1.5rem;padding:.8rem 1.05rem;background:var(--paper-2);border:1px solid var(--rule);border-radius:4px;font-family:var(--ui);font-size:.94rem;line-height:1.55;color:var(--ink-2);} .record .whoat a:first-child{font-weight:600;}
+.record .qa{margin:0 0 1.3rem;} .record .qa .q{font-weight:600;color:var(--ink);}
+.whobar .sm{display:none;} @media(max-width:820px){.sides{grid-template-columns:minmax(0,1fr);} .whobar .lg{display:none;} .whobar .sm{display:inline;} .whobar .in{gap:.2rem 1.1rem;padding:.55rem 1.1rem;}}
+@media print{.side details,.whotop .go{display:none;}}
+</style>
+<section class="whotop" id="who-built-what" aria-labelledby="who-h" data-no-toc>
+  <div class="wide">
+    <h2 id="who-h"><a href="https://aethus.org/aethic-code/provenance/atlas/who.html">Who built what</a></h2>
+    <p class="ld">Ajax Benander developed Aethic, Nexic, Golden and active reasoning. Language models helped him write the work out, and added results of their own. Both sides are listed item by item, with a date for each.</p>
+    <div class="sides">
+      <div class="side">
+        <h3><a href="https://aethus.org/aethic-code/provenance/atlas/who.html#ajax">Everything Ajax built</a></h3>
+        <p class="ct">273 entries, July 2018 to December 2026</p>
+        <ul>
+          <li><span>Jun 2020</span><span>Accordance Principle <small>Nexic reasoning</small></span></li>
+          <li><span>Jan 2021</span><span>Golden Point <small>Golden reasoning</small></span></li>
+          <li><span>Aug 2022</span><span>Extrusion Principle <small>Aethic reasoning</small></span></li>
+          <li><span>May 2023</span><span>The three postulates <small>Aethic reasoning</small></span></li>
+          <li><span>Feb 2026</span><span>Quantum Nexus <small>Aethic reasoning</small></span></li>
+          <li><span>Dec 2026</span><span>The three steps to the cubic model <small>active reasoning</small></span></li>
+        </ul>
+        <details><summary><span class="op">Show all 273 here</span><span class="cl">Close the list</span></summary><iframe loading="lazy" title="Everything Ajax built" src="/aethic-code/provenance/atlas/who.html?list=ajax&amp;theme=dark"></iframe></details>
+      </div>
+      <div class="side">
+        <h3><a href="https://aethus.org/aethic-code/provenance/atlas/who.html#models">Everything the language models built</a></h3>
+        <p class="ct">150 entries, December 2025 to December 2026</p>
+        <ul>
+          <li><span>Dec 2025</span><span>The canonical table of the union principle <small>Claude</small></span></li>
+          <li><span>Feb 2026</span><span>The classification of slit states as an algorithm <small>Claude</small></span></li>
+          <li><span>Mar 2026</span><span>The equations for Ajax’s constraints <small>Claude</small></span></li>
+          <li><span>Jun 2026</span><span>The framework’s counterfactuals placed beside Lewis and Stalnaker <small>Claude</small></span></li>
+          <li><span>Jul 2026</span><span>Cautious Monotony fails <small>Claude</small></span></li>
+          <li><span>Dec 2026</span><span>The map onto the events <small>ChatGPT</small></span></li>
+        </ul>
+        <details><summary><span class="op">Show all 150 here</span><span class="cl">Close the list</span></summary><iframe loading="lazy" title="Everything the language models built" src="/aethic-code/provenance/atlas/who.html?list=models&amp;theme=dark"></iframe></details>
+      </div>
+    </div>
+    <p class="go"><a class="btn pri" href="https://aethus.org/aethic-code/provenance/atlas/who.html">Open the full page</a><span>It also shows what kind of work each side does, where a model came closest, and how to read any one result.</span></p>
+  </div>
+</section>
+<div class="modebar whobar"><div class="in"><a href="https://aethus.org/aethic-code/provenance/atlas/who.html">Who built what</a><a href="https://aethus.org/aethic-code/provenance/atlas/who.html#ajax"><span class="lg">Everything Ajax built</span><span class="sm">Ajax</span><b>273</b></a><a href="https://aethus.org/aethic-code/provenance/atlas/who.html#models"><span class="lg">Everything the language models built</span><span class="sm">Models</span><b>150</b></a></div></div>
+<script>/* the list of contents beside the text finds its place again when a list opens or closes */
+document.querySelectorAll('.side details').forEach(function(d){d.addEventListener('toggle',function(){document.dispatchEvent(new Event('mode'));});});</script>
+
 <div class="wrap record">
 <!-- R1168 (Fable 5.2, Dec 4 2026), at the author's direction (his message of Dec 2, 2026: "Please substantially update and enrich the aethic-genealogy and provenance docs on the main site to reflect all we've learned such as with the atlas"): the page brought up to December 2026. Added: the fourth kind of item (derived indexes); the dated first names from the provenance atlas; the Claude export's first prompt (August 22, 2025) and the count of PhilArchive versions before it and before the first in-paper assistance; the model phases as the source tags name them; the sections on the atlas, on the ledger and the source tags, and on what the models supplied and what the record shows them corrected on; the chat-provenance deposit of November 28, 2026. Changed for agreement with the export: the opening answer, the 2024-2026 timeline entry, claims 2 and 3, and the first of the two closing answers, which had dated the start of AI assistance to early 2026 without the export's earlier conversations. The page as it stood is kept as r1168/provenance_before_r1168.html. -->
 
 <h2>The short answer</h2>
+<p class="whoat"><a href="https://aethus.org/aethic-code/provenance/atlas/who.html">Who built what</a> is the long answer: all 273 things that Ajax built and all 150 that the language models built.</p>
 <p>The framework’s conceptual core — its three postulates, its central invalidation argument, and its re-indexing semantics — was developed and published by the author alone in <b>May 2023</b>; its vocabulary is dated in his own records from 2018 on, and the long paper went through 64 public, institutionally timestamped versions before the first prompt in the author’s Claude account, on <b>August 22, 2025</b>. From then to January 2026 the conversations with Claude (Anthropic) are in the main readings and assessments of papers already public, with requests for wording from December 2025. The first assistance credited inside the long paper is of <b>early 2026</b> (Claude Opus 4.6), and drafting, revising and refereeing under the author’s direction run from <b>June 2026</b>, by the Claude models named in the source at the passages they wrote. That work was recognition of the standing fields the structures inhabit, translation of the author’s derivations into standard notation, adversarial review, and prose drafted to direction, with the direction of authority documented inside the papers themselves and, from July 2026, round by round in a ledger. The records below let a skeptical reader check each clause of that sentence.</p>
 
 <h2>How to read the evidence</h2>
+<p class="whoat"><a href="https://aethus.org/aethic-code/provenance/atlas/who.html">Who built what</a> is a derived index too. Each entry for Ajax names the record it rests on. Each entry for a model names the model, and the paper where there is one.</p>
 <p>Four kinds of item appear below and support different claims. <em>Contemporary evidence</em> &mdash; dated artifacts hosted independently of this site, such as deposits with their own timestamps &mdash; supports the dating of conceptual content as of the artifact’s date, and no more: an early artifact showing an idea is not evidence of a later theorem’s exact formulation. <em>Retrospective interpretation</em> &mdash; the author’s later reading of what an early artifact contained &mdash; is argument, not evidence, and is labeled as such where it appears. <em>Assistance disclosure</em> &mdash; the record of what AI tools contributed and when &mdash; supports authorship claims about the division of labor. <em>Derived indexes</em> &mdash; the provenance atlas, the genealogy and the readings of the chat record &mdash; are instruments built from the other three; each of their entries is only as strong as the record it cites, and each names that record. Document metadata, gradual revision histories, and content hashes each have an evidential role within these classes; none alone establishes originality or correctness, which the papers’ arguments must carry on their own.</p>
 
 <h2>Timeline</h2>
+<p class="whoat"><a href="https://aethus.org/aethic-code/provenance/atlas/who.html">Who built what</a> goes through the same years item by item. Of the 273 entries for Ajax, 180 are from before June 11, 2025, the day of the first prompt about the framework to a language model that the record holds. The first entry for the models is a table of December 6, 2025, which is still in the long paper.</p>
 <ul class="timeline">
   <li><span class="date">pre-2019</span><span>Grade-school and high-school mathematical notebooks establishing the long arc of the author’s independent derivation habit. <a href="https://aethus.org/aethic-code/history/ajax-grade-school-ideas.html">Documentation</a>.</span></li>
   <li><span class="date">2018–2021</span><span>The first names of the Nexic and Golden wings, in the author’s own dated records: <i>Miracleism</i> on the ideas page under July 2018, with a Google Drive record of the Miracleism file of May 25, 2019; the argument of the <i>Accordance Principle</i> in a Google Doc begun June 9, 2020; the <i>Golden Point</i> in January 2021; <i>Nexic reasoning</i> and <i>Optimation</i> in February 2021. A glossary kept as a Google Sheet, with 32 saved versions from December 8, 2021 to June 3, 2022, fixes several dozen terms and principles to the minute.</span></li>
@@ -42,9 +102,15 @@ toc: h2
 <p class="note">Open circles mark the entries about AI involvement.</p>
 
 <h2>The evidence, itemized</h2>
+<p class="whoat"><a href="https://aethus.org/aethic-code/provenance/atlas/who.html">Who built what</a> goes the other way: from one idea or one result to the place where you can check it.</p>
 <div class="tablewrap">
 <table>
   <tr><th>Record</th><th>What it establishes</th><th>Date authority</th></tr>
+  <tr>
+    <td><a href="https://aethus.org/aethic-code/provenance/atlas/who.html">Who built what</a></td>
+    <td>A derived index of the work itself: everything Ajax built, 273 entries, and everything the language models built, 150 entries.</td>
+    <td class="auth">None of its own. Each entry for Ajax names the record it rests on. Each entry for a model names the model, and the paper where there is one.</td>
+  </tr>
   <tr>
     <td><a href="https://aethus.org/aethic-code/history/Original_Aethic.pdf">Original paper (May 2023)</a></td>
 <!-- R891 (Fable 5.1, Oct 30 2026), at the author's direction: aethus.org link updated to the file's new location. Previous: https://aethus.org/aethic-code/files/Original_Aethic.pdf -->
@@ -116,6 +182,7 @@ toc: h2
 </div>
 
 <h2>What the atlas adds</h2>
+<p class="whoat"><a href="https://aethus.org/aethic-code/provenance/atlas/who.html">Who built what</a> belongs to the atlas. The atlas says when each name first appears, and this list says whose each idea and each result is.</p>
 <p>The <a href="https://aethus.org/aethic-code/provenance/atlas">provenance atlas</a> reads the whole record for the framework’s vocabulary and places each term at the first dated document that uses it. It covers 168 terms — 80 of Aethic reasoning, 46 of Golden reasoning, 36 of Nexic reasoning and 6 shared — through 532 attestations: 148 in the author’s prompts, 131 in ledger entries, 66 in his Golden prompt log, 58 in PhilArchive versions, 41 in the early records, 38 in the scrap bins of set-aside text, 36 in the videos and 14 in the glossary. Its growth graph has 232 names, of which 68 were later retired or renamed.</p>
 <p>Three things about it bear on this page.</p>
 <ul class="plain">
@@ -147,6 +214,7 @@ toc: h2
 <p class="note">The glossary, the Drive records, the journal and the manuscripts are held by the author; the ideas page, the videos and PhilArchive are public. The atlas shows the full list, with each term’s later attestations.</p>
 
 <h2>The ledger and the source tags</h2>
+<p class="whoat"><a href="https://aethus.org/aethic-code/provenance/atlas/who.html">Who built what</a> has what came of the rounds, result by result. The ledger has the work itself, round by round.</p>
 <p>Since July 1, 2026 the AI-assisted changes to the papers have been logged round by round. Each round of editing has a number and a ledger entry, and the entry states the author’s request in his words, what was changed, what was checked and how, and what could not be done. On November 28, 2026 the ledger held 1,301 entries: 252 passes from July, then the numbered rounds R1 to R1094. The rounds have continued since.</p>
 <p>The same number is written into the source of the paper at every line the round changed, with the model that was serving, the date, and the wording that was there before:</p>
 <pre><code>The realized sentence of the paper, as it now reads.
@@ -161,6 +229,7 @@ toc: h2
 <p>The ledger names the serving model for 193 of its entries as of November 28, 2026, and the source tags name it at each passage: Opus 4.6 in June 2026, Fable 5 from July to September, Fable 5.1 from September to November, Opus 5.5 from October, Sonnet 5.5 for one round in October, and Fable 5.2 from November. Not in any of these records: a model’s hidden reasoning, its tool inputs and outputs, and the contents of attached files.</p>
 
 <h2>What the models supplied, and where they were corrected</h2>
+<p class="whoat"><a href="https://aethus.org/aethic-code/provenance/atlas/who.html">Who built what</a> has <a href="https://aethus.org/aethic-code/provenance/atlas/who.html#models">all 150 entries for the models</a>, 81 results, 26 examples and 18 formal statements among them. The items below are some of them.</p>
 <p>The long paper states the collaboration’s work as four kinds, each marked where it occurs: <i>recognition</i>, <i>translation</i>, <i>review</i> and <i>drafting</i>. The items below are among those the record credits to a model by name or by round; each was accepted, altered or refused by the author.</p>
 <ul class="plain">
   <li><b>The equivalence-class algorithm</b> of the Powerset Invalidation Theorem (Opus 4.6, early 2026): a compaction of the author’s detector-by-detector deduction, credited in the theorem’s footnote, with v135 showing the construction before it.</li>
@@ -172,19 +241,23 @@ toc: h2
 <p>The record also shows correction running in both directions, which a record of dictation or of ghost-writing would not. The author’s rulings overturn the models’ claims throughout the ledger, and the papers keep the instances; a one-entry reading of the proper-child relation, for example, is recorded as an insertion of the drafting that the author struck. In the other direction, an identity the author proposed on December 1, 2026 was met with counterexamples, and his reply accepting them is set in the long paper’s footnote with the rest of that morning’s notes.</p>
 
 <h2>What the record establishes</h2>
+<p class="whoat"><a href="https://aethus.org/aethic-code/provenance/atlas/who.html">Who built what</a> lets you check these claims one idea at a time. Of the <a href="https://aethus.org/aethic-code/provenance/atlas/who.html#ajax">273 entries for Ajax</a>, 99 are Aethic, 95 Nexic, 45 Golden and 25 active reasoning.</p>
 <div class="claim"><b>1 — Conceptual priority (2023).</b> The three postulates (including the two-generation quantifier structure later formalized as the Powerset Invalidation Theorem’s engine), the detector-on invalidation argument with the destroyed-data case, the observer re-indexing semantics, and the Alice–Bob consistency treatment are all present in the May 2023 original. See the <a href="https://aethus.org/aethic-code/history/marked_original.html">annotated edition</a> for the passage-level mapping.</div>
 <div class="claim"><b>2 — Development before the tools (2018–2025).</b> The vocabulary is dated in the author’s records from 2018, the framework’s core in the 2023 paper and videos, and the long paper in 64 public versions from November 14, 2024 to August 20, 2025 — all before the first prompt in the Claude export, and 135 versions before the first assistance credited in the paper. The pattern is a single person’s gradual accretion, independently dated at every public step.</div>
 <div class="claim"><b>3 — The AI phase’s scope and direction (2025–2026).</b> AI involvement was disclosed rather than discovered. The export dates its start; the papers say which passages a model drafted, under what instruction, with the author’s messages set verbatim under their dates; the ledger records every round, including the models’ failures and the author’s overrulings. The discovery predates the tool; the tool’s contribution is itemized.</div>
 <div class="claim"><b>4 — The names have dates (2018–2026).</b> The atlas places each of 168 terms at its first dated appearance and names the record. Where an early date rests on a record only the author holds, the atlas and this page say so, and the claim is graded accordingly.</div>
 
 <h2>Verify it yourself in five minutes</h2>
+<p class="whoat"><a href="https://aethus.org/aethic-code/provenance/atlas/who.html">Who built what</a> is the quickest place to start: pick any entry that has a link, and open it.</p>
 <p>1. Open the <a href="https://philarchive.org/versions/BENARA-5">PhilArchive version record</a> and read the dates; count the versions before August 22, 2025. 2. Open the <a href="https://aethus.org/aethic-code/history/marked_original.html">annotated original</a> and check any three marked correspondences against the 2023 text. 3. Open any <a href="https://youtube.com/playlist?list=PL1NA36JDv_T_1gJnzWhevIafOe0x4Q1yC">2023 video</a> and compare the postulates stated there with the current papers. 4. Open the <a href="https://aethus.org/aethic-code/provenance/atlas">atlas</a>, pick any term, and follow its first mark to the record it names. 5. Open the <a href="https://aethus.org/supporting/priority-index.html">priority index</a>, pick any principle, and open its earliest public record at the time given. The first three checks are independent of this page’s claims and of the author’s own hosting; the fourth and the fifth are as independent as the records they lead to.</p>
 <!-- R1345 (Opus 5.5, Dec 14 2026), at the author's direction (his message of Dec 14, 2026, on a ChatGPT reply that recommends a priority and provenance index for the site): a fifth check, the priority index; the last sentence covers it. was: The first three checks are independent of this page's claims and of the author's own hosting; the fourth is as independent as the record it leads to. -->
 
 <h2>Beyond the Aethic papers</h2>
+<p class="whoat"><a href="https://aethus.org/aethic-code/provenance/atlas/who.html">Who built what</a> covers this paper too. <a href="https://aethus.org/aethic-code/provenance/atlas/who.html?show=Achievement">Its entries on achievement</a> are 4 for Ajax and 5 for the models.</p>
 <p>The author’s separate paper on sequential achievement was, by contrast, <i>heavily</i> AI-assisted in its formal construction — and is documented under the same discipline. The concept (an exponential-to-linear transition in the time complexity of multi-step intellectual work) was first recorded in the author’s journal on <b>Sep 25, 2024, 2:16&nbsp;PM</b>; the first quantitative attempt (a quantile-based interpolation) on <b>Sep 30, 2024, 2:56&nbsp;PM</b> — by the author’s own account, crude relative to the final form; the idea then developed across months of journal entries. The formalization was a single documented collaboration (Claude Opus 4.6) to which the author brought a completed graph of constraints and logical dependencies with deliberately blank edges, and the model’s role was to fill those edges with the standard statistical machinery. The record shows the division concretely. The author specifies the interface and the model must find the formula: <i>“I don’t know but want to know the mean and standard deviation of A&hellip; What I DO know, though, is the mode of B, what the quantile of the mode of B is in A, and a single data point for the highest performer”</i> (msg&nbsp;3). The author audits the model’s output empirically and interrogates the mathematics rather than accepting it: <i>“when I ran this, I got z_q about 4.2 and z_max at roughly 6.3&hellip; why does that consistency constraint between them have to hold so fiercely?”</i> (msg&nbsp;17). The author overrides on conceptual grounds — challenging the normality assumption with a Pareto intuition — and then issues the acceptance verdict on the model’s proposed resolution in ontological, not formal, terms: <i>“We keep the normal distribution, physically reinterpret the parameter itself&hellip; AND we sort of get an emergent Pareto picture”</i> (msgs&nbsp;19&ndash;21). And the author sets the model’s parameters from his own data where the model has none: <i>“I actually think Einstein SHOULD have crossed into the linear regime&hellip; we have to tweak the n number of steps”; “n&nbsp;=&nbsp;~60 is what it took me, so let’s go with that”</i> (msgs&nbsp;77&ndash;79). Each quotation is verifiable against the sealed record by its per-message hash. The full chat record of that collaboration has been recovered from the official account export and preserved under a hash-sealed archive: a single conversation (March 13–26, 2026), 322 messages in near-even alternation (160 human, 162 model), reconstructed by parent-pointer traversal and sealed with a SHA-256 integrity chain — a hash of the source export file, a hash of the reconstructed thread, and a hash of every individual message, with the fingerprints independently timestamped. The record shows the dense correction-and-verdict pattern the account above describes: the author repeatedly overriding the model’s formal choices on conceptual grounds, the model supplying the statistical machinery under those verdicts. The thread is the second part of the chat-provenance record, which sets out the structure the prompts fixed, the equations the replies put on it, and when each arrived; ten exchanges are left out there at the author’s choice, each marked with its hash. The complete record is held privately and is available to legitimate verifiers under confidentiality, where the per-message hashes permit exact verification of every excerpt against it.</p>
 
 <h2>Two questions, answered plainly</h2>
+<p class="whoat"><a href="https://aethus.org/aethic-code/provenance/atlas/who.html">Who built what</a> has the evidence for both answers, one list for each.</p>
 <div class="qa"><span class="q">Did an AI make this discovery?</span><br>No. The framework’s core was published in May 2023, more than two years before the first prompt in the author’s Claude account and nearly three before the first assistance credited in the paper, and before any model capable of contributing to work of this kind. The public dates are third-party.</div>
 <div class="qa"><span class="q">Did an AI write parts of the 2026 papers?</span><br>Yes — and the papers say so, in detail, with timestamps, including what the model got wrong. That disclosure is the point: the collaboration is documented, not discovered. The scope was recognition, translation, review and drafting under direction; the constraints, the verdicts, and the framework were the author’s.</div>
 <p class="note">Maintained by the author. Corrections and requests to verify are welcome. Further records (private journal entries, correspondence, file hashes) are available on legitimate scholarly request. This page and the records it links can be checked against Internet Archive snapshots.</p>
