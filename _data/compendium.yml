@@ -29597,8 +29597,8 @@ entries:
   history_status: current
   history: []
   parent: 34 483
-  date: mid-January 2021 (the grade-school idea journal); in print in Golden Science (2022); the Golden master, current version
-    (November 2026)
+  date: mid-January 2021 (the grade-school idea journal); compared with a Hubble horizon in the essay Aurutology,
+    version of February 26, 2022; in print in Golden Science (2022); the Golden master, current version (November 2026)
   claims: []
   relations:
   - type: depends on
@@ -29634,7 +29634,9 @@ entries:
   history_status: current
   history: []
   parent: 666 151
-  date: the internal and external decomposition in Golden Science (2022); the Golden master, current version (November 2026)
+  date: mid-August 2021 (the grade-school idea journal), defined in the idea log, version of October 2, 2021; the
+    internal and external decomposition in the essay Aurutology, version of February 26, 2022, and in Golden Science
+    (2022); the Golden master, current version (November 2026)
   claims: []
   relations:
   - type: depends on
@@ -29948,7 +29950,8 @@ entries:
   history_status: current
   history: []
   parent: 666 667
-  date: the Golden master, current version (November 2026)
+  date: as Miracle Morality in the idea log, version of October 2, 2021; G + D = 1 in Golden Science (2022); the Golden
+    master, current version (November 2026)
   claims: []
   relations:
   - type: depends on
