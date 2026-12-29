@@ -443,7 +443,8 @@ home:
   - label: "Start here"
     papers:
       - {file: "short_core", pages: 14, title: "Aethic Reasoning: A Pocket Guide", line: "The whole framework at its shortest: the definitions, the posits and the main results."}
-      - {file: "realist_short", pages: 16, title: "Indexed Determinacy and the Role of Records in Wigner's Friend", line: "The friend has seen the result and Wigner has not. Both can be right, until a record gets out."}
+      - {file: "realist_short", pages: 16, title: "Indexed Determinacy and the Role of Records in Wigner's Friend", line: "The friend has seen the result and Wigner has not. Both are right. Can he still treat her whole laboratory as one quantum system?"}
+      # R1545 (Opus 5.6, Dec 28 2026), at the author's direction (his message of that evening, with ChatGPT's second manuscript review and its research strategy report of December 28, 2026 attached: "Ok here's the next round of responses", taken as his message of that afternoon on the first review was, to develop the edits it asks for or at least those the model thinks are needed): the line of this paper: both accounts stay right at their own points of view after a record gets out; what depends on the records is whether the laboratory can be held as one coherent system. was: The friend has seen the result and Wigner has not. Both can be right, until a record gets out.
   - label: "What is open"
     papers:
       - {file: "union_principle", pages: 24, title: "Why Alternatives Exclude Each Other", line: "Why can't a coin land both heads and tails? The paper finds the answer inside the alternatives, which leaves room for a second kind of superposition."}
