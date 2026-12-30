@@ -242,17 +242,16 @@ entries:
   kind: theorem
   parent: 01 02 05 442
   date: September 1, 2026 (long paper, the Permanence Proposition's site)
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the long paper has corrected the converse of the Bell argument (ChatGPT's point, R1555); was: or under the data — by Fine''s theorem; and one <em>does</em> exist in the record-rich sector, namely the classical filtration, with (D2) proved via the Fixed-Point Lemma''s clean-future grade.
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the long paper has corrected the converse of the Bell argument (ChatGPT's point, R1555); was: either the deflation is lossless everywhere, which is refuted, or it halts at the record-rich sector, conceding constructive blanks
   desc: '<p>The Permanence Proposition''s Bell leg, previously held at sketch grade, stated as a theorem-grade reductio. A
     <em>lossless deflation</em> of an Aethus is an assignment of complete valuations satisfying (D1) non-contextual hidden
     values agreeing with the stated entries; (D2) verdict preservation on the <em>declared</em> (disagreeing) fragment only;
     (D3) ensemble statistics as marginals of one probability measure on the valuations, under measurement independence. Then:
     no lossless deflation exists for any Aethus whose blanks contain a Bell quadruple — four attributes whose CHSH combination
-    exceeds 2 under the kernel''s own singlet statistics or under the data — by Fine''s theorem; and one <em>does</em> exist
-    in the record-rich sector, namely the classical filtration, with (D2) proved via the Fixed-Point Lemma''s clean-future
-    grade.</p><p>The framework''s own contribution is the identification: to read a blank as an <em>unknown</em> is to assert
+    exceeds 2 under the kernel''s own singlet statistics or under the data, by the arithmetic of four signs. For two settings on each side with two outcomes each, where all eight CHSH inequalities hold and the one-party marginals match, Fine''s theorem gives a joint law for the four attributes. That removes the obstruction and is not yet a lossless deflation, and with more settings the inequalities do not even give the joint law.</p><p>The framework''s own contribution is the identification: to read a blank as an <em>unknown</em> is to assert
     (D1) and (D3), the single-sample-space premise in two clauses, and (D2) is only the deflationist''s innocence claim. The
-    dilemma follows: either the deflation is lossless everywhere, which is refuted, or it halts at the record-rich sector,
-    conceding constructive blanks exactly where the statistics exceed the bounds — the agreeing sector. This is realism without
+    dilemma follows: either the deflation takes in the blanks whose statistics violate the bound, which is refuted, or it halts before them, conceding constructive blanks exactly where the statistics exceed the bounds — the agreeing sector. This is realism without
     counterfactual definiteness, stated exactly: enough counterfactual structure to say what experiments would have shown,
     and no hidden valuation for the theorem to price. Its restriction of (D2) to the declared fragment is what makes the theorem
     true rather than vacuous. Upgrades the Permanence Proposition and the Brief''s Bell chain; ported to quant.tex, realist.tex,
@@ -1015,6 +1014,8 @@ entries:
   kind: postulate
   parent: null
   date: Dec 7, 2021 6:36 PM (proto-structure) · Feb 8, 2023 (formalized)
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the constructive blank and not the second postulate says that a blank holds all of its values; was: What makes blankness constructive rather than ignorance is the second postulate (#03) with the composition structure (#06); which refinements are admissible is the third (#02); that earlier indices remain objects of evaluation is the extrusion commitment (#05);
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the constructive blank and not the second postulate says that a blank holds all of its values; was: the constructive status of the blank is P2 and composition;
   desc: '<p><strong>Short explanation.</strong> Every statement that an attribute has a determinate value is a statement relative
     to an information state. There is no index-free ledger of determinate facts; there is one grammar over all vantages.</p><p><strong>Formal
     statement.</strong> <em>Any attribution of reality is a statement of relation to a particular Aethus.</em> In explanatory
@@ -1030,12 +1031,10 @@ entries:
     an Aethus, by the closure and the validity predicate); and the retrieval representation (how an Aethus corresponds to
     an indexed block description, #23, #528). These are connected by stated definitions, not interchangeable because they
     share an intuition.</p><p><strong>Additional commitments nearby, not in P1.</strong> Indexed attribution alone is shared
-    with ordinary epistemic models. What makes blankness constructive rather than ignorance is the second postulate (#03)
-    with the composition structure (#06); which refinements are admissible is the third (#02); that earlier indices remain
-    objects of evaluation is the extrusion commitment (#05); weights are quantitative structure (#14, #571).</p><p><strong>Worked
+    with ordinary epistemic models. That a blank is constructive, and no ignorance of a value, follows from this postulate together with the union principle, and it is listed with the extrusion principle, by which earlier indices remain objects of evaluation (#05); when the open alternatives have to agree is the second postulate (#03); which refinements are admissible is the third (#02); weights are quantitative structure (#14, #571).</p><p><strong>Worked
     example.</strong> One event at a fixed spacetime location. In A₀ its outcome attribute is blank; in a later state A₁ the
     outcome is stated; the event''s location has not moved; the attribution differs because the index differs. The requirement
-    of an index is P1; the constructive status of the blank is P2 and composition; the persistence of A₀ as an object of evaluation
+    of an index is P1; the constructive status of the blank follows from P1 and the union principle; the persistence of A₀ as an object of evaluation
     is extrusion; which refinements of A₀ are admissible is P3; any weights are the kernel''s. For a record-rich macroscopic
     event the openness is of the disagreeing regime; not every blank is illustrated by interference.</p><p><strong>Non-implications.</strong>
     P1 alone supplies no Born weights, selects no decision policy, establishes no physical record-escape condition, and proves
@@ -1296,6 +1295,7 @@ entries:
   parent: '01'
   date: Jan 16, 2022 (centric unfolding seed) · Aug 22, 2022 (proto-form) · Feb 8, 2023 (formalized) · Dec 10, 2026 (child
     form) · Dec 10, 2026 (the converse, in the fullblank form)
+  # R1555 (Opus 5.6, Dec 29 2026): the constructive reading of blanks is a proto-posit since that day, no posit of its own (the paragraph Name)
   desc: '<p><strong>Formal statement.</strong> <em>Every Aethus implies the fullblank agreeing state of each attribute that
     is fullblank in all of its valid proper children that state a pin of an attribute independent of it, itself included.</em>
     In symbols: (∀B ≤<sub>⊥X</sub> A: V[B] ⇒ F<sub>B</sub>(X) = X) ⟹ A ≡<sub>V</sub> A·e<sub>X:X</sub>. Counting A among its
@@ -1309,7 +1309,7 @@ entries:
     those pins form an attribute of their own, fullblank relative to the Aethus, and its fullblank agreeing state is the original
     attribute''s agreeing superposition over them.</p><p><strong>Name.</strong> The law of agreeing unity, in the papers''
     short names for the postulates. Until December 11, 2026 this entry was named Constructive Blanks. The constructive reading
-    of blanks, that a blank is an entry of the Aethus and not ignorance of a value, is now a posit of its own, carried with
+    of blanks, that a blank is an entry of the Aethus and not ignorance of a value, is now a proto-posit, stated with
     the extrusion principle (#05), and the postulate keeps the claim about agreeing states alone.</p><p><strong>Which children
     count.</strong> A counted child is the Aethus itself or a child that states one pin of an attribute independent of the
     given one: no pin of that attribute forms a declared invalid set with a pin of the given attribute in the relation structure.
@@ -2120,8 +2120,9 @@ entries:
   parent: 01 03
   date: 'Late 2022 – early 2023 (inner knowing) · late 2024 (named) · late 2025 (canonical table) · Dec 9, 2026 (placed: the
     step from the axis of coverage to the axis of class)'
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the papers' present wording of the principle; was: a superposition is a jointness whose alternatives do not;
   desc: '<p>Formally: <em>jointness is primitive, and exclusion has to be stated.</em> A classical <em>or</em> is a jointness
-    whose alternatives carry declared mutual exclusions; a superposition is a jointness whose alternatives do not; and the
+    whose alternatives carry declared mutual exclusions; an agreeing superposition is a jointness whose alternatives do not; and the
     difference between them is written in the alternatives, not in the logic that composes them. This is the one posit the
     paper adds to the three postulates, and it is what splits superposition into a disagreeing regime and an agreeing regime.
     Agreeing and disagreeing superposition are a qualitative category of composition, definable before any weight, kernel
@@ -3613,9 +3614,10 @@ entries:
   kind: definition
   parent: '20'
   date: Formalized 2022–2023
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the constructive blank and not the second postulate says that a blank holds all of its values; was: the whole answer space as superposition content by the second postulate (#03).
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the constructive blank and not the second postulate says that a blank holds all of its values; was: the second postulate for the blank case
   desc: '<p><strong>What it is.</strong> The operation that reads an attribute off an Aethus: given an attribute q and an
-    Aethus A, retrieval returns the stated answer where q is present in A and, where q is blank, the whole answer space as
-    superposition content by the second postulate (#03). In the peg formalism this is the <em>filling</em>, read once from
+    Aethus A, retrieval returns the stated answer where q is present in A and, where q is blank, the whole answer space as superposition content, which is the constructive blank (#05). In the peg formalism this is the <em>filling</em>, read once from
     the canonical closed content rather than collected across static presentations.</p><p><strong>Exact statement and its
     conditions.</strong> Retrieval is a function of the pair (q, A). It is total on attributes with a declared answer space;
     it is single-valued by being a function; and it is <em>well defined on representations</em> only because it is read from
@@ -3627,7 +3629,7 @@ entries:
   evidence: definition
   checked: '2026-10-04'
   claims: []
-  assumptions: an Aethus presented by any representation; the second postulate for the blank case
+  assumptions: an Aethus presented by any representation; the constructive blank for the blank case
   source: long Aethic retrievals; aethic_tree (fillings)
   role: supporting
   domain: algebraic
@@ -3810,10 +3812,11 @@ entries:
   kind: concept
   parent: 01 05
   date: January 16, 2022 (formally named in math journal)
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the constructive blank and not the second postulate says that a blank holds all of its values; was: the seed of the Second Postulate’s default-superposition claim
   desc: <p>The pre-extrusion proto-form of what became Aethic reasoning. Ajax’s early idea, under the timeline-branching metaphysics
     of 2021–2022, that an agent need not be restricted to a single timeline—for events they are unaware of, it is acceptable
     to sit on multiple realized timelines at once, only “sifting” into a more specific outcome upon learning. This carried
-    the seed of the Second Postulate’s default-superposition claim long before any formal ontology was in place. Centric unfolding
+    the seed of the constructive blank, superposition as the default, long before any formal ontology was in place. Centric unfolding
     was conceptually mature before the First Postulate or the Extrusion Principle existed, which is why its role still shows
     up throughout the framework.</p>
   evidence: concept
@@ -5124,6 +5127,7 @@ entries:
   kind: concept
   parent: 03 05 01
   date: Main paper §2
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the constructive blank and not the second postulate says that a blank holds all of its values; was: By the Second Postulate, a uniform random set
   desc: '<p>Ajax’s canonical showcase thought experiment for the anti-solipsistic “bustling multiverse” character of Aethic
     reasoning, and arguably the single most vivid illustration in the paper of why Aethic relativism does not collapse into
     classical idealism. The story: Emily grows up in the suburbs outside Boston, Massachusetts; at age twenty she travels
@@ -5135,7 +5139,7 @@ entries:
     in Prague (where she now knows Sam lived next door), we put ourselves back in Emily’s shoes as an eight-year-old standing
     outside her childhood home on a cold March morning twelve years earlier, waiting for her father to start the car. Staring
     at the house next door, young Emily is unaware of who lives there—she only learns it was Sam much later in Prague at age
-    twenty. By the Second Postulate, a uniform random set of every possible human lives in that house at once from young Emily’s
+    twenty. By the constructive blank, a uniform random set of every possible human lives in that house at once from young Emily’s
     Aethus perspective. Ajax is careful to clarify the picture: this is not billions of potential humans being spatially crammed
     into the house, but rather an overlay. The point in spacetime that is the house’s living room is, from young Emily’s perspective,
     “essentially a bustling multiverse at which a vast density of timelines are bundled, all unbeknownst to one another.”
@@ -6233,13 +6237,14 @@ entries:
   kind: concept
   parent: '20'
   date: Main paper §5 and footnote on child Aethae; Nexic paper Definition 2; EmailswithDevinB4172025 correspondence
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the constructive blank and not the second postulate says that a blank holds all of its values; was: with unknown attributes left blank and therefore (by the Second Postulate) in agreeing superposition.
   desc: '<p>A unification observation about the Aethus formalism: the same mathematical object serves three apparently distinct
     structural roles in the framework, and the identity of the object across all three is what lets the postulates, operations,
     and weighting machinery apply uniformly regardless of which use is in play. The three roles are not axiomatic variants
     of the Aethus; they are three deployments of the single formal object established in Definition 1 of the Nexic paper and
     the Aethus hierarchy of the main paper.</p><p><strong>Role 1: Direct observer states.</strong> An Aethus is the complete
     informational state of a real observer &mdash; what the observer has access to, structured by the relations the observer
-    can articulate, with unknown attributes left blank and therefore (by the Second Postulate) in agreeing superposition.
+    can articulate, with unknown attributes left blank and therefore in superposition, an agreeing one where no valid child tells the values apart (the Second Postulate).
     This is the use most readers meet first: &ldquo;your Aethus&rdquo; as the informational reference-frame through which
     reality is channeled. Centric unfolding operates on these Aethae, and the First Postulate is what gives them their ontological
     status. The Emily-Sam thought experiment (#424) and the cylinder analogy (#58) both operate entirely within this role.</p><p><strong>Role
@@ -6846,6 +6851,8 @@ entries:
   kind: principle
   parent: 03 20
   date: Principle 19 of the comprehensive Aethic monograph · foundational Aethic-structure block (§§7–22)
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the constructive blank and not the second postulate says that a blank holds all of its values; was: is what allows the Second Postulate (#03) to be stated cleanly. The Second Postulate operates on the retrieval of blank attributes, returning the set of all possible corresponding states;
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the constructive blank and not the second postulate says that a blank holds all of its values; was: Without the principle, the Second Postulate could be threatened
   desc: '<p>The structural identity at the foundation of how blankness operates in Aethae: for any static Aethus $X$, the
     prospect of adding an additional stated-attribute set to blank to it, so as to make the static Aethus $Y$, implies that
     $X \equiv Y$ under the Aethic equivalence relation. Adding a blank stated-attribute is an identity operation over the
@@ -6857,10 +6864,8 @@ entries:
     This equivalence is what supports the four-way taxonomy of attribute-Aethus relations the principle introduces in tandem:
     <em>attribute containment</em> and <em>stated-attribute containment</em> (relations to a static Aethus); <em>attribute
     presence</em> and <em>stated-attribute presence</em> (the corresponding relations to an Aethus through any of its static
-    Aethae).</p><p>The structural significance for the rest of Aethic reasoning is that the Blank Identity Principle is what
-    allows the Second Postulate (#03) to be stated cleanly. The Second Postulate operates on the retrieval of blank attributes,
-    returning the set of all possible corresponding states; the Blank Identity Principle is what makes this consistent with
-    the underlying equivalence-class structure of static Aethae. Without the principle, the Second Postulate could be threatened
+    Aethae).</p><p>The structural significance for the rest of Aethic reasoning is that the Blank Identity Principle is what allows the constructive blank (#05) to be stated cleanly. The retrieval of a blank attribute returns the set of all its possible states; the Blank Identity Principle is what makes this consistent with
+    the underlying equivalence-class structure of static Aethae. Without the principle, the constructive blank could be threatened
     by the question of whether different ways of encoding blankness produce different physical outcomes; with the principle,
     all such encodings collapse into the same Aethus, and the Second Postulate operates cleanly over the equivalence class.</p>'
   evidence: unreviewed
@@ -6891,6 +6896,8 @@ entries:
   kind: principle
   parent: 03 41
   date: Principle 20 of the comprehensive Aethic monograph · foundational Aethic-structure block (§§7–22)
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the constructive blank and not the second postulate says that a blank holds all of its values; was: By the Second Postulate, for an Aethus to pick up information
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the constructive blank and not the second postulate says that a blank holds all of its values; was: with the Second Postulate (#03) supplying the formal rule
   desc: '<p>The structural assertion that superpositions and contradictions are fundamentally separate objects within the
     Aethus rather than nearby or related ones. A superposition is brought about <em>indirectly</em> by a blank attribute being
     retrieved from an Aethus; a contradiction is brought about <em>directly</em> by putting two disjoint states under two
@@ -6904,12 +6911,10 @@ entries:
     Contrast Principle gives the structural account: superpositions are blank-information-driven retrievals, contradictions
     are present-information-driven invalidities, and the Aethic structure cleanly separates them by routing one through the
     retrieval mechanism and the other through direct invalidation.</p><p>The principle also names a curious structural feature:
-    Aethic content operates in an <em>antiparallel</em> sense to the amount of content in its corresponding reality. By the
-    Second Postulate, for an Aethus to pick up information is for the corresponding reality to lose superposition content
+    Aethic content operates in an <em>antiparallel</em> sense to the amount of content in its corresponding reality. By the constructive blank, for an Aethus to pick up information is for the corresponding reality to lose superposition content
     — the Aethic side and the reality side are inversely related rather than parallel. This is a major point of contrast with
     the classical paradigm, which would treat information-content and reality-content as roughly parallel measures. The antiparallel
-    structure is what allows blank attributes to be the structural seat of physical-superposition phenomena, with the Second
-    Postulate (#03) supplying the formal rule by which the antiparallel relation is operationalized.</p>'
+    structure is what allows blank attributes to be the structural seat of physical-superposition phenomena, with retrieval (#23) supplying the formal rule by which the antiparallel relation is operationalized.</p>'
   evidence: unreviewed
   checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
   claims: []
@@ -8328,10 +8333,10 @@ entries:
   kind: definition
   parent: 45 03
   date: §3.3.1 of main paper
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the constructive blank and not the second postulate says that a blank holds all of its values; was: (retrieving all states via the Second Postulate)
   desc: <p>Attributes not present in a 3-Aethus, representing unknowing. Including or excluding blank stated-attributes always
     generates the same Aethus (Aethic equivalence), creating an automatic power-set-like layer of equivalence. The blank state
-    is a genuinely new logical primitive—neither true nor false, but ontologically productive (retrieving all states via the
-    Second Postulate). Structurally different from fuzzy logic or intuitionistic logic, and perhaps the first example of a
+    is a genuinely new logical primitive—neither true nor false, but ontologically productive (retrieval returns all of its states). Structurally different from fuzzy logic or intuitionistic logic, and perhaps the first example of a
     non-classical logical value with direct empirical predictions.</p>
   evidence: definition
   checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
@@ -15059,6 +15064,7 @@ entries:
   kind: concept
   parent: 473 01
   date: Main paper footnote 176 · early 2026 addition
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the long paper has corrected the converse of the Bell argument (ChatGPT's point, R1555); was: the cartouches are the sector where every correlation obeys the Bell bounds and a blank may be read as an unknown without loss.
   desc: '<p>Ajax’s explicit documentation of his independent theoretical convergence with Robert Spekkens on the commitments
     a realist quantum interpretation should satisfy. Footnote 176 states: “Altogether though, to be clear what happened here
     was specifically a convergence in theoretical commitments between me and Spekkens, based on a perhaps striking convergence
@@ -15078,8 +15084,7 @@ entries:
     staking of its axioms on the human ascription of measurement rather than on the ontological joints of the powerset invalidation
     theorem, and the union principle''s canonical table is the key that translates the resulting paradoxes away. His hieroglyph
     analogy maps consistently with the paper''s reading of the Quantum Rosetta Stone as the union principle''s canonical table:
-    the cartouches are the sector where every correlation obeys the Bell bounds and a blank may be read as an unknown without
-    loss. His justification of noncontextuality and locality by Leibniz''s principle, with the framework of ontological models
+    the cartouches are the sector where one joint law gives all the statistics, so that a blank may be read as an unknown value without contradicting them. His justification of noncontextuality and locality by Leibniz''s principle, with the framework of ontological models
     given up rather than the principle, is the second postulate''s own route: the principle inside the framework, indexed
     to an Aethus. His open problems are named, the Wigner''s-friend type addressed and fermions and quantum electrodynamics
     not treated.</p>'
@@ -16371,13 +16376,14 @@ entries:
   kind: concept
   parent: 372 08
   date: Main paper §2.3
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the constructive blank and not the second postulate says that a blank holds all of its values; was: is what the Second Postulate is explicit about
   desc: '<p>A specific reframe Ajax flags as part of the Aethic ontological move. The standard picture of the many-worlds
     observer is one of “existing in a superposition flux across all consistent bodies”—the observer is smeared across the
     branches and the branches are where the ontology lives. Ajax’s Aethic reframe is the opposite: “all versions of the observer
     being ‘brought to center’ while the outside universe enters the superposition.” The observer’s Aethus is determinate and
     the universe around the observer is what fluctuates, rather than the other way around.</p><p>Ajax explicitly notes that
     the two formulations are equivalent ontologically, so the choice is about derivational streamlining rather than content—but
-    the streamlining matters: the “observer brought to center” framing is what the Second Postulate is explicit about (the
+    the streamlining matters: the “observer brought to center” framing is what the constructive blank is explicit about (the
     Aethus itself is determinate while attributes of the universe enter superposition via retrieval), and using this formulation
     is key for reaching the Union Principle cleanly and describing agreeing superpositions objectively. Getting stuck on the
     question of how the observer positionally transitions between branches (the alternative framing) obstructs the derivation,
@@ -17569,11 +17575,12 @@ entries:
   kind: resolution
   parent: 01 03
   date: Main paper §9.20
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the constructive blank and not the second postulate says that a blank holds all of its values; was: By the Second Postulate, a person who
   desc: '<p>Ajax’s Aethic treatment of the simulation hypothesis (are we in a Matrix-style simulation, or perhaps dreaming?).
     In an objectivist or deterministic mindset, these problems hold a real status in the picture of reality and force a hard
     binary question about which “level” one occupies. In the Aethic mindset, the question dissolves rather than being answered.
     Given an iterative simulation stack with some “real world” on top and many nested simulations below, the philosopher’s
-    instinctive question “which level am I on?” is itself an artifact of objectivism. By the Second Postulate, a person who
+    instinctive question “which level am I on?” is itself an artifact of objectivism. By the constructive blank, a person who
     is unaware of whether they are in a simulation must necessarily occupy <em>all</em> levels of the stack at once in Aethic
     superposition—perhaps even an agreeing superposition if an uncertainty-principle-like condition applies.</p><p>The existential
     follow-through: suppose someone found hard evidence they were in a simulation. In the objectivist mindset, this is existentially
@@ -19991,6 +19998,7 @@ entries:
   kind: concept
   parent: 515 22 45 46
   date: §3.5.1 of the comprehensive Aethic monograph · first of eight steps in the structural index
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the constructive blank and not the second postulate says that a blank holds all of its values; was: becomes a constructive ontological primitive (#519) that participates in Aethic retrieval via the Second Postulate.
   desc: '<p>The first contrast in the §3.5 structural index (#515). <em>Sentential logic</em>: the fundamental unit of fact
     is the proposition — a sentence with a determinate truth value, where the truth value is the only structural information
     sentential logic stores. <em>Aethic logic</em>: the fundamental unit of fact is the stated-attribute (or 1-Aethus), formed
@@ -20004,7 +20012,7 @@ entries:
     from their states, the framework can represent the absence of a state as a primitive object</em> (the blank), rather than
     treating absence as merely the negation of presence. This is the structural precondition for everything that follows in
     Aethic logic. Without attribute-state separability, blankness would have no place to live; with separability, blankness
-    becomes a constructive ontological primitive (#519) that participates in Aethic retrieval via the Second Postulate. The
+    becomes a constructive entry of the state (#519), which Aethic retrieval returns as all of the values at once (#05). The
     first step is therefore not merely the introduction of a notation but the establishment of the structural ground that
     the rest of Aethic logic builds on.</p>'
   evidence: concept
@@ -24591,6 +24599,7 @@ entries:
   kind: concept
   parent: 516 519 46
   date: Step 1 sub-concept · §3.5.1 of the comprehensive Aethic monograph
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the constructive blank and not the second postulate says that a blank holds all of its values; was: that the Second Postulate of the Aethus then makes operationally consequential.
   desc: <p>The structural property of Aethic attributes that the attribute and the state are <em>separable</em>, with the
     attribute persisting as an object even when its state is unknown. The proposition "Topaz has Mohs hardness 8" in sentential
     logic is identified entirely with its truth-value; the corresponding Aethic stated-attribute, ("Mohs hardness of topaz",
@@ -24599,7 +24608,7 @@ entries:
     in Aethic logic. Without it, the framework would have no way to represent the absence of a state — absence would have
     to be treated as merely the negation of presence, which is exactly the sentential-logic move the framework departs from.
     With separability, the framework can represent the absence of a state as a primitive object (the blank), giving blankness
-    the constructive ontological character that the Second Postulate of the Aethus then makes operationally consequential.</p><p>The
+    the constructive ontological character that retrieval then makes operationally consequential.</p><p>The
     principle thus does not merely permit Aethic blankness; it is what makes blankness <em>well-defined</em> as a distinct
     ontological category. A blank state is the state-component of a stated-attribute whose attribute-component is present
     but whose state-component is unmarked, which is a structurally different object from "the proposition is denied" or "the
@@ -25065,6 +25074,7 @@ entries:
   kind: concept
   parent: 521 06 52
   date: Step 6 sub-concept · §3.5.6 of the comprehensive Aethic monograph · second of two pathways to physical AND
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the constructive blank and not the second postulate says that a blank holds all of its values; was: it depends on the Second Postulate''s constructive treatment of blankness (#519)
   desc: '<p>The second of the two pathways the Union Principle''s "two pathways to physical AND" reframing identifies. The
     Aethic union of two Aethae moves the informational state toward the parent Aethus direction: less specification, less
     information, a blank appearing where stated information previously sat. The union operation instills logical disjunction
@@ -25078,8 +25088,7 @@ entries:
     AND: both possible options of the attribute physically occurring at once. This is the surprising structural fact the Union
     Principle names: removal of information from the Aethus produces a phenomenal state in which both options are physically
     realized — the opposite of what classical thinking would predict from "less information means less reality." The subtractive
-    pathway is the one classical thinking cannot easily reach; it depends on the Second Postulate''s constructive treatment
-    of blankness (#519) and on the recognition that the block universe corresponding to a blank attribute contains <em>all</em>
+    pathway is the one classical thinking cannot easily reach; it depends on the constructive treatment of blankness (#05, #519) and on the recognition that the block universe corresponding to a blank attribute contains <em>all</em>
     states of that attribute simultaneously, not zero states.</p>'
   evidence: concept
   checked: '2026-12-10 (R1259: the second postulate as the converse in the fullblank form; blank-first readings retired)'
@@ -25896,6 +25905,7 @@ entries:
   kind: concept
   parent: 551 06
   date: §9.2 of the comprehensive monograph · the quantum wing of the modal collapse
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the long paper has corrected the converse of the Bell argument (ChatGPT's point, R1555); was: satisfaction of the Bell inequalities is equivalent to the existence of a joint distribution over the counterfactual outcomes, so the Aethic invalidity of that joint conjunction and the empirical Bell violation are one fact under two descriptions.
   desc: '<p>The result that threads the needle between counterfactual definiteness (which Bell-type arguments require and
     which quantum mechanics refuses) and counterfactual nihilism (the view that counterfactual talk is empty). On the Aethic
     semantics, a perturbed attribute may land in a residue whose pocket structure is an <em>agreeing</em> superposition of
@@ -25908,9 +25918,7 @@ entries:
     definiteness.</p><p>Two named coordinates pin the wing to the standing literature. Peres''s dictum that unperformed experiments
     have no results is equipped with truth conditions: an unperformed experiment has no would-value precisely when its residue
     is an agreeing superposition over outcomes, while its might-values and grade remain perfectly defined. And Fine''s theorem
-    marks the hinge: satisfaction of the Bell inequalities is equivalent to the existence of a joint distribution over the
-    counterfactual outcomes, so the Aethic invalidity of that joint conjunction and the empirical Bell violation are one fact
-    under two descriptions. The physics already runs on these clauses — the Third Postulate''s trigger is a might-counterfactual
+    marks the hinge: for two settings on each side with matching marginals, satisfaction of the CHSH inequalities is equivalent to the existence of a joint distribution over the four counterfactual outcomes. The proposal of the framework is that the Aethic invalidity of that joint conjunction and the empirical Bell violation are one fact under two descriptions. The physics already runs on these clauses — the Third Postulate''s trigger is a might-counterfactual
     over potential refinements (accessibility-in-principle), and the "best potential record-attribute" of the duality program
     is a supremum of graded counterfactuals under exactly these evaluation rules. Delayed choice is thereby mysterious to
     the classical paradigm rather than mysterious inherently: modality and mechanics share one engine, and that sharing is
@@ -26405,10 +26413,9 @@ entries:
   kind: principle
   parent: 02 03
   date: §9.27.15 of the comprehensive monograph · move 15 of the sixteen
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the constructive blank and not the second postulate says that a blank holds all of its values; was: The Second Postulate supplies the productive default (everything blank stands in agreeing superposition), and the Third Postulate does the eliminating
   desc: '<p>The reframe that inverts the usual picture of what physical law <em>does</em>. On the Aethic account, physical
-    law generates nothing; it <em>eliminates</em>, and what exists is exactly what survives the pruning. The Second Postulate
-    supplies the productive default (everything blank stands in agreeing superposition), and the Third Postulate does the
-    eliminating (checkmate-invalid configurations are pruned away) — so the realized world is a <em>residue</em> rather than
+    law generates nothing; it <em>eliminates</em>, and what exists is exactly what survives the pruning. The constructive blank supplies the productive default (everything blank stands in superposition), the Second Postulate says which of it stands in agreeing superposition, and the Third Postulate does the eliminating (checkmate-invalid configurations are pruned away) — so the realized world is a <em>residue</em> rather than
     a construction. This is the metaphysical reading of the whole pruning architecture: where classical law is generative
     (initial conditions plus dynamics produce a trajectory), Aethic law is subtractive (a maximal superposition is reduced
     by validity constraints to what remains).</p><p>The principle is what makes "the observer effect is not a mysterious physical
@@ -30740,11 +30747,12 @@ entries:
     target: '03'
   - type: depends on
     target: '658'
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the long paper has corrected the converse of the Bell argument (ChatGPT's point, R1555); was: which the Bell statistics exclude by Fine''s theorem; in the record-rich sector a lossless deflation does exist, the classical filtration.
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the long paper has corrected the converse of the Bell argument (ChatGPT's point, R1555); was: 'Where records are rich, the deflation exists: the classical filtration.'
   desc: '<p>The received deflationary reading takes what a state leaves open as unknown: a determinate value is there and
     the superposition records ignorance of it. In the framework what a state leaves open is open rather than unknown, and
     the reading has a price stated as a theorem: a uniform, noncontextual, measurement-independent relabeling of openness
-    as ignorance forces a single sample space, which the Bell statistics exclude by Fine''s theorem; in the record-rich sector
-    a lossless deflation does exist, the classical filtration.</p>'
+    as ignorance forces a single sample space, which the Bell statistics exclude. For two settings on each side, statistics that keep to the bounds have a joint law of the four attributes, and this obstruction is absent.</p>'
   deviation:
     fields:
     - quantum foundations
@@ -30755,7 +30763,7 @@ entries:
     held_by: hidden-value completions and the deflationary reading of quantum blanks
     aethic: A blank is open, not unknown; relabeling openness as ignorance, uniformly, noncontextually and measurement-independently,
       forces one sample space for every blank, which the Bell statistics exclude.
-    kept: 'Where records are rich, the deflation exists: the classical filtration.'
+    kept: Where one joint law gives all the statistics, the blanks may be read as unknown values without contradicting them.
     source: 'in_brief; realist; #573'
 - id: '700'
   num: 700
@@ -31436,12 +31444,13 @@ entries:
     target: '693'
   - type: depends on
     target: '03'
+  # R1555 (Opus 5.6, Dec 29 2026), found while the site was brought into line with the proto-posit: the superposition over the constant rates is a disagreeing one, which the second postulate does not state; was: own blank hazard rate, held by the second postulate,
   desc: '<p>The formula t/(t + s) for surviving a further s at age t is J. Richard Gott''s, reached by supposing that the
     present falls at a uniformly random point of the item''s lifetime, and the Lindy effect is usually stated over a population
     of equally old items, its non-perishable kind defined circularly. In the long paper''s model the item''s nonperishable
     Aethus is a disagreeing superposition over constant hazard rates; conditioning on survival is a Nexus effect that skews
     the distribution toward the smaller rates while no pocket''s rate moves, and that skew is the whole of the Lindy effect.
-    The randomness is the item''s own blank hazard rate, held by the second postulate, and the observer''s apparently random
+    The randomness is the item''s own blank hazard rate, held open by the constructive blank, and the observer''s apparently random
     position is a consequence of it rather than an assumption. The author''s analogy: as light''s frequency became a property
     of the photon, the superposition of constant hazard rates belongs already to the single object.</p>'
   deviation:
