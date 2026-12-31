@@ -30,7 +30,7 @@ toc_sub: h3
 .eq{position:relative;overflow-x:auto;} .eq .cap{display:block;font-family:var(--ui);font-size:.88rem;line-height:1.55;color:var(--ink-3);margin-top:.6rem;}
 mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;padding:6px 0;max-width:100%;}
 figure.dg{margin:1.8rem 0;border:1px solid var(--rule-2);background:var(--paper-2);border-radius:4px;padding:1rem 1rem .4rem;}
-figure.dg>svg{width:100%;height:auto;display:block;}
+figure.dg>svg{width:100%;height:auto;display:block;} #twosup text{fill:var(--ink);font:500 14.5px var(--ui);} #twosup text.s{fill:var(--ink-2);font-weight:400;} @media(max-width:560px){figure.dg:has(#twosup){overflow-x:auto;} #twosup{min-width:35rem;}}
 figure.dg figure svg,figure.dg .widget svg,figure.dg [class*="pw"] svg,figure.dg [class*="powerset"] svg{width:auto;height:1.05em;display:inline-block;vertical-align:-.1em;}
 figure.dg figcaption{font-family:var(--ui);font-size:.88rem;line-height:1.55;color:var(--ink-3);padding:.7rem .2rem;}
 .idea{border-top:1px solid var(--rule-2);padding-top:1.5rem;margin-top:1.8rem;} .idea h3{margin-top:0;} .idea p{margin:0 0 .7em;}
@@ -193,7 +193,7 @@ table.res th{text-align:left;font-weight:600;color:var(--ink);border-bottom:1px 
 <p>What a state leaves open about an attribute varies along two independent dials. <strong>Coverage</strong> is which pins are open: one pin is <em>determinate</em>; two or more is <em>blank</em>; a blank that excludes no pin is <em>fullblank</em>, and otherwise <em>semiblank</em>. <strong>Class</strong> is how the open pins stand to one another, read from how the terms of a superposition overlap. The superposition is <em>agreeing</em> when the pins stand together in one term, and <em>disagreeing</em> when no pin stands in two terms. It is <em>hybrid</em> otherwise. A disagreeing state that is complete is <em>classical</em>: each alternative carries the exclusion of the others.</p>
 <figure class="dg"><svg id="twosup" viewBox="0 0 720 240" role="img" aria-label="Agreeing versus disagreeing superposition">
 <defs></defs>
-<text class="t" x="178" y="24" text-anchor="middle">AGREEING — one term, no stated exclusion</text>
+<text class="t" x="178" y="24" text-anchor="middle">Agreeing: one term, no stated exclusion</text>
 <g opacity="0.9">
 <ellipse cx="140" cy="118" rx="86" ry="58" fill="#3E7C6B22" stroke="#3E7C6B" stroke-width="1.6"/>
 <ellipse cx="216" cy="118" rx="86" ry="58" fill="#2E437422" stroke="#2E4374" stroke-width="1.6"/>
@@ -201,7 +201,7 @@ table.res th{text-align:left;font-weight:600;color:var(--ink);border-bottom:1px 
 <text class="s" x="178" y="196" text-anchor="middle">the alternatives state nothing against each other</text>
 <text class="s" x="178" y="214" text-anchor="middle">interference lives here</text></g>
 <line x1="360" y1="16" x2="360" y2="224" stroke="#26345A" stroke-width="1.4"/>
-<text class="t" x="540" y="24" text-anchor="middle">DISAGREEING — exclusions stated inside</text>
+<text class="t" x="540" y="24" text-anchor="middle">Disagreeing: exclusions stated inside</text>
 <g>
 <rect x="404" y="62" width="120" height="110" rx="10" fill="#111A2C" stroke="#A6503C" stroke-width="1.6"/>
 <rect x="556" y="62" width="120" height="110" rx="10" fill="#111A2C" stroke="#7A5C93" stroke-width="1.6"/>
@@ -212,6 +212,8 @@ table.res th{text-align:left;font-weight:600;color:var(--ink);border-bottom:1px 
 <text class="s" x="540" y="196" text-anchor="middle">each alternative excludes the other</text>
 <text class="s" x="540" y="214" text-anchor="middle">a record selects one; weights add</text></g>
 </svg><figcaption>The same composition in two conditions. On the left the alternatives carry no exclusion of each other: an agreeing superposition, the quantum regime. On the right each alternative states the exclusion of the other: a disagreeing superposition, the classical world. The logic that composes them is the same; the difference is written inside the alternatives.</figcaption></figure>
+<p>The terms also say which of the open pins are actual and which are true. A pin is <em>actual</em> when some term has it, <em>true</em> when every term has it, <em>classically true</em> when every term has it and nothing else, and <em>false</em> when no term has it. Two pins exclude each other when no term has both, and both can still be actual. <a href="/aethic-grammar.html">The Aethic grammar</a> goes through this on three slits, with an answer you can change.</p>
+<!-- R1559 (Opus 5.6, Dec 30 2026), at the author's direction (his message of that evening with ChatGPT's reconstruction of the Aethic grammar: "Ok here's a major major response from ChatGPT just now, if you would please work it into the papers and all! Thanks!", and ChatGPT's package of edits, which he passed on during the round): new paragraph: the statuses of a pin, and a link to the page on the grammar. The statuses are the author's (December 12, 2026); the wording is the model's. Found by the model: the letters of the figure above had lost their style and stood black on the dark ground, and they have it again. -->
 <p>The dials are independent. A coverage of two or more pins does not fix the class, and the vocabulary of the papers is a grammar over the two. The everyday unknown, such as which space a friend&rsquo;s car is in, is a disagreeing superposition: clues about it are everywhere, and clues are records. The electron&rsquo;s path at an unwatched double slit is an agreeing one.</p>
 
 <h3 id="posits">II.3 &nbsp;The posits</h3>

@@ -1,0 +1,222 @@
+---
+layout: default
+title: "The Aethic grammar"
+description: "How can two alternatives exclude each other and both be actual? Three slits, one shutter, and an answer you can change: what the words actual, true, settled and excluded each ask."
+toc: h2
+---
+<!-- R1559 (Opus 5.6, Dec 30 2026), at the author's direction (his message of that evening with ChatGPT's reconstruction of the Aethic grammar: "Ok here's a major major response from ChatGPT just now, if you would please work it into the papers and all! Thanks!", and ChatGPT's package with a page for this subject, which he passed on during the round): new page. The grammar is Ajax's. The question at the top is from his note of December 14, 2026, in the long paper. ChatGPT wrote the first version of this page: the question as the opening, the two ovals, the tests on each alternative, the demonstration and the logic of its script, the four sums, the case of one exclusion with its five terms, the inheritance of a blank, the records, the sprinkler, and the list of papers. The model rebuilt it in the look of the site and reworded it, and added the wall with the shutter, the table of questions, the count of 109, the eclipse and the section on what is claimed. The statements are those of Section 1.4 of the long paper. -->
+<style>
+#grammar i{font-family:var(--body);}
+.t{white-space:nowrap;font-style:italic;color:var(--ink);} .t sub{font-size:.74em;line-height:0;letter-spacing:.02em;} .t+.t{margin-left:.1em;}
+.sum{white-space:normal;}
+/* the wall, twice */
+.walls{display:flex;align-items:center;justify-content:center;gap:.4rem;padding:1.4rem 1rem .6rem;}
+.walls svg{flex:1 1 0;min-width:0;max-width:21rem;} .walls .plus{font-family:var(--display);font-size:2rem;line-height:1;color:var(--ink-2);padding-bottom:1.2rem;}
+.walls .wall{fill:var(--ink-3);} .walls .shut{fill:var(--gold);} .walls .wave{fill:none;stroke:var(--blue);stroke-width:1.6;} .walls .ring{fill:none;stroke:var(--blue);stroke-width:1.8;}
+.walls text{text-anchor:middle;font-family:var(--ui);font-size:14px;fill:var(--ink-2);} .walls text.l{font-family:var(--body);font-style:italic;font-size:29px;fill:var(--ink);} .walls text.both{font-weight:600;} .walls text.off{fill:var(--ink-3);opacity:.75;}
+@media(max-width:560px){.walls{flex-direction:column;gap:.2rem;padding-top:1rem;} .walls svg{width:100%;flex:none;max-width:19rem;} .walls .plus{padding:0;}}
+/* the questions */
+.asks{margin:1.4rem 0 1.7rem;border-top:1px solid var(--rule);} .asks>div{display:grid;grid-template-columns:minmax(0,13.5rem) minmax(0,1fr);gap:.1rem 1.4rem;padding:.75rem 0;border-bottom:1px solid var(--rule-2);}
+.asks dt{color:var(--ink);} .asks dd{margin:0;color:var(--read);} .asks dd strong{font-weight:600;}
+@media(max-width:560px){.asks>div{grid-template-columns:1fr;}}
+/* the demonstration */
+#terms{margin:1.8rem 0 2.2rem;padding:1.3rem 1.4rem 1.4rem;background:var(--paper-2);border:1px solid var(--rule-2);border-radius:4px;}
+#terms[hidden]{display:none;}
+#terms .picks{display:flex;flex-wrap:wrap;gap:.45rem;}
+#terms .picks button,.show{font:400 .9rem/1.25 var(--ui);min-height:2.75rem;padding:.55rem .8rem;border:1px solid var(--rule);border-radius:4px;background:none;color:var(--ink-2);cursor:pointer;transition:background .15s,color .15s,border-color .15s;}
+#terms .picks button:hover,.show:hover{color:#fff;border-color:var(--ink-3);} #terms .picks button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#0B1220;font-weight:500;}
+#terms fieldset{border:0;margin:1.2rem 0 0;padding:0;min-inline-size:0;} #terms legend{font:400 .9rem/1.4 var(--ui);color:var(--ink-3);padding:0;margin-bottom:.2rem;}
+#terms .boxes{display:flex;flex-wrap:wrap;gap:.1rem 1.15rem;} #terms .boxes label{display:inline-flex;align-items:center;gap:.4rem;min-height:2.75rem;cursor:pointer;font-size:1.16rem;}
+#terms input{width:1.1rem;height:1.1rem;margin:0;accent-color:var(--accent);cursor:pointer;}
+#terms .out{margin-top:.9rem;padding-top:1.1rem;border-top:1px solid var(--rule);}
+#terms .sum{font-size:1.5rem;line-height:1.5;} #terms .kind{margin:.1rem 0 0;font:500 .92rem/1.5 var(--ui);color:var(--ink-2);} #terms .why{margin:.55rem 0 0;font-size:1.02rem;line-height:1.55;color:var(--read);min-height:3.2em;}
+#terms table{width:100%;border-collapse:collapse;margin:.9rem 0 0;font-family:var(--ui);font-size:.92rem;line-height:1.4;table-layout:fixed;} #terms th,#terms td{padding:.55rem .3rem;border-bottom:1px solid var(--rule-2);text-align:center;color:var(--ink-3);font-weight:400;} #terms thead th{border-bottom-color:var(--ink-3);color:var(--ink);font-size:1.05rem;}
+#terms th:first-child{text-align:left;padding-left:0;width:56%;color:var(--ink);} #terms th small{display:block;font-size:.86em;color:var(--ink-3);} #terms td[data-yes="true"]{color:var(--ink);font-weight:600;}
+#terms .try{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;align-items:baseline;margin-top:1.15rem;font-size:1.02rem;line-height:1.55;color:var(--read);} #terms .try label{font:400 .92rem/1.4 var(--ui);color:var(--ink-3);} #terms .try p{margin:0;}
+#terms select{font:italic 1.1rem/1.2 var(--body);color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:4px;padding:.35rem .5rem;margin-left:.3rem;}
+.show{min-height:0;padding:.4rem .75rem;margin:0 0 1.2rem;} .show[hidden]{display:none;}
+@media(max-width:560px){#terms{margin-inline:-.7rem;padding:1.1rem 1rem 1.2rem;} #terms .sum{font-size:1.3rem;}}
+</style>
+<header class="mast">
+  <div class="wide">
+    <h1>The Aethic grammar</h1>
+    <p class="standfirst">How can two alternatives exclude each other and both be actual? The two are answers to different questions, which ordinary speech runs together. Here is an example that pulls them apart, and an answer you can change to see which words move.</p>
+    <div class="meta"><span>About seven minutes</span><span>With a demonstration you can run</span></div>
+  </div>
+</header>
+
+<section id="grammar">
+  <div class="wide text">
+    <div class="prose">
+      <h2 id="slits">Three slits and a shutter</h2>
+      <p>A wall has three slits, <i>a</i>, <i>b</i> and <i>c</i>. A shutter covers <i>a</i> or <i>c</i>. Which of the two it covers is on record, and you haven&rsquo;t read the record. An electron goes through the wall, and nothing anywhere records which of the open slits it took. Which slit does it go through?</p>
+      <p>Your state of information gives an answer in two parts, called <em>terms</em>. In one of them <i>a</i> and <i>b</i> stand together. In the other, <i>b</i> and <i>c</i> do.</p>
+      <figure class="figure">
+        <div class="walls">
+          <svg viewBox="0 0 340 212" role="img" aria-label="The shutter covers slit c. Slits a and b are open, and they stand together in one term.">
+            <path class="wall" d="M10 58h52v12h-52zM88 58h69v12h-69zM183 58h69v12h-69zM278 58h52v12h-52z"/>
+            <rect class="shut" x="240" y="44" width="50" height="14" rx="2"/><text x="265" y="33">shutter</text>
+            <path class="wave" d="M64 78a11 9 0 0 0 22 0M55 82a20 17 0 0 0 40 0M159 78a11 9 0 0 0 22 0M150 82a20 17 0 0 0 40 0"/>
+            <rect class="ring" x="37" y="118" width="171" height="56" rx="28"/>
+            <text class="l" x="75" y="155">a</text><text class="l both" x="170" y="155">b</text><text class="l off" x="265" y="155">c</text>
+            <text x="122" y="200">one term</text>
+          </svg>
+          <span class="plus" aria-hidden="true">+</span>
+          <svg viewBox="0 0 340 212" role="img" aria-label="The shutter covers slit a. Slits b and c are open, and they stand together in the other term.">
+            <path class="wall" d="M10 58h52v12h-52zM88 58h69v12h-69zM183 58h69v12h-69zM278 58h52v12h-52z"/>
+            <rect class="shut" x="50" y="44" width="50" height="14" rx="2"/><text x="75" y="33">shutter</text>
+            <path class="wave" d="M159 78a11 9 0 0 0 22 0M150 82a20 17 0 0 0 40 0M254 78a11 9 0 0 0 22 0M245 82a20 17 0 0 0 40 0"/>
+            <rect class="ring" x="132" y="118" width="171" height="56" rx="28"/>
+            <text class="l off" x="75" y="155">a</text><text class="l both" x="170" y="155">b</text><text class="l" x="265" y="155">c</text>
+            <text x="217" y="200">the other term</text>
+          </svg>
+        </div>
+        <figcaption class="cap">Written out, the answer is <span class="t">I<sub>ab</sub></span> + <span class="t">I<sub>bc</sub></span>. A term holds its alternatives together and shuts out the rest. The plus sign keeps the terms apart.</figcaption>
+      </figure>
+      <p>&ldquo;Together&rdquo; is meant literally. Where no record tells two open slits apart, quantum mechanics lets both of them contribute to where the electron lands, and Aethic reasoning takes neither to be the hidden answer.</p>
+      <p>Now ask about <i>a</i> and <i>c</i>. They exclude each other, because no term has both. And both are actual, because each of them is in some term. That is no contradiction. Exclusion is about what one term has, and actuality is about what the whole answer has.</p>
+      <p>Then look at <i>b</i>. It is in every term, which makes it true. Yet it isn&rsquo;t <em>the</em> answer. Insist on <i>b</i> alone and both terms are gone, since each has another slit in it as well. So an alternative can be true while its question is still open.</p>
+
+      <h2 id="questions">One word, several questions</h2>
+      <p>When a matter is settled, one word does for everything. The coin landed heads: that is what is actual, it is what is true, it is what the matter is settled at, and it shuts out tails. Open the question, and these come apart.</p>
+      <dl class="asks">
+        <div><dt>Is it actual?</dt><dd>Yes, if <strong>some term</strong> has it. In speech: it <em>might</em>.</dd></div>
+        <div><dt>Is it true?</dt><dd>Yes, if <strong>every term</strong> has it. In speech: it <em>would</em>.</dd></div>
+        <div><dt>Is it classically true?</dt><dd>Yes, if every term has it <strong>and nothing else</strong>. This is what &ldquo;actual&rdquo; and &ldquo;true&rdquo; both mean in most talk.</dd></div>
+        <div><dt>Is it false?</dt><dd>Yes, if <strong>no term</strong> has it. In speech: it <em>never would</em>.</dd></div>
+        <div><dt>Do these two exclude each other?</dt><dd>Yes, if each is in some term and <strong>no term has both</strong>.</dd></div>
+      </dl>
+      <p>To use one word for &ldquo;actual&rdquo; and &ldquo;classically true&rdquo; is to assume that every question has a settled answer somewhere. That can be proved in a line: the two agree on every alternative exactly when the question is settled. It is a strong thing to assume, and it usually comes in with the words, before anybody has argued for it.</p>
+
+      <h2 id="change">Change the terms</h2>
+      <p>Start with the ready-made answers. In all but the last, every slit stays actual, and what changes is which of them are true and which exclude each other. Then tick and untick the terms yourself.</p>
+      <div id="terms" hidden>
+        <div class="picks" role="group" aria-label="Ready-made answers">
+          <button type="button" data-terms="ab bc">The shutter</button>
+          <button type="button" data-terms="a b c">Each alone</button>
+          <button type="button" data-terms="abc">All together</button>
+          <button type="button" data-terms="ab c">Two blocks</button>
+          <button type="button" data-terms="a b c ab bc">Never <i>a</i> with <i>c</i></button>
+          <button type="button" data-terms="a b c ab ac bc abc">All seven terms</button>
+          <button type="button" data-terms="b">Only <i>b</i></button>
+        </div>
+        <fieldset><legend>The terms in the answer</legend><div class="boxes"></div></fieldset>
+        <div class="out" aria-live="polite">
+          <div class="sum"></div><p class="kind"></p><p class="why"></p>
+          <table><thead><tr><th scope="col"><span class="unseen">Question</span></th><th scope="col"><i>a</i></th><th scope="col"><i>b</i></th><th scope="col"><i>c</i></th></tr></thead><tbody></tbody></table>
+        </div>
+        <div class="try"><label>Take one of them<select><option>a</option><option selected>b</option><option>c</option></select></label><div class="did" aria-live="polite"></div></div>
+      </div>
+      <noscript><p class="note">The demonstration needs JavaScript. The next section has its main cases in a table.</p></noscript>
+
+      <h2 id="ways">A hundred and nine ways to be open</h2>
+      <p>Three alternatives, all of them open. How many different answers is that? A hundred and nine: one for every choice of terms that leaves none of the three out. &ldquo;It is open among <i>a</i>, <i>b</i> and <i>c</i>&rdquo; fits every one of them and tells no two apart.</p>
+      <p>So two things have to be said of an open question. One is its <strong>coverage</strong>, which alternatives are in the answer at all. The other is its <strong>class</strong>, how the terms group them.</p>
+      <table>
+        <thead><tr><th>Answer</th><th>Class</th><th>True</th><th>Excluding each other</th></tr></thead>
+        <tbody>
+          <tr><td><span class="t">I<sub>a</sub></span> + <span class="t">I<sub>b</sub></span> + <span class="t">I<sub>c</sub></span></td><td>classical, each alone</td><td>none</td><td>every two</td></tr>
+          <tr><td><span class="t">I<sub>ab</sub></span> + <span class="t">I<sub>c</sub></span></td><td>disagreeing, in separate blocks</td><td>none</td><td><i>a</i> and <i>c</i>, <i>b</i> and <i>c</i></td></tr>
+          <tr><td><span class="t">I<sub>ab</sub></span> + <span class="t">I<sub>bc</sub></span></td><td>hybrid, in blocks that overlap</td><td><i>b</i></td><td><i>a</i> and <i>c</i></td></tr>
+          <tr><td>all seven terms</td><td>plain, nothing said of how they stand</td><td>none</td><td>no two</td></tr>
+          <tr><td><span class="t">I<sub>abc</sub></span></td><td>agreeing, all in one term</td><td>all three</td><td>no two</td></tr>
+        </tbody>
+      </table>
+      <p>Making a record and reading one do different things to an answer. A record that tells <i>a</i> and <i>b</i> apart turns <span class="t">I<sub>ab</sub></span> into <span class="t">I<sub>a</sub></span> + <span class="t">I<sub>b</sub></span>. The class changes, and both are as open as they were. Reading the record leaves one of the two. The first is what Aethic reasoning makes of decoherence, and the second is the appearance of an outcome. A language with a single dial for openness has trouble telling them apart.</p>
+
+      <h2 id="or">Where the exclusion is written</h2>
+      <p>Why can&rsquo;t a coin land both heads and tails? One is tempted to say that the word &ldquo;or&rdquo; sees to it, or that alternatives are like that by nature. The Aethic <em>union principle</em> puts it in the alternatives. &ldquo;Heads&rdquo; says &ldquo;and not tails&rdquo;, and &ldquo;tails&rdquo; says &ldquo;and not heads&rdquo;. The &ldquo;or&rdquo; between them is the one that joins the terms of every answer on this page. What is said can also be left unsaid, and then the two can stand in one term.</p>
+      <p>And one exclusion says less than it seems to. Suppose you are told a single thing, that <i>a</i> and <i>c</i> never go together. That strikes two of the seven terms, <span class="t">I<sub>ac</sub></span> and <span class="t">I<sub>abc</sub></span>, and five stay:</p>
+      <blockquote><p><span class="t">I<sub>a</sub></span> + <span class="t">I<sub>b</sub></span> + <span class="t">I<sub>c</sub></span> + <span class="t">I<sub>ab</sub></span> + <span class="t">I<sub>bc</sub></span></p></blockquote>
+      <p>In this answer <i>b</i> isn&rsquo;t true, since <i>a</i> and <i>c</i> are also there without it. With the shutter it is true, and that takes the further fact that two slits are always open.</p>
+      <button type="button" class="show" data-terms="a b c ab bc" hidden>Show the five terms in the demonstration</button>
+
+      <h2 id="whose">Relative to whom?</h2>
+      <p>All of this was asked of one state of information, yours. Whoever has read the record of the shutter gets <span class="t">I<sub>ab</sub></span> or <span class="t">I<sub>bc</sub></span>. Ajax calls such a state, with everything that follows from it, an <em>Aethus</em>. His first postulate is that a question is settled, or open, only relative to an Aethus. &ldquo;The electron went through slit <i>a</i>&rdquo; is short for a sentence with three places in it: which question, which answer, and relative to which Aethus.</p>
+      <p>Take the question which slit the shutter covers. It is open relative to you and settled relative to whoever has read the record, and they have everything you have, and more. Do they also have it from you that the question is open, and so contradict themselves? No. That it is open is something said <em>about</em> your state. Your state doesn&rsquo;t say it. What a state says is kept by every state that adds to it, and what is said of the state need not be. Both sentences are true, each about its own Aethus.</p>
+      <p>Time isn&rsquo;t one of the three places. When the electron reached the wall is part of the question. Whether the matter is settled depends on the Aethus. An eclipse ten years from now is as good as settled for anyone with the tables. What a stranger said on this street a hundred years ago may be open for everyone alive.</p>
+
+      <h2 id="what-if">What if it had rained?</h2>
+      <p>What-ifs use the same words. Start from an Aethus, reopen what you want to change and what depends on it, put the change in, strike the terms that no longer fit, and ask <em>might</em> and <em>would</em> of what is left. You begin and end at an Aethus, and no complete world is needed on the way.</p>
+      <p>Take a sprinkler that is on, so that the lawn is wet. Rain with a running sprinkler would make the gutters overflow. If it had rained, would they have overflowed? Yes: reopening the rain leaves the sprinkler on, and every term that is left has them overflowing.</p>
+      <p>Now ask what would have happened if it had rained <em>and the lawn had been wet</em>. The lawn was wet already, so this looks like the same question. It isn&rsquo;t. It reopens the lawn too, and with it the sprinkler that made it wet. In one of the terms that are left, the rain alone has wetted the lawn and the gutters are fine. They might have overflowed. The <em>would</em> is gone.</p>
+
+      <h2 id="claims">What is claimed</h2>
+      <ul>
+        <li><strong>The grammar</strong> is a choice of words. What follows from it can be proved in a few lines, and has also been checked by counting through every answer with up to four alternatives.</li>
+        <li><strong>That nothing settled lies behind an open question</strong> is the first postulate, a claim about reality. Whoever believes that something does can still use the grammar, to see where that belief comes in.</li>
+        <li><strong>That nature has terms with more than one alternative in them</strong> is physics, and the evidence is interference. The grammar by itself gives no stripes on a screen. That takes a rule for numbers.</li>
+      </ul>
+
+      <h2 id="papers">In the papers</h2>
+      <ul>
+        <li><a href="/aethic-code/development/papers/1_Aethic_Reasoning.pdf">Aethic Reasoning</a>, Section 1.4, has the grammar on one page, with pointers to the proofs.</li>
+        <li><a href="/aethic-code/development/papers/in_brief.pdf">Aethic Reasoning in Brief</a> begins with the two dials and the three slits.</li>
+        <li><a href="/aethic-code/development/papers/short_core.pdf">The pocket guide</a> has the tests in two small tables, in its Section 3.</li>
+        <li><a href="/aethic-code/development/papers/union_principle.pdf">Why Alternatives Exclude Each Other</a> argues that the exclusion is in the alternatives.</li>
+        <li><a href="/aethic-code/development/papers/modal_revised.pdf">Counterfactual Evaluation by Reopening Information States</a> has the rain and the sprinkler, and when adding a condition can undo a conclusion.</li>
+      </ul>
+      <p>The words themselves are in the <a href="/glossary.html">glossary</a>, and <a href="/aethic-reasoning-guide.html">the Aethic guide</a> has the framework around them.</p>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  'use strict';
+  var box=document.getElementById('terms'), names=['a','b','c'], all=['a','b','c','ab','ac','bc','abc'];
+  function q(s){return box.querySelector(s);}
+  function el(kind,text){var e=document.createElement(kind); if(text) e.textContent=text; return e;}
+  function put(e){e.replaceChildren.apply(e,[].slice.call(arguments,1));}
+  function term(t){var s=el('span','I'); s.className='t'; s.append(el('sub',t)); return s;}
+  function sum(ts){var f=document.createDocumentFragment(); ts.forEach(function(t,i){if(i) f.append(' + '); f.append(term(t));}); return f;}
+  function list(xs){return xs.length<2?xs.join(''):xs.slice(0,-1).join(', ')+' and '+xs[xs.length-1];}
+  var inputs=all.map(function(t){
+    var l=el('label'), i=el('input'); i.type='checkbox'; i.value=t; i.setAttribute('aria-label','the term with '+list(t.split('')));
+    l.append(i,term(t)); q('.boxes').append(l); i.addEventListener('change',show); return i;
+  });
+  var picks=[].slice.call(box.querySelectorAll('.picks button'));
+  function chosen(){return inputs.filter(function(i){return i.checked;}).map(function(i){return i.value;});}
+  function load(ts){inputs.forEach(function(i){i.checked=ts.indexOf(i.value)>=0;}); show();}
+  function has(t,x){return t.indexOf(x)>=0;}
+
+  function describe(ts){
+    function at(x){return ts.filter(function(t){return has(t,x);}).length;}
+    var n=ts.length, open=names.filter(at), every=names.filter(function(x){return at(x)===n;}), gone=names.filter(function(x){return !at(x);}), apart=[], out=[];
+    if(open.length===1) return ['Determinate, one term','The question is settled at '+open[0]+'. Actual, true and classically true have one answer here.'];
+    open.forEach(function(x,i){open.slice(i+1).forEach(function(y){if(!ts.some(function(t){return has(t,x)&&has(t,y);})) apart.push(x+' and '+y);});});
+    var kind=n===1?'agreeing':ts.every(function(t){return t.length===1;})?'classical':!open.some(function(x){return at(x)>1;})?'disagreeing':n===Math.pow(2,open.length)-1?'plain':'hybrid';
+    out.push(every.length?'True: '+list(every)+', in every term. The question is still open.':'Nothing is true, since nothing is in every term.');
+    out.push(apart.length===3?'Every two exclude each other.':apart.length?'Excluding each other: '+apart.join('; ')+'.':'No two exclude each other.');
+    if(gone.length) out.push('False: '+list(gone)+'.');
+    return [(gone.length?'Semiblank':'Fullblank')+', '+kind+', '+(n===1?'one term':n+' terms'),out.join(' ')];
+  }
+  var rows=[['Actual','in some term',function(ts,x){return ts.some(function(t){return has(t,x);});}],
+            ['True','in every term',function(ts,x){return ts.every(function(t){return has(t,x);});}],
+            ['Classically true','alone in every term',function(ts,x){return ts.every(function(t){return t===x;});}],
+            ['Could be the settled answer','alone in some term',function(ts,x){return ts.indexOf(x)>=0;}],
+            ['False','in no term',function(ts,x){return !ts.some(function(t){return has(t,x);});}]];
+  function tried(){
+    var ts=chosen(), x=q('select').value, one=el('p','Require '), two=el('p','Assert '), keep=ts.filter(function(t){return has(t,x);}), only=ts.filter(function(t){return t===x;});
+    one.append(el('i',x),', in whatever company: '); if(keep.length) one.append(sum(keep),keep.length===1?' stays.':' stay.'); else one.append('nothing is left.');
+    two.append(el('i',x),' alone: '); if(only.length) two.append(sum(only),' stays.'); else two.append('nothing is left.');
+    put(q('.did'),one,two);
+  }
+  function show(){
+    var ts=chosen(), body=q('tbody');
+    picks.forEach(function(b){var t=b.dataset.terms.split(' '); b.setAttribute('aria-pressed',String(t.length===ts.length&&t.every(function(u){return ts.indexOf(u)>=0;})));});
+    q('table').hidden=q('.try').hidden=!ts.length;
+    if(!ts.length){q('.sum').textContent='No term'; q('.kind').textContent=''; q('.why').textContent='With no term left there is a contradiction and no answer. Tick at least one.'; return;}
+    var d=describe(ts); put(q('.sum'),sum(ts)); q('.kind').textContent=d[0]; q('.why').textContent=d[1];
+    put(body);
+    rows.forEach(function(r){
+      var tr=el('tr'), th=el('th',r[0]); th.scope='row'; th.append(el('small',r[1])); tr.append(th);
+      names.forEach(function(x){var yes=r[2](ts,x), td=el('td',yes?'Yes':'No'); td.dataset.yes=String(yes); tr.append(td);}); body.append(tr);
+    });
+    tried();
+  }
+  picks.forEach(function(b){b.addEventListener('click',function(){load(b.dataset.terms.split(' '));});});
+  q('select').addEventListener('change',tried);
+  [].forEach.call(document.querySelectorAll('.show'),function(b){b.hidden=false; b.addEventListener('click',function(){load(b.dataset.terms.split(' ')); document.getElementById('change').scrollIntoView();});});
+  box.hidden=false; load(['ab','bc']);
+})();
+</script>
