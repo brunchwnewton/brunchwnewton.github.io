@@ -4,6 +4,7 @@ title: "The Aethic grammar"
 description: "How can two alternatives exclude each other and both be actual? Three slits, one shutter, and an answer you can change: what the words actual, true, settled and excluded each ask."
 toc: h2
 ---
+<!-- Editorial follow-up to R1560. ChatGPT revised the explanations and empty-state handling. -->
 <!-- R1559 (Opus 5.6, Dec 30 2026), at the author's direction (his message of that evening with ChatGPT's reconstruction of the Aethic grammar: "Ok here's a major major response from ChatGPT just now, if you would please work it into the papers and all! Thanks!", and ChatGPT's package with a page for this subject, which he passed on during the round): new page. The grammar is Ajax's. The question at the top is from his note of December 14, 2026, in the long paper. ChatGPT wrote the first version of this page: the question as the opening, the two ovals, the tests on each alternative, the demonstration and the logic of its script, the four sums, the case of one exclusion with its five terms, the inheritance of a blank, the records, the sprinkler, and the list of papers. The model rebuilt it in the look of the site and reworded it, and added the wall with the shutter, the table of questions, the count of 109, the eclipse and the section on what is claimed. The statements are those of Section 1.4 of the long paper. -->
 <style>
 #grammar i{font-family:var(--body);}
@@ -21,10 +22,11 @@ toc: h2
 @media(max-width:560px){.asks>div{grid-template-columns:1fr;}}
 /* the demonstration */
 #terms{margin:1.8rem 0 2.2rem;padding:1.3rem 1.4rem 1.4rem;background:var(--paper-2);border:1px solid var(--rule-2);border-radius:4px;}
-#terms[hidden]{display:none;}
+#terms select:focus-visible,#terms button:focus-visible,#terms input:focus-visible,#grammar .show:focus-visible{outline:2px solid var(--ink);outline-offset:3px;}
+#terms[hidden],#terms [hidden],#grammar .show[hidden]{display:none!important;}
 #terms .picks{display:flex;flex-wrap:wrap;gap:.45rem;}
-#terms .picks button,.show{font:400 .9rem/1.25 var(--ui);min-height:2.75rem;padding:.55rem .8rem;border:1px solid var(--rule);border-radius:4px;background:none;color:var(--ink-2);cursor:pointer;transition:background .15s,color .15s,border-color .15s;}
-#terms .picks button:hover,.show:hover{color:#fff;border-color:var(--ink-3);} #terms .picks button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#0B1220;font-weight:500;}
+#terms .picks button,#grammar .show{font:400 .9rem/1.25 var(--ui);min-height:2.75rem;padding:.55rem .8rem;border:1px solid var(--rule);border-radius:4px;background:none;color:var(--ink-2);cursor:pointer;transition:background .15s,color .15s,border-color .15s;}
+#terms .picks button:hover,#grammar .show:hover{background:var(--paper);color:var(--ink);border-color:var(--ink-3);} #terms .picks button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#0B1220;font-weight:500;}
 #terms fieldset{border:0;margin:1.2rem 0 0;padding:0;min-inline-size:0;} #terms legend{font:400 .9rem/1.4 var(--ui);color:var(--ink-3);padding:0;margin-bottom:.2rem;}
 #terms .boxes{display:flex;flex-wrap:wrap;gap:.1rem 1.15rem;} #terms .boxes label{display:inline-flex;align-items:center;gap:.4rem;min-height:2.75rem;cursor:pointer;font-size:1.16rem;}
 #terms input{width:1.1rem;height:1.1rem;margin:0;accent-color:var(--accent);cursor:pointer;}
@@ -34,13 +36,13 @@ toc: h2
 #terms th:first-child{text-align:left;padding-left:0;width:56%;color:var(--ink);} #terms th small{display:block;font-size:.86em;color:var(--ink-3);} #terms td[data-yes="true"]{color:var(--ink);font-weight:600;}
 #terms .try{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem;align-items:baseline;margin-top:1.15rem;font-size:1.02rem;line-height:1.55;color:var(--read);} #terms .try label{font:400 .92rem/1.4 var(--ui);color:var(--ink-3);} #terms .try p{margin:0;}
 #terms select{font:italic 1.1rem/1.2 var(--body);color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:4px;padding:.35rem .5rem;margin-left:.3rem;}
-.show{min-height:0;padding:.4rem .75rem;margin:0 0 1.2rem;} .show[hidden]{display:none;}
+#grammar .show{min-height:0;padding:.4rem .75rem;margin:0 0 1.2rem;} #grammar .show[hidden]{display:none;}
 @media(max-width:560px){#terms{margin-inline:-.7rem;padding:1.1rem 1rem 1.2rem;} #terms .sum{font-size:1.3rem;}}
 </style>
 <header class="mast">
   <div class="wide">
     <h1>The Aethic grammar</h1>
-    <p class="standfirst">How can two alternatives exclude each other and both be actual? The two are answers to different questions, which ordinary speech runs together. Here is an example that pulls them apart, and an answer you can change to see which words move.</p>
+    <p class="standfirst">How can two alternatives exclude each other and both be actual? Try changing the terms in an answer. You can make an alternative certain without ever letting it stand alone.</p>
     <div class="meta"><span>About seven minutes</span><span>With a demonstration you can run</span></div>
   </div>
 </header>
@@ -49,8 +51,8 @@ toc: h2
   <div class="wide text">
     <div class="prose">
       <h2 id="slits">Three slits and a shutter</h2>
-      <p>A wall has three slits, <i>a</i>, <i>b</i> and <i>c</i>. A shutter covers <i>a</i> or <i>c</i>. Which of the two it covers is on record, and you haven&rsquo;t read the record. An electron goes through the wall, and nothing anywhere records which of the open slits it took. Which slit does it go through?</p>
-      <p>Your state of information gives an answer in two parts, called <em>terms</em>. In one of them <i>a</i> and <i>b</i> stand together. In the other, <i>b</i> and <i>c</i> do.</p>
+      <p>A wall has three slits, <i>a</i>, <i>b</i> and <i>c</i>. A shutter covers either <i>a</i> or <i>c</i>. Its position is on record, and you haven&rsquo;t read the record. In either position the electron is prepared coherently across the two open paths. No record distinguishes those paths. Which slit does the electron go through?</p>
+      <p>On the Aethic reading, each open pair stands together as one exact answer, called a <em>term</em>. Your information leaves two terms. In one, <i>a</i> and <i>b</i> stand together. In the other, <i>b</i> and <i>c</i> do.</p>
       <figure class="figure">
         <div class="walls">
           <svg viewBox="0 0 340 212" role="img" aria-label="The shutter covers slit c. Slits a and b are open, and they stand together in one term.">
@@ -73,20 +75,21 @@ toc: h2
         </div>
         <figcaption class="cap">Written out, the answer is <span class="t">I<sub>ab</sub></span> + <span class="t">I<sub>bc</sub></span>. A term holds its alternatives together and shuts out the rest. The plus sign keeps the terms apart.</figcaption>
       </figure>
-      <p>&ldquo;Together&rdquo; is meant literally. Where no record tells two open slits apart, quantum mechanics lets both of them contribute to where the electron lands, and Aethic reasoning takes neither to be the hidden answer.</p>
+      <p>The shutter record tells us which slits are open. Treating those paths as one term says something further about the electron. Aethic reasoning takes both paths in the term to be real together.</p>
       <p>Now ask about <i>a</i> and <i>c</i>. They exclude each other, because no term has both. And both are actual, because each of them is in some term. That is no contradiction. Exclusion is about what one term has, and actuality is about what the whole answer has.</p>
       <p>Then look at <i>b</i>. It is in every term, which makes it true. Yet it isn&rsquo;t <em>the</em> answer. Insist on <i>b</i> alone and both terms are gone, since each has another slit in it as well. So an alternative can be true while its question is still open.</p>
 
       <h2 id="questions">One word, several questions</h2>
-      <p>When a matter is settled, one word does for everything. The coin landed heads: that is what is actual, it is what is true, it is what the matter is settled at, and it shuts out tails. Open the question, and these come apart.</p>
+      <p>Here are five questions about one alternative, which the framework calls a <em>pin</em>. Try them on the middle slit.</p>
       <dl class="asks">
-        <div><dt>Is it actual?</dt><dd>Yes, if <strong>some term</strong> has it. In speech: it <em>might</em>.</dd></div>
-        <div><dt>Is it true?</dt><dd>Yes, if <strong>every term</strong> has it. In speech: it <em>would</em>.</dd></div>
-        <div><dt>Is it classically true?</dt><dd>Yes, if every term has it <strong>and nothing else</strong>. This is what &ldquo;actual&rdquo; and &ldquo;true&rdquo; both mean in most talk.</dd></div>
-        <div><dt>Is it false?</dt><dd>Yes, if <strong>no term</strong> has it. In speech: it <em>never would</em>.</dd></div>
-        <div><dt>Do these two exclude each other?</dt><dd>Yes, if each is in some term and <strong>no term has both</strong>.</dd></div>
+        <div><dt>Is it actual?</dt><dd>Yes, if <strong>some term</strong> has it. It <em>might</em> occur.</dd></div>
+        <div><dt>Is it true?</dt><dd>Yes, if <strong>every term</strong> has it. It <em>would</em> occur.</dd></div>
+        <div><dt>Is it classically true?</dt><dd>Yes, if it occurs <strong>alone in every term</strong>. The question is settled at that pin.</dd></div>
+        <div><dt>Could it be the settled answer?</dt><dd>Yes, if it occurs <strong>alone in some term</strong>. This is <em>determinate-might</em>.</dd></div>
+        <div><dt>Is it false?</dt><dd>Yes, if <strong>no term</strong> has it. It <em>never would</em> occur.</dd></div>
       </dl>
-      <p>To use one word for &ldquo;actual&rdquo; and &ldquo;classically true&rdquo; is to assume that every question has a settled answer somewhere. That can be proved in a line: the two agree on every alternative exactly when the question is settled. It is a strong thing to assume, and it usually comes in with the words, before anybody has argued for it.</p>
+      <p><strong>Exclusion asks about two pins.</strong> They exclude each other if each is in some term and no term has both. In the shutter example <i>a</i> and <i>c</i> exclude each other. The only true pin is <i>b</i>, yet <i>b</i> cannot stand alone.</p>
+      <p>At the same information state, &ldquo;actual&rdquo; and &ldquo;classically true&rdquo; agree for every pin exactly when the question is settled. If we use those tests interchangeably for every question, we assume that every question is settled there.</p>
 
       <h2 id="change">Change the terms</h2>
       <p>Start with the ready-made answers. In all but the last, every slit stays actual, and what changes is which of them are true and which exclude each other. Then tick and untick the terms yourself.</p>
@@ -122,18 +125,18 @@ toc: h2
           <tr><td><span class="t">I<sub>abc</sub></span></td><td>agreeing, all in one term</td><td>all three</td><td>no two</td></tr>
         </tbody>
       </table>
-      <p>Making a record and reading one do different things to an answer. A record that tells <i>a</i> and <i>b</i> apart turns <span class="t">I<sub>ab</sub></span> into <span class="t">I<sub>a</sub></span> + <span class="t">I<sub>b</sub></span>. The class changes, and both are as open as they were. Reading the record leaves one of the two. The first is what Aethic reasoning makes of decoherence, and the second is the appearance of an outcome. A language with a single dial for openness has trouble telling them apart.</p>
+      <p>In an ideal experiment, making a record and reading it do different things. Imagine starting with <span class="t">I<sub>ab</sub></span>. Aethic reasoning represents a record that perfectly distinguishes the paths by replacing this term with <span class="t">I<sub>a</sub></span> + <span class="t">I<sub>b</sub></span>. Both pins remain actual. Reading that record leaves one singleton. Reading the shutter record at the top of this page leaves a pair instead.</p>
 
       <h2 id="or">Where the exclusion is written</h2>
       <p>Why can&rsquo;t a coin land both heads and tails? One is tempted to say that the word &ldquo;or&rdquo; sees to it, or that alternatives are like that by nature. The Aethic <em>union principle</em> puts it in the alternatives. &ldquo;Heads&rdquo; says &ldquo;and not tails&rdquo;, and &ldquo;tails&rdquo; says &ldquo;and not heads&rdquo;. The &ldquo;or&rdquo; between them is the one that joins the terms of every answer on this page. What is said can also be left unsaid, and then the two can stand in one term.</p>
       <p>And one exclusion says less than it seems to. Suppose you are told a single thing, that <i>a</i> and <i>c</i> never go together. That strikes two of the seven terms, <span class="t">I<sub>ac</sub></span> and <span class="t">I<sub>abc</sub></span>, and five stay:</p>
       <blockquote><p><span class="t">I<sub>a</sub></span> + <span class="t">I<sub>b</sub></span> + <span class="t">I<sub>c</sub></span> + <span class="t">I<sub>ab</sub></span> + <span class="t">I<sub>bc</sub></span></p></blockquote>
-      <p>In this answer <i>b</i> isn&rsquo;t true, since <i>a</i> and <i>c</i> are also there without it. With the shutter it is true, and that takes the further fact that two slits are always open.</p>
+      <p>Here <i>b</i> is absent from two terms. Require exactly two pins in each term, as in the shutter model, and only the two pairs remain. Now <i>b</i> is true. The exclusion between <i>a</i> and <i>c</i> is the same in both lists.</p>
       <button type="button" class="show" data-terms="a b c ab bc" hidden>Show the five terms in the demonstration</button>
 
       <h2 id="whose">Relative to whom?</h2>
-      <p>All of this was asked of one state of information, yours. Whoever has read the record of the shutter gets <span class="t">I<sub>ab</sub></span> or <span class="t">I<sub>bc</sub></span>. Ajax calls such a state, with everything that follows from it, an <em>Aethus</em>. His first postulate is that a question is settled, or open, only relative to an Aethus. &ldquo;The electron went through slit <i>a</i>&rdquo; is short for a sentence with three places in it: which question, which answer, and relative to which Aethus.</p>
-      <p>Take the question which slit the shutter covers. It is open relative to you and settled relative to whoever has read the record, and they have everything you have, and more. Do they also have it from you that the question is open, and so contradict themselves? No. That it is open is something said <em>about</em> your state. Your state doesn&rsquo;t say it. What a state says is kept by every state that adds to it, and what is said of the state need not be. Both sentences are true, each about its own Aethus.</p>
+      <p>Call a state of information together with everything that follows from it an <em>Aethus</em>. It can include a record no one has read. The first postulate says that the state of an attribute is actual only relative to an Aethus. If &ldquo;the electron went through slit <i>a</i>&rdquo; asserts a unique path, it means that the path attribute is determinate at <i>a</i> relative to a particular Aethus. The three places are the attribute, its state and the Aethus.</p>
+      <p>Take the question of which slit the shutter covers. Relative to your original information it is open. Add the record to your information and it is settled. Did you inherit a contradiction? What was open is a fact <em>about</em> the first Aethus. It stays true of that Aethus. The second Aethus can give a different answer while retaining everything the first one stated.</p>
       <p>Time isn&rsquo;t one of the three places. When the electron reached the wall is part of the question. Whether the matter is settled depends on the Aethus. An eclipse ten years from now is as good as settled for anyone with the tables. What a stranger said on this street a hundred years ago may be open for everyone alive.</p>
 
       <h2 id="what-if">What if it had rained?</h2>
@@ -143,16 +146,16 @@ toc: h2
 
       <h2 id="claims">What is claimed</h2>
       <ul>
-        <li><strong>The grammar</strong> is a choice of words. What follows from it can be proved in a few lines, and has also been checked by counting through every answer with up to four alternatives.</li>
-        <li><strong>That nothing settled lies behind an open question</strong> is the first postulate, a claim about reality. Whoever believes that something does can still use the grammar, to see where that belief comes in.</li>
-        <li><strong>That nature has terms with more than one alternative in them</strong> is physics, and the evidence is interference. The grammar by itself gives no stripes on a screen. That takes a rule for numbers.</li>
+        <li><strong>The finite grammar</strong> tells us what each test asks. Its proofs use sets of exact terms. The checks accompanying the paper cover all nonempty lists of distinct terms on two, three and four pins.</li>
+        <li><strong>The constructive blank</strong> is the claim that openness itself is real at that index. There is no further index-free answer behind it. Another Aethus may settle the question.</li>
+        <li><strong>The physical proposal</strong> is that several paths can stand together in one exact term. Ajax takes interference as evidence for it. Predicting the pattern on the screen also takes amplitudes and phases.</li>
       </ul>
 
       <h2 id="papers">In the papers</h2>
       <ul>
         <li><a href="/aethic-code/development/papers/grammar_actuality.pdf">The Grammar of Actuality</a> is the paper on it, 13 pages, with the proofs. It also asks how much of an answer has to be kept so that later questions can be answered.</li>
         <!-- R1560 (Opus 5.6, Dec 31 2026), at the author's direction (his message of that night with ChatGPT's revision of the paper: "Ok here's a proposed revision from ChatGPT, thanks!"): new entry; ChatGPT proposed the link, the words are the model's. -->
-        <li><a href="/aethic-code/development/papers/1_Aethic_Reasoning.pdf">Aethic Reasoning</a>, Section 1.4, has the grammar on one page, with pointers to the proofs.</li>
+        <li><a href="/aethic-code/development/papers/1_Aethic_Reasoning.pdf">Aethic Reasoning</a>, Section 1.4, gives the grammar in one place, with pointers to the proofs.</li>
         <li><a href="/aethic-code/development/papers/in_brief.pdf">Aethic Reasoning in Brief</a> begins with the two dials and the three slits.</li>
         <li><a href="/aethic-code/development/papers/short_core.pdf">The pocket guide</a> has the tests in two small tables, in its Section 3.</li>
         <li><a href="/aethic-code/development/papers/union_principle.pdf">Why Alternatives Exclude Each Other</a> argues that the exclusion is in the alternatives.</li>
@@ -187,8 +190,8 @@ toc: h2
     if(open.length===1) return ['Determinate, one term','The question is settled at '+open[0]+'. Actual, true and classically true have one answer here.'];
     open.forEach(function(x,i){open.slice(i+1).forEach(function(y){if(!ts.some(function(t){return has(t,x)&&has(t,y);})) apart.push(x+' and '+y);});});
     var kind=n===1?'agreeing':ts.every(function(t){return t.length===1;})?'classical':!open.some(function(x){return at(x)>1;})?'disagreeing':n===Math.pow(2,open.length)-1?'plain':'hybrid';
-    out.push(every.length?'True: '+list(every)+', in every term. The question is still open.':'Nothing is true, since nothing is in every term.');
-    out.push(apart.length===3?'Every two exclude each other.':apart.length?'Excluding each other: '+apart.join('; ')+'.':'No two exclude each other.');
+    out.push(every.length?'True: '+list(every)+', in every term. The question is still open.':'No pin is true. None occurs in every term.');
+    out.push(apart.length===3?'Every two covered pins exclude each other.':apart.length?'Excluding each other: '+apart.join('; ')+'.':'No two covered pins exclude each other.');
     if(gone.length) out.push('False: '+list(gone)+'.');
     return [(gone.length?'Semiblank':'Fullblank')+', '+kind+', '+(n===1?'one term':n+' terms'),out.join(' ')];
   }
@@ -207,7 +210,7 @@ toc: h2
     var ts=chosen(), body=q('tbody');
     picks.forEach(function(b){var t=b.dataset.terms.split(' '); b.setAttribute('aria-pressed',String(t.length===ts.length&&t.every(function(u){return ts.indexOf(u)>=0;})));});
     q('table').hidden=q('.try').hidden=!ts.length;
-    if(!ts.length){q('.sum').textContent='No term'; q('.kind').textContent=''; q('.why').textContent='With no term left there is a contradiction and no answer. Tick at least one.'; return;}
+    if(!ts.length){put(body); put(q('.did')); q('.sum').textContent='No term'; q('.kind').textContent=''; q('.why').textContent='With no term left there is a contradiction and no answer. Tick at least one.'; return;}
     var d=describe(ts); put(q('.sum'),sum(ts)); q('.kind').textContent=d[0]; q('.why').textContent=d[1];
     put(body);
     rows.forEach(function(r){
@@ -218,7 +221,7 @@ toc: h2
   }
   picks.forEach(function(b){b.addEventListener('click',function(){load(b.dataset.terms.split(' '));});});
   q('select').addEventListener('change',tried);
-  [].forEach.call(document.querySelectorAll('.show'),function(b){b.hidden=false; b.addEventListener('click',function(){load(b.dataset.terms.split(' ')); document.getElementById('change').scrollIntoView();});});
+  [].forEach.call(document.querySelectorAll('#grammar button.show[data-terms]'),function(b){b.hidden=false; b.addEventListener('click',function(){load(b.dataset.terms.split(' ')); document.getElementById('change').scrollIntoView();});});
   box.hidden=false; load(['ab','bc']);
 })();
 </script>
