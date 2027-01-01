@@ -2303,7 +2303,7 @@ entries:
   tier: a
   kind: concept
   parent: 04 450
-  date: 2021–2022 (developed) · 2023 (conceptually mature) · Dec 2024 (formally named)
+  date: 2021–2022 (developed) · 2023 (conceptually mature) · Dec 2024 (formally named) · Dec 31, 2026 (defined)
   desc: '<p>The mechanism through which the Accordance Principle operates over natural history. Formally, the Nexus followed
     by an Aethus operating in the same biosphere as an Aetherian, past, present, or future. Operationally, a genuinely new
     category of selection effect with no precedent in evolutionary biology—neither natural selection nor teleology, but <em>retrospective
@@ -2311,9 +2311,9 @@ entries:
     solely because we can only observe histories that produced us.</p><p>Ajax frames it as “a natural history which is both
     philosophically intentional and mechanistically random, like a wave-particle duality for life science.” Without Optimation,
     the Accordance Principle is a generic claim about observer-expected mediocrity with no specific machinery for application
-    to evolutionary trajectories.</p>'
+    to evolutionary trajectories.</p><p><strong>Defined on December 31, 2026.</strong> Ajax''s definition of that day, in full: <q>Relative to the Aethus A, X-Optimation is a phenomenology or sub-phenomenology which is not reasonably considered to be present in A but which is present in the Aethus AX.</q> Informally: <q>Optimation is a new phenomenology induced by Aethic conditioning.</q> The weighting that conditions natural history on observer-production is the Nexus of Optimation, in the Golden papers the Golden Nexus (#34). Optimation is what that conditioning brings into view in a history, and Joe''s tournament is its example: learn that he won, and the draw looks as if it had sheltered him (long Nexic sec:optimation).</p>'
   evidence: concept
-  checked: 2026-04 (kind mapped to evidence mechanically; unreviewed since)
+  checked: '2027-01-01 (R1562: the definition of December 31, 2026 added as the long Nexic paper has it; the rest unreviewed since 2026-04)'
   claims: []
   assumptions: ''
   source: ''
@@ -3977,14 +3977,13 @@ entries:
     the universe without anthropic conditioning. The <em>Aetherian Nexus</em> is not a weighting but an Aethus: the one of
     which our own Aethus is a proper child, the index at which observer-production is stated, used in that sense throughout
     the Golden papers. The <em>Golden Nexus</em> is the cosmic weighting conditioned on the Golden Point, a biosphere''s passage
-    into the Golden regime; <em>Optimation</em> names that conditioned measure, and the fluke content a record so conditioned
-    displays against the Cosmic Nexus''s own rates is what the measure shows. The <em>Golden Aethus</em> is the Aethus stating
+    into the Golden regime; the fluke content a record so conditioned displays against the Cosmic Nexus''s own rates is what the measure shows, and <em>Optimation</em>, by Ajax''s definition of December 31, 2026, is the new phenomenology that the conditioning induces (#10). The <em>Golden Aethus</em> is the Aethus stating
     exactly the Golden Point as a future-referring attribute, all else blank, the index of that conditioning.</p><p><strong>Earlier
     form.</strong> The April compendium listed Cosmic (N₀), Aetherian (N_H, "observer probability") and Optimation (N_{H_e},
     "biosphere-membership-conditioned") as three weightings; the Aetherian Nexus is now an Aethus and the third Nexus is the
     Golden Nexus.</p>'
   evidence: concept
-  checked: 2026-10-04 (Golden-wing rename pass)
+  checked: '2027-01-01 (R1562: Optimation as defined on December 31, 2026; before it 2026-10-04, the Golden-wing rename pass)'
   claims: []
   assumptions: ''
   source: golden_reasoning, the usage notes on the Nexae; miracleism
