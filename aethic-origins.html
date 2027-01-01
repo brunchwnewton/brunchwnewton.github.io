@@ -1,0 +1,328 @@
+---
+layout: default
+title: "Which door did the runner take?"
+description: "How a question from a soccer field led to the third postulate of Aethic reasoning. Follow the journals of 2022, a January footnote, the May 2023 manuscript and the four cases in the October talk."
+---
+<!-- Editorial reconstruction, 31 December 2026. Prepared by ChatGPT (OpenAI) at Ajax Benander’s request. Contemporary sources, recollections and modern illustrations are identified separately. -->
+<style>
+#origin-story{color:var(--read);overflow-wrap:break-word}
+#origin-story a{color:var(--blue);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em;text-decoration-color:var(--rule)}
+#origin-story a:hover{color:var(--blue-2);text-decoration-color:currentColor}
+#origin-story h1,#origin-story h2,#origin-story h3,#origin-story strong{color:var(--ink)}
+#origin-story h1{font-size:clamp(2.85rem,5.6vw,4.7rem);letter-spacing:-.035em;line-height:1.02;margin:.9rem 0 1.25rem}
+#origin-story h2{font-size:clamp(1.9rem,3.9vw,2.7rem);margin-bottom:1.3rem;line-height:1.1}
+#origin-story h3{font:600 1.06rem/1.4 var(--ui);margin:1.65rem 0 .4rem}
+#origin-story p{margin:0 0 1em}
+#origin-story p:last-child{margin-bottom:0}
+#origin-story .byline,#origin-story .when,#origin-story .sheetno{font:500 .79rem/1.55 var(--mono);color:var(--gold);text-transform:uppercase;letter-spacing:.07em}
+#origin-story .opener{display:grid;grid-template-columns: .96fr 1.04fr;gap:clamp(1.5rem,4vw,3.2rem);align-items:center;padding:clamp(2.3rem,5vw,4.5rem) 0 2.2rem}
+#origin-story .lead{font-size:clamp(1.22rem,2.1vw,1.46rem);line-height:1.44}
+#origin-story .opener>*,#origin-story section>*{min-width:0}
+#origin-story .field{position:relative;margin:0;background:var(--paper-2);border:1px solid var(--rule);border-radius:8px;padding:1.15rem 1.2rem 1rem;font:400 .92rem/1.5 var(--ui)}
+#origin-story .field .sheetno{font-size:.73rem;color:var(--ink-2);display:flex;justify-content:space-between;gap:.45rem;flex-wrap:wrap}
+#origin-story .field svg{display:block;width:100%;height:auto;margin:.5rem 0 1rem}
+#origin-story .turf{stroke:var(--ink-3);stroke-opacity:.38;stroke-width:1.2;fill:none}
+#origin-story .wall{stroke:var(--ink-2);stroke-width:7}
+#origin-story .run{stroke:var(--blue);stroke-width:3.4;stroke-dasharray:7 7;stroke-linecap:round;fill:none}
+#origin-story .field text{fill:var(--ink-2);font:500 16px var(--mono)}
+#origin-story .field text.gold{fill:var(--gold-2)}
+#origin-story .field .pick{display:inline-block;cursor:pointer;line-height:1.4;font-size:.88rem;padding:.6rem .72rem;border:1px solid var(--rule);border-radius:4px;margin:.25rem .15rem .25rem 0}
+#origin-story .field input{position:absolute;opacity:0;width:1px;height:1px}
+#origin-story .field input:focus-visible+label{outline:2px solid var(--gold);outline-offset:3px}
+#origin-story .field input:checked+label{color:var(--blue-2);border-color:var(--blue);background:var(--blue-wash);font-weight:600}
+#origin-story .field .finding{min-height:4.5em;color:var(--ink-2)}
+#origin-story .field .finding span{display:none}
+#field-secret:checked~.finding .secret,#field-one:checked~.finding .one,#field-two:checked~.finding .two{display:block}
+#origin-story #field-one:checked~svg .run.two,#origin-story #field-two:checked~svg .run.one{display:none}
+#origin-story #field-one:checked~svg .run.one,#origin-story #field-two:checked~svg .run.two{stroke-dasharray:none}
+#origin-story .route{display:flex;gap:.85rem 1.4rem;flex-wrap:wrap;padding:1rem 0;border-block:1px solid var(--rule);font:500 .93rem/1.45 var(--ui)}
+#origin-story .route a{text-decoration:none}
+#origin-story .route a:hover{text-decoration:underline}
+#origin-story section{display:grid;grid-template-columns:minmax(9.5rem,1fr) minmax(0,3.6fr);gap:clamp(1rem,4vw,3.6rem);padding:clamp(2.4rem,5vw,3.6rem) 0}
+#origin-story .rail{padding-top:.32rem}
+#origin-story .stamp{display:block;font:400 .92rem/1.45 var(--ui);color:var(--ink-3);margin:.55rem 0}
+#origin-story .account{max-width:42rem}
+#origin-story .refs{display:flex;flex-wrap:wrap;gap:.65rem 1.3rem;margin-top:1.4rem;font:500 .96rem/1.48 var(--ui)}
+#origin-story aside,#origin-story details{font:400 1rem/1.57 var(--ui);color:var(--ink-2);margin:1.6rem 0}
+#origin-story aside{border-left:2px solid var(--gold);padding:.15rem 0 .15rem 1.2rem}
+#origin-story aside b{color:var(--gold-2);font-weight:600}
+#origin-story details{border-block:1px solid var(--rule);padding:1rem 0}
+#origin-story summary{cursor:pointer;color:var(--blue-2);font-weight:500}
+#origin-story details[open] summary{margin-bottom:.9rem}
+#origin-story .test{margin:1.6rem 0;padding:1.35rem;background:var(--paper-2);border:1px solid var(--rule);border-radius:6px}
+#origin-story .test p{font-size:1.17em;line-height:1.42;margin:.35rem 0 1.2rem;color:var(--ink)}
+#origin-story .test p:last-child{margin-bottom:0}
+#origin-story .test b{font-weight:500;color:var(--blue-2)}
+#origin-story .test .fail{color:var(--gold-2)}
+#origin-story .test .sheetno{color:var(--ink-3)}
+#origin-story .ledger{margin:1.35rem 0 0;font:400 1rem/1.55 var(--ui)}
+#origin-story .ledger div{display:grid;grid-template-columns:8rem 1fr;border-top:1px solid var(--rule);gap:1rem;padding:1rem 0}
+#origin-story .ledger dt{font:500 .9rem/1.6 var(--mono);color:var(--gold-2)}
+#origin-story .ledger dd{margin:0}
+#origin-story .credit{padding:1.7rem 0 3rem;font:400 .92rem/1.55 var(--ui);color:var(--ink-2);max-width:50rem}
+#origin-story .slit-set{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;margin:1.15rem 0}
+#origin-story .slit-set>div{padding:.65rem 0;text-align:center;background:var(--blue-wash);border:1px solid var(--blue);border-radius:5px;color:var(--blue-2)}
+#origin-story .slit-set i{display:block;font:500 1.25rem/1.45 var(--mono);letter-spacing:.09em}
+#cases-on:checked~.slit-set .ab,#cases-hit:checked~.slit-set :is(.zero,.ab),#cases-read:checked~.slit-set div:not(.a),#cases-off:checked~.slit-set :is(.a,.b){text-decoration:line-through;border-color:var(--rule);background:none;color:var(--ink-3)}
+#cases-all:checked~.finding .all,#cases-on:checked~.finding .on,#cases-hit:checked~.finding .hit,#cases-read:checked~.finding .read,#cases-off:checked~.finding .off{display:block}
+#origin-story #spoken .field{margin:1.4rem 0}
+#origin-story #spoken .sheetno{margin-bottom:.55rem}
+@media(max-width:490px){#origin-story .slit-set{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:850px){
+ #origin-story .opener{grid-template-columns:1fr}
+ #origin-story .opener>div{max-width:39rem}
+ #origin-story section{grid-template-columns:1fr;gap:.9rem}
+ #origin-story .rail{display:flex;flex-wrap:wrap;align-items:baseline;gap:.35rem 1rem}
+ #origin-story .stamp{margin:0}
+}
+@media(max-width:490px){
+ #origin-story .wide{padding-inline:1.12rem}
+ #origin-story .ledger div{grid-template-columns:1fr;gap:.28rem}
+ #origin-story .field{padding:1rem .8rem}
+ #origin-story .field .pick{padding:.56rem .54rem;font-size:.83rem}
+ #origin-story .field text{font-size:18px}
+ #origin-story .route{column-gap:1rem}
+}
+@media print{
+ #origin-story .route,#origin-story .pick,#origin-story .field input{display:none}
+ #origin-story .opener,#origin-story section{display:block;padding:1rem 0}
+ #origin-story .field,#origin-story .test,#origin-story .ledger div{break-inside:avoid}
+ #origin-story .field{max-width:28rem}
+ #origin-story .field .finding{min-height:0}
+ #origin-story h2{break-after:avoid}
+}
+</style>
+<main id="origin-story">
+ <div class="wide">
+  <header class="opener">
+   <div>
+    <div class="byline">Aethic reasoning &nbsp; / &nbsp; 2022–23</div>
+    <h1>Which door did the runner take?</h1>
+    <p class="lead">At 1:23 in the afternoon, Ajax Benander gave the runners in a thought experiment two numbers each. Nineteen minutes later he realized he could ask them a question.</p>
+    <p>He could also leave the field without asking. Why should an answer he might never hear matter to what he could see? By May 2023 he had turned that question into a one-sentence test of which descriptions could be valid.</p>
+   </div>
+   <div class="field" role="radiogroup" aria-labelledby="draw-label" aria-describedby="draw-info">
+    <div class="sheetno"><span id="draw-label">Try the door record</span><span>Finish 17</span></div>
+    <input type="radio" name="draw-door" id="field-secret" checked><label class="pick" for="field-secret">Unread</label>
+    <input type="radio" name="draw-door" id="field-one"><label class="pick" for="field-one">Door 1</label>
+    <input type="radio" name="draw-door" id="field-two"><label class="pick" for="field-two">Door 2</label>
+    <svg viewBox="0 0 440 224" role="img" aria-labelledby="field-title field-desc">
+     <title id="field-title">Two routes to the same place</title>
+     <desc id="field-desc">A start at left, two doors in a dividing wall, and a marked finish at right. The controls show the routes compatible with the door record.</desc>
+     <g class="turf">
+      <rect x="20" y="18" width="372" height="188" rx="1"/>
+      <path d="M206 18V206 M20 60H69V164H20 M392 60H343V164H392 M20 85H42V139H20 M392 85H370V139H392"/>
+      <circle cx="206" cy="112" r="39"/>
+      <path d="M20 30Q32 30 32 18 M380 18Q380 30 392 30 M20 194Q32 194 32 206 M380 206Q380 194 392 194"/>
+     </g>
+     <path class="wall" d="M206 18V50M206 82V142M206 174V206"/>
+     <path d="M394 18V206m0-162h7m-7 34h7m-7 34h7m-7 34h7m-7 34h7" fill="none" stroke="currentColor" stroke-width="2"/>
+     <path class="run one" d="M65 112 C110 112 132 66 206 66 S318 112 394 112"/>
+     <path class="run two" d="M65 112 C110 112 132 158 206 158 S318 112 394 112"/>
+     <circle cx="65" cy="112" r="6" fill="var(--blue-2)"/>
+     <circle cx="394" cy="112" r="12" fill="var(--paper-2)" stroke="var(--gold)"/>
+     <circle cx="394" cy="112" r="6" fill="var(--gold)"/>
+     <text x="65" y="92" text-anchor="middle">Start</text><text x="222" y="49">1</text><text x="222" y="187">2</text>
+     <text x="409" y="50">15</text><text x="409" y="84">16</text><text class="gold" x="409" y="118">17</text><text x="409" y="152">18</text><text x="409" y="186">19</text>
+    </svg>
+    <div class="finding" id="draw-info" aria-live="polite">
+     <span class="secret">You know the runner used one door. Either would take them to 17. The dashed lines show two possible answers to one question.</span>
+     <span class="one">The record says door 1. The finish stays at 17. What changed when you looked was your answer about the earlier crossing.</span>
+     <span class="two">The record says door 2. Compare it with door 1. A photograph of the finish alone would look the same in both cases.</span>
+    </div>
+   </div>
+  </header>
+  <nav class="route" aria-label="Chapters of the early history">
+   <a href="#august">The field</a><a href="#october">The log</a><a href="#january">The parent</a><a href="#february">The rewrite</a><a href="#may-seven">May 7</a><a href="#may">The test</a><a href="#grammar-in-may">The grammar in May</a><a href="#spoken">The October talk</a><a href="#continuity">Compare the postulates</a><a href="#dates">The record</a>
+  </nav>
+  <section id="august">
+   <div class="rail"><div class="when">22 Aug 2022</div><span class="stamp">Two journal entries</span></div>
+   <div class="account">
+    <h2>A runner can tell you afterward</h2>
+    <p>Put a wall with two doors across a soccer field. Each person gets a message on a phone. The first number says which door to walk through. The second says where to stand along a numbered wall at the far end. Suppose everyone follows the instructions.</p>
+    <p>Benander wondered what pattern the people would make if the numbers came from a quantum process. Then it occurred to him that he could walk up to someone at the finish and ask which door they had used. Even the ground might have kept a record.</p>
+    <p>There are two observers worth trying here. One stays to ask. The other goes home. Up to the moment they part, each could ask the same runner. Does a theory of the scene have to wait for one of them to do it?</p>
+    <aside><b>Try it above.</b> The number 17 and the two spectators are illustrations. Each setting describes a possible record for the same finish. The drawing assumes a runner passes through one door. It makes no prediction about interference.</aside>
+    <div class="refs"><a href="/aethic-code/development/journals/FoundationalJournalEntries/index.html#h.6glqy5taersq">1:23 pm · The setup</a><a href="/aethic-code/development/journals/FoundationalJournalEntries/index.html#h.9uzeyfwayq18">1:42 pm · The question</a></div>
+   </div>
+  </section>
+  <section id="october">
+   <div class="rail"><div class="when">23 Oct 2022</div><span class="stamp">Five provisional rules</span></div>
+   <div class="account">
+    <h2>What if the detector ran and nobody looked?</h2>
+    <p>In October the runner gives way to an instrument. The experimenter knows the sensor was switched on. The pattern on the back wall is already in view. The sensor log is still unread. The entry even considers a power glitch. What could the experimenter tell about a particular particle, and what could they tell about whether the sensor worked?</p>
+    <p>The journal calls the information state an <i>Ethus</i>, later spelled <i>Aethus</i>. The October rules put some properties outside it, in an <i>Anti-Ethus</i>. The entry can now ask which part of an answer the observer has. Knowing the odds of a door assignment, for example, leaves the assignment itself open.</p>
+    <p>By January 10 the journal tries another category, the <i>Severed-Ethus</i>. Its question is sharper still. Is there <em>any way</em> to add the missing information? A log on a desk and an answer beyond all possible recovery can both be missing from what someone knows today.</p>
+    <div class="refs"><a href="/aethic-code/development/journals/FoundationalJournalEntries/index.html#h.l09aqmxt8x1u">October’s five rules</a><a href="/aethic-code/development/journals/FoundationalJournalEntries/index.html#h.451tyoukimg4">January 10 · Severed-Ethus</a></div>
+   </div>
+  </section>
+  <section id="january">
+   <div class="rail"><div class="when">28 Jan 2023</div><span class="stamp"><i>Centric Unfolding</i><br>Sections 4–6</span></div>
+   <div class="account">
+    <h2>Take one fact out of the scene</h2>
+    <p>January tries to find the contradiction by taking information away. Start from the observer at the end of the experiment. Suppose the observer sees a wavelike pattern on the field and, for the sake of the argument, takes it to mean the runners went through both doors together. The observer is also aware of one very ordinary fact. <em>I am not asking anyone which door they took.</em></p>
+    <p>Keep the pattern. Remove just that last fact. The description that remains is a <strong>parent</strong> of the one we started from. Asking a runner is open again. In the January argument, the answer that the runner used just one door would clash with the reading of the pattern. The third rule looks for a clash in the superposition of parents and uses it to rule out the original description.</p>
+    <p>Notice what stayed in view. When the observer was blindfolded earlier, the pattern was missing too. This parent still has it. The observer need never have lived through this particular parent.</p>
+    <aside><b>Why look among parents?</b> Recalling this on December 31, 2026, Benander describes a tentative hope. Suppose the observer has actually reached the state he later calls Oliver’s. Could reaching it itself expose a clash along another parent direction, a direct block to getting there? He remembers the child approach seeming almost too easy. He now sees a trace of causal thinking in that early search. January documents the maneuver. His account of its appeal comes from memory.</aside>
+    <h3 id="footnote">What footnote 6 leaves unresolved</h3>
+    <p>Suppose the reasoning works and the observer can exclude a joint crossing. The observer can still be quite unable to tell which door this person used. If an unanswered question puts the doors together again, the problem comes straight back. The paper considers ways information might be concealed and leaves its own suggestions in doubt.</p>
+    <p>That admission makes the footnote worth reading before May. What must an answer be able to say <em>between</em> “both together” and “door 1”?</p>
+    <div class="refs"><a href="/aethic-code/history/marked_original.html#source-214">The January rule</a><a href="/aethic-code/history/marked_original.html#source-229">Remove one fact</a><a href="/aethic-code/history/marked_original.html#source-252">Footnote 6</a><a href="/aethic-code/history/Jan2023Aethic.pdf#page=5">Original PDF</a></div>
+   </div>
+  </section>
+  <section id="february">
+   <div class="rail"><div class="when">8 Feb 2023</div><span class="stamp">Old and new rules<br>4:42 pm</span></div>
+   <div class="account">
+    <h2>How does a contradiction travel?</h2>
+    <p>The journal sets two lists side by side. Rule one stays put. Anything real has to be real relative to an information state. Rule two now says that, for a valid state, a property is in superposition if and only if it is statistically independent of the state. It takes an argument to get from an observer’s ignorance to that condition.</p>
+    <p>Rule three changes jobs. January already said that if an Ethus is invalid, adding information leaves it invalid. In February that inheritance claim gets the third numbered place. The January instruction to search through parents drops out of the list.</p>
+    <p>Suppose a description already says the runner went through door 1 alone and door 2 alone. Adding the finish number cannot help. Now take a description that contains no such clash. <strong>What could make it invalid in the first place?</strong> That is the question inheritance alone leaves open.</p>
+    <div class="refs"><a href="/aethic-code/history/Jan2023Aethic.pdf#page=3">January §4 and footnote 3</a><a href="/aethic-code/development/journals/FoundationalJournalEntries/index.html#h.icfbcjignmv6">February’s two lists</a></div>
+   </div>
+  </section>
+  <section id="may-seven">
+   <div class="rail"><div class="when">7 May 2023</div><span class="stamp">10:54 pm<br>Revisiting the Measurement Problem</span></div>
+   <div class="account">
+    <h2>Destroy the detector</h2>
+    <p>The evening before the date Benander gives for the breakthrough, he writes a rule in the first person. If an item is in his Aethus, <q>no child Aethus of mine contradicts that item in any way</q>. That would settle the case of a camera ready for playback. Now he lets the experimenter destroy it.</p>
+    <p>Follow the changes of description carefully. The experimenter has seen the supposed interference pattern. The detector ran. The detector was destroyed. Take away the last item alone.</p>
+    <ol>
+     <li><strong>Go to a parent.</strong> Keep the pattern and the running detector. Whether the detector was destroyed is now open.</li>
+     <li><strong>Try another child of that parent.</strong> The detector survives and the experimenter plays back a recording of a single path.</li>
+     <li><strong>Carry the objection back.</strong> If that one playback contradicts the parent’s reading of the pattern, the trial rule excludes the parent. Inheritance would then exclude the original description too.</li>
+    </ol>
+    <p>It is January’s move in a new setting. Remove <em>I am not asking</em> there, or <em>I destroyed the detector</em> here. In both cases the troublesome answer reappears along another extension of a parent. The May 7 entry goes on to reopen whether the detector ran at all. The surviving entry breaks off while pursuing that case.</p>
+    <aside><b>Why this page matters.</b> The proposed rule already looks at children. Its application still needs a parent. Counting the two moves through that parent would miss the change in May’s final statement, where the second extension is taken <em>from the first extension</em>.</aside>
+    <div class="refs"><a href="/aethic-code/development/journals/FoundationalJournalEntries/index.html#h.wsua9wi2erjw">Read the May 7 entry</a><a href="/aethic-code/history/marked_original.html#source-229">Compare January’s move</a></div>
+   </div>
+  </section>
+  <section id="may">
+   <div class="rail"><div class="when">May 2023</div><span class="stamp">The three postulates<br>Section 3</span></div>
+   <div class="account">
+    <h2>Can you get clear of the clash?</h2>
+    <p>The manuscript puts <strong>two generations of children</strong> into the rule itself. Grant the observer’s proposed description for a moment. Add information to it. Is there any way to do that which puts every further addition beyond the danger of contradicting the starting description?</p>
+    <p>One bad extension would make a poor test. There might be another way to continue that rules the danger out entirely. And one extension that looks fine so far gives little comfort if the clash can still turn up beneath it. May asks for a stronger kind of escape.</p>
+    <div class="test">
+     <div class="sheetno">If the starting state is valid</div>
+     <p>There must be <b>at least one child</b> for which <b>every further child</b> avoids contradicting the starting state.</p>
+     <div class="sheetno">The same condition, turned around</div>
+     <p>If <b class="fail">every child</b> still allows <b class="fail">some further child</b> that contradicts the starting state, the starting state is invalid.</p>
+    </div>
+    <p>The two generations are two questions about extensions. Neither has a length in minutes. And finding an escape clears this particular objection. Other grounds for invalidity may remain.</p>
+    <aside id="diversion"><b>What does “diverts” mean?</b> In §3 the words <q>we might argue</q> introduce an objection to the trial rule. What if acquiring more information could put a contradiction out of reach? In a clarification on December 31, 2026, Benander gives his intended physical principle in a few words. In his formulation, <q>you can only occupy a valid Aethus physically</q>. That constrains what he calls centric unfolding. Lay all the descriptions out on one page. The logical test can disqualify a description. The physical principle then rules out finding yourself there. No steering force enters the argument. If several descriptions pass, the constraint alone cannot tell you which you will occupy.</aside>
+    <details>
+     <summary>Test yourself on two small cases</summary>
+     <p>Imagine you have checked all possible first extensions. In the first case, five still admit a clash below them and one rules out all such clashes. In the second, every first extension admits a clash somewhere below it, although most of the further extensions are harmless. Which starting state fails this test?</p>
+     <details><summary>Show the reasoning</summary><p>Only the second. The one safe extension in the first case is enough to defeat the objection. In the second, even a single clash under each first extension is enough to make the objection stick. Counting harmless continuations does not decide it.</p></details>
+    </details>
+    <p>Read the paragraph after the postulate too. In May the paper argues that invalidity of this kind passes to children. What February had made a rule in its own right now has an attempted explanation.</p>
+    <div class="refs"><a href="/aethic-code/history/marked_original.html#source-80">The diversion image</a><a href="/aethic-code/history/marked_original.html#source-84">Which state becomes yours?</a><a href="/aethic-code/history/marked_original.html#source-86">The final sentence</a><a href="/aethic-code/history/Original_Aethic.pdf#page=4">May §3 in the PDF</a><a href="/aethic-code/history/marked_original.html#note-119">Hear the argument at 42:37</a></div>
+   </div>
+  </section>
+  <section id="detector">
+   <div class="rail"><div class="when">The application</div><span class="stamp">May §4<br>and footnote 2</span></div>
+   <div class="account">
+    <h2>Leave the recording in the drawer</h2>
+    <p>A detector has recorded which slit each particle took. Imagine that you see a pattern you interpret as requiring a joint passage through both slits. You have no plans to open the log. Would that decision save your description?</p>
+    <p>May’s argument needs the log, or equivalent evidence, to remain recoverable after <em>every</em> proposed way forward. If so, each still allows a further extension in which a single-slit record contradicts the joint passage. Simply going home leaves that possibility open. Nobody has to carry out the check.</p>
+    <p>Footnote 2 takes up permanent deletion. The paper rules it out in this example. A reader who doubts that premise can now put a finger on the precise step at issue. If a possible extension really removes all access to the record without a clash of its own, this particular argument needs more support.</p>
+    <h3 id="grammar-in-may">Did he already have the distinction in May?</h3>
+    <p>Try reading §4 without any of the later names. Halfway through the argument the writer <a href="/aethic-code/history/marked_original.html#source-118">removes the joint passage</a>. Now ask what remains. He spells out the two ways of crossing, placing a separate exclusion in each. He even anticipates the reader’s objection. If both slits figure in the answer, how can it differ from going through both?</p>
+    <p>His <a href="/aethic-code/history/marked_original.html#source-122">answer</a> gives a test. In every remaining case <a href="/aethic-code/history/marked_original.html#source-123">one slit goes unused</a>. You can infer that much while still being unable to name the unused slit. A joint crossing would make the inference false. In May the distinction already changes what the experimenter can conclude.</p>
+    <p>Then comes a useful check. The <a href="/aethic-code/history/marked_original.html#source-124">very next paragraph</a> switches the detector off and lists four possibilities, including neither slit. All four cases of October’s demonstration are already on the page in May. Here the writer <a href="/aethic-code/history/marked_original.html#source-126">assumes permanent loss of the path information</a> and appeals to the second postulate. His conclusion raises a further question. Since he has just described two kinds of superposition, what warrants the joint one in this setting? Listen for how he argues against the single passages at <a href="/aethic-code/history/marked_original.html#talk-1-64">50:56 in October</a>.</p>
+    <aside id="author-account"><b>When the idea settled.</b> On December 31, 2026, Benander recalled that May was the last time his understanding of these concepts changed in 2023. More specifically, he remembers saying in late 2023 that the underlying ideas had stayed the same since May. He was trying to find words for them. Whether he wrote that observation down or said it in conversation remains open. A <a href="#continuity">comparison of the surviving accounts</a> separates that memory from the dated evidence. He describes the eventual choice of <i>agreeing</i> and <i>disagreeing</i> as part of that effort. The reasoning above is what a reader can check directly in the May text.</aside>
+    <h3>Return to the runner</h3>
+    <p>Apply the same test to January’s puzzle. A spectator can know that one door went unused without knowing which door it was. The <a href="/aethic-grammar.html#questions">modern notation</a> lets us write the three descriptions side by side.</p>
+    <dl class="ledger">
+     <div><dt>I<sub>12</sub></dt><dd>Both doors in the same term. A joint crossing.</dd></div>
+     <div><dt>I<sub>1</sub> + I<sub>2</sub></dt><dd>Two terms, one door apiece. The alternatives exclude each other. The door remains unsettled.</dd></div>
+     <div><dt>I<sub>1</sub></dt><dd>A reliable answer picks out door 1. Only one term remains.</dd></div>
+    </dl>
+    <p>The first two descriptions mention the very same doors. What changes is whether they stand together. The plus sign separates alternatives here. It gives neither of them a probability.</p>
+    <aside><b>How far does this go?</b> The account identifies a proposed consistency constraint and the physical assumptions needed to use it. Predicting a measured distribution still requires a quantitative model. May itself opens §5 by distinguishing the proposed solution from evidence that the postulates are correct.</aside>
+    <div class="refs"><a href="/aethic-code/history/marked_original.html#note-27">The unread log</a><a href="/aethic-code/history/marked_original.html#source-112">The two ways through one slit</a><a href="/aethic-code/history/Original_Aethic.pdf#page=6">May §4 in the PDF</a><a href="/aethic-code/history/marked_original.html#note-43">Footnote 2 · Deletion</a><a href="/aethic-code/history/marked_original.html#note-30">The prediction question</a></div>
+   </div>
+  </section>
+  <section id="time">
+   <div class="rail"><div class="when">A second reading</div><span class="stamp">The problem of pastness</span></div>
+   <div class="account">
+    <h2>The crossing is over. Which door?</h2>
+    <p>Keep the time of the crossing fixed. At the finish you can ask about that earlier event with the record unread. A moment later you can ask about the very same event with the record in hand. Which fact in your description says that you know the answer? The date of the crossing cannot do that work by itself.</p>
+    <p>This is the point of May’s example of the parked car. Once you find it, the state from which you had to go looking is still a state in which you had to go looking. In the framework, a later answer leaves the old attribution, indexed to that earlier state, intact.</p>
+    <p>There is a stronger proposal here. Benander takes the structure of the open alternatives to say something about reality relative to that state. The commonplace fact that people can learn about yesterday supplies a way into the proposal. Accepting the proposal takes a further step.</p>
+    <div class="refs"><a href="/aethic-code/development/journals/FoundationalJournalEntries/index.html#h.n2fwfjhuj46a">August 21 · Early journal</a><a href="/aethic-code/history/marked_original.html#note-13">May · The parked car</a><a href="/aethic-full-argument.html#essay-2">Can the past still be open?</a></div>
+   </div>
+  </section>
+  <section id="spoken">
+   <div class="rail"><div class="when">19 Oct 2023</div><span class="stamp">The spoken grammar<br>46:42 to 50:56</span></div>
+   <div class="account">
+    <h2>Cross out one case. What is left?</h2>
+    <p>In the October talk Benander does something a reader of January’s footnote can try with a pencil. He works through the four cases already listed in May’s detector-off paragraph. He then asks which cases a proposed description rules out. His answer to the door puzzle is in what he leaves on the page.</p>
+    <div class="field" role="radiogroup" aria-labelledby="case-title" aria-describedby="case-result">
+     <div class="sheetno" id="case-title">Reconstruct the four cases</div>
+     <input type="radio" name="story-case" id="cases-all" checked><label class="pick" for="cases-all">Start</label>
+     <input type="radio" name="story-case" id="cases-on"><label class="pick" for="cases-on">Detector on</label>
+     <input type="radio" name="story-case" id="cases-hit"><label class="pick" for="cases-hit">On + passage</label>
+     <input type="radio" name="story-case" id="cases-read"><label class="pick" for="cases-read">Read A</label>
+     <input type="radio" name="story-case" id="cases-off"><label class="pick" for="cases-off">Detector off</label>
+     <div class="slit-set" aria-hidden="true"><div class="zero"><i>00</i>Neither</div><div class="a"><i>10</i>A alone</div><div class="b"><i>01</i>B alone</div><div class="ab"><i>11</i>Both</div></div>
+     <div class="finding" id="case-result" aria-live="polite">
+      <span class="all">Four cases. Each digit tells whether one slit was used. The talk starts out allowing the possibility of no traversal.</span>
+      <span class="on">The proposed record excludes both together. That still leaves neither, A alone and B alone. No particular path has been picked.</span>
+      <span class="hit">Add the premise that a traversal occurred. Neither drops out. A alone and B alone remain. The detector is still unread.</span>
+      <span class="read">A reliable record of A leaves A alone. Making the distinction available and learning the answer have done different jobs.</span>
+      <span class="off">A different preparation. Under the talk’s no-trace assumption, it rejects both singleton cases. Neither and both remain. Require traversal too and only both remains.</span>
+     </div>
+    </div>
+    <dl class="ledger">
+     <div><dt><a href="/aethic-code/history/marked_original.html#talk-1-59">46:42</a></dt><dd><strong>Put the exclusions inside.</strong> A without B and B without A are the two terms. Joining those terms does not put the particle through both slits in one term.</dd></div>
+     <div><dt><a href="/aethic-code/history/marked_original.html#note-120">47:32</a></dt><dd><strong>Remove only what clashes.</strong> With a detector in play, the argument from postulate three removes the joint passage. The explicit survival of the “neither” case is the detail to listen for.</dd></div>
+     <div><dt><a href="/aethic-code/history/marked_original.html#talk-1-61">48:26</a></dt><dd><strong>Distinguish clues from answers.</strong> A spot on the screen can change the odds. Reading the path record can settle the path.</dd></div>
+     <div><dt><a href="/aethic-code/history/marked_original.html#talk-1-62">49:16</a></dt><dd><strong>Keep the index.</strong> The earlier superposition remains attributable to the earlier Aethus. Compare <a href="/aethic-code/history/marked_original.html#note-114">26:25</a>, where the talk distinguishes two ways of going back in time.</dd></div>
+     <div><dt><a href="/aethic-code/history/marked_original.html#talk-1-63">50:09</a>–<a href="/aethic-code/history/marked_original.html#talk-1-64">50:56</a></dt><dd><strong>Test the other preparation.</strong> The speaker uses postulate two in reverse to argue against each singleton. That step requires a physical premise about what information can ever be recovered. The mere absence of this detector cannot establish it.</dd></div>
+    </dl>
+    <p><strong>How much of the grammar is here?</strong> The central two-slit operations are in public use. Fix the fact of traversal. An unread record and the proposed joint passage cover exactly the same slits, yet disagree on whether they occur together. The speaker can also settle a path by consulting a record. Those distinctions do real work before they acquire their later names.</p>
+    <details><summary>Compare the talk with all seven modern two-pin answers</summary>
+     <p>Once we require passage, the three possible terms are A alone, B alone and AB together. Each can be kept or omitted. Discarding the empty list leaves seven nonempty lists.</p>
+     <p>In today’s notation the starting list and the two eliminations give {A, B, AB}, {A, B} and {AB}. The two possible readouts give {A} and {B}. The asymmetric overlaps {A, AB} and {B, AB} complete the modern list. The first of those makes A true while leaving B actual. <a href="/aethic-grammar.html#spoken">Try the overlap</a>.</p>
+     <p>This is a present-day comparison. The talk does not claim an enumeration theorem. The spoken “neither” is a possible outcome before conditioning on passage. An empty list in today’s grammar would mean no surviving possibility at all.</p>
+    </details>
+    <p>In the <a href="/aethic-code/history/marked_original.html#note-126">companion talk</a> the question turns to weights on transitions. A <a href="/aethic-code/history/marked_original.html#talk-3-15">November 13 example</a> makes another distinction explicit. Leaving an ice-cream preference blank differs from asserting two incompatible answers, and <a href="/aethic-code/history/marked_original.html#note-144">repeating the same answer</a> adds nothing.</p>
+    <aside><b>What changed between May and October?</b> Read the <a href="/aethic-code/history/marked_original.html#source-123">unused-slit inference</a>, then listen at <a href="/aethic-code/history/marked_original.html#talk-1-59">46:42</a>. May gives a reason the two answers differ. October lets the listener reconstruct them. Benander says in the talk that the point took him a while to comprehend. He gives no date there. His <a href="#author-account">later account</a> places that work by May.</aside>
+    <div class="refs"><a href="https://www.youtube.com/watch?v=_XDr8mNfGRk&amp;t=2852s">Watch the four cases</a><a href="/aethic-code/history/marked_original.html#vid-_XDr8mNfGRk">Read the annotated transcript</a><a href="/supporting/priority-index.html#union-principle">Trace the union principle</a></div>
+   </div>
+  </section>
+  <section id="continuity">
+   <div class="rail"><div class="when">May to November</div><span class="stamp">2023 · Three formulations</span></div>
+   <div class="account">
+    <h2>What stayed the same?</h2>
+    <p>In <a href="/aethic-code/development/journals/FoundationalJournalEntries/index.html#h.w1411th5o1v4">How I Found the Aethus</a> on May 18, Benander already distinguishes grasping an idea from being able to communicate it. To see what he could explain that year, follow any one postulate from the manuscript into both talks. The times link to the passages containing the statements.</p>
+    <dl class="ledger">
+     <div><dt>Postulate 1</dt><dd><strong>Reality relative to an Aethus</strong><br><a href="/aethic-code/history/marked_original.html#source-23">May text</a> · <a href="/aethic-code/history/marked_original.html#note-113">Oct 19 at 24:50</a> · <a href="/aethic-code/history/marked_original.html#talk-3-7">Nov 13 at 5:17</a></dd></div>
+     <div><dt>Postulate 2</dt><dd><strong>Which properties remain in superposition</strong><br><a href="/aethic-code/history/marked_original.html#source-70">May text</a> · <a href="/aethic-code/history/marked_original.html#note-115">Oct 19 at 30:38</a> · <a href="/aethic-code/history/marked_original.html#talk-3-14">Nov 13 at 10:49</a></dd></div>
+     <div><dt>Postulate 3</dt><dd><strong>A child and all its further children</strong><br><a href="/aethic-code/history/marked_original.html#source-86">May text</a> · <a href="/aethic-code/history/marked_original.html#talk-1-55">Oct 19 at 43:26</a> · <a href="/aethic-code/history/marked_original.html#talk-3-18">Nov 13 at 13:57</a></dd></div>
+    </dl>
+    <p><strong>Did the speaker think something was missing?</strong> At <a href="/aethic-code/history/marked_original.html#talk-3-14">10:49 in November</a> he says that he still needs a way to differentiate kinds of superposition. In the next passage he points out that <a href="/aethic-code/history/marked_original.html#talk-3-15">different states can fit the same words</a>. By <a href="/aethic-code/history/marked_original.html#talk-3-20">15:29</a> he is distinguishing two arrangements by which of the four cases survive. A listener can hear both the difficulty of explaining the distinction and the ability to use it.</p>
+    <p><strong>What changed in the third postulate?</strong> The May and autumn statements ask whether a further child contradicts the starting Aethus. November also specifies which additions count as children. The <a href="/joint-fixed-point.html">later formulation</a> asks whether the further child is itself invalid under the system’s rules. Benander regards this as a change in how he represented the same intuition. Both versions ask for some child and then test every further child. To prove that they classify the same states one would also need to connect those two tests of the final child.</p>
+    <aside><b>When did he say it was complete?</b> The October and November talks show the postulates in use. The most explicit dating located here comes in the <a href="/aethic-code/history/marked_original.html#talk-26-2">August 3, 2024 draft recording at 0:57</a>. Benander dates completion of the third postulate to May 2023 and describes Aethic reasoning as complete in broad form. He immediately names work still ahead on the Born rule. The remembered late-2023 statement about continuity has yet to be located in a contemporary source.</aside>
+   </div>
+  </section>
+  <section id="dates">
+   <div class="rail"><div class="when">Source guide</div><span class="stamp">What the dates establish</span></div>
+   <div class="account">
+    <h2>When did the third postulate take this form?</h2>
+    <p>The answer depends on whether you want the remembered day, the text of the argument, or a record of someone else being able to read or hear it.</p>
+    <dl class="ledger">
+     <div><dt>8 May 2023</dt><dd>Benander dates the two-generation insight to this day. In his <a href="/aethic-code/development/journals/FoundationalJournalEntries/index.html#h.fy5jnwwwzjyc">May 9 journal</a> he says he thought he had cracked the problem the day before, then opened an arXiv account. The <a href="/aethic-code/history/correspondence.html">account confirmation</a> independently dates that last action.</dd></div>
+     <div><dt>May 2023</dt><dd>The May 9 entry also mentions a LaTeX draft. The surviving <a href="/aethic-code/history/Original_Aethic.pdf#page=1">manuscript</a> gives a month and preserves the precise wording. The <a href="/supporting/aethic_genealogy.html">project chronology</a> puts the print on May 20.</dd></div>
+     <div><dt>23 May 2023</dt><dd>The <a href="/supporting/provenance.html">PDF metadata</a> and the <a href="/aethic-code/history/correspondence.html">submission record</a> give this date. Submission and public release are separate events.</dd></div>
+     <div><dt>19 Oct 2023</dt><dd>The earliest dated public exposition of this test identified in the <a href="/supporting/priority-index.html#third-postulate">index</a>. Listen at <a href="/aethic-code/history/marked_original.html#note-119">42:37</a> and compare the <a href="/aethic-code/history/marked_original.html#note-120">path cases at 47:32</a>.</dd></div>
+     <div><dt>2024</dt><dd>The terms <i>agreeing</i> and <i>disagreeing</i> appear in a July 13 unlisted recording and on page 23 of the November 14 PhilArchive version. The <a href="/supporting/priority-index.html#agreeing-disagreeing">index gives both passages</a>.</dd></div>
+    </dl>
+    <p>For the broader story, the <a href="/supporting/aethic_genealogy.html">genealogy</a> begins before the field. The <a href="/aethic-code/history/marked_original.html">marked paper</a> keeps the two manuscripts, the talks and the correspondence together. The <a href="/joint-fixed-point.html">later mathematical account</a> asks how the second and third postulates can be applied together.</p>
+    <div class="refs"><a href="#origin-story">Return to the field ↑</a><a href="/aethic-reasoning-guide.html">Read the present theory</a></div>
+   </div>
+  </section>
+  <div class="credit">An editorial reconstruction prepared by ChatGPT at Ajax Benander’s request, December 31, 2026. The drawing, teaching examples and modern notation are reading aids. The linked journals and papers preserve the language of the period.</div>
+ </div>
+</main>

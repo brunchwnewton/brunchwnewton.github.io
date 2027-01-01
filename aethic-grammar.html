@@ -127,6 +127,12 @@ toc: h2
       </table>
       <p>In an ideal experiment, making a record and reading it do different things. Imagine starting with <span class="t">I<sub>ab</sub></span>. Aethic reasoning represents a record that perfectly distinguishes the paths by replacing this term with <span class="t">I<sub>a</sub></span> + <span class="t">I<sub>b</sub></span>. Both pins remain actual. Reading that record leaves one singleton. Reading the shutter record at the top of this page leaves a pair instead.</p>
 
+      <h2 id="spoken">The grammar in the May paper and the October talk</h2>
+      <p>In January Benander had asked whether he could know that a runner used one door while still having no idea which. In <a href="/aethic-origins.html#grammar-in-may">May 2023</a> he gives a way to tell the two arrangements apart. In the exclusive case one slit must be unused, even while it remains open which one. In his <a href="/aethic-origins.html#spoken">October 19 talk</a>, he carries out the distinction one case at a time. Try it here with two slits, taking it as given that a passage occurred. Leave <i>c</i> out of this example.</p>
+      <p><button type="button" class="show" data-terms="a b ab" hidden>All three passage cases</button> <button type="button" class="show" data-terms="a b" hidden>Which-path record, unread</button> <button type="button" class="show" data-terms="ab" hidden>Joint passage</button> <button type="button" class="show" data-terms="a" hidden>Record reads a</button></p>
+      <p>Both <i>a</i> and <i>b</i> occur in the first three answers. In the second they exclude one another. In the third each is true. In the unread-record case, consulting the reliable record can settle which of the two exclusive alternatives holds. Compare the <a href="/aethic-code/history/marked_original.html#talk-1-59">exclusions at 46:42</a> with the <a href="/aethic-code/history/marked_original.html#talk-1-64">other elimination at 50:56</a>.</p>
+      <p><strong>Go one step beyond the spoken example.</strong> Let <i>a</i> occur alone or together with <i>b</i>. This is an asymmetric answer. It makes <i>a</i> true and leaves <i>b</i> actual. Can <i>b</i> stand alone? <button type="button" class="show" data-terms="a ab" hidden>Try the overlap</button></p>
+
       <h2 id="or">Where the exclusion is written</h2>
       <p>Why can&rsquo;t a coin land both heads and tails? One is tempted to say that the word &ldquo;or&rdquo; sees to it, or that alternatives are like that by nature. The Aethic <em>union principle</em> puts it in the alternatives. &ldquo;Heads&rdquo; says &ldquo;and not tails&rdquo;, and &ldquo;tails&rdquo; says &ldquo;and not heads&rdquo;. The &ldquo;or&rdquo; between them is the one that joins the terms of every answer on this page. What is said can also be left unsaid, and then the two can stand in one term.</p>
       <p>And one exclusion says less than it seems to. Suppose you are told a single thing, that <i>a</i> and <i>c</i> never go together. That strikes two of the seven terms, <span class="t">I<sub>ac</sub></span> and <span class="t">I<sub>abc</sub></span>, and five stay:</p>
@@ -222,7 +228,7 @@ toc: h2
   }
   picks.forEach(function(b){b.addEventListener('click',function(){load(b.dataset.terms.split(' '));});});
   q('select').addEventListener('change',tried);
-  [].forEach.call(document.querySelectorAll('#grammar button.show[data-terms]'),function(b){b.hidden=false; b.addEventListener('click',function(){load(b.dataset.terms.split(' ')); document.getElementById('change').scrollIntoView();});});
+  [].forEach.call(document.querySelectorAll('#grammar button.show[data-terms]'),function(b){b.hidden=false; b.addEventListener('click',function(){load(b.dataset.terms.split(' ')); var heading=document.getElementById('change'); heading.tabIndex=-1; heading.focus({preventScroll:true}); heading.scrollIntoView();});});
   box.hidden=false; load(['ab','bc']);
 })();
 </script>
